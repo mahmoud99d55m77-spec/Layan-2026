@@ -791,12 +791,18 @@
       </button>
 
       <div class="topbar-actions">
+        <a id="nav-meet-btn" href="https://meet.google.com/" target="_blank" rel="noopener noreferrer" class="btn btn-meet btn-sm">
+          <span>Google Meet المباشر</span>
+        </a>
         <a id="nav-whatsapp-btn" href="https://wa.me/966570699351" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
           <span>تواصل مع الإدارة</span>
         </a>
         <span id="nav-student-badge" class="pill pill-soft hidden"></span>
         <button type="button" id="nav-student-exit-btn" class="btn btn-ghost btn-sm hidden">
           خروج الطالب
+        </button>
+        <button type="button" id="nav-teacher-browse-btn" class="btn btn-outline btn-sm hidden">
+          تصفح جميع المراحل
         </button>
         <button type="button" id="nav-teacher-btn" class="btn btn-outline btn-sm">
           دخول المعلمة
@@ -938,6 +944,7 @@
           <p class="muted small">تعديل رابط Google Meet، رقم التواصل، حسابات الطلاب (5 لكل صف)، وتعبئة المجلدات.</p>
         </div>
         <div class="teacher-header-actions">
+          <button type="button" id="teacher-open-browse-btn" class="btn btn-primary">تصفح جميع المراحل والمحتوى</button>
           <button type="button" id="teacher-preview-home" class="btn btn-outline">عرض واجهة الزائر</button>
           <button type="button" id="teacher-logout-btn" class="btn btn-danger-soft">تسجيل خروج المعلمة</button>
         </div>
@@ -963,6 +970,7 @@
       <!-- Tab 1: Meet & Contact -->
       <div id="teacher-tab-meet" class="teacher-tab-panel card">
         <h2>إعدادات Google Meet وإدارة المنصة</h2>
+        <p class="muted small">رابط Google Meet مفتوح دائماً للجميع (الزوار والطلاب والمعلمة) بدون قيود. ضعي رابط غرفتك الدائمة ليتم الدخول إليها مباشرة.</p>
         <form id="teacher-meet-form" class="form-grid">
           <label class="field span-2">
             <span>رابط Google Meet الرئيسي</span>
@@ -1140,6 +1148,71 @@
         </div>
       </div>
     </section>
+
+    <!-- ==================== 4. TEACHER FULL BROWSE VIEW ==================== -->
+    <section id="teacher-browse-view" class="view hidden">
+      <div class="card student-hero">
+        <div class="student-hero-info">
+          <span class="pill pill-accent">وضع المعلمة — تصفح كامل لجميع المراحل</span>
+          <h1>استعراض جميع المراحل والمواد والمحتوى</h1>
+          <p class="muted small" id="browse-current-path"></p>
+        </div>
+        <div class="student-hero-meet">
+          <div class="meet-status-row">
+            <span class="status-dot" id="browse-meet-dot"></span>
+            <span class="status-label" id="browse-meet-status-text"></span>
+          </div>
+          <div class="topbar-actions">
+            <a id="browse-meet-btn" href="https://meet.google.com/" target="_blank" rel="noopener noreferrer" class="btn btn-meet">
+              <span>دخول Google Meet المباشر</span>
+            </a>
+            <button type="button" id="browse-back-admin-btn" class="btn btn-outline">
+              لوحة الإدارة والتعديل
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom: 18px;">
+        <div class="section-heading" style="margin-bottom: 10px;">
+          <h3>1. اختر المرحلة الدراسية</h3>
+        </div>
+        <div class="term-tabs" id="browse-stage-tabs" style="margin-bottom: 14px;"></div>
+
+        <div class="section-heading" style="margin-bottom: 10px;">
+          <h3>2. اختر الصف الدراسي</h3>
+        </div>
+        <div class="term-tabs" id="browse-grade-tabs" style="margin-bottom: 14px;"></div>
+
+        <div class="section-heading" style="margin-bottom: 10px;">
+          <h3>3. اختر الفصل الدراسي</h3>
+        </div>
+        <div class="term-tabs" id="browse-term-tabs" style="margin-bottom: 0;"></div>
+      </div>
+
+      <div id="browse-subjects-section">
+        <div class="subjects-grid" id="browse-subjects-grid"></div>
+      </div>
+
+      <div id="browse-subject-detail" class="hidden">
+        <div class="detail-topbar" style="justify-content: space-between;">
+          <div class="topbar-actions">
+            <button type="button" id="browse-back-subjects" class="btn btn-outline">
+              → العودة إلى المواد
+            </button>
+            <div class="detail-title-wrap">
+              <span class="muted small" id="browse-subject-breadcrumb"></span>
+              <h2 id="browse-subject-name"></h2>
+            </div>
+          </div>
+          <button type="button" id="browse-edit-subject-btn" class="btn btn-primary btn-sm">
+            إضافة / تعديل محتوى هذه المادة
+          </button>
+        </div>
+        <div class="folders-grid" id="browse-folders-grid"></div>
+        <div class="card folder-content-card" id="browse-folder-content"></div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -1178,14 +1251,14 @@
        ===================================================================== -->
   <script id="layan-seed-data" type="application/json">
 {
-  "version": 2,
+  "version": 3,
   "teacherPasscode": "layan2026",
   "adminPhone": "966570699351",
   "meet": {
     "url": "https://meet.google.com/",
-    "status": "scheduled",
+    "status": "live",
     "title": "الحصة المباشرة — منصة ليان",
-    "scheduleNote": "تُفتح غرفة البث قبل موعد الحصة بـ 5 دقائق",
+    "scheduleNote": "غرفة Google Meet مفتوحة دائماً للدخول المباشر بدون قيود",
     "primaryUrl": "",
     "middleUrl": "",
     "highUrl": ""
@@ -1271,7 +1344,7 @@
   <script>
     "use strict";
 
-    const STORAGE_KEY = "layan_standalone_state_v2";
+    const STORAGE_KEY = "layan_standalone_state_v3";
 
     const STAGES = [
       { id: "primary", name: "المرحلة الابتدائية", subtitle: "من الصف الأول إلى الصف السادس الابتدائي" },
@@ -1314,7 +1387,7 @@
     };
 
     const MEET_STATUS_LABELS = {
-      live: "الحصة جارية الآن — متاحة للدخول",
+      live: "مفتوحة الآن — دخول مباشر بدون قيود",
       scheduled: "حصة مجدولة — غرفة البث جاهزة",
       offline: "لا توجد حصة مباشرة حالياً"
     };
@@ -1433,6 +1506,11 @@
       teacherSubjectId: null,
       teacherFolderKey: "book",
       teacherCodesFilter: "all",
+      browseStageId: "primary",
+      browseGradeId: "p1",
+      browseTermId: "term1",
+      browseSubjectId: null,
+      browseFolderKey: "book",
       selectedPublicStageId: null
     };
 
@@ -1440,6 +1518,7 @@
       const phone = cleanPhone(app.data.adminPhone);
       const waUrl = `https://wa.me/${phone}`;
       const telUrl = `tel:+${phone}`;
+      $("nav-meet-btn").href = app.data.meet.url || "https://meet.google.com/";
       $("nav-whatsapp-btn").href = waUrl;
       $("public-whatsapp-btn").href = waUrl;
       $("public-call-btn").href = telUrl;
@@ -1450,9 +1529,10 @@
 
     function applyMeetBox(prefix, stageId = null) {
       const meet = app.data.meet;
-      $(`${prefix}-meet-dot`).className = `status-dot ${meet.status || "scheduled"}`;
-      $(`${prefix}-meet-status-text`).textContent = MEET_STATUS_LABELS[meet.status] || MEET_STATUS_LABELS.scheduled;
+      $(`${prefix}-meet-dot`).className = `status-dot ${meet.status || "live"}`;
+      $(`${prefix}-meet-status-text`).textContent = MEET_STATUS_LABELS[meet.status] || MEET_STATUS_LABELS.live;
       $(`${prefix}-meet-btn`).href = getMeetUrlForStage(stageId);
+      $("nav-meet-btn").href = getMeetUrlForStage(stageId);
       if ($(`${prefix}-meet-title`)) $(`${prefix}-meet-title`).textContent = meet.title || "الحصة المباشرة — منصة ليان";
       if ($(`${prefix}-meet-note`)) $(`${prefix}-meet-note`).textContent = meet.scheduleNote || "";
     }
@@ -1461,6 +1541,7 @@
       $("landing-view").classList.toggle("hidden", name !== "landing");
       $("student-view").classList.toggle("hidden", name !== "student");
       $("teacher-view").classList.toggle("hidden", name !== "teacher");
+      $("teacher-browse-view").classList.toggle("hidden", name !== "teacher-browse");
 
       const hasStudent = Boolean(app.studentCodeObj);
       $("nav-student-badge").classList.toggle("hidden", !hasStudent);
@@ -1469,6 +1550,7 @@
         const grade = GRADES.find((g) => g.id === app.studentCodeObj.gradeId);
         $("nav-student-badge").textContent = grade ? grade.name : "";
       }
+      $("nav-teacher-browse-btn").classList.toggle("hidden", !app.teacherLoggedIn);
       $("nav-teacher-btn").textContent = app.teacherLoggedIn ? "لوحة المعلمة" : "دخول المعلمة";
     }
 
@@ -1512,6 +1594,99 @@
       detail.classList.remove("hidden");
     }
 
+    function renderSubjectBrowser(cfg) {
+      const {
+        subjects,
+        selectedSubjectId,
+        selectedFolderKey,
+        gradeName,
+        termId,
+        subjectsSectionId,
+        subjectsGridId,
+        detailSectionId,
+        breadcrumbId,
+        subjectNameId,
+        foldersGridId,
+        folderContentId,
+        onSelectSubject,
+        onSelectFolder
+      } = cfg;
+
+      const activeSubject = subjects.find((s) => s.id === selectedSubjectId) || null;
+      if (!activeSubject) {
+        $(subjectsSectionId).classList.remove("hidden");
+        $(detailSectionId).classList.add("hidden");
+        const grid = $(subjectsGridId);
+        grid.innerHTML = "";
+        if (subjects.length === 0) {
+          grid.appendChild(el("div", "empty-folder", "لا توجد مواد مضافة لهذا الفصل حالياً."));
+          return;
+        }
+        subjects.forEach((subj) => {
+          const total = getSubjectTotalItems(subj.id);
+          const card = el("button", "subject-card");
+          card.type = "button";
+          const top = el("div", "subject-card-top");
+          top.append(
+            el("span", "subject-icon", subj.name.charAt(0)),
+            el("span", "pill pill-soft", total > 0 ? `${total} محتوى` : "4 مجلدات")
+          );
+          card.append(top, el("h3", "", subj.name), el("span", "subject-meta", "كتاب الطالب • مراجعات • اختبارات إلكترونية • فيديوهات"));
+          card.addEventListener("click", () => onSelectSubject(subj.id));
+          grid.appendChild(card);
+        });
+        return;
+      }
+
+      $(subjectsSectionId).classList.add("hidden");
+      $(detailSectionId).classList.remove("hidden");
+      $(breadcrumbId).textContent = `${gradeName}  ›  ${TERM_LABELS[termId]}`;
+      $(subjectNameId).textContent = activeSubject.name;
+
+      const foldersGrid = $(foldersGridId);
+      foldersGrid.innerHTML = "";
+      FOLDERS.forEach((folder) => {
+        const items = getFolderItems(activeSubject.id, folder.key);
+        const btn = el("button", `folder-card ${selectedFolderKey === folder.key ? "active" : ""}`);
+        btn.type = "button";
+        const head = el("div", "folder-card-head");
+        head.append(
+          el("span", "folder-emoji", folder.icon),
+          el("span", "folder-count", items.length > 0 ? `${items.length} عناصر` : "فارغ")
+        );
+        btn.append(head, el("strong", "", folder.name));
+        btn.addEventListener("click", () => onSelectFolder(folder.key));
+        foldersGrid.appendChild(btn);
+      });
+
+      const activeFolder = FOLDERS.find((f) => f.key === selectedFolderKey) || FOLDERS[0];
+      const items = getFolderItems(activeSubject.id, activeFolder.key);
+      const contentCard = $(folderContentId);
+      contentCard.innerHTML = "";
+      contentCard.appendChild(el("h3", "", `${activeFolder.icon} ${activeFolder.name}`));
+
+      if (items.length === 0) {
+        contentCard.appendChild(
+          el("div", "empty-folder", `مجلد "${activeFolder.name}" فارغ حالياً — سيتم إضافة المحتوى قريباً من قِبل المعلمة.`)
+        );
+        return;
+      }
+      const list = el("div", "items-list");
+      items.forEach((item) => {
+        const row = el("div", "item-row");
+        const info = el("div", "item-row-info");
+        info.appendChild(el("strong", "", item.title));
+        if (item.description) info.appendChild(el("span", "muted small", item.description));
+        const link = el("a", "btn btn-primary btn-sm", "فتح الرابط");
+        link.href = item.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        row.append(info, link);
+        list.appendChild(row);
+      });
+      contentCard.appendChild(list);
+    }
+
     function renderStudentView() {
       const codeObj = app.studentCodeObj;
       if (!codeObj) return;
@@ -1544,87 +1719,104 @@
         tabsWrap.appendChild(btn);
       });
 
-      const subjects = getSubjectsFor(grade.id, app.studentTermId);
-      const activeSubject = subjects.find((s) => s.id === app.studentSubjectId) || null;
-
-      if (!activeSubject) {
-        $("student-subjects-section").classList.remove("hidden");
-        $("student-subject-detail").classList.add("hidden");
-        const grid = $("student-subjects-grid");
-        grid.innerHTML = "";
-        if (subjects.length === 0) {
-          grid.appendChild(el("div", "empty-folder", "لا توجد مواد مضافة لهذا الفصل حالياً."));
-          return;
+      renderSubjectBrowser({
+        subjects: getSubjectsFor(grade.id, app.studentTermId),
+        selectedSubjectId: app.studentSubjectId,
+        selectedFolderKey: app.studentFolderKey,
+        gradeName: grade.name,
+        termId: app.studentTermId,
+        subjectsSectionId: "student-subjects-section",
+        subjectsGridId: "student-subjects-grid",
+        detailSectionId: "student-subject-detail",
+        breadcrumbId: "student-subject-breadcrumb",
+        subjectNameId: "student-subject-name",
+        foldersGridId: "student-folders-grid",
+        folderContentId: "student-folder-content",
+        onSelectSubject: (id) => {
+          app.studentSubjectId = id;
+          app.studentFolderKey = "book";
+          renderStudentView();
+        },
+        onSelectFolder: (key) => {
+          app.studentFolderKey = key;
+          renderStudentView();
         }
-        subjects.forEach((subj) => {
-          const total = getSubjectTotalItems(subj.id);
-          const card = el("button", "subject-card");
-          card.type = "button";
-          const top = el("div", "subject-card-top");
-          top.append(
-            el("span", "subject-icon", subj.name.charAt(0)),
-            el("span", "pill pill-soft", total > 0 ? `${total} محتوى` : "4 مجلدات")
-          );
-          card.append(top, el("h3", "", subj.name), el("span", "subject-meta", "كتاب الطالب • مراجعات • اختبارات إلكترونية • فيديوهات"));
-          card.addEventListener("click", () => {
-            app.studentSubjectId = subj.id;
-            app.studentFolderKey = "book";
-            renderStudentView();
-          });
-          grid.appendChild(card);
-        });
-      } else {
-        $("student-subjects-section").classList.add("hidden");
-        $("student-subject-detail").classList.remove("hidden");
-        $("student-subject-breadcrumb").textContent = `${grade.name}  ›  ${TERM_LABELS[app.studentTermId]}`;
-        $("student-subject-name").textContent = activeSubject.name;
+      });
+    }
 
-        const foldersGrid = $("student-folders-grid");
-        foldersGrid.innerHTML = "";
-        FOLDERS.forEach((folder) => {
-          const items = getFolderItems(activeSubject.id, folder.key);
-          const btn = el("button", `folder-card ${app.studentFolderKey === folder.key ? "active" : ""}`);
-          btn.type = "button";
-          const head = el("div", "folder-card-head");
-          head.append(
-            el("span", "folder-emoji", folder.icon),
-            el("span", "folder-count", items.length > 0 ? `${items.length} عناصر` : "فارغ")
-          );
-          btn.append(head, el("strong", "", folder.name));
-          btn.addEventListener("click", () => {
-            app.studentFolderKey = folder.key;
-            renderStudentView();
-          });
-          foldersGrid.appendChild(btn);
-        });
-
-        const activeFolder = FOLDERS.find((f) => f.key === app.studentFolderKey) || FOLDERS[0];
-        const items = getFolderItems(activeSubject.id, activeFolder.key);
-        const contentCard = $("student-folder-content");
-        contentCard.innerHTML = "";
-        contentCard.appendChild(el("h3", "", `${activeFolder.icon} ${activeFolder.name}`));
-
-        if (items.length === 0) {
-          contentCard.appendChild(
-            el("div", "empty-folder", `مجلد "${activeFolder.name}" فارغ حالياً — سيتم إضافة المحتوى قريباً من قِبل المعلمة.`)
-          );
-          return;
-        }
-        const list = el("div", "items-list");
-        items.forEach((item) => {
-          const row = el("div", "item-row");
-          const info = el("div", "item-row-info");
-          info.appendChild(el("strong", "", item.title));
-          if (item.description) info.appendChild(el("span", "muted small", item.description));
-          const link = el("a", "btn btn-primary btn-sm", "فتح الرابط");
-          link.href = item.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          row.append(info, link);
-          list.appendChild(row);
-        });
-        contentCard.appendChild(list);
+    function renderTeacherBrowseView() {
+      const stage = STAGES.find((s) => s.id === app.browseStageId) || STAGES[0];
+      const stageGrades = GRADES.filter((g) => g.stageId === stage.id);
+      if (!stageGrades.some((g) => g.id === app.browseGradeId)) {
+        app.browseGradeId = stageGrades[0].id;
       }
+      const grade = GRADES.find((g) => g.id === app.browseGradeId) || stageGrades[0];
+
+      $("browse-current-path").textContent = `${stage.name}  ›  ${grade.name}  ›  ${TERM_LABELS[app.browseTermId]}`;
+      applyMeetBox("browse", stage.id);
+
+      const stageTabs = $("browse-stage-tabs");
+      stageTabs.innerHTML = "";
+      STAGES.forEach((s) => {
+        const btn = el("button", `term-tab ${app.browseStageId === s.id ? "active" : ""}`, s.name);
+        btn.type = "button";
+        btn.addEventListener("click", () => {
+          app.browseStageId = s.id;
+          app.browseSubjectId = null;
+          renderTeacherBrowseView();
+        });
+        stageTabs.appendChild(btn);
+      });
+
+      const gradeTabs = $("browse-grade-tabs");
+      gradeTabs.innerHTML = "";
+      stageGrades.forEach((g) => {
+        const btn = el("button", `term-tab ${app.browseGradeId === g.id ? "active" : ""}`, g.name);
+        btn.type = "button";
+        btn.addEventListener("click", () => {
+          app.browseGradeId = g.id;
+          app.browseSubjectId = null;
+          renderTeacherBrowseView();
+        });
+        gradeTabs.appendChild(btn);
+      });
+
+      const termTabs = $("browse-term-tabs");
+      termTabs.innerHTML = "";
+      TERMS.forEach((t) => {
+        const btn = el("button", `term-tab ${app.browseTermId === t.id ? "active" : ""}`, t.name);
+        btn.type = "button";
+        btn.addEventListener("click", () => {
+          app.browseTermId = t.id;
+          app.browseSubjectId = null;
+          renderTeacherBrowseView();
+        });
+        termTabs.appendChild(btn);
+      });
+
+      renderSubjectBrowser({
+        subjects: getSubjectsFor(grade.id, app.browseTermId),
+        selectedSubjectId: app.browseSubjectId,
+        selectedFolderKey: app.browseFolderKey,
+        gradeName: grade.name,
+        termId: app.browseTermId,
+        subjectsSectionId: "browse-subjects-section",
+        subjectsGridId: "browse-subjects-grid",
+        detailSectionId: "browse-subject-detail",
+        breadcrumbId: "browse-subject-breadcrumb",
+        subjectNameId: "browse-subject-name",
+        foldersGridId: "browse-folders-grid",
+        folderContentId: "browse-folder-content",
+        onSelectSubject: (id) => {
+          app.browseSubjectId = id;
+          app.browseFolderKey = "book";
+          renderTeacherBrowseView();
+        },
+        onSelectFolder: (key) => {
+          app.browseFolderKey = key;
+          renderTeacherBrowseView();
+        }
+      });
     }
 
     function renderTeacherView() {
@@ -1880,10 +2072,12 @@
       clone.querySelector("#landing-view").classList.remove("hidden");
       clone.querySelector("#student-view").classList.add("hidden");
       clone.querySelector("#teacher-view").classList.add("hidden");
+      clone.querySelector("#teacher-browse-view").classList.add("hidden");
       clone.querySelector("#teacher-login-modal").classList.add("hidden");
       clone.querySelector("#toast").classList.add("hidden");
       clone.querySelector("#nav-student-badge").classList.add("hidden");
       clone.querySelector("#nav-student-exit-btn").classList.add("hidden");
+      clone.querySelector("#nav-teacher-browse-btn").classList.add("hidden");
       clone.querySelector("#nav-teacher-btn").textContent = "دخول المعلمة";
 
       const seedNode = clone.querySelector("#layan-seed-data");
@@ -1984,6 +2178,40 @@
         renderTeacherView();
         setActiveView("teacher");
         showToast("تم دخول لوحة المعلمة");
+      });
+
+      $("teacher-open-browse-btn").addEventListener("click", () => {
+        app.browseSubjectId = null;
+        renderTeacherBrowseView();
+        setActiveView("teacher-browse");
+      });
+
+      $("nav-teacher-browse-btn").addEventListener("click", () => {
+        if (!app.teacherLoggedIn) return;
+        app.browseSubjectId = null;
+        renderTeacherBrowseView();
+        setActiveView("teacher-browse");
+      });
+
+      $("browse-back-admin-btn").addEventListener("click", () => {
+        renderTeacherView();
+        setActiveView("teacher");
+      });
+
+      $("browse-back-subjects").addEventListener("click", () => {
+        app.browseSubjectId = null;
+        renderTeacherBrowseView();
+      });
+
+      $("browse-edit-subject-btn").addEventListener("click", () => {
+        app.teacherStageId = app.browseStageId;
+        app.teacherGradeId = app.browseGradeId;
+        app.teacherTermId = app.browseTermId;
+        app.teacherSubjectId = app.browseSubjectId;
+        app.teacherFolderKey = app.browseFolderKey;
+        app.teacherActiveTab = "content";
+        renderTeacherView();
+        setActiveView("teacher");
       });
 
       $("teacher-preview-home").addEventListener("click", () => {
