@@ -1,4 +1,4 @@
-const CACHE_NAME = "layan-edu-v26";
+const CACHE_NAME = "layan-edu-v27";
 const APP_SHELL = [
   "./",
   "./index.html",
