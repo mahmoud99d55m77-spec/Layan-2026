@@ -4281,6 +4281,52 @@ function doPost(e) {
       app.quizSession = null;
     }
 
+    function getStudentDisplayName() {
+      if (app.studentCodeObj && app.studentCodeObj.label) {
+        return String(app.studentCodeObj.label).trim();
+      }
+      if (app.teacherLoggedIn) return "المعلم/ة";
+      return "بطل منصة ليان";
+    }
+
+    function getScoreReinforcement(pct) {
+      const name = getStudentDisplayName();
+      if (pct >= 90) {
+        return {
+          badge: "🏆 وسام التميز الذهبي",
+          praiseTitle: `ما شاء الله! تفوّق مبهر يا ${name}! 🌟`,
+          detailMsg: "أداء استثنائي وإتقان رائع — أنت فخر منصة ليان، واصل التألق!",
+          accentBg: "#dcfce7",
+          accentColor: "#166534"
+        };
+      }
+      if (pct >= 75) {
+        return {
+          badge: "🌟 وسام الإبداع",
+          praiseTitle: `أحسنت يا ${name}! مستوى متميز 👍`,
+          detailMsg: "نتيجة جميلة جداً — خطوة بسيطة فقط تفصلك عن العلامة الكاملة!",
+          accentBg: "#dbeafe",
+          accentColor: "#1e40af"
+        };
+      }
+      if (pct >= 50) {
+        return {
+          badge: "💪 وسام المثابرة",
+          praiseTitle: `مجهود طيّب يا ${name}! ✨`,
+          detailMsg: "بداية موفقة — راجع الأسئلة بالأسفل لتثبيت الفهم وستحقق درجة أعلى!",
+          accentBg: "#fef3c7",
+          accentColor: "#92400e"
+        };
+      }
+      return {
+        badge: "🌱 تشجيع ومحاولة طيبة",
+        praiseTitle: `لا بأس يا ${name}، كل بطل يبدأ بالتدريب! 💙`,
+        detailMsg: "راجع التوضيحات والإجابات الصحيحة بالأسفل ثم أعد المحاولة لتتفوق بإذن الله.",
+        accentBg: "#f1f5f9",
+        accentColor: "#334155"
+      };
+    }
+
     function renderQuizRunner() {
       const s = app.quizSession;
       if (!s) return;
@@ -4294,12 +4340,23 @@ function doPost(e) {
           if (s.answers[idx] === q.answer) correctCount += 1;
         });
         const pct = Math.round((correctCount / total) * 100);
-        const rating = pct >= 90 ? "ممتاز 🌟" : pct >= 75 ? "جيد جداً 👍" : pct >= 50 ? "مقبول — واصل المراجعة" : "يحتاج إلى مراجعة الدرس 📖";
+        const rf = getScoreReinforcement(pct);
 
         const scoreHero = el("div", "quiz-score-hero");
+        const badgeEl = el("span", "pill pill-soft", rf.badge);
+        badgeEl.style.background = rf.accentBg;
+        badgeEl.style.color = rf.accentColor;
+        const nameTitle = el("h3", "", rf.praiseTitle);
+        nameTitle.style.margin = "8px 0 4px";
+        nameTitle.style.color = rf.accentColor;
+        const praiseMsg = el("p", "small", rf.detailMsg);
+        praiseMsg.style.fontWeight = "700";
+        praiseMsg.style.margin = "4px 0 6px";
         scoreHero.append(
-          el("span", "pill pill-soft", rating),
+          badgeEl,
+          nameTitle,
           el("div", "quiz-score-num", `${correctCount} / ${total} (${pct}%)`),
+          praiseMsg,
           el("p", "muted small", "مراجعة تفصيلية لجميع الأسئلة والإجابات الصحيحة:")
         );
         body.appendChild(scoreHero);
@@ -4425,7 +4482,7 @@ function doPost(e) {
       });
       rightBtns.appendChild(prevBtn);
 
-      if (s.mode === "bank" && !isChecked) {
+      if (!isChecked) {
         const checkBtn = el("button", "btn btn-primary", "تحقق من الإجابة");
         checkBtn.type = "button";
         checkBtn.disabled = chosen === null;
@@ -4437,7 +4494,7 @@ function doPost(e) {
       }
 
       if (idx < total - 1) {
-        const nextBtn = el("button", s.mode === "bank" && !isChecked ? "btn btn-outline" : "btn btn-primary", "التالي");
+        const nextBtn = el("button", !isChecked ? "btn btn-outline" : "btn btn-primary", "التالي");
         nextBtn.type = "button";
         nextBtn.addEventListener("click", () => {
           s.index += 1;
@@ -4581,11 +4638,21 @@ function doPost(e) {
 
     function renderGameSummary(body, s, detailText) {
       const stars = s.score >= 40 ? "⭐⭐⭐" : s.score >= 20 ? "⭐⭐" : "⭐";
+      const pctEst = s.score >= 50 ? 95 : s.score >= 30 ? 80 : s.score >= 15 ? 60 : 40;
+      const rf = getScoreReinforcement(pctEst);
       const hero = el("div", "quiz-score-hero");
+      const badgeEl = el("span", "pill pill-soft", rf.badge);
+      badgeEl.style.background = rf.accentBg;
+      badgeEl.style.color = rf.accentColor;
+      const titleEl = el("h3", "", rf.praiseTitle);
+      titleEl.style.margin = "8px 0 4px";
+      titleEl.style.color = rf.accentColor;
       hero.append(
         el("div", "", stars),
+        badgeEl,
+        titleEl,
         el("div", "quiz-score-num", `${s.score} نقطة`),
-        el("p", "", detailText || "أحسنتِ! أتممتِ التحدي التعليمي بنجاح.")
+        el("p", "", detailText || rf.detailMsg)
       );
       const replay = el("button", "btn btn-primary active", "🔄 العب مرة أخرى");
       replay.type = "button";
