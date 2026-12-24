@@ -2105,6 +2105,7 @@
         <button type="button" class="tab-btn active" data-tab="meet">Google Meet والتواصل</button>
         <button type="button" class="tab-btn" data-tab="content">المراحل والمحتوى والمجلدات</button>
         <button type="button" class="tab-btn" data-tab="codes" id="t-codes-tab-btn">حسابات الطلاب (60)</button>
+        <button type="button" class="tab-btn" data-tab="cloud" id="t-cloud-tab-btn">☁️ المزامنة السحابية</button>
         <button type="button" class="tab-btn" data-tab="settings">رمز المعلم/ة وإعادة الضبط</button>
       </div>
 
@@ -2307,6 +2308,16 @@
 
       <!-- Tab 3: Codes -->
       <div id="teacher-tab-codes" class="teacher-tab-panel hidden">
+        <div id="teacher-codes-sync-banner" class="card" style="margin-bottom:14px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#fffbeb;border:1px solid #f59e0b;">
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <strong id="t-sync-status-title" style="color:#92400e;">⚠️ الحفظ محلي على هذا الجهاز فقط</strong>
+            <span id="t-sync-status-desc" class="small muted">أي طالب تضيفينه هنا لن يظهر على أجهزة الطلاب الأخرى إلا بعد تفعيل «☁️ المزامنة السحابية» أو تصدير الملف ونشره.</span>
+          </div>
+          <div class="topbar-actions" style="flex-wrap:wrap;">
+            <button type="button" id="t-sync-goto-cloud-btn" class="btn btn-primary btn-sm">☁️ تفعيل المزامنة بين الأجهزة</button>
+            <button type="button" id="t-sync-quick-pull-btn" class="btn btn-outline btn-sm hidden">🔄 تحديث من السحابة</button>
+          </div>
+        </div>
         <div class="card">
           <h2>إضافة حساب / رمز طالب جديد</h2>
           <form id="t-create-code-form" class="form-grid">
@@ -2363,7 +2374,52 @@
         </div>
       </div>
 
-      <!-- Tab 4: Settings -->
+      <!-- Tab 4: Cloud Sync -->
+      <div id="teacher-tab-cloud" class="teacher-tab-panel card hidden">
+        <h2>☁️ المزامنة السحابية الفورية بين جميع الأجهزة</h2>
+        <p class="muted small">
+          اربطي المنصة مجاناً بحسابك في Google مرة واحدة لتصبح أي إضافة أو تعديل لحسابات الطلاب أو روابط Google Meet من التابلت أو الجوال <strong>تصل فوراً لكل الطلاب على أجهزتهم</strong> دون الحاجة لإعادة رفع الملفات على GitHub.
+        </p>
+
+        <div id="t-cloud-badge-box" class="alert" style="margin-bottom:14px;background:#fef3c7;color:#92400e;border:1px solid #f59e0b;">
+          حالة الربط الحالية: <strong id="t-cloud-state-label">غير مربوط (تخزين محلي فقط)</strong>
+        </div>
+
+        <form id="t-cloud-sync-form" class="stack-form" style="margin-bottom:18px;">
+          <label class="field">
+            <span>رابط تطبيق الويب السحابي (Google Apps Script Web App URL)</span>
+            <input type="url" id="t-cloud-sync-url" placeholder="https://script.google.com/macros/s/.../exec" dir="ltr" />
+          </label>
+          <div class="topbar-actions" style="flex-wrap:wrap;">
+            <button type="submit" id="t-cloud-save-btn" class="btn btn-primary">💾 حفظ وتفعيل الربط السحابي</button>
+            <button type="button" id="t-cloud-push-btn" class="btn btn-outline">⬆️ رفع حساباتي الحالية للسحابة الآن</button>
+            <button type="button" id="t-cloud-pull-btn" class="btn btn-outline">🔄 سحب التحديثات من السحابة</button>
+          </div>
+        </form>
+
+        <div class="card" style="background:#f8fafc;border:1px solid var(--border);padding:14px 16px;margin-bottom:16px;">
+          <h3 style="margin:0 0 8px;font-size:1rem;">خطوات التفعيل في دقيقتين (مجاناً مدى الحياة):</h3>
+          <ol class="small" style="margin:0 0 12px;padding-right:18px;line-height:1.75;">
+            <li>انسخي كود السحابة بالضغط على الزر أدناه، ثم افتحي <a href="https://script.google.com/" target="_blank" rel="noopener noreferrer"><strong>script.google.com</strong></a> بحساب المعلمة واضغطي <strong>مشروع جديد (New project)</strong>.</li>
+            <li>امسحي الكود الافتراضي الموجود والصقي الكود المنسوخ، ثم اضغطي أيقونة الحفظ 💾.</li>
+            <li>من أعلى اليسار اضغطي <strong>نشر (Deploy) ← نشر جديد (New deployment) ← اختر النوع: تطبيق ويب (Web app)</strong>.</li>
+            <li>اجعلي «تنفيذ بصفتي (Execute as)»: <strong>أنا (Me)</strong>، و«من لديه حق الوصول (Who has access)»: <strong>أي شخص (Anyone)</strong> ← اضغطي <strong>نشر</strong> ثم انسخي رابط <strong>Web app URL</strong> والصقيه في الحقل أعلاه.</li>
+            <li>أخيراً اضغطي <strong>«تنزيل نسخة جاهزة للنشر (index.html)»</strong> بالأعلى (حجمها ~0.3 MB فقط) وارفعيها لمرة واحدة في مستودع GitHub؛ وبعدها كل تعديل من أي جهاز سيصل لجميع الطلاب فوراً!</li>
+          </ol>
+          <button type="button" id="t-cloud-copy-script-btn" class="btn btn-outline btn-sm">📋 نسخ كود Google Apps Script الجاهز</button>
+        </div>
+
+        <div class="divider">نسخ احتياطي / نقل سريع بملف الحسابات</div>
+        <div class="topbar-actions" style="margin-top:10px;flex-wrap:wrap;">
+          <button type="button" id="t-codes-export-btn" class="btn btn-outline btn-sm">📤 تصدير الحسابات والإعدادات (JSON)</button>
+          <label class="btn btn-outline btn-sm" style="cursor:pointer;margin:0;">
+            📥 استيراد ملف الحسابات (JSON)
+            <input type="file" id="t-codes-import-input" accept=".json,application/json" style="display:none;" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Tab 5: Settings -->
       <div id="teacher-tab-settings" class="teacher-tab-panel card hidden">
         <h2>إعدادات رمز المعلم/ة والنسخة</h2>
         <p class="muted small">رمز الدخول الحالي للمعلم/ة الافتراضي هو <code>layan2026</code> ويمكن تغييره هنا ثم تنزيل نسخة HTML المحدثة.</p>
@@ -2885,6 +2941,8 @@
           if (ov && typeof ov === "object") {
             if (typeof ov.teacherPasscode === "string" && ov.teacherPasscode) seed.teacherPasscode = ov.teacherPasscode;
             if (typeof ov.adminPhone === "string") seed.adminPhone = ov.adminPhone;
+            if (typeof ov.cloudSyncUrl === "string") seed.cloudSyncUrl = ov.cloudSyncUrl;
+            if (typeof ov.cloudUpdatedAt === "number") seed.cloudUpdatedAt = ov.cloudUpdatedAt;
             if (ov.meet && typeof ov.meet === "object") seed.meet = { ...seed.meet, ...ov.meet };
             if (Array.isArray(ov.codes)) seed.codes = ov.codes;
             if (ov.customSubjects && typeof ov.customSubjects === "object") seed.customSubjects = ov.customSubjects;
@@ -2916,27 +2974,38 @@
       return seed;
     }
 
-    function saveStore() {
+    function buildSyncPayload(includeFolders = true) {
       const folderOverrides = {};
-      dirtyFolderKeys.forEach((k) => {
-        if (Array.isArray(app.data.folderItems[k])) {
-          folderOverrides[k] = app.data.folderItems[k];
-        }
-      });
-      const overlay = {
+      if (includeFolders) {
+        dirtyFolderKeys.forEach((k) => {
+          if (Array.isArray(app.data.folderItems[k])) {
+            folderOverrides[k] = app.data.folderItems[k];
+          }
+        });
+      }
+      return {
         version: app.data.version,
         teacherPasscode: app.data.teacherPasscode,
         adminPhone: app.data.adminPhone,
+        cloudSyncUrl: app.data.cloudSyncUrl || "",
+        cloudUpdatedAt: Number(app.data.cloudUpdatedAt || 0),
+        updatedAt: Number(app.data.cloudUpdatedAt || 0),
         meet: app.data.meet,
         codes: app.data.codes,
         customSubjects: app.data.customSubjects,
         folderOverrides
       };
+    }
+
+    function saveStore(opts = {}) {
+      if (!opts.preserveTimestamp) {
+        app.data.cloudUpdatedAt = Date.now();
+      }
+      const overlay = buildSyncPayload(true);
       try {
         try { localStorage.removeItem(STORAGE_KEY); } catch {}
         localStorage.setItem(OVERLAY_KEY, JSON.stringify(overlay));
       } catch (err) {
-        // Fallback: save core account/settings state without large custom folder payloads
         try {
           overlay.folderOverrides = {};
           localStorage.setItem(OVERLAY_KEY, JSON.stringify(overlay));
@@ -2944,6 +3013,184 @@
         } catch {
           showToast("تعذّر الحفظ في المتصفح: يرجى تنزيل نسخة HTML لحفظ تعديلاتك", true);
         }
+      }
+      if (!opts.skipCloud && app.data.cloudSyncUrl && isValidHttpUrl(app.data.cloudSyncUrl)) {
+        clearTimeout(saveStore._cloudTimer);
+        saveStore._cloudTimer = setTimeout(() => { pushToCloud({ silent: true }); }, 150);
+      }
+    }
+
+    const GAS_CLOUD_SCRIPT = `function doGet(e) {
+  var props = PropertiesService.getScriptProperties();
+  var count = Number(props.getProperty("layan_chunks") || "0");
+  if (count > 0) {
+    var raw = "";
+    for (var i = 0; i < count; i++) {
+      raw += (props.getProperty("layan_c_" + i) || "");
+    }
+    return ContentService.createTextOutput(raw || "{}").setMimeType(ContentService.MimeType.JSON);
+  }
+  var single = props.getProperty("layan_state") || "{}";
+  return ContentService.createTextOutput(single).setMimeType(ContentService.MimeType.JSON);
+}
+
+function doPost(e) {
+  var lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    var raw = (e && e.postData && e.postData.contents) ? e.postData.contents : "{}";
+    var parsed = JSON.parse(raw);
+    if (!parsed || !Array.isArray(parsed.codes)) {
+      return ContentService.createTextOutput(JSON.stringify({ ok: false, error: "Invalid payload" })).setMimeType(ContentService.MimeType.JSON);
+    }
+    var props = PropertiesService.getScriptProperties();
+    var oldCount = Number(props.getProperty("layan_chunks") || "0");
+    var chunkSize = 8000;
+    var chunks = [];
+    for (var i = 0; i < raw.length; i += chunkSize) {
+      chunks.push(raw.slice(i, i + chunkSize));
+    }
+    var batch = { layan_chunks: String(chunks.length) };
+    for (var j = 0; j < chunks.length; j++) {
+      batch["layan_c_" + j] = chunks[j];
+    }
+    props.setProperties(batch, false);
+    for (var k = chunks.length; k < oldCount; k++) {
+      props.deleteProperty("layan_c_" + k);
+    }
+    return ContentService.createTextOutput(JSON.stringify({ ok: true, count: parsed.codes.length, updatedAt: parsed.updatedAt || Date.now() })).setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) })).setMimeType(ContentService.MimeType.JSON);
+  } finally {
+    lock.releaseLock();
+  }
+}`;
+
+    function applyCloudPayload(remote) {
+      if (!remote || typeof remote !== "object" || !Array.isArray(remote.codes)) return false;
+      if (typeof remote.teacherPasscode === "string" && remote.teacherPasscode) app.data.teacherPasscode = remote.teacherPasscode;
+      if (typeof remote.adminPhone === "string" && remote.adminPhone) app.data.adminPhone = remote.adminPhone;
+      if (remote.meet && typeof remote.meet === "object") app.data.meet = { ...app.data.meet, ...remote.meet };
+      app.data.codes = remote.codes;
+      if (remote.customSubjects && typeof remote.customSubjects === "object") app.data.customSubjects = remote.customSubjects;
+      if (remote.folderOverrides && typeof remote.folderOverrides === "object") {
+        Object.entries(remote.folderOverrides).forEach(([k, val]) => {
+          if (Array.isArray(val)) {
+            app.data.folderItems[k] = val;
+            dirtyFolderKeys.add(k);
+          }
+        });
+      }
+      if (typeof remote.updatedAt === "number" || typeof remote.cloudUpdatedAt === "number") {
+        app.data.cloudUpdatedAt = Number(remote.updatedAt || remote.cloudUpdatedAt || Date.now());
+      }
+      if (app.studentCodeObj) {
+        const refreshed = app.data.codes.find((c) => Number(c.id) === Number(app.studentCodeObj.id) || c.code === app.studentCodeObj.code);
+        if (refreshed) app.studentCodeObj = refreshed;
+      }
+      saveStore({ skipCloud: true, preserveTimestamp: true });
+      syncContactLinks();
+      if (app.activeView === "teacher") renderTeacherView();
+      else if (app.activeView === "student") renderStudentView();
+      else if (app.activeView === "landing") renderLanding();
+      return true;
+    }
+
+    function resolveCloudUrl(saveFromInput = false) {
+      let u = (app.data.cloudSyncUrl || "").trim();
+      if (!isValidHttpUrl(u) && saveFromInput && $("t-cloud-sync-url")) {
+        const typed = $("t-cloud-sync-url").value.trim();
+        if (isValidHttpUrl(typed)) {
+          u = typed;
+          app.data.cloudSyncUrl = u;
+          saveStore({ skipCloud: true, preserveTimestamp: true });
+          refreshSyncBadges();
+        }
+      }
+      return isValidHttpUrl(u) ? u : "";
+    }
+
+    async function pullFromCloud({ force = false, silent = true } = {}) {
+      const url = resolveCloudUrl(!silent);
+      if (!url) {
+        if (!silent) showToast("يرجى إدخال رابط السحابة الصحيح أولاً", true);
+        return false;
+      }
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5500);
+      try {
+        const sep = url.includes("?") ? "&" : "?";
+        const resp = await fetch(`${url}${sep}t=${Date.now()}`, { cache: "no-store", signal: ctrl.signal });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const remote = await resp.json();
+        const remoteTs = Number(remote.updatedAt || remote.cloudUpdatedAt || 0);
+        const localTs = Number(app.data.cloudUpdatedAt || 0);
+        if (remote && Array.isArray(remote.codes) && (!app.teacherLoggedIn || force || remoteTs > localTs)) {
+          applyCloudPayload(remote);
+          refreshSyncBadges();
+          if (!silent) showToast(`تم سحب ${remote.codes.length} حساباً من السحابة بنجاح`);
+          return true;
+        }
+        if (!silent) showToast("البيانات الحالية محدثة بالفعل من السحابة");
+        return false;
+      } catch (err) {
+        if (!silent) showToast("تعذّر الاتصال برابط السحابة حالياً — تأكدي من الرابط والصلاحية (Anyone)", true);
+        return false;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function pushToCloud({ silent = false } = {}) {
+      const url = resolveCloudUrl(!silent);
+      if (!url) {
+        if (!silent) showToast("أدخلي رابط Google Apps Script أولاً", true);
+        return false;
+      }
+      try {
+        if (!app.data.cloudUpdatedAt) app.data.cloudUpdatedAt = Date.now();
+        const payload = buildSyncPayload(true);
+        const resp = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok || data.ok === false) throw new Error(data.error || "Sync failed");
+        if (!silent) showToast(`☁️ تمت مزامنة ${payload.codes.length} حساباً في السحابة لجميع الأجهزة`);
+        refreshSyncBadges();
+        return true;
+      } catch (err) {
+        if (!silent) showToast("⚠️ حُفظ التعديل محلياً لكن تعذّر الرفع للسحابة الآن", true);
+        return false;
+      }
+    }
+
+    function refreshSyncBadges() {
+      const hasUrl = Boolean((app.data.cloudSyncUrl || "").trim() && isValidHttpUrl(app.data.cloudSyncUrl));
+      const banner = $("teacher-codes-sync-banner");
+      const title = $("t-sync-status-title");
+      const desc = $("t-sync-status-desc");
+      const gotoBtn = $("t-sync-goto-cloud-btn");
+      const pullBtn = $("t-sync-quick-pull-btn");
+      const cBox = $("t-cloud-badge-box");
+      const cLbl = $("t-cloud-state-label");
+      if (banner && title && desc) {
+        banner.style.background = hasUrl ? "#ecfdf5" : "#fffbeb";
+        banner.style.borderColor = hasUrl ? "#10b981" : "#f59e0b";
+        title.style.color = hasUrl ? "#065f46" : "#92400e";
+        title.textContent = hasUrl ? "☁️ المزامنة السحابية مفعّلة بين جميع الأجهزة" : "⚠️ الحفظ محلي على هذا الجهاز فقط";
+        desc.textContent = hasUrl
+          ? "أي طالب تضيفينه أو تعدلين رابطه هنا يُرفع للسحابة تلقائياً ويفتح فوراً على جميع أجهزة الطلاب."
+          : "أي طالب تضيفينه هنا لن يعمل على أجهزة الطلاب الأخرى إلا بعد تفعيل «☁️ المزامنة السحابية» أو تصدير الملف ونشره.";
+        if (gotoBtn) gotoBtn.textContent = hasUrl ? "⚙️ إعدادات السحابة" : "☁️ تفعيل المزامنة بين الأجهزة";
+        if (pullBtn) pullBtn.classList.toggle("hidden", !hasUrl);
+      }
+      if (cBox && cLbl) {
+        cBox.style.background = hasUrl ? "#ecfdf5" : "#fef3c7";
+        cBox.style.borderColor = hasUrl ? "#10b981" : "#f59e0b";
+        cBox.style.color = hasUrl ? "#065f46" : "#92400e";
+        cLbl.textContent = hasUrl ? "متصل ومفعّل ☁️ (المزامنة التلقائية تعمل)" : "غير مربوط (تخزين محلي على الجهاز فقط)";
       }
     }
 
@@ -4737,9 +4984,12 @@
       document.querySelectorAll(".teacher-tabs .tab-btn").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === app.teacherActiveTab);
       });
-      ["meet", "content", "codes", "settings"].forEach((tab) => {
+      ["meet", "content", "codes", "cloud", "settings"].forEach((tab) => {
         $(`teacher-tab-${tab}`).classList.toggle("hidden", app.teacherActiveTab !== tab);
       });
+
+      if ($("t-cloud-sync-url")) $("t-cloud-sync-url").value = app.data.cloudSyncUrl || "";
+      refreshSyncBadges();
 
       $("t-meet-url").value = app.data.meet.url || "";
       $("t-meet-status").value = app.data.meet.status || "scheduled";
@@ -5919,12 +6169,34 @@
       clone.querySelector("#nav-teacher-browse-btn").classList.add("hidden");
       clone.querySelector("#nav-teacher-btn").textContent = "تسجيل الدخول";
       clone.querySelector("#nav-teacher-btn").className = "btn btn-login btn-sm";
+      clone.querySelector("#nav-meet-btn").classList.add("hidden");
+      clone.querySelector("#nav-whiteboard-btn").classList.add("hidden");
+      clone.querySelector("#nav-split-btn").classList.add("hidden");
+      clone.querySelector("#quick-pen-dd").classList.add("hidden");
+      clone.querySelector("#nav-install-btn").classList.add("hidden");
+      clone.querySelector("#nav-whatsapp-btn").classList.add("hidden");
       clone.querySelector("#nav-whiteboard-btn").classList.remove("active");
       clone.querySelector("#nav-split-btn").classList.remove("active");
+      const ecModal = clone.querySelector("#edit-code-modal");
+      if (ecModal) ecModal.classList.add("hidden");
 
-      clone.querySelectorAll("script[src^='./seed_']").forEach((el) => el.remove());
+      const dirtyOnly = {};
+      dirtyFolderKeys.forEach((k) => {
+        if (Array.isArray(app.data.folderItems[k])) dirtyOnly[k] = app.data.folderItems[k];
+      });
+      const lightSeed = {
+        version: app.data.version,
+        teacherPasscode: app.data.teacherPasscode,
+        adminPhone: app.data.adminPhone,
+        cloudSyncUrl: app.data.cloudSyncUrl || "",
+        cloudUpdatedAt: Number(app.data.cloudUpdatedAt || Date.now()),
+        meet: app.data.meet,
+        codes: app.data.codes,
+        customSubjects: app.data.customSubjects,
+        folderItems: dirtyOnly
+      };
       const seedNode = clone.querySelector("#layan-seed-data");
-      const safeJson = JSON.stringify(app.data).replace(/<\/script/gi, "<\\/script");
+      const safeJson = JSON.stringify(lightSeed).replace(/<\/script/gi, "<\\/script");
       seedNode.textContent = `\n${safeJson}\n  `;
 
       const htmlOut = "<!DOCTYPE html>\n" + clone.outerHTML;
@@ -5937,7 +6209,7 @@
       a.click();
       a.remove();
       URL.revokeObjectURL(url);
-      showToast("تم تنزيل نسخة index.html جاهزة للنشر بجميع تعديلاتك");
+      showToast("تم تنزيل نسخة index.html خفيفة (~0.3 MB) جاهزة للرفع على الاستضافة");
     }
 
 
@@ -6247,10 +6519,22 @@
         }
       });
 
-      const performUnifiedLogin = (rawVal, errBox, inputEl, closeModal = false) => {
+      const performUnifiedLogin = async (rawVal, errBox, inputEl, closeModal = false) => {
         errBox.classList.add("hidden");
         const trimmed = String(rawVal || "").trim();
         if (!trimmed) return;
+
+        if (app.data.cloudSyncUrl && isValidHttpUrl(app.data.cloudSyncUrl)) {
+          if (app.cloudSyncPromise) {
+            try { await app.cloudSyncPromise; } catch {}
+          }
+          const preFound = trimmed === app.data.teacherPasscode || app.data.codes.some(
+            (c) => c.code.toUpperCase() === trimmed.toUpperCase() || (c.email && c.email.trim().toLowerCase() === trimmed.toLowerCase())
+          );
+          if (!preFound) {
+            await pullFromCloud({ force: true, silent: true });
+          }
+        }
 
         if (trimmed === app.data.teacherPasscode) {
           app.teacherLoggedIn = true;
@@ -6695,6 +6979,84 @@
         showToast("تم تحديث رمز المعلم/ة بنجاح");
       });
 
+      if ($("t-sync-goto-cloud-btn")) {
+        $("t-sync-goto-cloud-btn").addEventListener("click", () => {
+          app.teacherActiveTab = "cloud";
+          renderTeacherView();
+        });
+      }
+      if ($("t-sync-quick-pull-btn")) {
+        $("t-sync-quick-pull-btn").addEventListener("click", () => pullFromCloud({ force: true, silent: false }));
+      }
+      if ($("t-cloud-copy-script-btn")) {
+        $("t-cloud-copy-script-btn").addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(GAS_CLOUD_SCRIPT);
+            showToast("تم نسخ كود Google Apps Script بنجاح — الصقه في script.google.com");
+          } catch {
+            showToast("تعذّر النسخ التلقائي — يرجى التحقق من صلاحية الحافظة", true);
+          }
+        });
+      }
+      if ($("t-cloud-sync-form")) {
+        $("t-cloud-sync-form").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const u = $("t-cloud-sync-url").value.trim();
+          if (u && !isValidHttpUrl(u)) {
+            showToast("يرجى إدخال رابط https صحيح من Google Apps Script", true);
+            return;
+          }
+          app.data.cloudSyncUrl = u;
+          saveStore({ skipCloud: true });
+          refreshSyncBadges();
+          if (!u) {
+            showToast("تم إيقاف الربط السحابي والرجوع للوضع المحلي");
+            return;
+          }
+          const ok = await pushToCloud({ silent: false });
+          if (ok) showToast("تم حفظ الرابط ومزامنة الحسابات بنجاح! لا تنسَ تنزيل index.html الصغير مرة واحدة للنشر.");
+        });
+      }
+      if ($("t-cloud-push-btn")) {
+        $("t-cloud-push-btn").addEventListener("click", () => pushToCloud({ silent: false }));
+      }
+      if ($("t-cloud-pull-btn")) {
+        $("t-cloud-pull-btn").addEventListener("click", () => pullFromCloud({ force: true, silent: false }));
+      }
+      if ($("t-codes-export-btn")) {
+        $("t-codes-export-btn").addEventListener("click", () => {
+          const dataStr = JSON.stringify(buildSyncPayload(true), null, 2);
+          const blob = new Blob([dataStr], { type: "application/json;charset=utf-8" });
+          const u = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = u;
+          a.download = "layan-accounts-backup.json";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(u);
+          showToast("تم تنزيل ملف الحسابات والروابط بنجاح");
+        });
+      }
+      if ($("t-codes-import-input")) {
+        $("t-codes-import-input").addEventListener("change", async (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          try {
+            const txt = await file.text();
+            const parsed = JSON.parse(txt);
+            if (!applyCloudPayload(parsed)) throw new Error("bad");
+            saveStore();
+            renderTeacherCodesTab();
+            showToast(`تم استيراد ${app.data.codes.length} حساباً بنجاح!`);
+          } catch {
+            showToast("الملف غير صالح — يرجى اختيار ملف JSON مُصدَّر من المنصة", true);
+          } finally {
+            e.target.value = "";
+          }
+        });
+      }
+
       $("t-reset-local-btn").addEventListener("click", () => {
         localStorage.removeItem(STORAGE_KEY);
         localStorage.removeItem(OVERLAY_KEY);
@@ -6730,6 +7092,9 @@
 
     bindEvents();
     syncTeacherItemModeUI();
+    if (app.data.cloudSyncUrl && isValidHttpUrl(app.data.cloudSyncUrl)) {
+      app.cloudSyncPromise = pullFromCloud({ force: false, silent: true });
+    }
     if (!restoreSession()) {
       renderLanding();
       setActiveView("landing");
