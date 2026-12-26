@@ -1,0 +1,5678 @@
+{
+ "metadata": {
+  "stage": "المرحلة المتوسطة",
+  "grade": "الصف الثالث المتوسط",
+  "semester": 2,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "Super Goal 3",
+  "totalQuestions": 400
+ },
+ "units": [
+  {
+   "title": "Unit 7: It's a Good Deal, Isn't It? (إنها صفقة جيدة، أليس كذلك؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u7-l1-q001",
+       "question": "What does \"antique\" mean?",
+       "choices": [
+        "قطعة قديمة ذات قيمة",
+        "بيع في مرآب المنزل",
+        "كماشة",
+        "مفك براغي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة antique تعني «قطعة قديمة ذات قيمة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q002",
+       "question": "What does \"broom\" mean?",
+       "choices": [
+        "سلم",
+        "مكنسة يدوية",
+        "كرسي هزاز",
+        "إبريق شاي"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة broom تعني «مكنسة يدوية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q003",
+       "question": "What does \"frying pan\" mean?",
+       "choices": [
+        "جزازة عشب",
+        "صحن صغير",
+        "مقلاة",
+        "مكنسة كهربائية"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة frying pan تعني «مقلاة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q004",
+       "question": "What does \"garage sale\" mean?",
+       "choices": [
+        "كماشة",
+        "مفك براغي",
+        "يخمّن",
+        "بيع في مرآب المنزل"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة garage sale تعني «بيع في مرآب المنزل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q005",
+       "question": "What does \"ladder\" mean?",
+       "choices": [
+        "سلم",
+        "كرسي هزاز",
+        "إبريق شاي",
+        "مطرقة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة ladder تعني «سلم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q006",
+       "question": "Which word means «جزازة عشب»?",
+       "choices": [
+        "saucer",
+        "lawn mower",
+        "vacuum cleaner",
+        "knife"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة lawn mower تعني «جزازة عشب».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q007",
+       "question": "Which word means «كماشة»?",
+       "choices": [
+        "screwdriver",
+        "guess",
+        "pliers",
+        "lamp"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة pliers تعني «كماشة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q008",
+       "question": "Which word means «كرسي هزاز»?",
+       "choices": [
+        "teapot",
+        "hammer",
+        "antique",
+        "rocking chair"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة rocking chair تعني «كرسي هزاز».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q009",
+       "question": "Choose the correct word: He used a ___ to fix the loose screw.",
+       "choices": [
+        "screwdriver",
+        "broom",
+        "saucer",
+        "teapot"
+       ],
+       "correctIndex": 0,
+       "explanation": "مفك البراغي screwdriver لإصلاح البرغي.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q010",
+       "question": "Choose the correct word: She cleaned the carpet with a ___.",
+       "choices": [
+        "ladder",
+        "vacuum cleaner",
+        "hammer",
+        "knife"
+       ],
+       "correctIndex": 1,
+       "explanation": "تنظيف السجاد بالمكنسة الكهربائية vacuum cleaner.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q011",
+       "question": "Choose the correct word: You need a ___ to reach the top shelf.",
+       "choices": [
+        "broom",
+        "saucer",
+        "ladder",
+        "pliers"
+       ],
+       "correctIndex": 2,
+       "explanation": "السلم ladder للوصول إلى الرف العلوي.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q012",
+       "question": "Choose the correct word: This old clock is an ___; it is more than a hundred years old.",
+       "choices": [
+        "garage sale",
+        "lawn mower",
+        "rocking chair",
+        "antique"
+       ],
+       "correctIndex": 3,
+       "explanation": "الساعة القديمة ذات القيمة قطعة أثرية antique.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q013",
+       "question": "A: It's a good deal, isn't it? B: ___",
+       "choices": [
+        "Yes, the price is very low.",
+        "No, I am a ladder.",
+        "Yes, it is a broom yesterday.",
+        "I guess the saucer."
+       ],
+       "correctIndex": 0,
+       "explanation": "الموافقة على أن الصفقة جيدة لسعرها المنخفض.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q014",
+       "question": "A: How do you do? B: ___",
+       "choices": [
+        "I am fine yesterday.",
+        "How do you do? Nice to meet you.",
+        "I do a garage sale.",
+        "Yes, isn't it."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة How do you do تحية رسمية عند أول لقاء.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q015",
+       "question": "A: I think this chair is antique. B: ___",
+       "choices": [
+        "Yes, I am able to.",
+        "Is that so yesterday.",
+        "I don't think so. It looks new.",
+        "Show me around the chair."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة I don't think so للاختلاف بأدب.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q016",
+       "question": "True or false: \"ladder\" means «سلم».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، ladder تعني سلم.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u7-l1-q017",
+       "question": "True or false: \"hammer\" means «مقلاة».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، hammer تعني مطرقة، والمقلاة frying pan.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u7-l2-q001",
+       "question": "It's a good deal, ___ it?",
+       "choices": [
+        "is",
+        "doesn't",
+        "aren't",
+        "isn't"
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال الذيلي بعد جملة مثبتة يكون منفيًا: isn't it?",
+       "difficulty": "easy",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q002",
+       "question": "You like garage sales, ___ you?",
+       "choices": [
+        "don't",
+        "do",
+        "aren't",
+        "isn't"
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال الذيلي مع فعل عادي مثبت يكون don't you?",
+       "difficulty": "easy",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q003",
+       "question": "She can swim, ___ she?",
+       "choices": [
+        "can",
+        "can't",
+        "doesn't",
+        "isn't"
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال الذيلي بعد can يكون can't she?",
+       "difficulty": "easy",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q004",
+       "question": "They aren't from here, ___ they?",
+       "choices": [
+        "aren't",
+        "don't",
+        "are",
+        "isn't"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد جملة منفية يكون السؤال الذيلي مثبتًا: are they?",
+       "difficulty": "easy",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q005",
+       "question": "He was able ___ fix the lamp himself.",
+       "choices": [
+        "for",
+        "of",
+        "with",
+        "to"
+       ],
+       "correctIndex": 3,
+       "explanation": "تركيب be able to + فعل.",
+       "difficulty": "easy",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q006",
+       "question": "Why don't we ___ to the garage sale?",
+       "choices": [
+        "go",
+        "goes",
+        "went",
+        "going"
+       ],
+       "correctIndex": 0,
+       "explanation": "اقتراح Why don't we يتبعه فعل أساسي go.",
+       "difficulty": "easy",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q007",
+       "question": "You should ___ this rocking chair; it is very comfortable.",
+       "choices": [
+        "buys",
+        "buy",
+        "bought",
+        "buying"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد should يأتي الفعل الأساسي buy.",
+       "difficulty": "medium",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q008",
+       "question": "We could ___ the price with the seller.",
+       "choices": [
+        "discusses",
+        "discussed",
+        "discuss",
+        "discussing"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد could يأتي الفعل الأساسي discuss.",
+       "difficulty": "medium",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q009",
+       "question": "Let's ___ the old furniture this weekend.",
+       "choices": [
+        "sells",
+        "sold",
+        "selling",
+        "sell"
+       ],
+       "correctIndex": 3,
+       "explanation": "اقتراح Let's يتبعه فعل أساسي sell.",
+       "difficulty": "medium",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q010",
+       "question": "She will be able ___ drive next year.",
+       "choices": [
+        "to",
+        "for",
+        "of",
+        "with"
+       ],
+       "correctIndex": 0,
+       "explanation": "تركيب will be able to للمستقبل.",
+       "difficulty": "medium",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q011",
+       "question": "He doesn't like antiques, ___ he?",
+       "choices": [
+        "doesn't",
+        "does",
+        "isn't",
+        "aren't"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد جملة منفية يكون السؤال الذيلي مثبتًا: does he?",
+       "difficulty": "medium",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q012",
+       "question": "Which sentence is correct? (Unit 7 grammar)",
+       "choices": [
+        "You bought a lamp, don't you?",
+        "You bought a lamp, isn't you?",
+        "You bought a lamp, didn't you?",
+        "You bought a lamp, aren't you?"
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال الذيلي للماضي البسيط يكون didn't you?",
+       "difficulty": "hard",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q013",
+       "question": "___ you able to repair it yesterday?",
+       "choices": [
+        "Was",
+        "Did",
+        "Are",
+        "Were"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع you في الماضي نستخدم Were able to.",
+       "difficulty": "hard",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q014",
+       "question": "Why ___ we ask for a lower price?",
+       "choices": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+       ],
+       "correctIndex": 0,
+       "explanation": "اقتراح Why don't we لطلب سعر أقل.",
+       "difficulty": "hard",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q015",
+       "question": "She can speak English, and she is also able ___ write it well.",
+       "choices": [
+        "for",
+        "to",
+        "of",
+        "with"
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب be able to + فعل أساسي.",
+       "difficulty": "hard",
+       "skill": "الأسئلة الذيلية والأسئلة المنفية وbe able to والاقتراحات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q016",
+       "question": "True or false: A tag question after a positive sentence is usually negative.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، السؤال الذيلي بعد جملة مثبتة يكون منفيًا عادة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u7-l2-q017",
+       "question": "True or false: We say \"It's a good deal, is it?\" as a normal tag question.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، الصواب isn't it?",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u7-l3-q001",
+       "question": "A: How much is this teapot? B: ___",
+       "choices": [
+        "It is a ladder.",
+        "Yes, isn't it yesterday.",
+        "Only twenty riyals. It's a good deal.",
+        "I guess the broom."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن السعر يُجاب بالمبلغ.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q002",
+       "question": "A: Aren't you from around here? B: ___",
+       "choices": [
+        "Yes, I am a saucer.",
+        "I don't think so yesterday.",
+        "Show me the hammer.",
+        "No, I moved here last month."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة from around here تعني من هذه المنطقة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q003",
+       "question": "A: Can you show me around the house? B: ___",
+       "choices": [
+        "Of course. Follow me, please.",
+        "I am able to yesterday.",
+        "Is that so?",
+        "Why don't we guess?"
+       ],
+       "correctIndex": 0,
+       "explanation": "طلب إرشاد حول المنزل يُقابل بالموافقة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q004",
+       "question": "A: This frying pan is almost new, isn't it? B: ___",
+       "choices": [
+        "No, it is a ladder.",
+        "Yes, we used it only once.",
+        "I guess the price yesterday.",
+        "How do you do?"
+       ],
+       "correctIndex": 1,
+       "explanation": "تأكيد أن المقلاة شبه جديدة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q005",
+       "question": "A: Why don't we buy the rocking chair? B: ___",
+       "choices": [
+        "I am not able yesterday.",
+        "Is that so?",
+        "Good idea. It looks comfortable.",
+        "No, it is a guess."
+       ],
+       "correctIndex": 2,
+       "explanation": "الموافقة على اقتراح Why don't we.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q006",
+       "question": "A: I'll be happy to help you carry the ladder. B: ___",
+       "choices": [
+        "I don't think so.",
+        "Is that so?",
+        "Why don't we?",
+        "Thank you very much."
+       ],
+       "correctIndex": 3,
+       "explanation": "عرض المساعدة يُقابل بالشكر.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q007",
+       "question": "A: He sold his car for a very low price. B: ___",
+       "choices": [
+        "Is that so? What a good deal for the buyer!",
+        "How do you do?",
+        "I am able to.",
+        "Show me around."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة Is that so للتعبير عن الدهشة والاهتمام.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q008",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" What is the passage mainly about?",
+       "choices": [
+        "How to buy a rocking chair",
+        "Twin sisters who look alike but have different personalities",
+        "A garage sale in the neighborhood",
+        "Teachers at a school"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن توأم متشابهتين في الشكل مختلفتين في الشخصية.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q009",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" Why do teachers confuse the sisters?",
+       "choices": [
+        "They have different hair",
+        "They are always late",
+        "They look exactly alike",
+        "They study different subjects"
+       ],
+       "correctIndex": 2,
+       "explanation": "يخلط المعلمون بينهما لتشابههما التام.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q010",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" How is Sarah different from her sister?",
+       "choices": [
+        "Sarah is talkative",
+        "Sarah loves sports",
+        "Sarah is taller",
+        "Sarah is quiet and loves reading"
+       ],
+       "correctIndex": 3,
+       "explanation": "سارة هادئة وتحب القراءة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q011",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" What does Sarah's sister love?",
+       "choices": [
+        "Sports",
+        "Reading",
+        "Cooking",
+        "Painting"
+       ],
+       "correctIndex": 0,
+       "explanation": "أخت سارة تحب الرياضة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q012",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "The sisters have the same smile",
+        "Nobody can tell the sisters apart",
+        "Friends sometimes use the wrong name",
+        "The sisters have different personalities"
+       ],
+       "correctIndex": 1,
+       "explanation": "من يعرفهما جيدًا يستطيع التمييز بينهما.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q013",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" The passage shows that ___.",
+       "choices": [
+        "twins always have the same personality",
+        "teachers never make mistakes",
+        "people who look alike can be very different inside",
+        "reading is better than sports"
+       ],
+       "correctIndex": 2,
+       "explanation": "النص يبين أن المتشابهين شكلًا قد يختلفون في الشخصية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q014",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" In the passage, \"tell them apart\" means ___.",
+       "choices": [
+        "separate them by force",
+        "call them loudly",
+        "forget their names",
+        "recognize which one is which"
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة tell apart تعني التمييز بينهما.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q015",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" The writer probably wants readers to ___.",
+       "choices": [
+        "understand that twins are individuals",
+        "buy antique furniture",
+        "avoid garage sales",
+        "learn to guess prices"
+       ],
+       "correctIndex": 0,
+       "explanation": "يريد الكاتب إبراز أن لكل توأم شخصيته المستقلة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q016",
+       "question": "Read: \"Sarah and her twin sister look exactly alike. They have the same hair, the same eyes, and even the same smile. Their teachers often confuse them, and sometimes their friends call them by the wrong name. However, the sisters have different personalities. Sarah is quiet and loves reading, while her sister is talkative and loves sports. People who know them well can always tell them apart.\" Which title best fits the passage?",
+       "choices": [
+        "A Good Deal",
+        "You Look Just Like Me!",
+        "The Garage Sale",
+        "Show Me Around"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب هو أنت تشبهني تمامًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l3-q017",
+       "question": "True or false: \"I don't think so\" is a polite way to disagree.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، هذه العبارة للاختلاف بأدب.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u7-l4-q001",
+       "question": "Which sentence is correct? (Key words: a, good, deal)",
+       "choices": [
+        "it's a good deal, isn't it?",
+        "It's a good deal, isn't it",
+        "It's a good deal, isn't it?",
+        "a good deal, isn't it It's?"
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q002",
+       "question": "Which sentence is correct? (Key words: bought, an, antique)",
+       "choices": [
+        "she bought an antique lamp yesterday.",
+        "She bought an antique lamp yesterday",
+        "bought an antique lamp yesterday She.",
+        "She bought an antique lamp yesterday."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q003",
+       "question": "Which sentence is correct? (Key words: don't, we, visit)",
+       "choices": [
+        "Why don't we visit the garage sale?",
+        "why don't we visit the garage sale?",
+        "Why don't we visit the garage sale",
+        "don't we visit the garage sale Why?"
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q004",
+       "question": "Which sentence is correct? (Key words: was, able, to)",
+       "choices": [
+        "he was able to fix the chair.",
+        "He was able to fix the chair.",
+        "He was able to fix the chair",
+        "was able to fix the chair He."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q005",
+       "question": "Choose the correct word order: it / isn't / deal, / good / a / It's",
+       "choices": [
+        "it isn't deal, good a It's.",
+        "deal, isn't it It's a good.",
+        "It's a good deal, isn't it?",
+        "it a good deal, isn't It's."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q006",
+       "question": "Choose the correct word order: yesterday / lamp / antique / an / bought / She",
+       "choices": [
+        "yesterday lamp antique an bought She.",
+        "antique lamp yesterday She bought an.",
+        "yesterday bought an antique lamp She.",
+        "She bought an antique lamp yesterday."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q007",
+       "question": "Choose the correct word order: sale / garage / the / visit / we / don't / Why",
+       "choices": [
+        "Why don't we visit the garage sale?",
+        "sale garage the visit we don't Why.",
+        "visit the garage sale Why don't we.",
+        "sale don't we visit the garage Why."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q008",
+       "question": "Which word does NOT belong with \"antique\", \"broom\" and \"frying pan\"?",
+       "choices": [
+        "antique",
+        "lifestyle",
+        "broom",
+        "frying pan"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما lifestyle فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q009",
+       "question": "Which word does NOT belong with \"garage sale\", \"ladder\" and \"lawn mower\"?",
+       "choices": [
+        "garage sale",
+        "ladder",
+        "ingredient",
+        "lawn mower"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما ingredient فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q010",
+       "question": "Which is the correct spelling of «سلم»?",
+       "choices": [
+        "lader",
+        "laddder",
+        "aldder",
+        "ladder"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «سلم» هو ladder.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q011",
+       "question": "Which is the correct spelling of «قطعة قديمة ذات قيمة»?",
+       "choices": [
+        "antique",
+        "anitque",
+        "antque",
+        "antiique"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «قطعة قديمة ذات قيمة» هو antique.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q012",
+       "question": "Which is the correct spelling of «مفك براغي»?",
+       "choices": [
+        "scredwriver",
+        "screwdriver",
+        "screwriver",
+        "screwddriver"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «مفك براغي» هو screwdriver.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q013",
+       "question": "Which sentence best begins an advertisement for a garage sale?",
+       "choices": [
+        "In conclusion, the sale ended.",
+        "My ladder is very tall.",
+        "Come to our garage sale this Saturday for great deals!",
+        "The teapot is on the table."
+       ],
+       "correctIndex": 2,
+       "explanation": "إعلان البيع يبدأ بدعوة جذابة مع اليوم.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q014",
+       "question": "Which sentence gives a suggestion politely?",
+       "choices": [
+        "Lower the price now!",
+        "You must lower the price.",
+        "Lowering the price yesterday.",
+        "Why don't we lower the price a little?"
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة Why don't we اقتراح مهذب.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q015",
+       "question": "True or false: An advertisement should tell people when and where the sale is.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الإعلان يذكر زمان البيع ومكانه.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u7-l4-q016",
+       "question": "True or false: The sentence \"why don't we go?\" is written correctly.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: Why.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 8: Drive Slowly! (قُد ببطء!)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u8-l1-q001",
+       "question": "What does \"brake pedal\" mean?",
+       "choices": [
+        "دواسة الفرامل",
+        "خزان الوقود",
+        "مفتاح التشغيل",
+        "حزام الأمان"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة brake pedal تعني «دواسة الفرامل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q002",
+       "question": "What does \"bumper\" mean?",
+       "choices": [
+        "المصباح الأمامي",
+        "مصد السيارة",
+        "أحد المشاة",
+        "حد السرعة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة bumper تعني «مصد السيارة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q003",
+       "question": "What does \"dashboard\" mean?",
+       "choices": [
+        "طريق سريع",
+        "مرآة الرؤية الخلفية",
+        "لوحة القيادة",
+        "عجلة القيادة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة dashboard تعني «لوحة القيادة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q004",
+       "question": "What does \"gas tank\" mean?",
+       "choices": [
+        "مفتاح التشغيل",
+        "حزام الأمان",
+        "صندوق السيارة الخلفي",
+        "خزان الوقود"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة gas tank تعني «خزان الوقود».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q005",
+       "question": "What does \"headlight\" mean?",
+       "choices": [
+        "المصباح الأمامي",
+        "أحد المشاة",
+        "حد السرعة",
+        "الزجاج الأمامي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة headlight تعني «المصباح الأمامي».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q006",
+       "question": "Which word means «طريق سريع»?",
+       "choices": [
+        "rearview mirror",
+        "highway",
+        "steering wheel",
+        "obey"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة highway تعني «طريق سريع».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q007",
+       "question": "Which word means «مفتاح التشغيل»?",
+       "choices": [
+        "seat belt",
+        "trunk",
+        "ignition",
+        "carefully"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة ignition تعني «مفتاح التشغيل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q008",
+       "question": "Which word means «أحد المشاة»?",
+       "choices": [
+        "speed limit",
+        "windshield",
+        "brake pedal",
+        "pedestrian"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة pedestrian تعني «أحد المشاة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q009",
+       "question": "Choose the correct word: Always wear your ___ when you drive.",
+       "choices": [
+        "seat belt",
+        "headlight",
+        "bumper",
+        "trunk"
+       ],
+       "correctIndex": 0,
+       "explanation": "ارتداء حزام الأمان seat belt عند القيادة.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q010",
+       "question": "Choose the correct word: The driver pressed the ___ to stop the car.",
+       "choices": [
+        "gas tank",
+        "brake pedal",
+        "dashboard",
+        "windshield"
+       ],
+       "correctIndex": 1,
+       "explanation": "الضغط على دواسة الفرامل brake pedal لإيقاف السيارة.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q011",
+       "question": "Choose the correct word: You must not drive faster than the ___.",
+       "choices": [
+        "highway",
+        "pedestrian",
+        "speed limit",
+        "ignition"
+       ],
+       "correctIndex": 2,
+       "explanation": "عدم تجاوز حد السرعة speed limit.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q012",
+       "question": "Choose the correct word: Rain covered the ___, so he turned on the wipers.",
+       "choices": [
+        "trunk",
+        "bumper",
+        "seat belt",
+        "windshield"
+       ],
+       "correctIndex": 3,
+       "explanation": "المطر على الزجاج الأمامي windshield فشغّل المساحات.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q013",
+       "question": "A: You should drive slowly near schools. B: ___",
+       "choices": [
+        "You're right. Children may cross the street.",
+        "I am doing sixty yesterday.",
+        "You can't be serious about the trunk.",
+        "Hey, it is a dashboard."
+       ],
+       "correctIndex": 0,
+       "explanation": "النصيحة بالقيادة ببطء قرب المدارس لحماية الأطفال.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q014",
+       "question": "A: I'm in a hurry. B: ___",
+       "choices": [
+        "Then drive as fast as you can.",
+        "Still, you must obey the speed limit.",
+        "Ignore the traffic signs.",
+        "You can't be serious."
+       ],
+       "correctIndex": 1,
+       "explanation": "حتى مع الاستعجال يجب الالتزام بحد السرعة.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q015",
+       "question": "A: He drives at 120 in the city! B: ___",
+       "choices": [
+        "How do you do?",
+        "I am doing well.",
+        "You can't be serious! That's very dangerous.",
+        "Show me around."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة You can't be serious للتعبير عن الدهشة والاستنكار.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q016",
+       "question": "True or false: \"seat belt\" means «حزام الأمان».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، seat belt تعني حزام الأمان.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u8-l1-q017",
+       "question": "True or false: \"highway\" means «رصيف المشاة».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، highway تعني طريق سريع، والمشاة pedestrian.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u8-l2-q001",
+       "question": "You ___ wear a seat belt. It is the law.",
+       "choices": [
+        "mustn't",
+        "shouldn't",
+        "can't",
+        "must"
+       ],
+       "correctIndex": 3,
+       "explanation": "القانون يفرض حزام الأمان: must.",
+       "difficulty": "easy",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q002",
+       "question": "You ___ drive fast near a school.",
+       "choices": [
+        "mustn't",
+        "must",
+        "should",
+        "can"
+       ],
+       "correctIndex": 0,
+       "explanation": "القيادة السريعة قرب المدرسة ممنوعة: mustn't.",
+       "difficulty": "easy",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q003",
+       "question": "Drivers ___ stop at a red light.",
+       "choices": [
+        "mustn't",
+        "must",
+        "shouldn't",
+        "needn't"
+       ],
+       "correctIndex": 1,
+       "explanation": "الوقوف عند الإشارة الحمراء إلزامي: must.",
+       "difficulty": "easy",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q004",
+       "question": "You ___ check the mirrors before you move.",
+       "choices": [
+        "shouldn't",
+        "mustn't",
+        "should",
+        "can't"
+       ],
+       "correctIndex": 2,
+       "explanation": "نصيحة بفحص المرايا قبل التحرك: should.",
+       "difficulty": "easy",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q005",
+       "question": "Drive ___; the road is wet.",
+       "choices": [
+        "slow",
+        "slowness",
+        "slower",
+        "slowly"
+       ],
+       "correctIndex": 3,
+       "explanation": "ظرف الحال slowly يصف كيفية القيادة.",
+       "difficulty": "easy",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q006",
+       "question": "He drives very ___.",
+       "choices": [
+        "carefully",
+        "careful",
+        "carefulness",
+        "care"
+       ],
+       "correctIndex": 0,
+       "explanation": "ظرف الحال carefully بعد الفعل drives.",
+       "difficulty": "easy",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q007",
+       "question": "She is a ___ driver.",
+       "choices": [
+        "carefully",
+        "careful",
+        "carefulness",
+        "care"
+       ],
+       "correctIndex": 1,
+       "explanation": "الصفة careful تصف الاسم driver.",
+       "difficulty": "medium",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q008",
+       "question": "___ you please slow down?",
+       "choices": [
+        "Must",
+        "Should",
+        "Could",
+        "Shall"
+       ],
+       "correctIndex": 2,
+       "explanation": "طلب مهذب بـ Could you please.",
+       "difficulty": "medium",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q009",
+       "question": "He asked me ___ drive more slowly.",
+       "choices": [
+        "for",
+        "of",
+        "with",
+        "to"
+       ],
+       "correctIndex": 3,
+       "explanation": "تركيب asked me to + فعل.",
+       "difficulty": "medium",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q010",
+       "question": "The teacher told the students ___ run in the hall.",
+       "choices": [
+        "not to",
+        "to not",
+        "not",
+        "no to"
+       ],
+       "correctIndex": 0,
+       "explanation": "النفي في نقل الأوامر: told them not to run.",
+       "difficulty": "medium",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q011",
+       "question": "You ___ use your phone while driving. It is dangerous and illegal.",
+       "choices": [
+        "must",
+        "mustn't",
+        "should",
+        "can"
+       ],
+       "correctIndex": 1,
+       "explanation": "استخدام الهاتف أثناء القيادة ممنوع: mustn't.",
+       "difficulty": "medium",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q012",
+       "question": "Which sentence is correct? (Unit 8 grammar)",
+       "choices": [
+        "You must to obey traffic signs.",
+        "You must obeying traffic signs.",
+        "You must obey traffic signs.",
+        "You must obeys traffic signs."
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد must يأتي الفعل الأساسي دون to.",
+       "difficulty": "hard",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q013",
+       "question": "He speaks English very ___.",
+       "choices": [
+        "good",
+        "goodness",
+        "better",
+        "well"
+       ],
+       "correctIndex": 3,
+       "explanation": "ظرف الحال well يصف كيفية الكلام.",
+       "difficulty": "hard",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q014",
+       "question": "Would you ___ opening the window, please?",
+       "choices": [
+        "mind",
+        "to mind",
+        "minding",
+        "minds"
+       ],
+       "correctIndex": 0,
+       "explanation": "طلب مهذب: Would you mind + فعل ing.",
+       "difficulty": "hard",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q015",
+       "question": "She told him ___ careful on the highway.",
+       "choices": [
+        "be",
+        "to be",
+        "being",
+        "is"
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب told him to be careful.",
+       "difficulty": "hard",
+       "skill": "الأفعال الناقصة must وshould وظروف الحال والطلبات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q016",
+       "question": "True or false: \"Mustn't\" expresses prohibition.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، mustn't تعبّر عن المنع.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u8-l2-q017",
+       "question": "True or false: We say \"You must to stop\" in correct English.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، بعد must يأتي الفعل دون to.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u8-l3-q001",
+       "question": "A: Watch out! There's a pedestrian crossing. B: ___",
+       "choices": [
+        "I am doing sixty.",
+        "You can't be serious.",
+        "Thanks! I'll slow down now.",
+        "It is a dashboard."
+       ],
+       "correctIndex": 2,
+       "explanation": "التحذير من عابر مشاة يقابله الإبطاء.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q002",
+       "question": "A: How fast are you driving? B: ___",
+       "choices": [
+        "I am a highway.",
+        "Very carefully yesterday.",
+        "The trunk is full.",
+        "I'm doing sixty, within the speed limit."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة I'm doing sixty تعني سرعتي ستون.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q003",
+       "question": "A: Could you please turn on the headlights? B: ___",
+       "choices": [
+        "Sure, it's getting dark.",
+        "I mustn't yesterday.",
+        "You can't be serious.",
+        "It is a seat belt."
+       ],
+       "correctIndex": 0,
+       "explanation": "طلب تشغيل المصابيح الأمامية عند الظلام.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q004",
+       "question": "A: We ran into traffic on the highway. B: ___",
+       "choices": [
+        "You should speed up.",
+        "That's why you are late.",
+        "It is a bumper.",
+        "Drive carefully yesterday."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة ran into traffic تعني واجهنا ازدحامًا.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q005",
+       "question": "A: You shouldn't use your phone while driving. B: ___",
+       "choices": [
+        "I am in a hurry, so it's fine.",
+        "You can't be serious about safety.",
+        "You're right. It's very dangerous.",
+        "It is a gas tank."
+       ],
+       "correctIndex": 2,
+       "explanation": "الموافقة على أن الهاتف أثناء القيادة خطير.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q006",
+       "question": "A: Is the gas tank full? B: ___",
+       "choices": [
+        "Yes, it is a pedestrian.",
+        "No, drive slowly.",
+        "It is a rearview mirror.",
+        "Yes, I filled it this morning."
+       ],
+       "correctIndex": 3,
+       "explanation": "خزان الوقود ممتلئ منذ الصباح.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q007",
+       "question": "A: He asked me to drive him to the airport. B: ___",
+       "choices": [
+        "Will you be able to do it?",
+        "You mustn't obey signs.",
+        "I am doing sixty.",
+        "Watch out for the trunk."
+       ],
+       "correctIndex": 0,
+       "explanation": "طلب التوصيل إلى المطار وسؤال عن الإمكانية.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q008",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" What is the passage mainly about?",
+       "choices": [
+        "How to repair a car",
+        "Whether the driving age should be raised",
+        "The history of highways",
+        "Famous drivers in the world"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يناقش رفع سن القيادة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q009",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" Why do supporters want to raise the driving age?",
+       "choices": [
+        "Young people hate driving",
+        "Cars are too expensive",
+        "Young drivers have less experience and drive too fast",
+        "Schools are far away"
+       ],
+       "correctIndex": 2,
+       "explanation": "المؤيدون يرون قلة خبرة الشباب وسرعتهم.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q010",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" What do opponents say is the real answer?",
+       "choices": [
+        "Banning all cars",
+        "Raising speed limits",
+        "Closing schools",
+        "Better driver training"
+       ],
+       "correctIndex": 3,
+       "explanation": "المعارضون يرون أن التدريب الأفضل هو الحل.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q011",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" Why do many young people need to drive?",
+       "choices": [
+        "To go to school or work",
+        "To race on highways",
+        "To visit other countries",
+        "To buy gasoline"
+       ],
+       "correctIndex": 0,
+       "explanation": "يحتاج الشباب القيادة للذهاب إلى المدرسة أو العمل.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q012",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Supporters worry about experience",
+        "Both sides disagree about safety",
+        "Opponents mention training",
+        "Safety must come first"
+       ],
+       "correctIndex": 1,
+       "explanation": "الطرفان متفقان على أن السلامة أولًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q013",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" The writer presents ___.",
+       "choices": [
+        "only one opinion",
+        "a story about a trip",
+        "two different points of view",
+        "instructions for driving"
+       ],
+       "correctIndex": 2,
+       "explanation": "يعرض الكاتب وجهتي نظر مختلفتين.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q014",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" In the passage, \"opponents\" are people who ___.",
+       "choices": [
+        "support an idea",
+        "drive cars",
+        "teach driving",
+        "disagree with an idea"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة opponents تعني المعارضين للفكرة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q015",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" The writer's main purpose is to ___.",
+       "choices": [
+        "present arguments about the driving age",
+        "sell cars to young people",
+        "teach traffic signs",
+        "describe a highway"
+       ],
+       "correctIndex": 0,
+       "explanation": "هدف الكاتب عرض حجج حول سن القيادة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q016",
+       "question": "Read: \"Some people ask: Is it right to raise the driving age? Supporters say young drivers have less experience and often drive too fast, so raising the age could save lives. Opponents argue that many young people need to drive to school or work, and that better training is the real answer. Both sides agree on one thing: safety on the road must come first.\" Which title best fits the passage?",
+       "choices": [
+        "Drive Slowly!",
+        "Is Right, Right? The Driving Age Debate",
+        "My New Car",
+        "At the Gas Station"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب حول جدل سن القيادة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l3-q017",
+       "question": "True or false: \"Watch out!\" is used to warn someone of danger.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، Watch out للتحذير من خطر.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u8-l4-q001",
+       "question": "Which sentence is correct? (Key words: must, wear, a)",
+       "choices": [
+        "you must wear a seat belt.",
+        "You must wear a seat belt",
+        "You must wear a seat belt.",
+        "must wear a seat belt You."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q002",
+       "question": "Which sentence is correct? (Key words: slowly, near, schools)",
+       "choices": [
+        "drive slowly near schools.",
+        "Drive slowly near schools",
+        "slowly near schools Drive.",
+        "Drive slowly near schools."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q003",
+       "question": "Which sentence is correct? (Key words: drives, very, carefully)",
+       "choices": [
+        "He drives very carefully.",
+        "he drives very carefully.",
+        "He drives very carefully",
+        "drives very carefully He."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q004",
+       "question": "Which sentence is correct? (Key words: you, please, slow)",
+       "choices": [
+        "could you please slow down?",
+        "Could you please slow down?",
+        "Could you please slow down",
+        "you please slow down Could?"
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q005",
+       "question": "Choose the correct word order: belt / seat / a / wear / must / You",
+       "choices": [
+        "belt seat a wear must You.",
+        "a seat belt You must wear.",
+        "You must wear a seat belt.",
+        "belt must wear a seat You."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q006",
+       "question": "Choose the correct word order: schools / near / slowly / Drive",
+       "choices": [
+        "schools near slowly Drive.",
+        "near schools Drive slowly.",
+        "schools slowly near Drive.",
+        "Drive slowly near schools."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q007",
+       "question": "Choose the correct word order: carefully / very / drives / He",
+       "choices": [
+        "He drives very carefully.",
+        "carefully very drives He.",
+        "very carefully He drives.",
+        "carefully drives very He."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q008",
+       "question": "Which word does NOT belong with \"brake pedal\", \"bumper\" and \"dashboard\"?",
+       "choices": [
+        "brake pedal",
+        "appointment",
+        "bumper",
+        "dashboard"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما appointment فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q009",
+       "question": "Which word does NOT belong with \"gas tank\", \"headlight\" and \"highway\"?",
+       "choices": [
+        "gas tank",
+        "headlight",
+        "device",
+        "highway"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما device فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q010",
+       "question": "Which is the correct spelling of «لوحة القيادة»?",
+       "choices": [
+        "dasbhoard",
+        "dashoard",
+        "dashbboard",
+        "dashboard"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «لوحة القيادة» هو dashboard.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q011",
+       "question": "Which is the correct spelling of «أحد المشاة»?",
+       "choices": [
+        "pedestrian",
+        "pedetsrian",
+        "pedesrian",
+        "pedesttrian"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «أحد المشاة» هو pedestrian.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q012",
+       "question": "Which is the correct spelling of «الزجاج الأمامي»?",
+       "choices": [
+        "windhsield",
+        "windshield",
+        "windsield",
+        "windshhield"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «الزجاج الأمامي» هو windshield.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q013",
+       "question": "Which sentence best begins an essay about raising the driving age?",
+       "choices": [
+        "In conclusion, driving is fun.",
+        "My car has a big trunk.",
+        "Many people believe the driving age should be raised for safety.",
+        "Yesterday I drove to school."
+       ],
+       "correctIndex": 2,
+       "explanation": "بداية المقال تعرض القضية الرئيسة.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q014",
+       "question": "Which sentence gives a driving safety tip?",
+       "choices": [
+        "Drive as fast as you can.",
+        "Ignore traffic signs when in a hurry.",
+        "Use your phone while driving.",
+        "Always obey the speed limit and wear your seat belt."
+       ],
+       "correctIndex": 3,
+       "explanation": "نصيحة السلامة هي الالتزام بالسرعة وحزام الأمان.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q015",
+       "question": "True or false: An essay can present reasons for and against an idea.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، المقال يعرض الحجج المؤيدة والمعارضة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u8-l4-q016",
+       "question": "True or false: The sentence \"drive slowly!\" is written correctly.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: Drive.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 9: All Kinds of People (كل أنواع الناس)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u9-l1-q001",
+       "question": "What does \"editor\" mean?",
+       "choices": [
+        "محرر",
+        "يمدح أو يجامل",
+        "شارد الذهن",
+        "صادق"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة editor تعني «محرر».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q002",
+       "question": "What does \"event\" mean?",
+       "choices": [
+        "يتعرف على",
+        "حدث أو فعالية",
+        "رياضي البنية",
+        "متفائل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة event تعني «حدث أو فعالية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q003",
+       "question": "What does \"thief\" mean?",
+       "choices": [
+        "يسرق",
+        "كريم أو سخي",
+        "لص",
+        "صبور"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة thief تعني «لص».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q004",
+       "question": "What does \"compliment\" mean?",
+       "choices": [
+        "شارد الذهن",
+        "صادق",
+        "مهذب",
+        "يمدح أو يجامل"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة compliment تعني «يمدح أو يجامل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q005",
+       "question": "What does \"recognize\" mean?",
+       "choices": [
+        "يتعرف على",
+        "رياضي البنية",
+        "متفائل",
+        "يمكن الاعتماد عليه"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة recognize تعني «يتعرف على».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q006",
+       "question": "Which word means «يسرق»?",
+       "choices": [
+        "generous",
+        "steal",
+        "patient",
+        "selfish"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة steal تعني «يسرق».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q007",
+       "question": "Which word means «شارد الذهن»?",
+       "choices": [
+        "honest",
+        "polite",
+        "absentminded",
+        "talkative"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة absentminded تعني «شارد الذهن».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q008",
+       "question": "Which word means «رياضي البنية»?",
+       "choices": [
+        "optimistic",
+        "reliable",
+        "editor",
+        "athletic"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة athletic تعني «رياضي البنية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q009",
+       "question": "Choose the correct word: The ___ stole a bag from the car and ran away.",
+       "choices": [
+        "thief",
+        "editor",
+        "event",
+        "compliment"
+       ],
+       "correctIndex": 0,
+       "explanation": "اللص thief سرق الحقيبة وهرب.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q010",
+       "question": "Choose the correct word: She is very ___; she always helps poor people with her money.",
+       "choices": [
+        "selfish",
+        "generous",
+        "absentminded",
+        "talkative"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساعدة الفقراء بالمال صفة الكريم generous.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q011",
+       "question": "Choose the correct word: He is ___; you can always depend on him to finish the work.",
+       "choices": [
+        "selfish",
+        "absentminded",
+        "reliable",
+        "silly"
+       ],
+       "correctIndex": 2,
+       "explanation": "من يمكن الاعتماد عليه reliable.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q012",
+       "question": "Choose the correct word: I didn't ___ him at first because he had grown a beard.",
+       "choices": [
+        "steal",
+        "compliment",
+        "grab",
+        "recognize"
+       ],
+       "correctIndex": 3,
+       "explanation": "لم أتعرف عليه recognize بسبب اللحية.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q013",
+       "question": "A: You did a great job on the project! B: ___",
+       "choices": [
+        "Thank you! That's a real compliment.",
+        "I am a thief.",
+        "Of course yesterday.",
+        "I mean the event."
+       ],
+       "correctIndex": 0,
+       "explanation": "المدح compliment يُقابل بالشكر.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q014",
+       "question": "A: May I use your phone, please? B: ___",
+       "choices": [
+        "No, I am talkative.",
+        "Of course. Here you are.",
+        "Yes, yesterday.",
+        "I mean, steal it."
+       ],
+       "correctIndex": 1,
+       "explanation": "طلب الإذن بـ May I يُجاب بـ Of course.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q015",
+       "question": "A: He is always on duty at the hospital. B: ___",
+       "choices": [
+        "Yes, he is a thief.",
+        "No, hail a taxi.",
+        "Yes, he works there every day.",
+        "I mean, hand out."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة on duty تعني في الخدمة أو المناوبة.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q016",
+       "question": "True or false: \"honest\" means «صادق».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، honest تعني صادق.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u9-l1-q017",
+       "question": "True or false: \"selfish\" means «كريم».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، selfish تعني أناني، والكريم generous.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u9-l2-q001",
+       "question": "The man ___ helped me was very kind.",
+       "choices": [
+        "which",
+        "where",
+        "when",
+        "who"
+       ],
+       "correctIndex": 3,
+       "explanation": "اسم الموصول who للعاقل.",
+       "difficulty": "easy",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q002",
+       "question": "This is the book ___ I bought yesterday.",
+       "choices": [
+        "that",
+        "who",
+        "where",
+        "when"
+       ],
+       "correctIndex": 0,
+       "explanation": "اسم الموصول that لغير العاقل.",
+       "difficulty": "easy",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q003",
+       "question": "I was sleeping ___ the phone rang.",
+       "choices": [
+        "while",
+        "when",
+        "because",
+        "so"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث قصير قطع النوم: when the phone rang.",
+       "difficulty": "easy",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q004",
+       "question": "While she ___ cooking, her brother was studying.",
+       "choices": [
+        "were",
+        "is",
+        "was",
+        "are"
+       ],
+       "correctIndex": 2,
+       "explanation": "الماضي المستمر مع she يكون was cooking.",
+       "difficulty": "easy",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q005",
+       "question": "They were playing football when it ___ to rain.",
+       "choices": [
+        "starts",
+        "start",
+        "starting",
+        "started"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث قصير في الماضي البسيط: started.",
+       "difficulty": "easy",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q006",
+       "question": "___ I come in, please?",
+       "choices": [
+        "May",
+        "Must",
+        "Will",
+        "Shall"
+       ],
+       "correctIndex": 0,
+       "explanation": "طلب الإذن المهذب بـ May I.",
+       "difficulty": "easy",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q007",
+       "question": "He ___ speak three languages when he was young.",
+       "choices": [
+        "can",
+        "could",
+        "may",
+        "must"
+       ],
+       "correctIndex": 1,
+       "explanation": "القدرة في الماضي تكون بـ could.",
+       "difficulty": "medium",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q008",
+       "question": "The woman ___ bag was stolen called the police.",
+       "choices": [
+        "who",
+        "which",
+        "whose",
+        "where"
+       ],
+       "correctIndex": 2,
+       "explanation": "اسم الموصول whose للملكية.",
+       "difficulty": "medium",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q009",
+       "question": "While I was walking home, I ___ an old friend.",
+       "choices": [
+        "meet",
+        "meets",
+        "meeting",
+        "met"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث قصير أثناء المشي: met.",
+       "difficulty": "medium",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q010",
+       "question": "She is the teacher ___ students love most.",
+       "choices": [
+        "whom",
+        "which",
+        "where",
+        "when"
+       ],
+       "correctIndex": 0,
+       "explanation": "اسم الموصول whom للمفعول به العاقل.",
+       "difficulty": "medium",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q011",
+       "question": "Can you ___ me the way to the station?",
+       "choices": [
+        "shows",
+        "show",
+        "showed",
+        "showing"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد Can you يأتي الفعل الأساسي show.",
+       "difficulty": "medium",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q012",
+       "question": "Which sentence is correct? (Unit 9 grammar)",
+       "choices": [
+        "I was read when he arrived.",
+        "I reading when he arrived.",
+        "I was reading when he arrived.",
+        "I was reading when he arrive yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "الماضي المستمر was reading مع حدث قاطع arrived.",
+       "difficulty": "hard",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q013",
+       "question": "The students ___ were late missed the first lesson.",
+       "choices": [
+        "which",
+        "where",
+        "when",
+        "who"
+       ],
+       "correctIndex": 3,
+       "explanation": "اسم الموصول who للطلاب العاقلين.",
+       "difficulty": "hard",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q014",
+       "question": "While they ___ TV, the lights went out.",
+       "choices": [
+        "were watching",
+        "was watching",
+        "watch",
+        "watches"
+       ],
+       "correctIndex": 0,
+       "explanation": "الماضي المستمر مع they يكون were watching.",
+       "difficulty": "hard",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q015",
+       "question": "Could you ___ me a taxi, please?",
+       "choices": [
+        "calls",
+        "call",
+        "called",
+        "calling"
+       ],
+       "correctIndex": 1,
+       "explanation": "طلب مهذب بـ Could you + فعل أساسي.",
+       "difficulty": "hard",
+       "skill": "أسماء الموصول والماضي المستمر مع when وwhile وcan/may/could"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q016",
+       "question": "True or false: The past progressive describes an action in progress in the past.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، الماضي المستمر لحدث كان جاريًا في الماضي.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u9-l2-q017",
+       "question": "True or false: We say \"While I was walk home\" in correct English.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، الصواب While I was walking home.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u9-l3-q001",
+       "question": "A: What is your new teacher like? B: ___",
+       "choices": [
+        "She is a thief.",
+        "She was cooking.",
+        "She is patient and very polite.",
+        "Of course yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "وصف شخصية المعلمة: صبورة ومهذبة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q002",
+       "question": "A: Can you give me directions to the library? B: ___",
+       "choices": [
+        "I am talkative.",
+        "Hail a taxi yesterday.",
+        "He is on duty.",
+        "Sure. Go straight, then turn right."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة give directions تعني إرشاد الطريق.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q003",
+       "question": "A: He complimented my cooking. B: ___",
+       "choices": [
+        "That was kind of him.",
+        "He stole it.",
+        "I mean, the event.",
+        "Of course, a taxi."
+       ],
+       "correctIndex": 0,
+       "explanation": "المدح على الطبخ تصرف لطيف.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q004",
+       "question": "A: Why is he so absentminded? B: ___",
+       "choices": [
+        "He is very athletic.",
+        "He often forgets where he put his keys.",
+        "He always helps others.",
+        "He is honest and reliable."
+       ],
+       "correctIndex": 1,
+       "explanation": "شارد الذهن ينسى أين وضع مفاتيحه.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q005",
+       "question": "A: May I sit here? B: ___",
+       "choices": [
+        "No, I am selfish yesterday.",
+        "Yes, steal it.",
+        "Of course, please do.",
+        "I mean, on duty."
+       ],
+       "correctIndex": 2,
+       "explanation": "طلب الإذن بالجلوس يُجاب بالموافقة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q006",
+       "question": "A: She is very optimistic. B: ___",
+       "choices": [
+        "Yes, she never smiles.",
+        "No, she is a thief.",
+        "She was sleeping.",
+        "Yes, she always expects good things."
+       ],
+       "correctIndex": 3,
+       "explanation": "المتفائل يتوقع الخير دائمًا.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q007",
+       "question": "A: I was crossing the street when a car stopped suddenly. B: ___",
+       "choices": [
+        "Were you hurt?",
+        "What a compliment!",
+        "Hail a taxi.",
+        "He is reliable."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن السلامة بعد توقف سيارة مفاجئ.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q008",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" What is the passage mainly about?",
+       "choices": [
+        "How to build a house",
+        "A simple idea that helped many people",
+        "Children walking to school",
+        "Famous inventors of cars"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن فكرة بسيطة ساعدت أناسًا كثيرين.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q009",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" What problem did the children have?",
+       "choices": [
+        "They had no school",
+        "They were always late",
+        "They walked far to get clean water",
+        "They lost their books"
+       ],
+       "correctIndex": 2,
+       "explanation": "كان الأطفال يمشون بعيدًا لجلب الماء النظيف.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q010",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" What did the young man design?",
+       "choices": [
+        "A new car",
+        "A tall building",
+        "A computer game",
+        "A simple, cheap water pump"
+       ],
+       "correctIndex": 3,
+       "explanation": "صمم مضخة ماء بسيطة ورخيصة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q011",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" Why did other villages copy his idea?",
+       "choices": [
+        "It was cheap and easy to repair",
+        "It was very expensive",
+        "It was hard to understand",
+        "It needed many engineers"
+       ],
+       "correctIndex": 0,
+       "explanation": "نسخها الآخرون لرخصها وسهولة إصلاحها.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q012",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Thousands of people got clean water",
+        "Only his village used the pump",
+        "The pump was easy to repair",
+        "One person can change many lives"
+       ],
+       "correctIndex": 1,
+       "explanation": "استخدمتها قرى أخرى أيضًا، لا قريته فقط.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q013",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" The writer's message is that ___.",
+       "choices": [
+        "only rich people can help",
+        "water is not important",
+        "simple ideas can make a big difference",
+        "children should walk far"
+       ],
+       "correctIndex": 2,
+       "explanation": "رسالة الكاتب أن الأفكار البسيطة تصنع فرقًا كبيرًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q014",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" In the passage, \"copied\" means ___.",
+       "choices": [
+        "stopped",
+        "forgot",
+        "sold",
+        "did the same thing"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة copied تعني فعل الشيء نفسه تقليدًا.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q015",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" The young man in the passage can best be described as ___.",
+       "choices": [
+        "helpful and creative",
+        "selfish and lazy",
+        "absentminded",
+        "talkative and rude"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشاب متعاون ومبدع في مساعدة قريته.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q016",
+       "question": "Read: \"Small ideas can have big results. One young man noticed that many children in his village walked far to get clean water. He designed a simple pump that was cheap and easy to repair. Soon, other villages copied his idea, and thousands of people got clean water near their homes. His story shows that one person with a simple idea can change many lives.\" Which title best fits the passage?",
+       "choices": [
+        "All Kinds of People",
+        "Simple Ideas, Big Results",
+        "The Thief",
+        "On Duty"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب هو أفكار بسيطة ونتائج كبيرة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l3-q017",
+       "question": "True or false: \"May I...?\" is a polite way to ask permission.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، May I لطلب الإذن بأدب.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u9-l4-q001",
+       "question": "Which sentence is correct? (Key words: is, honest, and)",
+       "choices": [
+        "she is honest and reliable.",
+        "She is honest and reliable",
+        "She is honest and reliable.",
+        "is honest and reliable She."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q002",
+       "question": "Which sentence is correct? (Key words: students, who, were)",
+       "choices": [
+        "the students who were late missed the lesson.",
+        "The students who were late missed the lesson",
+        "students who were late missed the lesson The.",
+        "The students who were late missed the lesson."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q003",
+       "question": "Which sentence is correct? (Key words: man, who, helped)",
+       "choices": [
+        "The man who helped me was kind.",
+        "the man who helped me was kind.",
+        "The man who helped me was kind",
+        "man who helped me was kind The."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q004",
+       "question": "Which sentence is correct? (Key words: is, always, polite)",
+       "choices": [
+        "he is always polite to guests.",
+        "He is always polite to guests.",
+        "He is always polite to guests",
+        "is always polite to guests He."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q005",
+       "question": "Choose the correct word order: reliable / and / honest / is / She",
+       "choices": [
+        "reliable and honest is She.",
+        "honest and reliable She is.",
+        "She is honest and reliable.",
+        "reliable is honest and She."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q006",
+       "question": "Choose the correct word order: lesson / the / missed / late / were / who / students / The",
+       "choices": [
+        "lesson the missed late were who students The.",
+        "late missed the lesson The students who were.",
+        "lesson students who were late missed the The.",
+        "The students who were late missed the lesson."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q007",
+       "question": "Choose the correct word order: kind / was / me / helped / who / man / The",
+       "choices": [
+        "The man who helped me was kind.",
+        "kind was me helped who man The.",
+        "helped me was kind The man who.",
+        "kind man who helped me was The."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q008",
+       "question": "Which word does NOT belong with \"editor\", \"event\" and \"thief\"?",
+       "choices": [
+        "editor",
+        "baggage",
+        "event",
+        "thief"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما baggage فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q009",
+       "question": "Which word does NOT belong with \"compliment\", \"recognize\" and \"steal\"?",
+       "choices": [
+        "compliment",
+        "recognize",
+        "commuter",
+        "steal"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما commuter فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q010",
+       "question": "Which is the correct spelling of «يمدح أو يجامل»?",
+       "choices": [
+        "compilment",
+        "complment",
+        "compliiment",
+        "compliment"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «يمدح أو يجامل» هو compliment.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q011",
+       "question": "Which is the correct spelling of «متفائل»?",
+       "choices": [
+        "optimistic",
+        "optiimstic",
+        "optimstic",
+        "optimiistic"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «متفائل» هو optimistic.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q012",
+       "question": "Which is the correct spelling of «شارد الذهن»?",
+       "choices": [
+        "absenmtinded",
+        "absentminded",
+        "absentinded",
+        "absentmminded"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «شارد الذهن» هو absentminded.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q013",
+       "question": "Which sentence best begins an essay about your vision of future schools?",
+       "choices": [
+        "In conclusion, schools are old.",
+        "Yesterday I met a thief.",
+        "In the future, schools will use technology to help every student learn.",
+        "My friend is talkative."
+       ],
+       "correctIndex": 2,
+       "explanation": "بداية المقال تعرض رؤية مستقبلية للمدارس.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q014",
+       "question": "Which sentence describes a person's character?",
+       "choices": [
+        "She was cooking dinner.",
+        "She bought a new bag.",
+        "She lives near the school.",
+        "She is generous and always helps others."
+       ],
+       "correctIndex": 3,
+       "explanation": "وصف الشخصية يكون بصفات مثل الكرم.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q015",
+       "question": "True or false: An essay about the future can use \"will\" for predictions.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، will للتنبؤ بالمستقبل في المقال.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u9-l4-q016",
+       "question": "True or false: The sentence \"she is honest and reliable.\" is written correctly.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: She.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 10: Who Used My Toothpaste? (من استخدم معجون أسناني؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u10-l1-q001",
+       "question": "What does \"complaint\" mean?",
+       "choices": [
+        "شكوى",
+        "فوضى",
+        "ابن الأخ أو الأخت",
+        "معجون أسنان"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة complaint تعني «شكوى».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q002",
+       "question": "What does \"hairbrush\" mean?",
+       "choices": [
+        "مرآة",
+        "فرشاة شعر",
+        "مقص",
+        "يزعج"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة hairbrush تعني «فرشاة شعر».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q003",
+       "question": "What does \"hair dryer\" mean?",
+       "choices": [
+        "طلاء أظافر",
+        "شامبو",
+        "مجفف شعر",
+        "يتجنب"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة hair dryer تعني «مجفف شعر».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q004",
+       "question": "What does \"mess\" mean?",
+       "choices": [
+        "ابن الأخ أو الأخت",
+        "معجون أسنان",
+        "يستعير",
+        "فوضى"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة mess تعني «فوضى».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q005",
+       "question": "What does \"mirror\" mean?",
+       "choices": [
+        "مرآة",
+        "مقص",
+        "يزعج",
+        "يغيظ"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة mirror تعني «مرآة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q006",
+       "question": "Which word means «طلاء أظافر»?",
+       "choices": [
+        "shampoo",
+        "nail polish",
+        "avoid",
+        "dirty"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة nail polish تعني «طلاء أظافر».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q007",
+       "question": "Which word means «ابن الأخ أو الأخت»?",
+       "choices": [
+        "toothpaste",
+        "borrow",
+        "nephew",
+        "already"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة nephew تعني «ابن الأخ أو الأخت».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q008",
+       "question": "Which word means «مقص»?",
+       "choices": [
+        "annoy",
+        "irritate",
+        "complaint",
+        "scissors"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة scissors تعني «مقص».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q009",
+       "question": "Choose the correct word: Someone used my ___ and left the tube empty.",
+       "choices": [
+        "toothpaste",
+        "mirror",
+        "scissors",
+        "nephew"
+       ],
+       "correctIndex": 0,
+       "explanation": "معجون الأسنان toothpaste تُركت أنبوبته فارغة.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q010",
+       "question": "Choose the correct word: Please clean up this ___ in your room.",
+       "choices": [
+        "complaint",
+        "mess",
+        "shampoo",
+        "hairbrush"
+       ],
+       "correctIndex": 1,
+       "explanation": "تنظيف الفوضى mess في الغرفة.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q011",
+       "question": "Choose the correct word: She dried her hair with a ___.",
+       "choices": [
+        "hairbrush",
+        "mirror",
+        "hair dryer",
+        "nail polish"
+       ],
+       "correctIndex": 2,
+       "explanation": "تجفيف الشعر بمجفف الشعر hair dryer.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q012",
+       "question": "Choose the correct word: He made a ___ to the manager about the dirty bathroom.",
+       "choices": [
+        "mess",
+        "shampoo",
+        "scissors",
+        "complaint"
+       ],
+       "correctIndex": 3,
+       "explanation": "تقديم شكوى complaint إلى المدير.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q013",
+       "question": "A: Who used my toothpaste? B: ___",
+       "choices": [
+        "Sorry, it was me. I'll buy a new one.",
+        "I am a mirror.",
+        "At long last yesterday.",
+        "That's a bit too much of."
+       ],
+       "correctIndex": 0,
+       "explanation": "الاعتذار عن استخدام معجون الأسنان وشراء جديد.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q014",
+       "question": "A: Your room is such a mess! B: ___",
+       "choices": [
+        "I already dirty.",
+        "I'll clean it up right away.",
+        "Make yourself at home yesterday.",
+        "Wait in line."
+       ],
+       "correctIndex": 1,
+       "explanation": "الوعد بتنظيف الغرفة فورًا.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q015",
+       "question": "A: He finally returned my book. B: ___",
+       "choices": [
+        "That's a bit too much.",
+        "Make yourself at home.",
+        "At long last! You waited for months.",
+        "I am annoyed yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة At long last تعني أخيرًا بعد طول انتظار.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q016",
+       "question": "True or false: \"mirror\" means «مرآة».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، mirror تعني مرآة.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u10-l1-q017",
+       "question": "True or false: \"dirty\" means «نظيف».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، dirty تعني متسخ.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u10-l2-q001",
+       "question": "I have ___ finished my homework.",
+       "choices": [
+        "yet",
+        "ever",
+        "since",
+        "already"
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة already مع المضارع التام في جملة مثبتة.",
+       "difficulty": "easy",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q002",
+       "question": "Have you cleaned your room ___?",
+       "choices": [
+        "yet",
+        "just",
+        "for",
+        "since"
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة yet في نهاية السؤال.",
+       "difficulty": "easy",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q003",
+       "question": "She has ___ arrived home.",
+       "choices": [
+        "yet",
+        "just",
+        "ever",
+        "since"
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة just لحدث وقع قبل قليل.",
+       "difficulty": "easy",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q004",
+       "question": "Please ___ your toys after playing.",
+       "choices": [
+        "put",
+        "away put",
+        "put away",
+        "putting"
+       ],
+       "correctIndex": 2,
+       "explanation": "الفعل المركب put away يعني يعيد الأشياء لمكانها.",
+       "difficulty": "easy",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q005",
+       "question": "Turn ___ the TV; it's too loud.",
+       "choices": [
+        "up",
+        "downs",
+        "downing",
+        "down"
+       ],
+       "correctIndex": 3,
+       "explanation": "الفعل المركب turn down يعني يخفض الصوت.",
+       "difficulty": "easy",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q006",
+       "question": "He ___ up early every day.",
+       "choices": [
+        "gets",
+        "get",
+        "getting",
+        "got"
+       ],
+       "correctIndex": 0,
+       "explanation": "الفعل المركب get up يعني يستيقظ وينهض.",
+       "difficulty": "easy",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q007",
+       "question": "The room was so dirty ___ nobody wanted to enter.",
+       "choices": [
+        "than",
+        "that",
+        "of",
+        "to"
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب so...that للنتيجة.",
+       "difficulty": "medium",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q008",
+       "question": "It was such a ___ mess that we cleaned for hours.",
+       "choices": [
+        "bigger",
+        "biggest",
+        "big",
+        "bigly"
+       ],
+       "correctIndex": 2,
+       "explanation": "تركيب such a + صفة + اسم.",
+       "difficulty": "medium",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q009",
+       "question": "I haven't finished ___ .",
+       "choices": [
+        "just",
+        "for",
+        "since",
+        "yet"
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة yet في نهاية الجملة المنفية.",
+       "difficulty": "medium",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q010",
+       "question": "She gave ___ the book she borrowed.",
+       "choices": [
+        "back",
+        "backing",
+        "backs",
+        "to back"
+       ],
+       "correctIndex": 0,
+       "explanation": "الفعل المركب give back يعني يعيد الشيء.",
+       "difficulty": "medium",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q011",
+       "question": "Don't ___ up; keep trying!",
+       "choices": [
+        "gives",
+        "give",
+        "gave",
+        "giving"
+       ],
+       "correctIndex": 1,
+       "explanation": "الفعل المركب give up يعني يستسلم.",
+       "difficulty": "medium",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q012",
+       "question": "Which sentence is correct? (Unit 10 grammar)",
+       "choices": [
+        "He has just clean the bathroom.",
+        "He just has cleaned the bathroom yesterday.",
+        "He has just cleaned the bathroom.",
+        "He have just cleaned the bathroom."
+       ],
+       "correctIndex": 2,
+       "explanation": "المضارع التام مع just: has just cleaned.",
+       "difficulty": "hard",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q013",
+       "question": "The music was so loud ___ the neighbors complained.",
+       "choices": [
+        "than",
+        "of",
+        "to",
+        "that"
+       ],
+       "correctIndex": 3,
+       "explanation": "تركيب so loud that للنتيجة.",
+       "difficulty": "hard",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q014",
+       "question": "Please turn ___ the lights when you leave.",
+       "choices": [
+        "off",
+        "on",
+        "offing",
+        "offs"
+       ],
+       "correctIndex": 0,
+       "explanation": "الفعل المركب turn off يعني يطفئ.",
+       "difficulty": "hard",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q015",
+       "question": "They have ___ their homework, so they can play now.",
+       "choices": [
+        "finish",
+        "finished",
+        "finishes",
+        "finishing"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد have يأتي التصريف الثالث finished.",
+       "difficulty": "hard",
+       "skill": "المضارع التام مع already وyet وjust والأفعال المركبة وso/such...that"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q016",
+       "question": "True or false: We use \"yet\" in questions and negative sentences.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، yet في الأسئلة والجمل المنفية.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u10-l2-q017",
+       "question": "True or false: We say \"I have finished yet\" in correct English.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، في الجملة المثبتة نستخدم already.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u10-l3-q001",
+       "question": "A: Who left this mess in the kitchen? B: ___",
+       "choices": [
+        "I am a hairbrush.",
+        "At long last.",
+        "Sorry, I'll clean it up now.",
+        "Wait in line yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "الاعتذار عن الفوضى وتنظيفها.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q002",
+       "question": "A: Have you finished your homework yet? B: ___",
+       "choices": [
+        "Yes, I finish yesterday yet.",
+        "Yes, I finished it tomorrow.",
+        "I am dirty.",
+        "Yes, I've already finished it."
+       ],
+       "correctIndex": 3,
+       "explanation": "الإجابة بـ already عن إتمام الواجب.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q003",
+       "question": "A: Make yourself at home. B: ___",
+       "choices": [
+        "Thank you. Your house is lovely.",
+        "I will wait in line.",
+        "That's too much.",
+        "Who used my toothpaste?"
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة Make yourself at home تعني تصرف كأنك في بيتك.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q004",
+       "question": "A: He borrowed my scissors and didn't give them back. B: ___",
+       "choices": [
+        "At long last!",
+        "That's annoying. Ask him again.",
+        "Make yourself at home.",
+        "It is such a mess of."
+       ],
+       "correctIndex": 1,
+       "explanation": "عدم إعادة المقص أمر مزعج.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q005",
+       "question": "A: The bathroom is dirty again. B: ___",
+       "choices": [
+        "I already yesterday.",
+        "Wait in line.",
+        "I'll clean it right away.",
+        "At long last!"
+       ],
+       "correctIndex": 2,
+       "explanation": "الوعد بتنظيف الحمام فورًا.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q006",
+       "question": "A: Please wait in line. B: ___",
+       "choices": [
+        "At long last!",
+        "I am a nephew.",
+        "Make yourself at home yesterday.",
+        "Okay, I'll stand behind you."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة wait in line تعني انتظر في الطابور.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q007",
+       "question": "A: She just called me a minute ago. B: ___",
+       "choices": [
+        "What did she say?",
+        "At long last yesterday.",
+        "That's a bit too much.",
+        "Who used the mirror?"
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عما قالته في المكالمة.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q008",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" What is the passage mainly about?",
+       "choices": [
+        "How to buy shampoo",
+        "Common complaints about small problems at home",
+        "Famous family members",
+        "Cleaning a big house"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن شكاوى شائعة من مشكلات صغيرة في المنزل.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q009",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" What is one common complaint?",
+       "choices": [
+        "The house is too big",
+        "Dinner is always late",
+        "Someone uses another person's toothpaste without asking",
+        "The TV is too small"
+       ],
+       "correctIndex": 2,
+       "explanation": "شكوى شائعة هي استخدام معجون أسنان الآخرين دون إذن.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q010",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" What annoys people about the bathroom?",
+       "choices": [
+        "It is too clean",
+        "It has a big mirror",
+        "It is always empty",
+        "It is left dirty"
+       ],
+       "correctIndex": 3,
+       "explanation": "يزعج الناس ترك الحمام متسخًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q011",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" How can families solve these problems?",
+       "choices": [
+        "By talking politely about them",
+        "By shouting loudly",
+        "By hiding everything",
+        "By never talking"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحل هو الحديث بأدب عن المشكلات.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q012",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "People complain about shampoo",
+        "Small problems never irritate anyone",
+        "Things should be put back",
+        "Talking politely helps"
+       ],
+       "correctIndex": 1,
+       "explanation": "المشكلات الصغيرة قد تغيظ أفراد الأسرة فعلًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q013",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" The writer probably believes that ___.",
+       "choices": [
+        "complaints are always wrong",
+        "toothpaste is expensive",
+        "polite communication prevents family problems",
+        "bathrooms should be locked"
+       ],
+       "correctIndex": 2,
+       "explanation": "يعتقد الكاتب أن التواصل المهذب يمنع المشكلات.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q014",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" In the passage, \"irritate\" is closest in meaning to ___.",
+       "choices": [
+        "please",
+        "help",
+        "surprise happily",
+        "annoy"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة irritate تعني يغيظ أو يزعج.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q015",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" The passage is mainly written to ___.",
+       "choices": [
+        "describe common home complaints and a solution",
+        "sell toothpaste",
+        "teach cleaning steps",
+        "tell a funny story"
+       ],
+       "correctIndex": 0,
+       "explanation": "النص يصف شكاوى منزلية وحلها.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q016",
+       "question": "Read: \"People often complain about small things at home. One common complaint is that someone uses another person's toothpaste or shampoo without asking. Others get annoyed when the bathroom is left dirty or when things are not put back in their place. These small problems can irritate family members, but talking politely about them usually solves the problem.\" Which title best fits the passage?",
+       "choices": [
+        "My New Hairbrush",
+        "Complaints at Home",
+        "At Long Last",
+        "Wait in Line"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب هو شكاوى في المنزل.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l3-q017",
+       "question": "True or false: \"Make yourself at home\" is said to a guest.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، تُقال للضيف ليشعر بالراحة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u10-l4-q001",
+       "question": "Which sentence is correct? (Key words: used, my, toothpaste)",
+       "choices": [
+        "someone used my toothpaste again.",
+        "Someone used my toothpaste again",
+        "Someone used my toothpaste again.",
+        "used my toothpaste again Someone."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q002",
+       "question": "Which sentence is correct? (Key words: clean, up, this)",
+       "choices": [
+        "please clean up this mess.",
+        "Please clean up this mess",
+        "clean up this mess Please.",
+        "Please clean up this mess."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q003",
+       "question": "Which sentence is correct? (Key words: have, already, finished)",
+       "choices": [
+        "I have already finished my homework.",
+        "i have already finished my homework.",
+        "I have already finished my homework",
+        "have already finished my homework I."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q004",
+       "question": "Which sentence is correct? (Key words: just, arrived, home)",
+       "choices": [
+        "she just arrived home.",
+        "She just arrived home.",
+        "She just arrived home",
+        "just arrived home She."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q005",
+       "question": "Choose the correct word order: again / toothpaste / my / used / Someone",
+       "choices": [
+        "again toothpaste my used Someone.",
+        "my toothpaste again Someone used.",
+        "Someone used my toothpaste again.",
+        "again used my toothpaste Someone."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q006",
+       "question": "Choose the correct word order: mess / this / up / clean / Please",
+       "choices": [
+        "mess this up clean Please.",
+        "up this mess Please clean.",
+        "mess clean up this Please.",
+        "Please clean up this mess."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q007",
+       "question": "Choose the correct word order: homework / my / finished / already / have / I",
+       "choices": [
+        "I have already finished my homework.",
+        "homework my finished already have I.",
+        "finished my homework I have already.",
+        "homework have already finished my I."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q008",
+       "question": "Which word does NOT belong with \"complaint\", \"hairbrush\" and \"hair dryer\"?",
+       "choices": [
+        "complaint",
+        "appetizer",
+        "hairbrush",
+        "hair dryer"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما appetizer فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q009",
+       "question": "Which word does NOT belong with \"mess\", \"mirror\" and \"nail polish\"?",
+       "choices": [
+        "mess",
+        "mirror",
+        "broom",
+        "nail polish"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما broom فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q010",
+       "question": "Which is the correct spelling of «شكوى»?",
+       "choices": [
+        "comlpaint",
+        "compaint",
+        "compllaint",
+        "complaint"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «شكوى» هو complaint.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q011",
+       "question": "Which is the correct spelling of «فرشاة شعر»?",
+       "choices": [
+        "hairbrush",
+        "haibrrush",
+        "hairrush",
+        "hairbbrush"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «فرشاة شعر» هو hairbrush.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q012",
+       "question": "Which is the correct spelling of «معجون أسنان»?",
+       "choices": [
+        "tootphaste",
+        "toothpaste",
+        "toothaste",
+        "toothppaste"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «معجون أسنان» هو toothpaste.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q013",
+       "question": "Which sentence best begins a paragraph about impolite behavior?",
+       "choices": [
+        "In conclusion, behavior is good.",
+        "My mirror is round.",
+        "Impolite behavior at home can annoy everyone in the family.",
+        "Yesterday I bought shampoo."
+       ],
+       "correctIndex": 2,
+       "explanation": "بداية الفقرة تقدّم موضوع السلوك غير المهذب.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q014",
+       "question": "Which sentence shows a recent action?",
+       "choices": [
+        "He cleans his room every day.",
+        "He cleaned his room last year.",
+        "He will clean his room tomorrow.",
+        "He has just cleaned his room."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة has just تدل على حدث وقع قبل قليل.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q015",
+       "question": "True or false: A paragraph about behavior can give examples of problems.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، فقرة السلوك تذكر أمثلة على المشكلات.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u10-l4-q016",
+       "question": "True or false: The sentence \"please clean up this mess.\" is written correctly.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: Please.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 11: Making Choices (اتخاذ القرارات)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u11-l1-q001",
+       "question": "What does \"benefit\" mean?",
+       "choices": [
+        "فائدة أو منفعة",
+        "التخرج",
+        "منتجع",
+        "مادة دراسية"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة benefit تعني «فائدة أو منفعة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q002",
+       "question": "What does \"choice\" mean?",
+       "choices": [
+        "التلوث",
+        "اختيار",
+        "طريق أو مسار",
+        "يولّد أو ينتج"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة choice تعني «اختيار».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q003",
+       "question": "What does \"environment\" mean?",
+       "choices": [
+        "تفضيل",
+        "منحة دراسية",
+        "البيئة",
+        "يتخرج"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة environment تعني «البيئة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q004",
+       "question": "What does \"graduation\" mean?",
+       "choices": [
+        "منتجع",
+        "مادة دراسية",
+        "يتدخل",
+        "التخرج"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة graduation تعني «التخرج».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q005",
+       "question": "What does \"pollution\" mean?",
+       "choices": [
+        "التلوث",
+        "طريق أو مسار",
+        "يولّد أو ينتج",
+        "ذو مناظر جميلة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة pollution تعني «التلوث».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q006",
+       "question": "Which word means «تفضيل»?",
+       "choices": [
+        "scholarship",
+        "preference",
+        "graduate",
+        "conservationist"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة preference تعني «تفضيل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q007",
+       "question": "Which word means «منتجع»?",
+       "choices": [
+        "subject",
+        "interfere",
+        "resort",
+        "airshow"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة resort تعني «منتجع».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q008",
+       "question": "Which word means «طريق أو مسار»?",
+       "choices": [
+        "generate",
+        "scenic",
+        "benefit",
+        "route"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة route تعني «طريق أو مسار».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q009",
+       "question": "Choose the correct word: She won a ___ to study medicine at a famous university.",
+       "choices": [
+        "scholarship",
+        "pollution",
+        "route",
+        "benefit"
+       ],
+       "correctIndex": 0,
+       "explanation": "المنحة الدراسية scholarship للدراسة الجامعية.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q010",
+       "question": "Choose the correct word: Factories cause a lot of air ___ in the city.",
+       "choices": [
+        "benefit",
+        "pollution",
+        "preference",
+        "graduation"
+       ],
+       "correctIndex": 1,
+       "explanation": "المصانع تسبب تلوث الهواء pollution.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q011",
+       "question": "Choose the correct word: Solar panels ___ electricity from sunlight.",
+       "choices": [
+        "interfere",
+        "graduate",
+        "generate",
+        "prefer"
+       ],
+       "correctIndex": 2,
+       "explanation": "الألواح الشمسية تولّد generate الكهرباء.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q012",
+       "question": "Choose the correct word: We took the scenic ___ through the mountains.",
+       "choices": [
+        "subject",
+        "benefit",
+        "scholarship",
+        "route"
+       ],
+       "correctIndex": 3,
+       "explanation": "الطريق ذو المناظر الجميلة route.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q013",
+       "question": "A: Would you rather study science or art? B: ___",
+       "choices": [
+        "I'd rather study science.",
+        "I wish yesterday.",
+        "It seems to me of.",
+        "Make up your mind of."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة I'd rather للتعبير عن التفضيل.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q014",
+       "question": "A: I can't decide which university to choose. B: ___",
+       "choices": [
+        "It is up in the air yesterday.",
+        "Take your time and make up your mind carefully.",
+        "I would rather of.",
+        "Feel like doing of."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة make up your mind تعني اتخذ قرارك.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q015",
+       "question": "A: Are you going to the airshow? B: ___",
+       "choices": [
+        "It seems to me yesterday.",
+        "I would rather of.",
+        "It's still up in the air; I haven't decided yet.",
+        "Get caught of."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة up in the air تعني لم يُحسم بعد.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q016",
+       "question": "True or false: \"scholarship\" means «منحة دراسية».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، scholarship تعني منحة دراسية.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u11-l1-q017",
+       "question": "True or false: \"pollution\" means «فائدة».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، pollution تعني تلوث، والفائدة benefit.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u11-l2-q001",
+       "question": "If it rains tomorrow, we ___ at home.",
+       "choices": [
+        "stay",
+        "stayed",
+        "stays",
+        "will stay"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشرط الحقيقي للمستقبل: If + مضارع، will + فعل.",
+       "difficulty": "easy",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q002",
+       "question": "If I ___ rich, I would travel around the world.",
+       "choices": [
+        "were",
+        "am",
+        "is",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشرط الخيالي يستخدم were مع I.",
+       "difficulty": "easy",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q003",
+       "question": "I wish I ___ speak English fluently.",
+       "choices": [
+        "can",
+        "could",
+        "may",
+        "must"
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة wish + could للتمني.",
+       "difficulty": "easy",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q004",
+       "question": "I'd rather ___ at home tonight.",
+       "choices": [
+        "stays",
+        "stayed",
+        "stay",
+        "staying"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد I'd rather يأتي الفعل الأساسي stay.",
+       "difficulty": "easy",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q005",
+       "question": "If you study hard, you ___ the exam.",
+       "choices": [
+        "pass",
+        "passed",
+        "passes",
+        "will pass"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشرط الحقيقي: will pass.",
+       "difficulty": "easy",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q006",
+       "question": "She would rather ___ tea than coffee.",
+       "choices": [
+        "drink",
+        "drinks",
+        "drank",
+        "drinking"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد would rather يأتي الفعل الأساسي drink.",
+       "difficulty": "easy",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q007",
+       "question": "I wish it ___ raining now.",
+       "choices": [
+        "isn't",
+        "weren't",
+        "aren't",
+        "don't"
+       ],
+       "correctIndex": 1,
+       "explanation": "التمني عن الحاضر يستخدم الماضي: weren't.",
+       "difficulty": "medium",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q008",
+       "question": "If he ___ earlier, he would not be late.",
+       "choices": [
+        "leaves",
+        "leave",
+        "left",
+        "leaving"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشرط الخيالي يستخدم الماضي البسيط left.",
+       "difficulty": "medium",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q009",
+       "question": "What ___ you do if you won a scholarship?",
+       "choices": [
+        "did",
+        "do",
+        "are",
+        "would"
+       ],
+       "correctIndex": 3,
+       "explanation": "الشرط الخيالي يستخدم would.",
+       "difficulty": "medium",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q010",
+       "question": "If we protect the environment, future generations ___ us.",
+       "choices": [
+        "will thank",
+        "thank",
+        "thanked",
+        "thanks"
+       ],
+       "correctIndex": 0,
+       "explanation": "الشرط الحقيقي للمستقبل: will thank.",
+       "difficulty": "medium",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q011",
+       "question": "I wish I ___ more time to study.",
+       "choices": [
+        "have",
+        "had",
+        "has",
+        "having"
+       ],
+       "correctIndex": 1,
+       "explanation": "التمني عن الحاضر: wish I had.",
+       "difficulty": "medium",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q012",
+       "question": "Which sentence is correct? (Unit 11 grammar)",
+       "choices": [
+        "If I am you, I would study harder.",
+        "If I were you, I will study harder yesterday.",
+        "If I were you, I would study harder.",
+        "If I be you, I would study harder."
+       ],
+       "correctIndex": 2,
+       "explanation": "الشرط الخيالي: If I were you, I would...",
+       "difficulty": "hard",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q013",
+       "question": "He'd rather ___ than walk.",
+       "choices": [
+        "drives",
+        "drove",
+        "driving",
+        "drive"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد 'd rather يأتي الفعل الأساسي drive.",
+       "difficulty": "hard",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q014",
+       "question": "If she ___ the test, she will graduate this year.",
+       "choices": [
+        "passes",
+        "pass",
+        "passed",
+        "passing"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد If للمستقبل الحقيقي نستخدم المضارع passes.",
+       "difficulty": "hard",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q015",
+       "question": "I wish they ___ interfering in my choices.",
+       "choices": [
+        "stop",
+        "would stop",
+        "stops",
+        "stopping"
+       ],
+       "correctIndex": 1,
+       "explanation": "التمني لتغيير سلوك: wish they would stop.",
+       "difficulty": "hard",
+       "skill": "الجمل الشرطية وI'd rather وwish"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q016",
+       "question": "True or false: We use \"would\" in imaginary conditional sentences.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، would في الشرط الخيالي.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u11-l2-q017",
+       "question": "True or false: We say \"If I will see him tomorrow\" in correct English.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، بعد If نستخدم المضارع: If I see him.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u11-l3-q001",
+       "question": "A: What subject would you rather study? B: ___",
+       "choices": [
+        "I wish yesterday.",
+        "It is up in the air of.",
+        "I'd rather study computer science.",
+        "Make up your mind of."
+       ],
+       "correctIndex": 2,
+       "explanation": "التفضيل بين المواد يكون بـ I'd rather.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q002",
+       "question": "A: If you graduate with honors, what will you do? B: ___",
+       "choices": [
+        "I would yesterday.",
+        "I wish I am.",
+        "It seems to me of.",
+        "I'll apply for a scholarship abroad."
+       ],
+       "correctIndex": 3,
+       "explanation": "خطة مستقبلية بعد التخرج بتفوق.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q003",
+       "question": "A: I wish I could travel more. B: ___",
+       "choices": [
+        "Me too. Traveling teaches us a lot.",
+        "I would rather yesterday.",
+        "It is a route.",
+        "Get a chance of."
+       ],
+       "correctIndex": 0,
+       "explanation": "الموافقة على التمني بالسفر أكثر.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q004",
+       "question": "A: Which route should we take? B: ___",
+       "choices": [
+        "I wish I could.",
+        "The scenic one through the mountains.",
+        "It is up in the air.",
+        "Feel like doing it."
+       ],
+       "correctIndex": 1,
+       "explanation": "اختيار الطريق ذي المناظر الجميلة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q005",
+       "question": "A: He finally made up his mind. B: ___",
+       "choices": [
+        "It seems to me.",
+        "I would rather of.",
+        "Great! What did he choose?",
+        "Up in the air yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة made up his mind تعني اتخذ قراره.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q006",
+       "question": "A: Do you feel like going to the airshow? B: ___",
+       "choices": [
+        "I wish I were.",
+        "It is a benefit.",
+        "Interfere with it.",
+        "Yes, I'd love to see the planes."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة feel like doing تعني ترغب في فعل شيء.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q007",
+       "question": "A: If we don't reduce pollution, what will happen? B: ___",
+       "choices": [
+        "The environment will get worse.",
+        "I would yesterday.",
+        "It seems to me of.",
+        "Make up your mind."
+       ],
+       "correctIndex": 0,
+       "explanation": "نتيجة عدم تقليل التلوث هي تدهور البيئة.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q008",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" What is the passage mainly about?",
+       "choices": [
+        "How to win an airshow",
+        "Making choices and their consequences",
+        "Famous universities",
+        "Saving water at home only"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن اتخاذ القرارات وعواقبها.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q009",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" What may a hard-working student win?",
+       "choices": [
+        "A new car",
+        "A resort holiday",
+        "A scholarship",
+        "An airshow ticket"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطالب المجتهد قد يفوز بمنحة دراسية.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q010",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" What happens if people waste water and energy?",
+       "choices": [
+        "Families will save money",
+        "Students will graduate",
+        "Houses will be cheaper",
+        "The environment will suffer"
+       ],
+       "correctIndex": 3,
+       "explanation": "إهدار الماء والطاقة يضر بالبيئة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q011",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" Why can a family buy a house later?",
+       "choices": [
+        "Because they save money",
+        "Because they waste money",
+        "Because they travel a lot",
+        "Because they study art"
+       ],
+       "correctIndex": 0,
+       "explanation": "ادخار المال يمكّن الأسرة من شراء منزل.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q012",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Studying hard can lead to a scholarship",
+        "Choices never have consequences",
+        "Thinking about results helps us choose",
+        "The right choice is not always easy"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يؤكد أن للقرارات عواقب.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q013",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" The writer probably believes that ___.",
+       "choices": [
+        "choices do not matter",
+        "saving money is useless",
+        "we should think carefully before choosing",
+        "the environment is not important"
+       ],
+       "correctIndex": 2,
+       "explanation": "يعتقد الكاتب بضرورة التفكير قبل الاختيار.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q014",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" In the passage, \"consequences\" means ___.",
+       "choices": [
+        "reasons for actions",
+        "kinds of choices",
+        "school subjects",
+        "results of actions"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة consequences تعني عواقب أو نتائج الأفعال.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q015",
+       "question": "Read: \"Every day, people make choices that affect their future. A student who chooses to study hard may win a scholarship and graduate from a good university. A family that saves money can buy a house later. However, choices also have consequences. If people waste water and energy, the environment will suffer. The right choice is not always easy, but thinking about the results helps us choose well.\" The passage is mainly written to ___.",
+       "choices": [
+        "explain why choices matter",
+        "sell a house",
+        "describe an airshow",
+        "teach a subject"
+       ],
+       "correctIndex": 0,
+       "explanation": "النص يشرح أهمية القرارات.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l3-q016",
+       "question": "True or false: \"I'd rather\" expresses a preference.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، I'd rather للتعبير عن التفضيل.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u11-l4-q001",
+       "question": "Which sentence is correct? (Key words: would, rather, study)",
+       "choices": [
+        "i would rather study science.",
+        "I would rather study science.",
+        "I would rather study science",
+        "would rather study science I."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q002",
+       "question": "Which sentence is correct? (Key words: it, rains, we)",
+       "choices": [
+        "if it rains, we will stay home.",
+        "If it rains, we will stay home",
+        "If it rains, we will stay home.",
+        "it rains, we will stay home If."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q003",
+       "question": "Which sentence is correct? (Key words: won, a, scholarship)",
+       "choices": [
+        "she won a scholarship last year.",
+        "She won a scholarship last year",
+        "won a scholarship last year She.",
+        "She won a scholarship last year."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q004",
+       "question": "Which sentence is correct? (Key words: wish, i, could)",
+       "choices": [
+        "I wish I could travel more.",
+        "i wish I could travel more.",
+        "I wish I could travel more",
+        "wish I could travel more I."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q005",
+       "question": "Choose the correct word order: science / study / rather / would / I",
+       "choices": [
+        "science study rather would I.",
+        "I would rather study science.",
+        "rather study science I would.",
+        "science would rather study I."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q006",
+       "question": "Choose the correct word order: home / stay / will / we / rains, / it / If",
+       "choices": [
+        "home stay will we rains, it If.",
+        "we will stay home If it rains,.",
+        "If it rains, we will stay home.",
+        "home it rains, we will stay If."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q007",
+       "question": "Choose the correct word order: year / last / scholarship / a / won / She",
+       "choices": [
+        "year last scholarship a won She.",
+        "scholarship last year She won a.",
+        "year won a scholarship last She.",
+        "She won a scholarship last year."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q008",
+       "question": "Which word does NOT belong with \"benefit\", \"choice\" and \"environment\"?",
+       "choices": [
+        "invention",
+        "benefit",
+        "choice",
+        "environment"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما invention فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q009",
+       "question": "Which word does NOT belong with \"graduation\", \"pollution\" and \"preference\"?",
+       "choices": [
+        "graduation",
+        "bumper",
+        "pollution",
+        "preference"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما bumper فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q010",
+       "question": "Which is the correct spelling of «البيئة»?",
+       "choices": [
+        "enviornment",
+        "envirnment",
+        "environment",
+        "enviroonment"
+       ],
+       "correctIndex": 2,
+       "explanation": "الإملاء الصحيح لكلمة «البيئة» هو environment.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q011",
+       "question": "Which is the correct spelling of «منحة دراسية»?",
+       "choices": [
+        "schoalrship",
+        "scholrship",
+        "scholaarship",
+        "scholarship"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «منحة دراسية» هو scholarship.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q012",
+       "question": "Which is the correct spelling of «ناشط في حماية البيئة»?",
+       "choices": [
+        "conservationist",
+        "conseravtionist",
+        "conservtionist",
+        "conservaationist"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «ناشط في حماية البيئة» هو conservationist.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q013",
+       "question": "Which sentence best begins a paragraph about a choice you made?",
+       "choices": [
+        "In conclusion, choices are hard.",
+        "Last year, I made an important choice about my studies.",
+        "My route is scenic.",
+        "Yesterday I saw an airshow."
+       ],
+       "correctIndex": 1,
+       "explanation": "بداية الفقرة تقدّم قرارًا مهمًا اتخذه الكاتب.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q014",
+       "question": "Which sentence shows a result of a choice?",
+       "choices": [
+        "First, I chose science.",
+        "I would rather study art.",
+        "As a result, I improved my grades a lot.",
+        "I wish I could choose."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة As a result تدل على نتيجة القرار.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q015",
+       "question": "True or false: A paragraph about a choice can explain its consequences.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، فقرة القرار تشرح عواقبه.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u11-l4-q016",
+       "question": "True or false: The sentence \"i would rather stay home.\" is written correctly.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الضمير I يُكتب بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 12: Culture Shock (الصدمة الثقافية)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u12-l1-q001",
+       "question": "What does \"chopsticks\" mean?",
+       "choices": [
+        "ضيف",
+        "محامٍ",
+        "صدمة",
+        "عيدان الأكل"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة chopsticks تعني «عيدان الأكل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q002",
+       "question": "What does \"custom\" mean?",
+       "choices": [
+        "عادة أو تقليد",
+        "مضيف",
+        "طين أو وحل",
+        "اسم العائلة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة custom تعني «عادة أو تقليد».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q003",
+       "question": "What does \"dust\" mean?",
+       "choices": [
+        "انطباع",
+        "غبار",
+        "جيب",
+        "بقشيش"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة dust تعني «غبار».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q004",
+       "question": "What does \"guest\" mean?",
+       "choices": [
+        "محامٍ",
+        "صدمة",
+        "ضيف",
+        "يتأقلم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة guest تعني «ضيف».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q005",
+       "question": "What does \"host\" mean?",
+       "choices": [
+        "طين أو وحل",
+        "اسم العائلة",
+        "مزدحم",
+        "مضيف"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة host تعني «مضيف».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q006",
+       "question": "Which word means «انطباع»?",
+       "choices": [
+        "impression",
+        "pocket",
+        "tip",
+        "customary"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة impression تعني «انطباع».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q007",
+       "question": "Which word means «محامٍ»?",
+       "choices": [
+        "shock",
+        "lawyer",
+        "adjust",
+        "local"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة lawyer تعني «محامٍ».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q008",
+       "question": "Which word means «طين أو وحل»?",
+       "choices": [
+        "surname",
+        "crowded",
+        "mud",
+        "chopsticks"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة mud تعني «طين أو وحل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q009",
+       "question": "Choose the correct word: In Japan, people often eat rice with ___.",
+       "choices": [
+        "pockets",
+        "surnames",
+        "tips",
+        "chopsticks"
+       ],
+       "correctIndex": 3,
+       "explanation": "أكل الأرز بعيدان الأكل chopsticks في اليابان.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q010",
+       "question": "Choose the correct word: It is ___ to shake hands when you meet someone here.",
+       "choices": [
+        "customary",
+        "crowded",
+        "local",
+        "muddy"
+       ],
+       "correctIndex": 0,
+       "explanation": "المصافحة عند اللقاء أمر متعارف عليه customary.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q011",
+       "question": "Choose the correct word: He gave the waiter a generous ___ for the good service.",
+       "choices": [
+        "dust",
+        "tip",
+        "mud",
+        "pocket"
+       ],
+       "correctIndex": 1,
+       "explanation": "إعطاء النادل بقشيشًا tip مقابل الخدمة الجيدة.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q012",
+       "question": "Choose the correct word: It took her months to ___ to life in a new country.",
+       "choices": [
+        "shock",
+        "host",
+        "adjust",
+        "tip"
+       ],
+       "correctIndex": 2,
+       "explanation": "التأقلم adjust مع الحياة في بلد جديد.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q013",
+       "question": "A: What's it like living abroad? B: ___",
+       "choices": [
+        "It is a surname.",
+        "To be honest yesterday.",
+        "No kidding of.",
+        "At first it was a shock, but now I love it."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة What's it like تسأل عن طبيعة التجربة.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q014",
+       "question": "A: I ate with chopsticks for the first time today. B: ___",
+       "choices": [
+        "No kidding! Was it difficult?",
+        "It is customary of.",
+        "Stand in line.",
+        "Be on time yesterday."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة No kidding للتعبير عن الدهشة.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q015",
+       "question": "A: To be honest, I miss my family. B: ___",
+       "choices": [
+        "It is a pocket.",
+        "That's natural when you live abroad.",
+        "Get the hang of it yesterday.",
+        "Kind of a guest."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة To be honest تعني بصراحة، والحنين طبيعي.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q016",
+       "question": "True or false: \"guest\" means «ضيف».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، guest تعني ضيف.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u12-l1-q017",
+       "question": "True or false: \"host\" means «جيب».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، host تعني مضيف، والجيب pocket.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u12-l2-q001",
+       "question": "It's polite ___ greet guests with a smile.",
+       "choices": [
+        "for",
+        "of",
+        "to",
+        "with"
+       ],
+       "correctIndex": 2,
+       "explanation": "تركيب It's polite to + فعل.",
+       "difficulty": "easy",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q002",
+       "question": "He wants ___ learn about other cultures.",
+       "choices": [
+        "for",
+        "of",
+        "with",
+        "to"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد want يأتي المصدر to learn.",
+       "difficulty": "easy",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q003",
+       "question": "___ in a new country can be difficult at first.",
+       "choices": [
+        "Living",
+        "Live",
+        "Lives",
+        "Lived"
+       ],
+       "correctIndex": 0,
+       "explanation": "الجرند Living فاعل في بداية الجملة.",
+       "difficulty": "easy",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q004",
+       "question": "She asked me ___ wait for her.",
+       "choices": [
+        "for",
+        "to",
+        "of",
+        "with"
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب asked me to wait.",
+       "difficulty": "easy",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q005",
+       "question": "It's important ___ respect local customs.",
+       "choices": [
+        "for",
+        "of",
+        "to",
+        "with"
+       ],
+       "correctIndex": 2,
+       "explanation": "تركيب It's important to respect.",
+       "difficulty": "easy",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q006",
+       "question": "They enjoy ___ new foods when they travel.",
+       "choices": [
+        "try",
+        "tries",
+        "tried",
+        "trying"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد enjoy يأتي الجرند trying.",
+       "difficulty": "easy",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q007",
+       "question": "Before he moved abroad, he ___ never lived alone.",
+       "choices": [
+        "had",
+        "has",
+        "have",
+        "having"
+       ],
+       "correctIndex": 0,
+       "explanation": "الماضي التام had lived لحدث قبل حدث ماضٍ آخر.",
+       "difficulty": "medium",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q008",
+       "question": "It's rude ___ interrupt people while they speak.",
+       "choices": [
+        "for",
+        "to",
+        "of",
+        "with"
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب It's rude to interrupt.",
+       "difficulty": "medium",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q009",
+       "question": "She told him ___ be patient with the new customs.",
+       "choices": [
+        "for",
+        "of",
+        "to",
+        "with"
+       ],
+       "correctIndex": 2,
+       "explanation": "تركيب told him to be patient.",
+       "difficulty": "medium",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q010",
+       "question": "___ chopsticks takes practice.",
+       "choices": [
+        "Use",
+        "Uses",
+        "Used",
+        "Using"
+       ],
+       "correctIndex": 3,
+       "explanation": "الجرند Using فاعل في بداية الجملة.",
+       "difficulty": "medium",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q011",
+       "question": "He advised us ___ learn some local words.",
+       "choices": [
+        "to",
+        "for",
+        "of",
+        "with"
+       ],
+       "correctIndex": 0,
+       "explanation": "تركيب advised us to learn.",
+       "difficulty": "medium",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q012",
+       "question": "Which sentence is correct? (Unit 12 grammar)",
+       "choices": [
+        "It's common tip waiters in some countries.",
+        "It's common to tip waiters in some countries.",
+        "It's common to tipping waiters in some countries.",
+        "It's common for tip waiters in some countries."
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب It's common to + فعل أساسي.",
+       "difficulty": "hard",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q013",
+       "question": "By the time we arrived, the guests ___ already left.",
+       "choices": [
+        "has",
+        "have",
+        "had",
+        "having"
+       ],
+       "correctIndex": 2,
+       "explanation": "الماضي التام had left قبل وصولنا.",
+       "difficulty": "hard",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q014",
+       "question": "She is interested in ___ about different cultures.",
+       "choices": [
+        "learn",
+        "learns",
+        "learned",
+        "learning"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد حرف الجر in يأتي الجرند learning.",
+       "difficulty": "hard",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q015",
+       "question": "It's advisable ___ be on time for meetings.",
+       "choices": [
+        "to",
+        "for",
+        "of",
+        "with"
+       ],
+       "correctIndex": 0,
+       "explanation": "تركيب It's advisable to be on time.",
+       "difficulty": "hard",
+       "skill": "المصدر والجرند وIt's + صفة + مصدر والماضي التام"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q016",
+       "question": "True or false: A gerund can be the subject of a sentence.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الجرند يمكن أن يكون فاعلًا في الجملة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u12-l2-q017",
+       "question": "True or false: We say \"It's polite greet guests\" in correct English.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الصواب It's polite to greet guests.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u12-l3-q001",
+       "question": "A: How did you adjust to the new culture? B: ___",
+       "choices": [
+        "I am a guest yesterday.",
+        "I learned the customs and made local friends.",
+        "No kidding of.",
+        "Stand in line."
+       ],
+       "correctIndex": 1,
+       "explanation": "التأقلم بتعلم العادات وتكوين أصدقاء محليين.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q002",
+       "question": "A: Is it customary to tip here? B: ___",
+       "choices": [
+        "Yes, it is crowded.",
+        "No, it is a surname.",
+        "Yes, people usually leave a small tip.",
+        "To be honest of."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن عادة البقشيش في المكان.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q003",
+       "question": "A: What's your surname? B: ___",
+       "choices": [
+        "I am a guest.",
+        "It is customary.",
+        "No kidding.",
+        "It's Alharbi."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن اسم العائلة surname.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q004",
+       "question": "A: The streets are so crowded! B: ___",
+       "choices": [
+        "Yes, this city is very busy.",
+        "It is a pocket.",
+        "Be based on it.",
+        "Get the hang of yesterday."
+       ],
+       "correctIndex": 0,
+       "explanation": "ازدحام الشوارع في المدينة المزدحمة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q005",
+       "question": "A: I finally got the hang of using chopsticks. B: ___",
+       "choices": [
+        "No kidding yesterday.",
+        "Great! Practice makes perfect.",
+        "It is a shock of.",
+        "Stand in line."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة get the hang of تعني أتقن كيفية فعل شيء.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q006",
+       "question": "A: Please stand in line. B: ___",
+       "choices": [
+        "To be honest of.",
+        "It is local.",
+        "Okay, I'll wait my turn.",
+        "Kind of a host."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة stand in line تعني قف في الطابور.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q007",
+       "question": "A: He made a good impression on his hosts. B: ___",
+       "choices": [
+        "He left dust everywhere.",
+        "It is a surname.",
+        "No kidding of.",
+        "Yes, he was polite and patient."
+       ],
+       "correctIndex": 3,
+       "explanation": "ترك انطباع جيد بالتهذيب والصبر.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q008",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" What is the passage mainly about?",
+       "choices": [
+        "Culture shock and adjusting to a new country",
+        "How to cook foreign food",
+        "Famous customs around the world",
+        "Taking a bus in a city"
+       ],
+       "correctIndex": 0,
+       "explanation": "النص عن الصدمة الثقافية والتأقلم مع بلد جديد.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q009",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" What can cause culture shock?",
+       "choices": [
+        "A long flight only",
+        "Different food, language, and customs",
+        "Bad weather",
+        "Expensive hotels"
+       ],
+       "correctIndex": 1,
+       "explanation": "اختلاف الطعام واللغة والعادات يسبب الصدمة الثقافية.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q010",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" What feels difficult at first?",
+       "choices": [
+        "Sleeping at night",
+        "Talking to family",
+        "Simple things like shopping or taking a bus",
+        "Reading books"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأمور البسيطة كالتسوق تبدو صعبة في البداية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q011",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" How do people adjust?",
+       "choices": [
+        "By never leaving home",
+        "By complaining every day",
+        "By forgetting their language",
+        "With time and patience, they learn and make friends"
+       ],
+       "correctIndex": 3,
+       "explanation": "التأقلم يكون بالوقت والصبر وتعلم اللغة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q012",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Culture shock never passes",
+        "Culture shock is normal",
+        "Customs may differ from home",
+        "Most people adjust with time"
+       ],
+       "correctIndex": 0,
+       "explanation": "النص يقول إن الصدمة الثقافية تزول عادة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q013",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" The writer probably wants readers to ___.",
+       "choices": [
+        "avoid traveling abroad",
+        "understand that culture shock is normal and temporary",
+        "never learn new customs",
+        "stay at home forever"
+       ],
+       "correctIndex": 1,
+       "explanation": "يريد الكاتب بيان أن الصدمة الثقافية طبيعية ومؤقتة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q014",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" In the passage, \"adjust\" means ___.",
+       "choices": [
+        "move away quickly",
+        "complain loudly",
+        "become used to a new situation",
+        "forget everything"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة adjust تعني التأقلم مع وضع جديد.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q015",
+       "question": "Read: \"When people move to a new country, they sometimes feel culture shock. The food, language, and customs may be very different from home. At first, simple things like shopping or taking a bus can feel difficult. However, with time and patience, most people adjust. They learn the language, make friends, and begin to enjoy their new life. Culture shock is normal, and it usually passes.\" The writer's attitude toward culture shock is ___.",
+       "choices": [
+        "angry and negative",
+        "frightened",
+        "bored",
+        "understanding and encouraging"
+       ],
+       "correctIndex": 3,
+       "explanation": "موقف الكاتب متفهم ومشجع.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l3-q016",
+       "question": "True or false: \"What's it like?\" asks about the nature of an experience.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، هذا السؤال عن طبيعة التجربة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s2-u12-l4-q001",
+       "question": "Which sentence is correct? (Key words: polite, to, greet)",
+       "choices": [
+        "It's polite to greet guests warmly.",
+        "it's polite to greet guests warmly.",
+        "It's polite to greet guests warmly",
+        "polite to greet guests warmly It's."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q002",
+       "question": "Which sentence is correct? (Key words: abroad, can, be)",
+       "choices": [
+        "living abroad can be difficult at first.",
+        "Living abroad can be difficult at first.",
+        "Living abroad can be difficult at first",
+        "abroad can be difficult at first Living."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q003",
+       "question": "Which sentence is correct? (Key words: adjusted, to, the)",
+       "choices": [
+        "she adjusted to the new culture quickly.",
+        "She adjusted to the new culture quickly",
+        "She adjusted to the new culture quickly.",
+        "adjusted to the new culture quickly She."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q004",
+       "question": "Which sentence is correct? (Key words: learned, to, use)",
+       "choices": [
+        "he learned to use chopsticks.",
+        "He learned to use chopsticks",
+        "learned to use chopsticks He.",
+        "He learned to use chopsticks."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q005",
+       "question": "Choose the correct word order: warmly / guests / greet / to / polite / It's",
+       "choices": [
+        "It's polite to greet guests warmly.",
+        "warmly guests greet to polite It's.",
+        "greet guests warmly It's polite to.",
+        "warmly polite to greet guests It's."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q006",
+       "question": "Choose the correct word order: first / at / difficult / be / can / abroad / Living",
+       "choices": [
+        "first at difficult be can abroad Living.",
+        "Living abroad can be difficult at first.",
+        "be difficult at first Living abroad can.",
+        "first abroad can be difficult at Living."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q007",
+       "question": "Choose the correct word order: quickly / culture / new / the / to / adjusted / She",
+       "choices": [
+        "quickly culture new the to adjusted She.",
+        "the new culture quickly She adjusted to.",
+        "She adjusted to the new culture quickly.",
+        "quickly adjusted to the new culture She."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q008",
+       "question": "Which word does NOT belong with \"chopsticks\", \"custom\" and \"dust\"?",
+       "choices": [
+        "chopsticks",
+        "custom",
+        "dust",
+        "bridge"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما bridge فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q009",
+       "question": "Which word does NOT belong with \"guest\", \"host\" and \"impression\"?",
+       "choices": [
+        "event",
+        "guest",
+        "host",
+        "impression"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما event فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q010",
+       "question": "Which is the correct spelling of «متعارف عليه»?",
+       "choices": [
+        "cusotmary",
+        "customary",
+        "custmary",
+        "custoomary"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «متعارف عليه» هو customary.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q011",
+       "question": "Which is the correct spelling of «عيدان الأكل»?",
+       "choices": [
+        "choptsicks",
+        "chopsicks",
+        "chopsticks",
+        "chopstticks"
+       ],
+       "correctIndex": 2,
+       "explanation": "الإملاء الصحيح لكلمة «عيدان الأكل» هو chopsticks.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q012",
+       "question": "Which is the correct spelling of «انطباع»?",
+       "choices": [
+        "imprsesion",
+        "impresion",
+        "impresssion",
+        "impression"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «انطباع» هو impression.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q013",
+       "question": "Which sentence best begins an email about cultural differences?",
+       "choices": [
+        "Dear friend, life here is very different from life at home.",
+        "In conclusion, culture is interesting.",
+        "My pocket is empty.",
+        "Yesterday I saw a lawyer."
+       ],
+       "correctIndex": 0,
+       "explanation": "بداية الرسالة عن الاختلافات الثقافية.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q014",
+       "question": "Which sentence gives advice to travelers?",
+       "choices": [
+        "Ignore local customs completely.",
+        "Be sure to respect local customs when you visit a new country.",
+        "Never learn local words.",
+        "Always be late for meetings."
+       ],
+       "correctIndex": 1,
+       "explanation": "نصيحة للمسافرين باحترام العادات المحلية.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q015",
+       "question": "True or false: An email about culture can describe differences from home.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، رسالة الثقافة تصف الاختلافات عن الوطن.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s2-u12-l4-q016",
+       "question": "True or false: The sentence \"living abroad is interesting.\" is written correctly.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: Living.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

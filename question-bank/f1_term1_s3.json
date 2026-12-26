@@ -1,0 +1,3976 @@
+{
+  "metadata": {
+    "stage": "مرحلة التأسيس",
+    "grade": "المستوى الأول",
+    "semester": "المستوى الأول",
+    "subject": "الإنجليزية",
+    "sourceBook": "Foundation English Phonics & Handwriting Workbook — تأسيس إنجليزي مرحلة أولى",
+    "totalQuestions": 280
+  },
+  "units": [
+    {
+      "title": "Unit 1: Alphabet & Phonics (الحروف والأصوات)",
+      "lessons": [
+        {
+          "title": "Letters A–M (الحروف من A إلى M)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u1-l1-q001",
+              "question": "What is the small letter for A? (الحرف الصغير)",
+              "choices": [
+                "a",
+                "c",
+                "d",
+                "b"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف الكبير A يقابله الحرف الصغير a.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q002",
+              "question": "What is the small letter for B? (الحرف الصغير)",
+              "choices": [
+                "g",
+                "b",
+                "f",
+                "e"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الكبير B يقابله الحرف الصغير b.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q003",
+              "question": "What is the big letter for k? (الحرف الكبير)",
+              "choices": [
+                "F",
+                "D",
+                "K",
+                "E"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف الصغير k يقابله الحرف الكبير K.",
+              "difficulty": "medium",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q004",
+              "question": "What is the small letter for C? (الحرف الصغير)",
+              "choices": [
+                "i",
+                "h",
+                "j",
+                "c"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف الكبير C يقابله الحرف الصغير c.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q005",
+              "question": "What is the big letter for l? (الحرف الكبير)",
+              "choices": [
+                "L",
+                "J",
+                "I",
+                "H"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف الصغير l يقابله الحرف الكبير L.",
+              "difficulty": "medium",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q006",
+              "question": "What is the small letter for D? (الحرف الصغير)",
+              "choices": [
+                "k",
+                "d",
+                "m",
+                "l"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الكبير D يقابله الحرف الصغير d.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q007",
+              "question": "Which letter comes after F? (ما الحرف الذي يأتي بعد؟)",
+              "choices": [
+                "D",
+                "E",
+                "G",
+                "H"
+              ],
+              "correctIndex": 2,
+              "explanation": "ترتيب الحروف: ...E, F, G, H... فبعد F يأتي G.",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q008",
+              "question": "What is the small letter for E? (الحرف الصغير)",
+              "choices": [
+                "o",
+                "p",
+                "n",
+                "e"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف الكبير E يقابله الحرف الصغير e.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q009",
+              "question": "What is the big letter for m? (الحرف الكبير)",
+              "choices": [
+                "M",
+                "N",
+                "L",
+                "O"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف الصغير m يقابله الحرف الكبير M.",
+              "difficulty": "medium",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q010",
+              "question": "Which word starts with the letter F?",
+              "choices": [
+                "egg",
+                "fish",
+                "cat",
+                "dog"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"fish\" (سمكة) تبدأ بحرف F.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q011",
+              "question": "Which word starts with the letter G?",
+              "choices": [
+                "jam",
+                "igloo",
+                "goat",
+                "hat"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"goat\" (ماعز) تبدأ بحرف G.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q012",
+              "question": "Which word starts with the letter H?",
+              "choices": [
+                "nest",
+                "moon",
+                "octopus",
+                "hat"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"hat\" (قبعة) تبدأ بحرف H.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q013",
+              "question": "What does \"apple\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "تفاحة",
+                "سمكة",
+                "بيضة",
+                "ماعز"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"apple\" تعني \"تفاحة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q014",
+              "question": "Which word starts with the letter I?",
+              "choices": [
+                "tiger",
+                "igloo",
+                "sun",
+                "rabbit"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"igloo\" (كوخ ثلجي) تبدأ بحرف I.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q015",
+              "question": "What does \"ball\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "أسد",
+                "طائرة ورقية",
+                "كرة",
+                "قمر"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"ball\" تعني \"كرة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q016",
+              "question": "True or false: \"The small letter for B is b.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الحرف الكبير B يقابله الصغير b.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q017",
+              "question": "Which letter comes before M? (ما الحرف الذي يأتي قبل؟)",
+              "choices": [
+                "N",
+                "O",
+                "K",
+                "L"
+              ],
+              "correctIndex": 3,
+              "explanation": "ترتيب الحروف: ...K, L, M, N... فقبل M يأتي L.",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q018",
+              "question": "True or false: \"The word \"cat\" starts with the letter D.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، كلمة \"cat\" (قطة) تبدأ بحرف C.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q019",
+              "question": "What does \"cat\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "قطة",
+                "شمس",
+                "ملكة",
+                "أرنب"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"cat\" تعني \"قطة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u1-l1-q020",
+              "question": "What does \"dog\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "صندوق",
+                "كلب",
+                "لعبة اليويو",
+                "ساعة يد"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"dog\" تعني \"كلب\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            }
+          ]
+        },
+        {
+          "title": "Letters N–Z (الحروف من N إلى Z)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u1-l2-q001",
+              "question": "What is the small letter for N? (الحرف الصغير)",
+              "choices": [
+                "h",
+                "j",
+                "n",
+                "i"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف الكبير N يقابله الحرف الصغير n.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q002",
+              "question": "What is the small letter for O? (الحرف الصغير)",
+              "choices": [
+                "k",
+                "l",
+                "m",
+                "o"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف الكبير O يقابله الحرف الصغير o.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q003",
+              "question": "What is the big letter for u? (الحرف الكبير)",
+              "choices": [
+                "U",
+                "N",
+                "M",
+                "L"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف الصغير u يقابله الحرف الكبير U.",
+              "difficulty": "medium",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q004",
+              "question": "What is the small letter for P? (الحرف الصغير)",
+              "choices": [
+                "n",
+                "p",
+                "o",
+                "q"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الكبير P يقابله الحرف الصغير p.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q005",
+              "question": "What is the big letter for v? (الحرف الكبير)",
+              "choices": [
+                "Q",
+                "R",
+                "V",
+                "P"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف الصغير v يقابله الحرف الكبير V.",
+              "difficulty": "medium",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q006",
+              "question": "What is the small letter for Q? (الحرف الصغير)",
+              "choices": [
+                "t",
+                "s",
+                "r",
+                "q"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف الكبير Q يقابله الحرف الصغير q.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q007",
+              "question": "The word \"box\" ends with the letter ___. (الحرف الأخير)",
+              "choices": [
+                "x",
+                "o",
+                "b",
+                "s"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"box\" (صندوق) تنتهي بحرف x وصوته /ks/.",
+              "difficulty": "hard",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q008",
+              "question": "What is the small letter for R? (الحرف الصغير)",
+              "choices": [
+                "t",
+                "r",
+                "u",
+                "v"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الكبير R يقابله الحرف الصغير r.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q009",
+              "question": "What is the big letter for w? (الحرف الكبير)",
+              "choices": [
+                "U",
+                "V",
+                "W",
+                "T"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف الصغير w يقابله الحرف الكبير W.",
+              "difficulty": "medium",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q010",
+              "question": "Which word starts with the letter N?",
+              "choices": [
+                "kite",
+                "jam",
+                "lion",
+                "nest"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"nest\" (عش) تبدأ بحرف N.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q011",
+              "question": "Which word starts with the letter P?",
+              "choices": [
+                "pen",
+                "rabbit",
+                "queen",
+                "octopus"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"pen\" (قلم) تبدأ بحرف P.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q012",
+              "question": "Which word starts with the letter R?",
+              "choices": [
+                "tiger",
+                "rabbit",
+                "umbrella",
+                "van"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"rabbit\" (أرنب) تبدأ بحرف R.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q013",
+              "question": "What does \"queen\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "قلم",
+                "عش",
+                "ملكة",
+                "أخطبوط"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"queen\" تعني \"ملكة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q014",
+              "question": "Which word starts with the letter S?",
+              "choices": [
+                "apple",
+                "yo-yo",
+                "zebra",
+                "sun"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"sun\" (شمس) تبدأ بحرف S.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q015",
+              "question": "What does \"umbrella\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "مظلة",
+                "ساعة يد",
+                "نمر",
+                "شاحنة صغيرة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"umbrella\" تعني \"مظلة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q016",
+              "question": "True or false: \"The small letter for Z is z.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الحرف الكبير Z يقابله الصغير z.",
+              "difficulty": "easy",
+              "skill": "مطابقة الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q017",
+              "question": "Which letter comes after Y? (ما الحرف الذي يأتي بعد؟)",
+              "choices": [
+                "X",
+                "Z",
+                "W",
+                "A"
+              ],
+              "correctIndex": 1,
+              "explanation": "آخر الحروف: ...X, Y, Z فبعد Y يأتي Z وهو آخر حرف.",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q018",
+              "question": "True or false: \"The word \"sun\" starts with the letter T.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، كلمة \"sun\" (شمس) تبدأ بحرف S.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q019",
+              "question": "What does \"yo-yo\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "حمار وحشي",
+                "تفاحة",
+                "لعبة اليويو",
+                "كرة"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"yo-yo\" تعني \"لعبة اليويو\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u1-l2-q020",
+              "question": "What does \"zebra\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "قبعة",
+                "ماعز",
+                "سمكة",
+                "حمار وحشي"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"zebra\" تعني \"حمار وحشي\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            }
+          ]
+        },
+        {
+          "title": "Vowels, Consonants & 4 Lines (حروف العلة والساكنة وخطوط الكتابة)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u1-l3-q001",
+              "question": "How many letters are in the English alphabet? (كم عدد الحروف؟)",
+              "choices": [
+                "26",
+                "24",
+                "25",
+                "27"
+              ],
+              "correctIndex": 0,
+              "explanation": "عدد حروف الأبجدية الإنجليزية 26 حرفًا.",
+              "difficulty": "easy",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q002",
+              "question": "How many vowel letters are there? (كم عدد حروف العلة؟)",
+              "choices": [
+                "21",
+                "5",
+                "6",
+                "4"
+              ],
+              "correctIndex": 1,
+              "explanation": "حروف العلة خمسة: a, e, i, o, u.",
+              "difficulty": "easy",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q003",
+              "question": "On the 4 lines, the letter \"b\" is a ___ letter. (يصل للخط العلوي)",
+              "choices": [
+                "vowel",
+                "short",
+                "tall",
+                "tail"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف b من الحروف الطويلة (tall) التي تصل إلى الخط العلوي.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q004",
+              "question": "Which letter is a vowel? (حرف العلة في كلمة \"apple\")",
+              "choices": [
+                "f",
+                "d",
+                "g",
+                "a"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف a من حروف العلة الخمسة: a, e, i, o, u.",
+              "difficulty": "easy",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q005",
+              "question": "On the 4 lines, the letter \"l\" is a ___ letter. (يصل للخط العلوي)",
+              "choices": [
+                "tall",
+                "vowel",
+                "tail",
+                "short"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف l من الحروف الطويلة (tall) التي تصل إلى الخط العلوي.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q006",
+              "question": "Which letter is a vowel? (حرف العلة في كلمة \"egg\")",
+              "choices": [
+                "m",
+                "e",
+                "k",
+                "l"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف e من حروف العلة الخمسة: a, e, i, o, u.",
+              "difficulty": "easy",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q007",
+              "question": "Which group has only vowels? (مجموعة حروف علة فقط)",
+              "choices": [
+                "a, b, c",
+                "e, f, g",
+                "a, e, i",
+                "i, j, k"
+              ],
+              "correctIndex": 2,
+              "explanation": "حروف العلة هي a, e, i, o, u فقط، فالمجموعة الصحيحة a, e, i.",
+              "difficulty": "hard",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q008",
+              "question": "Which letter is a vowel? (حرف العلة في كلمة \"igloo\")",
+              "choices": [
+                "s",
+                "r",
+                "q",
+                "i"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف i من حروف العلة الخمسة: a, e, i, o, u.",
+              "difficulty": "easy",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q009",
+              "question": "On the 4 lines, the letter \"t\" is a ___ letter. (يصل للخط العلوي)",
+              "choices": [
+                "tall",
+                "tail",
+                "vowel",
+                "short"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف t من الحروف الطويلة (tall) التي تصل إلى الخط العلوي.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q010",
+              "question": "The letter \"b\" is a ___.",
+              "choices": [
+                "color",
+                "consonant",
+                "number",
+                "vowel"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف b حرف ساكن (consonant) وليس من حروف العلة الخمسة.",
+              "difficulty": "easy",
+              "skill": "الحروف الساكنة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q011",
+              "question": "The letter \"m\" is a ___.",
+              "choices": [
+                "number",
+                "color",
+                "consonant",
+                "vowel"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف m حرف ساكن (consonant) وليس من حروف العلة الخمسة.",
+              "difficulty": "easy",
+              "skill": "الحروف الساكنة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q012",
+              "question": "The letter \"s\" is a ___.",
+              "choices": [
+                "number",
+                "vowel",
+                "color",
+                "consonant"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف s حرف ساكن (consonant) وليس من حروف العلة الخمسة.",
+              "difficulty": "easy",
+              "skill": "الحروف الساكنة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q013",
+              "question": "On the 4 lines, the letter \"a\" is a ___ letter. (قصير)",
+              "choices": [
+                "short",
+                "tail",
+                "capital",
+                "tall"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف a من الحروف القصيرة (short) بين الخط الأوسط وخط الأساس.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q014",
+              "question": "How many consonant letters are there? (كم عدد الحروف الساكنة؟)",
+              "choices": [
+                "5",
+                "21",
+                "20",
+                "26"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحروف الساكنة 21 حرفًا، وحروف العلة 5، والمجموع 26.",
+              "difficulty": "easy",
+              "skill": "الحروف الساكنة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q015",
+              "question": "On the 4 lines, the letter \"m\" is a ___ letter. (قصير)",
+              "choices": [
+                "tall",
+                "tail",
+                "short",
+                "capital"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف m من الحروف القصيرة (short) بين الخط الأوسط وخط الأساس.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q016",
+              "question": "True or false: \"The letter \"o\" is a vowel.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، o من حروف العلة: a, e, i, o, u.",
+              "difficulty": "easy",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q017",
+              "question": "Every letter sits on the ___ line. (يقف كل حرف على خط...)",
+              "choices": [
+                "top line",
+                "bottom dotted line",
+                "middle dashed line",
+                "baseline"
+              ],
+              "correctIndex": 3,
+              "explanation": "كل حرف يقف على خط الأساس (baseline) الغامق في خطوط الكتابة الأربعة.",
+              "difficulty": "hard",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q018",
+              "question": "True or false: \"The letter \"k\" is a vowel.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، k حرف ساكن، وحروف العلة هي a, e, i, o, u فقط.",
+              "difficulty": "easy",
+              "skill": "حروف العلة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q019",
+              "question": "On the 4 lines, the letter \"o\" is a ___ letter. (قصير)",
+              "choices": [
+                "short",
+                "tall",
+                "capital",
+                "tail"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرف o من الحروف القصيرة (short) بين الخط الأوسط وخط الأساس.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            },
+            {
+              "id": "found-eng-l1-u1-l3-q020",
+              "question": "On the 4 lines, the letter \"p\" is a ___ letter. (له ذيل ينزل لأسفل)",
+              "choices": [
+                "vowel",
+                "tail",
+                "short",
+                "tall"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف p من حروف الذيل (tail) التي تنزل تحت خط الأساس: g, j, p, q, y.",
+              "difficulty": "medium",
+              "skill": "خطوط الكتابة الأربعة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Short Vowels & CVC Words (الأصوات القصيرة وكلمات CVC)",
+      "lessons": [
+        {
+          "title": "Short a & Short e Families (عائلات a و e القصيرة)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u2-l1-q001",
+              "question": "What does \"cat\" mean? (ما معنى الكلمة؟ من عائلة -at)",
+              "choices": [
+                "سجادة صغيرة",
+                "قبعة",
+                "قطة",
+                "مضرب"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"cat\" تعني \"قطة\" وهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q002",
+              "question": "What does \"bat\" mean? (ما معنى الكلمة؟ من عائلة -at)",
+              "choices": [
+                "يستطيع",
+                "مروحة",
+                "جلس",
+                "مضرب"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"bat\" تعني \"مضرب\" وهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q003",
+              "question": "Complete the word: _an  (مقلاة)",
+              "choices": [
+                "p",
+                "d",
+                "e",
+                "f"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"pan\" وتعني \"مقلاة\"، فالحرف الناقص p.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q004",
+              "question": "What does \"hat\" mean? (ما معنى الكلمة؟ من عائلة -at)",
+              "choices": [
+                "ركض",
+                "قبعة",
+                "شاحنة صغيرة",
+                "مقلاة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"hat\" تعني \"قبعة\" وهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q005",
+              "question": "Complete the word: _an  (ركض)",
+              "choices": [
+                "i",
+                "k",
+                "r",
+                "j"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"ran\" وتعني \"ركض\"، فالحرف الناقص r.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q006",
+              "question": "What does \"mat\" mean? (ما معنى الكلمة؟ من عائلة -at)",
+              "choices": [
+                "دجاجة",
+                "عشرة",
+                "سرير",
+                "سجادة صغيرة"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"mat\" تعني \"سجادة صغيرة\" وهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q007",
+              "question": "Blend the sounds: r - e - d → ___ (ادمج الأصوات)",
+              "choices": [
+                "red",
+                "fan",
+                "can",
+                "sat"
+              ],
+              "correctIndex": 0,
+              "explanation": "دمج الأصوات r-e-d يعطي كلمة \"red\" (أحمر).",
+              "difficulty": "hard",
+              "skill": "دمج الأصوات"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q008",
+              "question": "What does \"rat\" mean? (ما معنى الكلمة؟ من عائلة -at)",
+              "choices": [
+                "كبير",
+                "فأر",
+                "خنزير",
+                "أطعم"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"rat\" تعني \"فأر\" وهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q009",
+              "question": "Complete the word: _an  (شاحنة صغيرة)",
+              "choices": [
+                "n",
+                "p",
+                "v",
+                "o"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"van\" وتعني \"شاحنة صغيرة\"، فالحرف الناقص v.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q010",
+              "question": "Which word is in the -at family? (من نفس العائلة ومعناها: جلس)",
+              "choices": [
+                "man",
+                "pan",
+                "ran",
+                "sat"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"sat\" (جلس) تنتهي بـ at فهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q011",
+              "question": "Which word is in the -an family? (من نفس العائلة ومعناها: يستطيع)",
+              "choices": [
+                "can",
+                "sat",
+                "hen",
+                "pen"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"can\" (يستطيع) تنتهي بـ an فهي من عائلة -an.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q012",
+              "question": "Which word is in the -an family? (من نفس العائلة ومعناها: مروحة)",
+              "choices": [
+                "ten",
+                "fan",
+                "red",
+                "bed"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"fan\" (مروحة) تنتهي بـ an فهي من عائلة -an.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q013",
+              "question": "Complete the word: _en  (قلم)",
+              "choices": [
+                "u",
+                "t",
+                "p",
+                "s"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"pen\" وتعني \"قلم\"، فالحرف الناقص p.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q014",
+              "question": "Which word is in the -an family? (من نفس العائلة ومعناها: رجل)",
+              "choices": [
+                "big",
+                "pig",
+                "fed",
+                "man"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"man\" (رجل) تنتهي بـ an فهي من عائلة -an.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q015",
+              "question": "What is the middle letter in \"hen\"? (الحرف الأوسط)",
+              "choices": [
+                "e",
+                "u",
+                "o",
+                "i"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"hen\" حروفها h-e-n، فالحرف الأوسط e.",
+              "difficulty": "medium",
+              "skill": "الصوت الأوسط"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q016",
+              "question": "True or false: \"The word \"cat\" is in the -at family.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، \"cat\" تنتهي بـ at فهي من عائلة -at.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q017",
+              "question": "Blend the sounds: f - e - d → ___ (ادمج الأصوات)",
+              "choices": [
+                "pen",
+                "fed",
+                "ten",
+                "hen"
+              ],
+              "correctIndex": 1,
+              "explanation": "دمج الأصوات f-e-d يعطي كلمة \"fed\" (أطعم).",
+              "difficulty": "hard",
+              "skill": "دمج الأصوات"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q018",
+              "question": "True or false: \"The word \"fed\" is in the -at family.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"fed\" من عائلة -ed لأنها تنتهي بـ ed.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q019",
+              "question": "What is the middle letter in \"ten\"? (الحرف الأوسط)",
+              "choices": [
+                "a",
+                "o",
+                "e",
+                "u"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"ten\" حروفها t-e-n، فالحرف الأوسط e.",
+              "difficulty": "medium",
+              "skill": "الصوت الأوسط"
+            },
+            {
+              "id": "found-eng-l1-u2-l1-q020",
+              "question": "What is the middle letter in \"bed\"? (الحرف الأوسط)",
+              "choices": [
+                "o",
+                "i",
+                "a",
+                "e"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"bed\" حروفها b-e-d، فالحرف الأوسط e.",
+              "difficulty": "medium",
+              "skill": "الصوت الأوسط"
+            }
+          ]
+        },
+        {
+          "title": "Short i, o & u Families (عائلات i و o و u القصيرة)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u2-l2-q001",
+              "question": "What does \"pig\" mean? (ما معنى الكلمة؟ من عائلة -ig)",
+              "choices": [
+                "خنزير",
+                "مضرب",
+                "قبعة",
+                "سجادة صغيرة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"pig\" تعني \"خنزير\" وهي من عائلة -ig.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q002",
+              "question": "What does \"big\" mean? (ما معنى الكلمة؟ من عائلة -ig)",
+              "choices": [
+                "مروحة",
+                "كبير",
+                "يستطيع",
+                "جلس"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"big\" تعني \"كبير\" وهي من عائلة -ig.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q003",
+              "question": "Complete the word: _ot  (ساخن)",
+              "choices": [
+                "e",
+                "f",
+                "h",
+                "d"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"hot\" وتعني \"ساخن\"، فالحرف الناقص h.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q004",
+              "question": "What does \"dig\" mean? (ما معنى الكلمة؟ من عائلة -ig)",
+              "choices": [
+                "مقلاة",
+                "ركض",
+                "شاحنة صغيرة",
+                "يحفر"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"dig\" تعني \"يحفر\" وهي من عائلة -ig.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q005",
+              "question": "Complete the word: _ot  (قدر)",
+              "choices": [
+                "p",
+                "i",
+                "j",
+                "k"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"pot\" وتعني \"قدر\"، فالحرف الناقص p.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q006",
+              "question": "What does \"pin\" mean? (ما معنى الكلمة؟ من عائلة -in)",
+              "choices": [
+                "عشرة",
+                "دبوس",
+                "سرير",
+                "دجاجة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"pin\" تعني \"دبوس\" وهي من عائلة -in.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q007",
+              "question": "Blend the sounds: h - u - g → ___ (ادمج الأصوات)",
+              "choices": [
+                "fan",
+                "can",
+                "hug",
+                "sat"
+              ],
+              "correctIndex": 2,
+              "explanation": "دمج الأصوات h-u-g يعطي كلمة \"hug\" (حضن).",
+              "difficulty": "hard",
+              "skill": "دمج الأصوات"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q008",
+              "question": "What does \"bin\" mean? (ما معنى الكلمة؟ من عائلة -in)",
+              "choices": [
+                "أطعم",
+                "خنزير",
+                "كبير",
+                "سلة"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"bin\" تعني \"سلة\" وهي من عائلة -in.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q009",
+              "question": "Complete the word: _ot  (نقطة)",
+              "choices": [
+                "d",
+                "o",
+                "p",
+                "n"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"dot\" وتعني \"نقطة\"، فالحرف الناقص d.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q010",
+              "question": "Which word is in the -in family? (من نفس العائلة ومعناها: يفوز)",
+              "choices": [
+                "hat",
+                "win",
+                "mat",
+                "rat"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"win\" (يفوز) تنتهي بـ in فهي من عائلة -in.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q011",
+              "question": "Which word is in the -og family? (من نفس العائلة ومعناها: كلب)",
+              "choices": [
+                "can",
+                "sat",
+                "dog",
+                "fan"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"dog\" (كلب) تنتهي بـ og فهي من عائلة -og.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q012",
+              "question": "Which word is in the -og family? (من نفس العائلة ومعناها: جذع شجرة)",
+              "choices": [
+                "pan",
+                "man",
+                "ran",
+                "log"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"log\" (جذع شجرة) تنتهي بـ og فهي من عائلة -og.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q013",
+              "question": "Complete the word: _un  (شمس)",
+              "choices": [
+                "s",
+                "v",
+                "u",
+                "t"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"sun\" وتعني \"شمس\"، فالحرف الناقص s.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q014",
+              "question": "Which word is in the -og family? (من نفس العائلة ومعناها: ضباب)",
+              "choices": [
+                "hen",
+                "fog",
+                "pen",
+                "van"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"fog\" (ضباب) تنتهي بـ og فهي من عائلة -og.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q015",
+              "question": "What is the middle letter in \"fun\"? (الحرف الأوسط)",
+              "choices": [
+                "e",
+                "i",
+                "u",
+                "o"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"fun\" حروفها f-u-n، فالحرف الأوسط u.",
+              "difficulty": "medium",
+              "skill": "الصوت الأوسط"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q016",
+              "question": "True or false: \"The word \"pig\" is in the -ig family.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، \"pig\" تنتهي بـ ig فهي من عائلة -ig.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q017",
+              "question": "Blend the sounds: m - u - g → ___ (ادمج الأصوات)",
+              "choices": [
+                "hen",
+                "pen",
+                "ten",
+                "mug"
+              ],
+              "correctIndex": 3,
+              "explanation": "دمج الأصوات m-u-g يعطي كلمة \"mug\" (كوب).",
+              "difficulty": "hard",
+              "skill": "دمج الأصوات"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q018",
+              "question": "True or false: \"The word \"mug\" is in the -ig family.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"mug\" من عائلة -ug لأنها تنتهي بـ ug.",
+              "difficulty": "easy",
+              "skill": "عائلات CVC"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q019",
+              "question": "What is the middle letter in \"run\"? (الحرف الأوسط)",
+              "choices": [
+                "u",
+                "e",
+                "o",
+                "a"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"run\" حروفها r-u-n، فالحرف الأوسط u.",
+              "difficulty": "medium",
+              "skill": "الصوت الأوسط"
+            },
+            {
+              "id": "found-eng-l1-u2-l2-q020",
+              "question": "What is the middle letter in \"bug\"? (الحرف الأوسط)",
+              "choices": [
+                "e",
+                "u",
+                "i",
+                "a"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"bug\" حروفها b-u-g، فالحرف الأوسط u.",
+              "difficulty": "medium",
+              "skill": "الصوت الأوسط"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Digraphs (الأصوات المركبة)",
+      "lessons": [
+        {
+          "title": "sh & ch (صوتا sh و ch)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u3-l1-q001",
+              "question": "What does \"ship\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "خروف",
+                "صدفة",
+                "سفينة",
+                "حذاء"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"ship\" تعني \"سفينة\" وفيها صوت sh.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q002",
+              "question": "What does \"shop\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "أمنية",
+                "فرشاة",
+                "طبق",
+                "متجر"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"shop\" تعني \"متجر\" وفيها صوت sh.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q003",
+              "question": "Complete the word: __ip  (سفينة)",
+              "choices": [
+                "sh",
+                "ch",
+                "ph",
+                "th"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"ship\" وتعني \"سفينة\"، فالحرفان الناقصان sh.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q004",
+              "question": "What does \"shoe\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "جبن",
+                "حذاء",
+                "كتكوت",
+                "كرسي"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"shoe\" تعني \"حذاء\" وفيها صوت sh.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q005",
+              "question": "Complete the word: __op  (متجر)",
+              "choices": [
+                "th",
+                "ph",
+                "sh",
+                "ch"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"shop\" وتعني \"متجر\"، فالحرفان الناقصان sh.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q006",
+              "question": "What does \"shell\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "غني",
+                "ذقن",
+                "غداء",
+                "صدفة"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"shell\" تعني \"صدفة\" وفيها صوت sh.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q007",
+              "question": "The letters \"sh\" sound like ___. (ما صوت الحرفين؟)",
+              "choices": [
+                "/ʃ/ مثل صوت «ششش»",
+                "/f/ مثل حرف f",
+                "/tʃ/ مثل صوت القطار",
+                "صوت اللسان بين الأسنان"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحرفان sh صوتهما /ʃ/ مثل صوت «ششش».",
+              "difficulty": "hard",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q008",
+              "question": "What does \"sheep\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "يعلّم",
+                "خروف",
+                "يشاهد",
+                "ثلاثة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"sheep\" تعني \"خروف\" وفيها صوت sh.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q009",
+              "question": "Complete the word: __air  (كرسي)",
+              "choices": [
+                "th",
+                "sh",
+                "ch",
+                "ph"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"chair\" وتعني \"كرسي\"، فالحرفان الناقصان ch.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q010",
+              "question": "Which word ends with \"sh\"? (معناها: سمكة)",
+              "choices": [
+                "chin",
+                "rich",
+                "lunch",
+                "fish"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"fish\" (سمكة) فيها الحرفان sh بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q011",
+              "question": "Which word ends with \"sh\"? (معناها: طبق)",
+              "choices": [
+                "dish",
+                "beach",
+                "teach",
+                "watch"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"dish\" (طبق) فيها الحرفان sh بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q012",
+              "question": "Which word ends with \"sh\"? (معناها: أمنية)",
+              "choices": [
+                "thumb",
+                "wish",
+                "three",
+                "thin"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"wish\" (أمنية) فيها الحرفان sh بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q013",
+              "question": "Complete the word: __eese  (جبن)",
+              "choices": [
+                "ph",
+                "th",
+                "ch",
+                "sh"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"cheese\" وتعني \"جبن\"، فالحرفان الناقصان ch.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q014",
+              "question": "Which word ends with \"sh\"? (معناها: فرشاة)",
+              "choices": [
+                "this",
+                "bath",
+                "teeth",
+                "brush"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"brush\" (فرشاة) فيها الحرفان sh بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q015",
+              "question": "Complete the word: fi__  (سمكة)",
+              "choices": [
+                "sh",
+                "ph",
+                "ck",
+                "th"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"fish\" وتعني \"سمكة\"، فالحرفان الناقصان في النهاية sh.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q016",
+              "question": "True or false: \"The letters \"sh\" make one sound in \"ship\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الحرفان sh يعملان معًا بصوت واحد في \"ship\".",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q017",
+              "question": "The letters \"ch\" sound like ___. (ما صوت الحرفين؟)",
+              "choices": [
+                "/k/",
+                "/tʃ/ مثل صوت القطار",
+                "/w/",
+                "/f/ مثل حرف f"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرفان ch صوتهما /tʃ/ مثل صوت القطار.",
+              "difficulty": "hard",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q018",
+              "question": "True or false: \"The word \"watch\" has the letters \"sh\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، كلمة \"watch\" فيها الحرفان ch وليس sh.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q019",
+              "question": "Complete the word: lun__  (غداء)",
+              "choices": [
+                "ph",
+                "ck",
+                "ch",
+                "sh"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"lunch\" وتعني \"غداء\"، فالحرفان الناقصان في النهاية ch.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l1-q020",
+              "question": "Complete the word: di__  (طبق)",
+              "choices": [
+                "ch",
+                "th",
+                "ck",
+                "sh"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة كاملة \"dish\" وتعني \"طبق\"، فالحرفان الناقصان في النهاية sh.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            }
+          ]
+        },
+        {
+          "title": "th, ph, wh & ck (أصوات th و ph و wh و ck)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u3-l2-q001",
+              "question": "What does \"three\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "ثلاثة",
+                "صدفة",
+                "حذاء",
+                "خروف"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"three\" تعني \"ثلاثة\" وفيها صوت th.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q002",
+              "question": "What does \"thumb\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "أمنية",
+                "إبهام",
+                "طبق",
+                "فرشاة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"thumb\" تعني \"إبهام\" وفيها صوت th.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q003",
+              "question": "Complete the word: __ree  (ثلاثة)",
+              "choices": [
+                "ph",
+                "wh",
+                "th",
+                "ck"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"three\" وتعني \"ثلاثة\"، فالحرفان الناقصان th.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q004",
+              "question": "What does \"thin\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "جبن",
+                "كتكوت",
+                "كرسي",
+                "نحيف"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"thin\" تعني \"نحيف\" وفيها صوت th.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q005",
+              "question": "Complete the word: __umb  (إبهام)",
+              "choices": [
+                "th",
+                "ck",
+                "sh",
+                "wh"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"thumb\" وتعني \"إبهام\"، فالحرفان الناقصان th.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q006",
+              "question": "What does \"bath\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "ذقن",
+                "حمّام",
+                "غداء",
+                "غني"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"bath\" تعني \"حمّام\" وفيها صوت th.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q007",
+              "question": "The letters \"th\" sound like ___. (ما صوت الحرفين؟)",
+              "choices": [
+                "/f/ مثل حرف f",
+                "/w/",
+                "صوت اللسان بين الأسنان",
+                "/tʃ/ مثل صوت القطار"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرفان th صوتهما صوت اللسان بين الأسنان.",
+              "difficulty": "hard",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q008",
+              "question": "What does \"teeth\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "يشاهد",
+                "ثلاثة",
+                "يعلّم",
+                "أسنان"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"teeth\" تعني \"أسنان\" وفيها صوت th.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q009",
+              "question": "Complete the word: __one  (هاتف)",
+              "choices": [
+                "ph",
+                "sh",
+                "ck",
+                "ch"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"phone\" وتعني \"هاتف\"، فالحرفان الناقصان ph.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q010",
+              "question": "Which word starts with \"th\"? (معناها: هذا)",
+              "choices": [
+                "dish",
+                "this",
+                "sheep",
+                "fish"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"this\" (هذا) فيها الحرفان th بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q011",
+              "question": "Which word starts with \"th\"? (معناها: ذلك)",
+              "choices": [
+                "brush",
+                "wish",
+                "that",
+                "wash"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"that\" (ذلك) فيها الحرفان th بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q012",
+              "question": "Which word starts with \"th\"? (معناها: هم)",
+              "choices": [
+                "chick",
+                "chair",
+                "cheese",
+                "they"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"they\" (هم) فيها الحرفان th بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q013",
+              "question": "Complete the word: __oto  (صورة)",
+              "choices": [
+                "ph",
+                "sh",
+                "th",
+                "ch"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"photo\" وتعني \"صورة\"، فالحرفان الناقصان ph.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q014",
+              "question": "Which word has \"th\" in the middle? (معناها: أم)",
+              "choices": [
+                "lunch",
+                "mother",
+                "chin",
+                "child"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"mother\" (أم) فيها الحرفان th بصوت واحد.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q015",
+              "question": "Complete the word: ba__  (حمّام)",
+              "choices": [
+                "ph",
+                "sh",
+                "th",
+                "ck"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة كاملة \"bath\" وتعني \"حمّام\"، فالحرفان الناقصان في النهاية th.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q016",
+              "question": "True or false: \"The letters \"th\" make one sound in \"three\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الحرفان th يعملان معًا بصوت واحد في \"three\".",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q017",
+              "question": "The letters \"ph\" sound like ___. (ما صوت الحرفين؟)",
+              "choices": [
+                "/k/",
+                "/ʃ/ مثل صوت «ششش»",
+                "/w/",
+                "/f/ مثل حرف f"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرفان ph صوتهما /f/ مثل حرف f.",
+              "difficulty": "hard",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q018",
+              "question": "True or false: \"The word \"black\" has the letters \"th\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، كلمة \"black\" فيها الحرفان ck وليس th.",
+              "difficulty": "easy",
+              "skill": "أصوات مركبة"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q019",
+              "question": "Complete the word: gra__  (رسم بياني)",
+              "choices": [
+                "ph",
+                "ck",
+                "ch",
+                "sh"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة كاملة \"graph\" وتعني \"رسم بياني\"، فالحرفان الناقصان في النهاية ph.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            },
+            {
+              "id": "found-eng-l1-u3-l2-q020",
+              "question": "Complete the word: du__  (بطة)",
+              "choices": [
+                "ch",
+                "ck",
+                "th",
+                "sh"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة كاملة \"duck\" وتعني \"بطة\"، فالحرفان الناقصان في النهاية ck.",
+              "difficulty": "medium",
+              "skill": "إكمال الصوت المركب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Magic E & Sight Words (حرف e السحري والكلمات البصرية)",
+      "lessons": [
+        {
+          "title": "Magic E (حرف e السحري)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u4-l1-q001",
+              "question": "Add magic e: tap + e = ___ (أضف حرف e السحري)",
+              "choices": [
+                "cane",
+                "cape",
+                "tape",
+                "mate"
+              ],
+              "correctIndex": 2,
+              "explanation": "إضافة e الصامتة إلى \"tap\" تعطي \"tape\" (شريط لاصق) ويصبح صوت العلة طويلًا.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q002",
+              "question": "Add magic e: cap + e = ___ (أضف حرف e السحري)",
+              "choices": [
+                "kite",
+                "made",
+                "pine",
+                "cape"
+              ],
+              "correctIndex": 3,
+              "explanation": "إضافة e الصامتة إلى \"cap\" تعطي \"cape\" (عباءة) ويصبح صوت العلة طويلًا.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q003",
+              "question": "Which word has a silent e at the end? (فيها e صامتة ومعناها: ملاحظة)",
+              "choices": [
+                "note",
+                "kit",
+                "can",
+                "mad"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"note\" تنتهي بـ e صامتة تجعل صوت العلة طويلًا.",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q004",
+              "question": "Add magic e: mat + e = ___ (أضف حرف e السحري)",
+              "choices": [
+                "bite",
+                "mate",
+                "hope",
+                "note"
+              ],
+              "correctIndex": 1,
+              "explanation": "إضافة e الصامتة إلى \"mat\" تعطي \"mate\" (صديق) ويصبح صوت العلة طويلًا.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q005",
+              "question": "Which word has a silent e at the end? (فيها e صامتة ومعناها: رداء)",
+              "choices": [
+                "pin",
+                "hop",
+                "robe",
+                "bit"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"robe\" تنتهي بـ e صامتة تجعل صوت العلة طويلًا.",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q006",
+              "question": "Add magic e: can + e = ___ (أضف حرف e السحري)",
+              "choices": [
+                "robe",
+                "cube",
+                "tube",
+                "cane"
+              ],
+              "correctIndex": 3,
+              "explanation": "إضافة e الصامتة إلى \"can\" تعطي \"cane\" (عصا) ويصبح صوت العلة طويلًا.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q007",
+              "question": "In \"kite\", the letter i says ___. (ماذا ينطق حرف i؟)",
+              "choices": [
+                "its name /aɪ/",
+                "nothing",
+                "short i /ɪ/",
+                "the sound /e/"
+              ],
+              "correctIndex": 0,
+              "explanation": "في \"kite\" ينطق حرف i اسمه الطويل بفضل e الصامتة في النهاية.",
+              "difficulty": "hard",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q008",
+              "question": "Add magic e: mad + e = ___ (أضف حرف e السحري)",
+              "choices": [
+                "hate",
+                "made",
+                "cute",
+                "fine"
+              ],
+              "correctIndex": 1,
+              "explanation": "إضافة e الصامتة إلى \"mad\" تعطي \"made\" (صنع) ويصبح صوت العلة طويلًا.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q009",
+              "question": "Which word has a silent e at the end? (فيها e صامتة ومعناها: مكعب)",
+              "choices": [
+                "rob",
+                "cub",
+                "cube",
+                "not"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"cube\" تنتهي بـ e صامتة تجعل صوت العلة طويلًا.",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q010",
+              "question": "What does \"kite\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "صنع",
+                "صديق",
+                "عصا",
+                "طائرة ورقية"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"kite\" تعني \"طائرة ورقية\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q011",
+              "question": "What does \"pine\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "شجرة صنوبر",
+                "أمل",
+                "يعض",
+                "ملاحظة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"pine\" تعني \"شجرة صنوبر\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q012",
+              "question": "What does \"bite\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "أنبوب",
+                "يعض",
+                "مكعب",
+                "رداء"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"bite\" تعني \"يعض\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q013",
+              "question": "Which word has a silent e at the end? (فيها e صامتة ومعناها: أنبوب)",
+              "choices": [
+                "tub",
+                "hat",
+                "tube",
+                "cut"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"tube\" تنتهي بـ e صامتة تجعل صوت العلة طويلًا.",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q014",
+              "question": "What does \"hope\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "يكره",
+                "بخير",
+                "رمز",
+                "أمل"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"hope\" تعني \"أمل\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q015",
+              "question": "hat + e = ___ . The new word means: يكره (الكلمة الجديدة تعني)",
+              "choices": [
+                "hate",
+                "mate",
+                "cane",
+                "cape"
+              ],
+              "correctIndex": 0,
+              "explanation": "إضافة e الصامتة إلى \"hat\" تعطي \"hate\" وتعني \"يكره\".",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q016",
+              "question": "True or false: \"In \"cake\", we say the last letter e.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، حرف e في نهاية \"cake\" صامت لا ننطقه، لكنه يجعل صوت a طويلًا.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q017",
+              "question": "Which pair shows magic e at work? (زوج يوضح عمل e السحرية)",
+              "choices": [
+                "hop → hops",
+                "hop → hope",
+                "cat → cats",
+                "hope → hoped"
+              ],
+              "correctIndex": 1,
+              "explanation": "إضافة e إلى \"hop\" تعطي \"hope\" ويصبح صوت o طويلًا.",
+              "difficulty": "hard",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q018",
+              "question": "True or false: \"Magic e makes the vowel say its name.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، حرف e السحري يجعل حرف العلة ينطق اسمه مثل A وI وO.",
+              "difficulty": "easy",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q019",
+              "question": "fin + e = ___ . The new word means: بخير (الكلمة الجديدة تعني)",
+              "choices": [
+                "pine",
+                "kite",
+                "fine",
+                "bite"
+              ],
+              "correctIndex": 2,
+              "explanation": "إضافة e الصامتة إلى \"fin\" تعطي \"fine\" وتعني \"بخير\".",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            },
+            {
+              "id": "found-eng-l1-u4-l1-q020",
+              "question": "cod + e = ___ . The new word means: رمز (الكلمة الجديدة تعني)",
+              "choices": [
+                "note",
+                "robe",
+                "cube",
+                "code"
+              ],
+              "correctIndex": 3,
+              "explanation": "إضافة e الصامتة إلى \"cod\" تعطي \"code\" وتعني \"رمز\".",
+              "difficulty": "medium",
+              "skill": "Magic E"
+            }
+          ]
+        },
+        {
+          "title": "Sight Words (الكلمات البصرية)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u4-l2-q001",
+              "question": "What does \"the\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "أداة التعريف (الـ)",
+                "في",
+                "على",
+                "و"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"the\" تعني \"أداة التعريف (الـ)\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q002",
+              "question": "What does \"and\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "إلى",
+                "و",
+                "هو/هي لغير العاقل",
+                "يكون"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"and\" تعني \"و\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q003",
+              "question": "Complete: The cat is ___ the mat. (على)",
+              "choices": [
+                "in",
+                "is",
+                "on",
+                "to"
+              ],
+              "correctIndex": 2,
+              "explanation": "The cat is on the mat تعني: القطة على السجادة.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q004",
+              "question": "What does \"in\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "نحن",
+                "أنت",
+                "خاصتي",
+                "في"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"in\" تعني \"في\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q005",
+              "question": "Complete: I ___ see a bird. (أستطيع)",
+              "choices": [
+                "can",
+                "is",
+                "it",
+                "my"
+              ],
+              "correctIndex": 0,
+              "explanation": "I can see a bird تعني: أستطيع أن أرى طائرًا.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q006",
+              "question": "What does \"on\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "هذا",
+                "على",
+                "هي",
+                "هو"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"on\" تعني \"على\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q007",
+              "question": "Which word do we read by sight, without sounding out? (نقرأها بالنظر)",
+              "choices": [
+                "sun",
+                "pig",
+                "the",
+                "cat"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"the\" كلمة بصرية نقرأها بالنظر دون تهجئة أصواتها.",
+              "difficulty": "hard",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q008",
+              "question": "What does \"to\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "ذلك",
+                "يرى",
+                "يستطيع",
+                "إلى"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"to\" تعني \"إلى\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q009",
+              "question": "Complete: This is ___ book. (كتابي)",
+              "choices": [
+                "my",
+                "we",
+                "he",
+                "you"
+              ],
+              "correctIndex": 0,
+              "explanation": "This is my book تعني: هذا كتابي.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q010",
+              "question": "What does \"is\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "يملك",
+                "يكون",
+                "يحب",
+                "مع"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"is\" تعني \"يكون\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q011",
+              "question": "What does \"it\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "أداة نكرة (واحد)",
+                "أداة التعريف (الـ)",
+                "هو/هي لغير العاقل",
+                "و"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"it\" تعني \"هو/هي لغير العاقل\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q012",
+              "question": "What does \"my\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "في",
+                "إلى",
+                "على",
+                "خاصتي"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"my\" تعني \"خاصتي\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q013",
+              "question": "Complete: ___ is my sister. (هي)",
+              "choices": [
+                "She",
+                "this",
+                "that",
+                "she"
+              ],
+              "correctIndex": 0,
+              "explanation": "She is my sister تعني: هي أختي.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q014",
+              "question": "What does \"you\" mean? (ما معنى الكلمة؟)",
+              "choices": [
+                "هو/هي لغير العاقل",
+                "أنت",
+                "خاصتي",
+                "يكون"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"you\" تعني \"أنت\" وهي من الكلمات البصرية.",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q015",
+              "question": "Complete: I like red ___ blue. (و)",
+              "choices": [
+                "like",
+                "see",
+                "and",
+                "can"
+              ],
+              "correctIndex": 2,
+              "explanation": "I like red and blue تعني: أحب الأحمر والأزرق.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q016",
+              "question": "True or false: \"\"and\" means \"و\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"and\" تعني \"و\".",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q017",
+              "question": "Choose the correct sentence: (اختر الجملة الصحيحة)",
+              "choices": [
+                "A pen I have is.",
+                "I have pen a.",
+                "Have I a pen is.",
+                "I have a pen."
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة \"I have a pen\" وتعني: عندي قلم.",
+              "difficulty": "hard",
+              "skill": "جمل بسيطة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q018",
+              "question": "True or false: \"\"in\" means \"على\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"in\" تعني \"في\"، أما \"على\" فهي \"on\".",
+              "difficulty": "easy",
+              "skill": "كلمات بصرية"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q019",
+              "question": "Complete: The pen is ___ the bag. (في)",
+              "choices": [
+                "in",
+                "a",
+                "with",
+                "have"
+              ],
+              "correctIndex": 0,
+              "explanation": "The pen is in the bag تعني: القلم في الحقيبة.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            },
+            {
+              "id": "found-eng-l1-u4-l2-q020",
+              "question": "Complete: ___ is a dog. (هذا)",
+              "choices": [
+                "in",
+                "This",
+                "and",
+                "the"
+              ],
+              "correctIndex": 1,
+              "explanation": "This is a dog تعني: هذا كلب.",
+              "difficulty": "medium",
+              "skill": "كلمات بصرية في جملة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Colors, Numbers & Days (الألوان والأعداد والأيام)",
+      "lessons": [
+        {
+          "title": "Colors (الألوان)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u5-l1-q001",
+              "question": "What does \"red\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "أصفر",
+                "أخضر",
+                "أحمر",
+                "أزرق"
+              ],
+              "correctIndex": 2,
+              "explanation": "اللون \"red\" يعني \"أحمر\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q002",
+              "question": "What does \"blue\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "وردي",
+                "بنفسجي",
+                "برتقالي",
+                "أزرق"
+              ],
+              "correctIndex": 3,
+              "explanation": "اللون \"blue\" يعني \"أزرق\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q003",
+              "question": "Complete: The sky is ___. (السماء)",
+              "choices": [
+                "blue",
+                "orange",
+                "yellow",
+                "green"
+              ],
+              "correctIndex": 0,
+              "explanation": "السماء زرقاء: The sky is blue.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q004",
+              "question": "What does \"green\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "بني",
+                "أخضر",
+                "أبيض",
+                "أسود"
+              ],
+              "correctIndex": 1,
+              "explanation": "اللون \"green\" يعني \"أخضر\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q005",
+              "question": "Complete: The grass is ___. (العشب)",
+              "choices": [
+                "purple",
+                "brown",
+                "green",
+                "pink"
+              ],
+              "correctIndex": 2,
+              "explanation": "العشب أخضر: The grass is green.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q006",
+              "question": "What does \"yellow\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "أحمر",
+                "أخضر",
+                "أزرق",
+                "أصفر"
+              ],
+              "correctIndex": 3,
+              "explanation": "اللون \"yellow\" يعني \"أصفر\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q007",
+              "question": "Which color word starts with the letter p? (يبدأ بحرف p) — not \"pink\"",
+              "choices": [
+                "purple",
+                "green",
+                "red",
+                "blue"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"purple\" (بنفسجي) تبدأ بحرف p، وكذلك \"pink\".",
+              "difficulty": "hard",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q008",
+              "question": "What does \"orange\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "وردي",
+                "برتقالي",
+                "بنفسجي",
+                "أصفر"
+              ],
+              "correctIndex": 1,
+              "explanation": "اللون \"orange\" يعني \"برتقالي\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q009",
+              "question": "Complete: Snow is ___. (الثلج)",
+              "choices": [
+                "red",
+                "blue",
+                "white",
+                "black"
+              ],
+              "correctIndex": 2,
+              "explanation": "الثلج أبيض: Snow is white.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q010",
+              "question": "What does \"purple\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "أسود",
+                "بني",
+                "وردي",
+                "بنفسجي"
+              ],
+              "correctIndex": 3,
+              "explanation": "اللون \"purple\" يعني \"بنفسجي\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q011",
+              "question": "What does \"pink\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "وردي",
+                "أزرق",
+                "أبيض",
+                "أحمر"
+              ],
+              "correctIndex": 0,
+              "explanation": "اللون \"pink\" يعني \"وردي\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q012",
+              "question": "What does \"brown\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "أصفر",
+                "بني",
+                "أخضر",
+                "برتقالي"
+              ],
+              "correctIndex": 1,
+              "explanation": "اللون \"brown\" يعني \"بني\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q013",
+              "question": "Complete: A lemon is ___. (الليمون)",
+              "choices": [
+                "green",
+                "orange",
+                "yellow",
+                "blue"
+              ],
+              "correctIndex": 2,
+              "explanation": "الليمون أصفر: A lemon is yellow.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q014",
+              "question": "What does \"black\" mean? (ما معنى اللون؟)",
+              "choices": [
+                "بني",
+                "بنفسجي",
+                "وردي",
+                "أسود"
+              ],
+              "correctIndex": 3,
+              "explanation": "اللون \"black\" يعني \"أسود\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q015",
+              "question": "Complete: A strawberry is ___. (الفراولة)",
+              "choices": [
+                "red",
+                "purple",
+                "orange",
+                "pink"
+              ],
+              "correctIndex": 0,
+              "explanation": "الفراولة حمراء: A strawberry is red.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q016",
+              "question": "True or false: \"\"white\" means \"أبيض\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، \"white\" تعني \"أبيض\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q017",
+              "question": "How many letters are in \"yellow\"? (كم حرفًا؟)",
+              "choices": [
+                "4",
+                "6",
+                "7",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"yellow\" حروفها y-e-l-l-o-w أي 6 حروف.",
+              "difficulty": "hard",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q018",
+              "question": "True or false: \"\"black\" means \"أخضر\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"black\" تعني \"أسود\"، أما \"أخضر\" فهي \"green\".",
+              "difficulty": "easy",
+              "skill": "الألوان"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q019",
+              "question": "Complete: Chocolate is ___. (الشوكولاتة)",
+              "choices": [
+                "black",
+                "white",
+                "brown",
+                "red"
+              ],
+              "correctIndex": 2,
+              "explanation": "الشوكولاتة بنية: Chocolate is brown.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            },
+            {
+              "id": "found-eng-l1-u5-l1-q020",
+              "question": "Complete: A pig is often ___. (الخنزير)",
+              "choices": [
+                "red",
+                "blue",
+                "green",
+                "pink"
+              ],
+              "correctIndex": 3,
+              "explanation": "الخنزير غالبًا وردي: A pig is often pink.",
+              "difficulty": "medium",
+              "skill": "ألوان الأشياء"
+            }
+          ]
+        },
+        {
+          "title": "Numbers 1–20 (الأعداد من 1 إلى 20)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u5-l2-q001",
+              "question": "How do we write 1 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "one",
+                "four",
+                "three",
+                "two"
+              ],
+              "correctIndex": 0,
+              "explanation": "العدد 1 يُكتب بالإنجليزية \"one\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q002",
+              "question": "How do we write 2 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "six",
+                "two",
+                "seven",
+                "five"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 2 يُكتب بالإنجليزية \"two\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q003",
+              "question": "What number is \"ten\"? (ما هذا العدد؟)",
+              "choices": [
+                "5",
+                "3",
+                "10",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"ten\" تعني العدد 10.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q004",
+              "question": "How do we write 3 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "nine",
+                "ten",
+                "eight",
+                "three"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد 3 يُكتب بالإنجليزية \"three\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q005",
+              "question": "What number is \"eleven\"? (ما هذا العدد؟)",
+              "choices": [
+                "11",
+                "6",
+                "7",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"eleven\" تعني العدد 11.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q006",
+              "question": "How do we write 4 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "twelve",
+                "four",
+                "eleven",
+                "thirteen"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 4 يُكتب بالإنجليزية \"four\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q007",
+              "question": "Which number comes after nineteen? (بعد 19)",
+              "choices": [
+                "eighteen",
+                "ten",
+                "twenty",
+                "seventeen"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد nineteen (19) يأتي twenty (20).",
+              "difficulty": "hard",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q008",
+              "question": "How do we write 5 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "fourteen",
+                "sixteen",
+                "fifteen",
+                "five"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد 5 يُكتب بالإنجليزية \"five\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q009",
+              "question": "What number is \"twelve\"? (ما هذا العدد؟)",
+              "choices": [
+                "12",
+                "11",
+                "10",
+                "9"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"twelve\" تعني العدد 12.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q010",
+              "question": "How do we write 6 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "eighteen",
+                "six",
+                "seventeen",
+                "nineteen"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 6 يُكتب بالإنجليزية \"six\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q011",
+              "question": "How do we write 7 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "twenty",
+                "two",
+                "seven",
+                "one"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد 7 يُكتب بالإنجليزية \"seven\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q012",
+              "question": "How do we write 8 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "five",
+                "four",
+                "three",
+                "eight"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد 8 يُكتب بالإنجليزية \"eight\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q013",
+              "question": "What number is \"thirteen\"? (ما هذا العدد؟)",
+              "choices": [
+                "13",
+                "12",
+                "15",
+                "14"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"thirteen\" تعني العدد 13.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q014",
+              "question": "How do we write 9 in English? (اكتب العدد بالإنجليزية)",
+              "choices": [
+                "seven",
+                "nine",
+                "eight",
+                "six"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 9 يُكتب بالإنجليزية \"nine\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q015",
+              "question": "What number is \"fourteen\"? (ما هذا العدد؟)",
+              "choices": [
+                "17",
+                "15",
+                "14",
+                "16"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"fourteen\" تعني العدد 14.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q016",
+              "question": "True or false: \"\"ten\" means 10.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، \"ten\" تعني 10.",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q017",
+              "question": "Count: ★ ★ ★ ★ ★ ★ ★ — How many stars? (عدّ النجوم)",
+              "choices": [
+                "five",
+                "six",
+                "eight",
+                "seven"
+              ],
+              "correctIndex": 3,
+              "explanation": "عدد النجوم 7، وتُكتب بالإنجليزية seven.",
+              "difficulty": "hard",
+              "skill": "العد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q018",
+              "question": "True or false: \"\"five\" means 6.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"five\" تعني 5، أما 6 فهي \"six\".",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q019",
+              "question": "What number is \"fifteen\"? (ما هذا العدد؟)",
+              "choices": [
+                "15",
+                "19",
+                "20",
+                "18"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"fifteen\" تعني العدد 15.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "found-eng-l1-u5-l2-q020",
+              "question": "What number is \"sixteen\"? (ما هذا العدد؟)",
+              "choices": [
+                "3",
+                "16",
+                "2",
+                "1"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"sixteen\" تعني العدد 16.",
+              "difficulty": "medium",
+              "skill": "الأعداد"
+            }
+          ]
+        },
+        {
+          "title": "Days of the Week (أيام الأسبوع)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u5-l3-q001",
+              "question": "What does \"Sunday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "الأربعاء",
+                "الاثنين",
+                "الأحد",
+                "الثلاثاء"
+              ],
+              "correctIndex": 2,
+              "explanation": "يوم \"Sunday\" يعني \"الأحد\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q002",
+              "question": "What does \"Monday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "الجمعة",
+                "الأربعاء",
+                "الخميس",
+                "الاثنين"
+              ],
+              "correctIndex": 3,
+              "explanation": "يوم \"Monday\" يعني \"الاثنين\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q003",
+              "question": "Which day comes after Sunday? (ما اليوم الذي يأتي بعد؟)",
+              "choices": [
+                "Monday",
+                "Thursday",
+                "Wednesday",
+                "Tuesday"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد Sunday (الأحد) يأتي Monday (الاثنين).",
+              "difficulty": "medium",
+              "skill": "ترتيب الأيام"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q004",
+              "question": "What does \"Tuesday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "السبت",
+                "الثلاثاء",
+                "الأحد",
+                "الجمعة"
+              ],
+              "correctIndex": 1,
+              "explanation": "يوم \"Tuesday\" يعني \"الثلاثاء\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q005",
+              "question": "Which day comes after Monday? (ما اليوم الذي يأتي بعد؟)",
+              "choices": [
+                "Friday",
+                "Saturday",
+                "Tuesday",
+                "Thursday"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد Monday (الاثنين) يأتي Tuesday (الثلاثاء).",
+              "difficulty": "medium",
+              "skill": "ترتيب الأيام"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q006",
+              "question": "What does \"Wednesday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "الثلاثاء",
+                "الاثنين",
+                "الأحد",
+                "الأربعاء"
+              ],
+              "correctIndex": 3,
+              "explanation": "يوم \"Wednesday\" يعني \"الأربعاء\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q007",
+              "question": "Which day name is written correctly? (المكتوب صحيحًا)",
+              "choices": [
+                "Wednesday",
+                "WEDNESDAY",
+                "wednesday",
+                "Wednesdays"
+              ],
+              "correctIndex": 0,
+              "explanation": "اسم اليوم يبدأ بحرف كبير وبقية الحروف صغيرة: Wednesday.",
+              "difficulty": "hard",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q008",
+              "question": "What does \"Thursday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "الجمعة",
+                "الخميس",
+                "الثلاثاء",
+                "الأربعاء"
+              ],
+              "correctIndex": 1,
+              "explanation": "يوم \"Thursday\" يعني \"الخميس\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q009",
+              "question": "Which day comes after Tuesday? (ما اليوم الذي يأتي بعد؟)",
+              "choices": [
+                "Saturday",
+                "Monday",
+                "Wednesday",
+                "Sunday"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد Tuesday (الثلاثاء) يأتي Wednesday (الأربعاء).",
+              "difficulty": "medium",
+              "skill": "ترتيب الأيام"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q010",
+              "question": "What does \"Friday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "الخميس",
+                "السبت",
+                "الأحد",
+                "الجمعة"
+              ],
+              "correctIndex": 3,
+              "explanation": "يوم \"Friday\" يعني \"الجمعة\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q011",
+              "question": "What does \"Saturday\" mean? (ما معنى اليوم؟)",
+              "choices": [
+                "السبت",
+                "الاثنين",
+                "الأحد",
+                "الثلاثاء"
+              ],
+              "correctIndex": 0,
+              "explanation": "يوم \"Saturday\" يعني \"السبت\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q012",
+              "question": "How many days are in a week? (كم يومًا في الأسبوع؟)",
+              "choices": [
+                "10",
+                "7",
+                "6",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "في الأسبوع 7 أيام من Sunday إلى Saturday.",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q013",
+              "question": "Which day comes after Wednesday? (ما اليوم الذي يأتي بعد؟)",
+              "choices": [
+                "Monday",
+                "Tuesday",
+                "Thursday",
+                "Wednesday"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد Wednesday (الأربعاء) يأتي Thursday (الخميس).",
+              "difficulty": "medium",
+              "skill": "ترتيب الأيام"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q014",
+              "question": "Which is the first day in our list? (أول يوم في القائمة)",
+              "choices": [
+                "Friday",
+                "Monday",
+                "Saturday",
+                "Sunday"
+              ],
+              "correctIndex": 3,
+              "explanation": "قائمة الأيام في الكتاب تبدأ بـ Sunday (الأحد).",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q015",
+              "question": "Which day comes after Thursday? (ما اليوم الذي يأتي بعد؟)",
+              "choices": [
+                "Friday",
+                "Saturday",
+                "Wednesday",
+                "Thursday"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد Thursday (الخميس) يأتي Friday (الجمعة).",
+              "difficulty": "medium",
+              "skill": "ترتيب الأيام"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q016",
+              "question": "True or false: \"Days of the week start with a capital letter.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، أسماء الأيام تبدأ دائمًا بحرف كبير مثل Monday.",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q017",
+              "question": "Which is the last day in our list? (آخر يوم في القائمة)",
+              "choices": [
+                "Friday",
+                "Saturday",
+                "Monday",
+                "Sunday"
+              ],
+              "correctIndex": 1,
+              "explanation": "قائمة الأيام في الكتاب تنتهي بـ Saturday (السبت).",
+              "difficulty": "hard",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q018",
+              "question": "True or false: \"\"Friday\" means \"السبت\".\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"Friday\" تعني \"الجمعة\"، أما \"السبت\" فهو \"Saturday\".",
+              "difficulty": "easy",
+              "skill": "أيام الأسبوع"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q019",
+              "question": "Which day comes before Saturday? (قبل السبت)",
+              "choices": [
+                "Thursday",
+                "Sunday",
+                "Friday",
+                "Monday"
+              ],
+              "correctIndex": 2,
+              "explanation": "قبل Saturday (السبت) يأتي Friday (الجمعة).",
+              "difficulty": "medium",
+              "skill": "ترتيب الأيام"
+            },
+            {
+              "id": "found-eng-l1-u5-l3-q020",
+              "question": "Complete: Today is ___. (اليوم هو الجمعة)",
+              "choices": [
+                "FRIDAY",
+                "Fridays",
+                "friday",
+                "Friday"
+              ],
+              "correctIndex": 3,
+              "explanation": "أسماء الأيام تبدأ بحرف كبير: Friday.",
+              "difficulty": "medium",
+              "skill": "أيام الأسبوع"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Pronouns & Verb to be (الضمائر وفعل to be)",
+      "lessons": [
+        {
+          "title": "Subject Pronouns (ضمائر الفاعل)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u6-l1-q001",
+              "question": "What does \"I\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "أنا",
+                "هو",
+                "هو/هي لغير العاقل",
+                "هي"
+              ],
+              "correctIndex": 0,
+              "explanation": "الضمير \"I\" يعني \"أنا\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q002",
+              "question": "What does \"He\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "نحن",
+                "هو",
+                "أنت/أنتم",
+                "هو/هي لغير العاقل"
+              ],
+              "correctIndex": 1,
+              "explanation": "الضمير \"He\" يعني \"هو\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q003",
+              "question": "Complete: Ali is tall. ___ is tall. (علي)",
+              "choices": [
+                "It",
+                "You",
+                "He",
+                "We"
+              ],
+              "correctIndex": 2,
+              "explanation": "علي ولد واحد فنستخدم He.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q004",
+              "question": "What does \"She\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "أنت/أنتم",
+                "هم",
+                "أنا",
+                "هي"
+              ],
+              "correctIndex": 3,
+              "explanation": "الضمير \"She\" يعني \"هي\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q005",
+              "question": "Complete: Sara is kind. ___ is kind. (سارة)",
+              "choices": [
+                "She",
+                "I",
+                "They",
+                "You"
+              ],
+              "correctIndex": 0,
+              "explanation": "سارة بنت واحدة فنستخدم She.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q006",
+              "question": "What does \"It\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "هي",
+                "هو/هي لغير العاقل",
+                "هو",
+                "أنا"
+              ],
+              "correctIndex": 1,
+              "explanation": "الضمير \"It\" يعني \"هو/هي لغير العاقل\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q007",
+              "question": "Which pronoun means «نحن»? ",
+              "choices": [
+                "He",
+                "They",
+                "We",
+                "You"
+              ],
+              "correctIndex": 2,
+              "explanation": "الضمير \"We\" يعني نحن.",
+              "difficulty": "hard",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q008",
+              "question": "What does \"We\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "هو/هي لغير العاقل",
+                "هي",
+                "أنت/أنتم",
+                "نحن"
+              ],
+              "correctIndex": 3,
+              "explanation": "الضمير \"We\" يعني \"نحن\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q009",
+              "question": "Complete: The cat is small. ___ is small. (القطة)",
+              "choices": [
+                "It",
+                "We",
+                "They",
+                "You"
+              ],
+              "correctIndex": 0,
+              "explanation": "القطة غير عاقل فنستخدم It.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q010",
+              "question": "What does \"You\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "نحن",
+                "أنت/أنتم",
+                "أنا",
+                "هم"
+              ],
+              "correctIndex": 1,
+              "explanation": "الضمير \"You\" يعني \"أنت/أنتم\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q011",
+              "question": "What does \"They\" mean? (ما معنى الضمير؟)",
+              "choices": [
+                "أنا",
+                "هو",
+                "هم",
+                "هي"
+              ],
+              "correctIndex": 2,
+              "explanation": "الضمير \"They\" يعني \"هم\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q012",
+              "question": "Which pronoun is for one boy or man? (لولد أو رجل واحد)",
+              "choices": [
+                "They",
+                "We",
+                "She",
+                "He"
+              ],
+              "correctIndex": 3,
+              "explanation": "الضمير \"He\" يعني هو، ويُستخدم لولد أو رجل واحد.",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q013",
+              "question": "Complete: My friends are here. ___ are here. (أصدقائي)",
+              "choices": [
+                "They",
+                "It",
+                "We",
+                "She"
+              ],
+              "correctIndex": 0,
+              "explanation": "الأصدقاء أكثر من واحد فنستخدم They.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q014",
+              "question": "Which pronoun is for one girl or woman? (لبنت أو امرأة واحدة)",
+              "choices": [
+                "It",
+                "She",
+                "They",
+                "He"
+              ],
+              "correctIndex": 1,
+              "explanation": "الضمير \"She\" يعني هي، ويُستخدم لبنت أو امرأة واحدة.",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q015",
+              "question": "Complete: You and I are ready. ___ are ready. (أنت وأنا)",
+              "choices": [
+                "I",
+                "They",
+                "We",
+                "You"
+              ],
+              "correctIndex": 2,
+              "explanation": "أنت وأنا معًا تعني نحن We.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q016",
+              "question": "True or false: \"\"They\" is for two or more people.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، \"They\" تعني هم وتُستخدم لشخصين أو أكثر.",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q017",
+              "question": "Which pronoun is for an animal or a thing? (لحيوان أو شيء)",
+              "choices": [
+                "She",
+                "We",
+                "He",
+                "It"
+              ],
+              "correctIndex": 3,
+              "explanation": "الضمير \"It\" يُستخدم للحيوان أو الشيء.",
+              "difficulty": "hard",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q018",
+              "question": "True or false: \"\"It\" is for a boy.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، \"It\" لغير العاقل مثل الحيوان أو الشيء، أما الولد فهو \"He\".",
+              "difficulty": "easy",
+              "skill": "الضمائر"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q019",
+              "question": "Complete: ___ am a student. (أنا)",
+              "choices": [
+                "I",
+                "It",
+                "We",
+                "She"
+              ],
+              "correctIndex": 0,
+              "explanation": "المتكلم عن نفسه يستخدم I.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            },
+            {
+              "id": "found-eng-l1-u6-l1-q020",
+              "question": "Complete: ___ are smart! (أنت)",
+              "choices": [
+                "He",
+                "You",
+                "They",
+                "I"
+              ],
+              "correctIndex": 1,
+              "explanation": "عند مخاطبة شخص نستخدم You.",
+              "difficulty": "medium",
+              "skill": "اختيار الضمير"
+            }
+          ]
+        },
+        {
+          "title": "am / is / are (فعل to be)",
+          "questions": [
+            {
+              "id": "found-eng-l1-u6-l2-q001",
+              "question": "Complete with am / is / are: I ___ a student.",
+              "choices": [
+                "are",
+                "is",
+                "am",
+                "be"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: \"I am a student.\" لأن الضمير يأخذ am.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q002",
+              "question": "Complete with am / is / are: He ___ tall.",
+              "choices": [
+                "are",
+                "be",
+                "am",
+                "is"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة: \"He is tall.\" لأن الضمير يأخذ is.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q003",
+              "question": "Choose am / is / are: The cat ___ on the mat.",
+              "choices": [
+                "is",
+                "am",
+                "are",
+                "be"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة الصحيحة: \"The cat is on the mat.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q004",
+              "question": "Complete with am / is / are: She ___ happy.",
+              "choices": [
+                "am",
+                "is",
+                "be",
+                "are"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة الصحيحة: \"She is happy.\" لأن الضمير يأخذ is.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q005",
+              "question": "Choose am / is / are: We ___ ready to read.",
+              "choices": [
+                "am",
+                "is",
+                "are",
+                "be"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: \"We are ready to read.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q006",
+              "question": "Complete with am / is / are: It ___ a blue pen.",
+              "choices": [
+                "am",
+                "are",
+                "be",
+                "is"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة: \"It is a blue pen.\" لأن الضمير يأخذ is.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q007",
+              "question": "Which sentence is correct? (الجملة الصحيحة عن «هي»)",
+              "choices": [
+                "She is kind.",
+                "She are kind.",
+                "She am kind.",
+                "She be kind."
+              ],
+              "correctIndex": 0,
+              "explanation": "مع She نستخدم is: She is kind (هي لطيفة).",
+              "difficulty": "hard",
+              "skill": "جمل بسيطة"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q008",
+              "question": "Complete with am / is / are: We ___ in Grade 1.",
+              "choices": [
+                "am",
+                "are",
+                "be",
+                "is"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة الصحيحة: \"We are in Grade 1.\" لأن الضمير يأخذ are.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q009",
+              "question": "Choose am / is / are: They ___ playing outside.",
+              "choices": [
+                "be",
+                "am",
+                "are",
+                "is"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: \"They are playing outside.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q010",
+              "question": "Complete with am / is / are: You ___ smart!",
+              "choices": [
+                "am",
+                "is",
+                "be",
+                "are"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة: \"You are smart!\" لأن الضمير يأخذ are.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q011",
+              "question": "Complete with am / is / are: They ___ friends.",
+              "choices": [
+                "are",
+                "is",
+                "am",
+                "be"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة الصحيحة: \"They are friends.\" لأن الضمير يأخذ are.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q012",
+              "question": "Complete with am / is / are: I ___ seven years old.",
+              "choices": [
+                "is",
+                "am",
+                "be",
+                "are"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة الصحيحة: \"I am seven years old.\" لأن الضمير يأخذ am.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q013",
+              "question": "Choose am / is / are: You ___ very kind.",
+              "choices": [
+                "be",
+                "is",
+                "are",
+                "am"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: \"You are very kind.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q014",
+              "question": "Complete with am / is / are: She ___ my sister.",
+              "choices": [
+                "be",
+                "am",
+                "are",
+                "is"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة: \"She is my sister.\" لأن الضمير يأخذ is.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q015",
+              "question": "Choose am / is / are: He ___ my brother.",
+              "choices": [
+                "is",
+                "are",
+                "am",
+                "be"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة الصحيحة: \"He is my brother.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q016",
+              "question": "True or false: \"\"I am happy\" is correct.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، مع I نستخدم am: I am happy.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q017",
+              "question": "Which sentence is correct? (الجملة الصحيحة عن «نحن»)",
+              "choices": [
+                "We is friends.",
+                "We are friends.",
+                "We be friends.",
+                "We am friends."
+              ],
+              "correctIndex": 1,
+              "explanation": "مع We نستخدم are: We are friends (نحن أصدقاء).",
+              "difficulty": "hard",
+              "skill": "جمل بسيطة"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q018",
+              "question": "True or false: \"\"They is friends\" is correct.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، مع They نستخدم are: They are friends.",
+              "difficulty": "easy",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q019",
+              "question": "Choose am / is / are: I ___ happy today.",
+              "choices": [
+                "is",
+                "be",
+                "am",
+                "are"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: \"I am happy today.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            },
+            {
+              "id": "found-eng-l1-u6-l2-q020",
+              "question": "Choose am / is / are: It ___ a red cat.",
+              "choices": [
+                "are",
+                "be",
+                "am",
+                "is"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة: \"It is a red cat.\".",
+              "difficulty": "medium",
+              "skill": "فعل to be"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

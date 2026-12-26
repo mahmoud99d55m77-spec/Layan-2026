@@ -564,7 +564,11 @@
       display: grid;
       place-items: center;
       font-weight: 800;
+      font-size: 1.35rem;
+      line-height: 1;
     }
+
+    #nav-student-badge[role="button"] { cursor: pointer; }
 
     .subject-card h3 { margin: 0; font-size: 1.1rem; }
     .subject-meta { font-size: 0.84rem; color: var(--muted); }
@@ -1946,7 +1950,7 @@
         <a id="nav-whatsapp-btn" href="https://wa.me/966570699351" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
           <span>واتساب الإدارة</span>
         </a>
-        <span id="nav-student-badge" class="pill pill-soft hidden"></span>
+        <span id="nav-student-badge" class="pill pill-soft hidden" role="button" tabindex="0" title="العودة إلى صفحتي الدراسية"></span>
         <button type="button" id="nav-student-exit-btn" class="btn btn-logout btn-sm hidden">
           خروج الطالب
         </button>
@@ -2003,14 +2007,14 @@
           </div>
           <h2>تسجيل الدخول</h2>
           <p class="muted small">
-            أدخل رمز الدخول الخاص بك (للطالب أو المعلم/ة) للوصول مباشرة إلى مسارك الدراسي أو لوحة التحكم.
+            أدخل رمز الدخول الخاص بك (طالب أو معلمة أو إدارة) للوصول مباشرة إلى مسارك.
           </p>
 
           <form id="student-login-form" class="stack-form">
             <label class="field">
               <span>رمز الدخول</span>
               <div class="input-with-btn">
-                <input type="text" id="student-code-input" placeholder="أدخل الرمز أو البريد الإلكتروني (طالب أو معلم/ة)" autocomplete="off" dir="ltr" required />
+                <input type="text" id="student-code-input" placeholder="أدخل الرمز أو البريد الإلكتروني (طالب / معلمة / إدارة)" autocomplete="off" dir="ltr" required />
                 <button type="button" id="landing-toggle-vis" class="btn btn-outline btn-sm" title="إظهار / إخفاء الرمز">👁️</button>
               </div>
             </label>
@@ -2076,18 +2080,18 @@
       </div>
     </section>
 
-    <!-- ==================== 3. TEACHER VIEW ==================== -->
+    <!-- ==================== 3. ADMIN VIEW (إدارة منصة ليان فقط) ==================== -->
     <section id="teacher-view" class="view hidden">
       <div class="card teacher-header-card">
         <div>
-          <span class="pill pill-accent">لوحة الإدارة</span>
-          <h1>لوحة تحكم المعلم/ة — منصة ليان</h1>
-          <p class="muted small">تعديل رابط Google Meet، رقم التواصل، حسابات الطلاب، وتعبئة المجلدات.</p>
+          <span class="pill pill-accent" id="admin-role-badge">لوحة الإدارة الحصرية</span>
+          <h1 id="admin-panel-title">إدارة منصة ليان — لوحة التحكم</h1>
+          <p class="muted small">إدارة الطلاب والمعلمات وإسناد الطلاب وتعديل الروابط والمحتوى (متاح لحساب الإدارة فقط).</p>
         </div>
         <div class="teacher-header-actions">
           <button type="button" id="teacher-open-browse-btn" class="btn btn-primary">تصفح جميع المراحل والمحتوى</button>
           <button type="button" id="teacher-preview-home" class="btn btn-outline">عرض واجهة الزائر</button>
-          <button type="button" id="teacher-logout-btn" class="btn btn-logout">تسجيل خروج المعلم/ة</button>
+          <button type="button" id="teacher-logout-btn" class="btn btn-logout">تسجيل خروج الإدارة</button>
         </div>
       </div>
 
@@ -2104,9 +2108,10 @@
       <div class="teacher-tabs" role="tablist">
         <button type="button" class="tab-btn active" data-tab="meet">Google Meet والتواصل</button>
         <button type="button" class="tab-btn" data-tab="content">المراحل والمحتوى والمجلدات</button>
-        <button type="button" class="tab-btn" data-tab="codes" id="t-codes-tab-btn">حسابات الطلاب (60)</button>
+        <button type="button" class="tab-btn" data-tab="codes" id="t-codes-tab-btn">حسابات الطلاب (69)</button>
+        <button type="button" class="tab-btn" data-tab="teachers" id="t-teachers-tab-btn">حسابات المعلمات (1)</button>
         <button type="button" class="tab-btn" data-tab="cloud" id="t-cloud-tab-btn">☁️ المزامنة السحابية</button>
-        <button type="button" class="tab-btn" data-tab="settings">رمز المعلم/ة وإعادة الضبط</button>
+        <button type="button" class="tab-btn" data-tab="settings">رمز الإدارة وإعادة الضبط</button>
       </div>
 
       <!-- Tab 1: Meet & Contact -->
@@ -2352,7 +2357,11 @@
               <span>موعد الحصة / ملاحظة (اختياري)</span>
               <input type="text" id="t-code-schedule" placeholder="مثال: يومياً 4 عصراً — أو مفتوح" />
             </label>
-            <label class="field span-2">
+            <label class="field">
+              <span>إسناد إلى المعلمة</span>
+              <select id="t-code-teacher"></select>
+            </label>
+            <label class="field">
               <span>رابط Google Meet الخاص بالطالب (اختياري — اتركه فارغاً للعمل بالنظام العام)</span>
               <input type="text" id="t-code-meet-url" placeholder="مثال: https://meet.google.com/gba-ouhs-ona (يظل النظام العام احتياطياً عند تركه فارغاً)" dir="ltr" />
             </label>
@@ -2371,6 +2380,37 @@
             </div>
           </div>
           <div id="t-codes-list" class="codes-list"></div>
+        </div>
+      </div>
+
+      <!-- Tab 3b: Teachers (إدارة المعلمات) -->
+      <div id="teacher-tab-teachers" class="teacher-tab-panel hidden">
+        <div class="card">
+          <h2>إضافة حساب معلمة جديدة</h2>
+          <form id="t-create-teacher-form" class="form-grid">
+            <label class="field">
+              <span>الاسم الظاهر للمعلمة</span>
+              <input type="text" id="t-teacher-name" placeholder="مثال: مس دعاء" required />
+            </label>
+            <label class="field">
+              <span>رمز الدخول الخاص بالمعلمة</span>
+              <div class="input-with-btn">
+                <input type="text" id="t-teacher-code" placeholder="مثال: Layan2026" dir="ltr" required />
+                <button type="button" id="t-generate-teacher-code-btn" class="btn btn-outline btn-sm">توليد</button>
+              </div>
+            </label>
+            <div class="form-actions span-2">
+              <button type="submit" class="btn btn-primary">+ إضافة حساب معلمة</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
+            <h2>حسابات المعلمات الحاليات</h2>
+            <span class="muted small">إدارة المعلمات وتعديل رموزهن وإسناد الطلاب إليهن</span>
+          </div>
+          <div id="t-teachers-list" class="codes-list"></div>
         </div>
       </div>
 
@@ -2421,19 +2461,19 @@
 
       <!-- Tab 5: Settings -->
       <div id="teacher-tab-settings" class="teacher-tab-panel card hidden">
-        <h2>إعدادات رمز المعلم/ة والنسخة</h2>
-        <p class="muted small">رمز الدخول الحالي للمعلم/ة الافتراضي هو <code>layan2026</code> ويمكن تغييره هنا ثم تنزيل نسخة HTML المحدثة.</p>
+        <h2>إعدادات رمز الإدارة والنسخة</h2>
+        <p class="muted small">حساب الإدارة الحالي هو <strong>إدارة منصة ليان</strong> (الرمز الافتراضي <code>Mahmoud77</code>) ويمكن تغييره هنا ثم تنزيل نسخة HTML المحدثة.</p>
 
         <form id="teacher-passcode-form" class="stack-form narrow">
           <label class="field">
-            <span>الرمز الحالي</span>
+            <span>الرمز الحالي لحساب الإدارة</span>
             <input type="password" id="t-current-passcode" required />
           </label>
           <label class="field">
             <span>الرمز الجديد (4 أحرف على الأقل)</span>
             <input type="password" id="t-new-passcode" minlength="4" required />
           </label>
-          <button type="submit" class="btn btn-primary">تحديث رمز المعلم/ة</button>
+          <button type="submit" class="btn btn-primary">تحديث رمز الإدارة</button>
         </form>
 
         <div class="divider" style="margin-top: 22px;">خيارات النسخة المحلية</div>
@@ -2445,11 +2485,41 @@
       </div>
     </section>
 
+    <!-- ==================== 3B. TEACHER PORTAL VIEW (حساب المعلمة — للقراءة والتدريس فقط) ==================== -->
+    <section id="teacher-portal-view" class="view hidden">
+      <div class="card teacher-header-card">
+        <div>
+          <span class="pill pill-accent">حساب المعلمة</span>
+          <h1 id="tp-welcome-title">بوابة المعلمة — منصة ليان</h1>
+          <p class="muted small" id="tp-welcome-subtitle">تصفح المحتوى الدراسي لجميع الصفوف ومتابعة طلابكِ ودخول حصصهم المباشرة.</p>
+        </div>
+        <div class="teacher-header-actions">
+          <button type="button" id="tp-open-browse-btn" class="btn btn-primary">📚 تصفح المحتوى الدراسي لجميع الصفوف</button>
+          <button type="button" id="tp-preview-home" class="btn btn-outline">عرض واجهة الزائر</button>
+          <button type="button" id="tp-logout-btn" class="btn btn-logout">تسجيل خروج المعلمة</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;">قائمة طلابي</h2>
+            <span class="pill pill-soft" id="tp-students-count">0 طالب</span>
+          </div>
+          <div class="topbar-actions" style="flex-wrap:wrap;">
+            <input type="search" id="tp-students-search" placeholder="بحث باسم الطالب..." style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;min-width:200px;" />
+            <select id="tp-students-filter" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.9rem;background:#fff;"></select>
+          </div>
+        </div>
+        <div id="tp-students-list" class="codes-list"></div>
+      </div>
+    </section>
+
     <!-- ==================== 4. TEACHER FULL BROWSE VIEW ==================== -->
     <section id="teacher-browse-view" class="view hidden">
       <div class="card student-hero">
         <div class="student-hero-info">
-          <span class="pill pill-accent">وضع المعلم/ة — تصفح كامل لجميع المراحل</span>
+          <span class="pill pill-accent" id="browse-role-badge">تصفح كامل لجميع المراحل</span>
           <h1>استعراض جميع المراحل والمواد والمحتوى</h1>
           <p class="muted small" id="browse-current-path"></p>
         </div>
@@ -2462,6 +2532,9 @@
             <a id="browse-meet-btn" href="https://meet.google.com/pmo-vywu-pbp" target="_blank" rel="noopener noreferrer" class="btn btn-meet">
               <span>دخول Google Meet المباشر</span>
             </a>
+            <button type="button" id="browse-back-teacher-portal-btn" class="btn btn-outline hidden">
+              ← العودة لقائمة طلابي
+            </button>
             <button type="button" id="browse-back-admin-btn" class="btn btn-outline">
               لوحة الإدارة والتعديل
             </button>
@@ -2555,6 +2628,10 @@
           </select>
         </label>
         <label class="field">
+          <span>المعلمة المسنَد إليها الطالب</span>
+          <select id="edit-code-teacher"></select>
+        </label>
+        <label class="field">
           <span>رابط Google Meet الخاص بالطالب (اختياري — اتركه فارغاً للرابط العام)</span>
           <input type="text" id="edit-code-meet-url" placeholder="https://meet.google.com/xxx-xxxx-xxx" dir="ltr" />
         </label>
@@ -2574,6 +2651,36 @@
     </div>
   </div>
 
+  <!-- Edit Teacher Account Modal (للإدارة فقط) -->
+  <div id="edit-teacher-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="edit-teacher-title">
+    <div class="modal-backdrop" id="edit-teacher-backdrop"></div>
+    <div class="modal-card card" style="max-width: 460px;">
+      <div class="modal-head">
+        <h2 id="edit-teacher-title">✏️ تعديل حساب المعلمة</h2>
+        <button type="button" id="edit-teacher-close" class="icon-close" aria-label="إغلاق">✕ إغلاق</button>
+      </div>
+      <form id="t-edit-teacher-form" class="stack-form">
+        <input type="hidden" id="edit-teacher-id" />
+        <label class="field">
+          <span>الاسم الظاهر للمعلمة</span>
+          <input type="text" id="edit-teacher-name" required />
+        </label>
+        <label class="field">
+          <span>رمز دخول المعلمة</span>
+          <input type="text" id="edit-teacher-code" dir="ltr" required />
+        </label>
+        <label class="field" style="flex-direction:row;align-items:center;gap:8px;">
+          <input type="checkbox" id="edit-teacher-active" style="width:auto;" />
+          <span>حساب المعلمة مفعّل ويمكنها الدخول للمنصة</span>
+        </label>
+        <div class="topbar-actions" style="justify-content:flex-end;">
+          <button type="button" id="edit-teacher-cancel" class="btn btn-outline">إلغاء</button>
+          <button type="submit" class="btn btn-primary">💾 حفظ التعديلات</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <!-- Unified Quick Login Modal -->
   <div id="teacher-login-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="teacher-modal-title">
     <div class="modal-backdrop" id="teacher-modal-backdrop"></div>
@@ -2582,7 +2689,7 @@
         <h2 id="teacher-modal-title">تسجيل الدخول</h2>
         <button type="button" id="teacher-modal-close" class="icon-close" aria-label="إغلاق">✕ إغلاق</button>
       </div>
-      <p class="muted small">أدخل رمز الدخول الخاص بك (رمز الطالب أو رمز المعلم/ة) للانتقال مباشرة إلى مسارك.</p>
+      <p class="muted small">أدخل رمز الدخول الخاص بك (طالب أو معلمة أو إدارة) للانتقال مباشرة إلى مسارك.</p>
       <form id="teacher-login-form" class="stack-form">
         <label class="field">
           <span>رمز الدخول</span>
@@ -2837,7 +2944,7 @@
   <!-- =====================================================================
        بيانات المنصة المضمنة (قابلة للتعديل يدوياً أو من داخل لوحة المعلم/ة)
        ===================================================================== -->
-  <script id="layan-seed-data" type="application/json">{"version":21,"teacherPasscode":"layan2026","adminPhone":"966570699351","meet":{"url":"https://meet.google.com/pmo-vywu-pbp","status":"live","title":"الحصة المباشرة — منصة ليان","scheduleNote":"غرفة Google Meet مفتوحة دائماً للدخول المباشر بدون قيود","primaryUrl":"","middleUrl":"","highUrl":""},"codes":[{"id":1798104373052,"code":"سعد","label":"سعد","email":"","gradeId":"p4","allowedTerm":"all","meetUrl":"https://meet.google.com/feq-pokn-cdc","scheduleTime":"","active":true},{"id":1798099813088,"code":"عبدالكريم","label":"عبدالكريم","email":"","gradeId":"p3","allowedTerm":"all","meetUrl":"https://meet.google.com/knd-yznw-ztj","scheduleTime":"","active":true},{"id":1798099322129,"code":"دانه","label":"دانه","email":"","gradeId":"p5","allowedTerm":"all","meetUrl":"https://meet.google.com/sqz-tyyj-uvi","scheduleTime":"","active":true},{"id":1798092144830,"code":"ياسمين","label":"ياسمين","email":"","gradeId":"p6","allowedTerm":"all","meetUrl":"https://meet.google.com/gba-ouhs-ona","scheduleTime":"","active":true},{"id":1,"code":"P1-01","label":"حساب 1 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true},{"id":2,"code":"P1-02","label":"حساب 2 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true},{"id":3,"code":"P1-03","label":"حساب 3 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true},{"id":4,"code":"P1-04","label":"حساب 4 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true},{"id":5,"code":"P1-05","label":"حساب 5 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true},{"id":6,"code":"P2-01","label":"حساب 1 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true},{"id":7,"code":"P2-02","label":"حساب 2 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true},{"id":8,"code":"P2-03","label":"حساب 3 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true},{"id":9,"code":"P2-04","label":"حساب 4 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true},{"id":10,"code":"P2-05","label":"حساب 5 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true},{"id":11,"code":"P3-01","label":"حساب 1 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true},{"id":12,"code":"P3-02","label":"حساب 2 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true},{"id":13,"code":"P3-03","label":"حساب 3 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true},{"id":14,"code":"P3-04","label":"حساب 4 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true},{"id":15,"code":"P3-05","label":"حساب 5 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true},{"id":16,"code":"P4-01","label":"حساب 1 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true},{"id":17,"code":"P4-02","label":"حساب 2 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true},{"id":18,"code":"P4-03","label":"حساب 3 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true},{"id":19,"code":"P4-04","label":"حساب 4 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true},{"id":20,"code":"P4-05","label":"حساب 5 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true},{"id":21,"code":"P5-01","label":"حساب 1 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true},{"id":22,"code":"P5-02","label":"حساب 2 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true},{"id":23,"code":"P5-03","label":"حساب 3 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true},{"id":24,"code":"P5-04","label":"حساب 4 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true},{"id":25,"code":"P5-05","label":"حساب 5 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true},{"id":26,"code":"P6-01","label":"حساب 1 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true},{"id":27,"code":"P6-02","label":"حساب 2 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true},{"id":28,"code":"P6-03","label":"حساب 3 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true},{"id":29,"code":"P6-04","label":"حساب 4 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true},{"id":30,"code":"P6-05","label":"حساب 5 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true},{"id":31,"code":"M1-01","label":"حساب 1 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true},{"id":32,"code":"M1-02","label":"حساب 2 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true},{"id":33,"code":"M1-03","label":"حساب 3 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true},{"id":34,"code":"M1-04","label":"حساب 4 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true},{"id":35,"code":"M1-05","label":"حساب 5 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true},{"id":36,"code":"M2-01","label":"حساب 1 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true},{"id":37,"code":"M2-02","label":"حساب 2 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true},{"id":38,"code":"M2-03","label":"حساب 3 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true},{"id":39,"code":"M2-04","label":"حساب 4 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true},{"id":40,"code":"M2-05","label":"حساب 5 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true},{"id":41,"code":"M3-01","label":"حساب 1 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true},{"id":42,"code":"M3-02","label":"حساب 2 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true},{"id":43,"code":"M3-03","label":"حساب 3 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true},{"id":44,"code":"M3-04","label":"حساب 4 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true},{"id":45,"code":"M3-05","label":"حساب 5 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true},{"id":46,"code":"H1-01","label":"حساب 1 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true},{"id":47,"code":"H1-02","label":"حساب 2 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true},{"id":48,"code":"H1-03","label":"حساب 3 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true},{"id":49,"code":"H1-04","label":"حساب 4 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true},{"id":50,"code":"H1-05","label":"حساب 5 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true},{"id":51,"code":"H2-01","label":"حساب 1 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true},{"id":52,"code":"H2-02","label":"حساب 2 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true},{"id":53,"code":"H2-03","label":"حساب 3 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true},{"id":54,"code":"H2-04","label":"حساب 4 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true},{"id":55,"code":"H2-05","label":"حساب 5 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true},{"id":56,"code":"H3-01","label":"حساب 1 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true},{"id":57,"code":"H3-02","label":"حساب 2 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true},{"id":58,"code":"H3-03","label":"حساب 3 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true},{"id":59,"code":"H3-04","label":"حساب 4 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true},{"id":60,"code":"H3-05","label":"حساب 5 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true},{"id":61,"code":"F1-01","label":"حساب 1 — التأسيس","email":"tasis1@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true},{"id":62,"code":"F1-02","label":"حساب 2 — التأسيس","email":"tasis2@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true},{"id":63,"code":"F1-03","label":"حساب 3 — التأسيس","email":"tasis3@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true},{"id":64,"code":"F1-04","label":"حساب 4 — التأسيس","email":"tasis4@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true},{"id":65,"code":"F1-05","label":"حساب 5 — التأسيس","email":"tasis5@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true}],"customSubjects":{"m3:term1":[{"id":"m3:term1:s1","name":"لغتي الخالدة"},{"id":"m3:term1:s2","name":"الرياضيات"},{"id":"m3:term1:s3","name":"العلوم"},{"id":"m3:term1:s4","name":"الدراسات الإسلامية"},{"id":"m3:term1:s5","name":"الدراسات الاجتماعية"},{"id":"m3:term1:s6","name":"اللغة الإنجليزية"},{"id":"m3:term1:s7","name":"المهارات الرقمية"},{"id":"m3:term1:s8","name":"التفكير الناقد"}],"m3:term2":[{"id":"m3:term2:s1","name":"لغتي الخالدة"},{"id":"m3:term2:s2","name":"الرياضيات"},{"id":"m3:term2:s3","name":"العلوم"},{"id":"m3:term2:s4","name":"الدراسات الإسلامية"},{"id":"m3:term2:s5","name":"الدراسات الاجتماعية"},{"id":"m3:term2:s6","name":"اللغة الإنجليزية"},{"id":"m3:term2:s7","name":"المهارات الرقمية"},{"id":"m3:term2:s8","name":"التفكير الناقد"}],"h1:term1":[{"id":"h1:term1:s1","name":"الكفايات اللغوية ١-١"},{"id":"h1:term1:s2","name":"الرياضيات ١-١"},{"id":"h1:term1:s3","name":"الفيزياء ١"},{"id":"h1:term1:s4","name":"الكيمياء ١"},{"id":"h1:term1:s5","name":"الأحياء ١"},{"id":"h1:term1:s6","name":"اللغة الإنجليزية (Mega Goal 1)"},{"id":"h1:term1:s7","name":"علم البيئة"},{"id":"h1:term1:s8","name":"التفكير الناقد"},{"id":"h1:term1:s9","name":"القدرات العامة (١) — الأساسيات"},{"id":"h1:term1:s10","name":"التحصيلي العلمي (١) — تأسيس"}],"h1:term2":[{"id":"h1:term2:s1","name":"الكفايات اللغوية ١-٢"},{"id":"h1:term2:s2","name":"الرياضيات ١-٢"},{"id":"h1:term2:s3","name":"الفيزياء ١ (تابع)"},{"id":"h1:term2:s4","name":"الكيمياء ١ (تابع)"},{"id":"h1:term2:s5","name":"الأحياء ١ (تابع)"},{"id":"h1:term2:s6","name":"اللغة الإنجليزية (Mega Goal 1)"},{"id":"h1:term2:s7","name":"علم البيئة (تابع)"},{"id":"h1:term2:s8","name":"التفكير الناقد (تابع)"},{"id":"h1:term2:s9","name":"القدرات العامة (٢) — المهارات"},{"id":"h1:term2:s10","name":"التحصيلي العلمي (٢) — تأسيس"}],"h2:term1":[{"id":"h2:term1:s1","name":"الكفايات اللغوية ٢-١"},{"id":"h2:term1:s2","name":"الرياضيات ٢-١"},{"id":"h2:term1:s3","name":"الفيزياء ٢"},{"id":"h2:term1:s4","name":"الكيمياء ٢-١"},{"id":"h2:term1:s5","name":"الأحياء ٢-١"},{"id":"h2:term1:s6","name":"اللغة الإنجليزية (Mega Goal 2)"},{"id":"h2:term1:s7","name":"التاريخ"},{"id":"h2:term1:s8","name":"القدرات العامة المتقدمة — الكمي"},{"id":"h2:term1:s9","name":"التحصيلي العلمي الشامل (١)"}],"h2:term2":[{"id":"h2:term2:s1","name":"الكفايات اللغوية ٢-٢"},{"id":"h2:term2:s2","name":"الرياضيات ٢-٢"},{"id":"h2:term2:s3","name":"الفيزياء ٢ (تابع)"},{"id":"h2:term2:s4","name":"الكيمياء ٢-٢"},{"id":"h2:term2:s5","name":"الأحياء ٢-٢"},{"id":"h2:term2:s6","name":"اللغة الإنجليزية (Mega Goal 2)"},{"id":"h2:term2:s7","name":"التاريخ (تابع)"},{"id":"h2:term2:s8","name":"القدرات العامة المتقدمة — اللفظي"},{"id":"h2:term2:s9","name":"التحصيلي العلمي الشامل (٢)"}],"h3:term1":[{"id":"h3:term1:s1","name":"الدراسات اللغوية والأدبية"},{"id":"h3:term1:s2","name":"الرياضيات ٣-١"},{"id":"h3:term1:s3","name":"الفيزياء ٣-١"},{"id":"h3:term1:s4","name":"الكيمياء ٣"},{"id":"h3:term1:s5","name":"علوم الأرض والفضاء (٣-١)"},{"id":"h3:term1:s6","name":"اللغة الإنجليزية (Mega Goal 3)"},{"id":"h3:term1:s7","name":"التقنية الرقمية ٣"},{"id":"h3:term1:s8","name":"القدرات العامة — التمكّن النهائي"},{"id":"h3:term1:s9","name":"التحصيلي العلمي — المحاكاة النهائية (١)"}],"h3:term2":[{"id":"h3:term2:s1","name":"الدراسات النقدية والبلاغية"},{"id":"h3:term2:s2","name":"الرياضيات ٣-٢"},{"id":"h3:term2:s3","name":"الفيزياء ٣-٢"},{"id":"h3:term2:s4","name":"الكيمياء العضوية والحيوية (٣)"},{"id":"h3:term2:s5","name":"علوم الأرض والفضاء (٣-٢)"},{"id":"h3:term2:s6","name":"اللغة الإنجليزية (Mega Goal 3.2)"},{"id":"h3:term2:s7","name":"التقنية الرقمية ٣ (تابع)"},{"id":"h3:term2:s8","name":"القدرات العامة — المراجعة النهائية"},{"id":"h3:term2:s9","name":"التحصيلي العلمي — المحاكاة النهائية (٢)"}],"f1:term1":[{"id":"f1:term1:s1","name":"التأسيس في لغتي (المستوى ١ — الحروف والحركات)"},{"id":"f1:term1:s2","name":"التأسيس في الرياضيات (المستوى ١ — الأعداد والجمع والطرح)"},{"id":"f1:term1:s3","name":"التأسيس في اللغة الإنجليزية (Phonics — المستوى ١)"}],"f1:term2":[{"id":"f1:term2:s1","name":"التأسيس في لغتي (المستوى ٢ — المدود والإملاء والقراءة)"},{"id":"f1:term2:s2","name":"التأسيس في الرياضيات (المستوى ٢ — القيمة المنزلية وجدول الضرب)"},{"id":"f1:term2:s3","name":"التأسيس في اللغة الإنجليزية (القراءة والجمل — المستوى ٢)"}]},"folderItems":{},"cloudSyncUrl":"https://script.google.com/macros/s/AKfycbyU-mmZoFYFBl1KaZisFKSW_6eWyYjEqmHWy_RQ12wxBuaM1SKYb9PNZaHzDWjRXp4/exec","cloudUpdatedAt":1798106015676}</script>
+  <script id="layan-seed-data" type="application/json">{"version":21,"teacherPasscode":"Mahmoud77","adminPhone":"966570699351","meet":{"url":"https://meet.google.com/pmo-vywu-pbp","status":"live","title":"الحصة المباشرة — منصة ليان","scheduleNote":"غرفة Google Meet مفتوحة دائماً للدخول المباشر بدون قيود","primaryUrl":"","middleUrl":"","highUrl":""},"codes":[{"id":1798104373052,"code":"سعد","label":"سعد","email":"","gradeId":"p4","allowedTerm":"all","meetUrl":"https://meet.google.com/feq-pokn-cdc","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":1798099813088,"code":"عبدالكريم","label":"عبدالكريم","email":"","gradeId":"p3","allowedTerm":"all","meetUrl":"https://meet.google.com/knd-yznw-ztj","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":1798099322129,"code":"دانه","label":"دانه","email":"","gradeId":"p5","allowedTerm":"all","meetUrl":"https://meet.google.com/sqz-tyyj-uvi","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":1798092144830,"code":"ياسمين","label":"ياسمين","email":"","gradeId":"p6","allowedTerm":"all","meetUrl":"https://meet.google.com/gba-ouhs-ona","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":1,"code":"P1-01","label":"حساب 1 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":2,"code":"P1-02","label":"حساب 2 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":3,"code":"P1-03","label":"حساب 3 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":4,"code":"P1-04","label":"حساب 4 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":5,"code":"P1-05","label":"حساب 5 — أول ابتدائي","gradeId":"p1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":6,"code":"P2-01","label":"حساب 1 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":7,"code":"P2-02","label":"حساب 2 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":8,"code":"P2-03","label":"حساب 3 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":9,"code":"P2-04","label":"حساب 4 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":10,"code":"P2-05","label":"حساب 5 — ثاني ابتدائي","gradeId":"p2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":11,"code":"P3-01","label":"حساب 1 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":12,"code":"P3-02","label":"حساب 2 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":13,"code":"P3-03","label":"حساب 3 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":14,"code":"P3-04","label":"حساب 4 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":15,"code":"P3-05","label":"حساب 5 — ثالث ابتدائي","gradeId":"p3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":16,"code":"P4-01","label":"حساب 1 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":17,"code":"P4-02","label":"حساب 2 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":18,"code":"P4-03","label":"حساب 3 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":19,"code":"P4-04","label":"حساب 4 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":20,"code":"P4-05","label":"حساب 5 — رابع ابتدائي","gradeId":"p4","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":21,"code":"P5-01","label":"حساب 1 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":22,"code":"P5-02","label":"حساب 2 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":23,"code":"P5-03","label":"حساب 3 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":24,"code":"P5-04","label":"حساب 4 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":25,"code":"P5-05","label":"حساب 5 — خامس ابتدائي","gradeId":"p5","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":26,"code":"P6-01","label":"حساب 1 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":27,"code":"P6-02","label":"حساب 2 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":28,"code":"P6-03","label":"حساب 3 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":29,"code":"P6-04","label":"حساب 4 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":30,"code":"P6-05","label":"حساب 5 — سادس ابتدائي","gradeId":"p6","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":31,"code":"M1-01","label":"حساب 1 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":32,"code":"M1-02","label":"حساب 2 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":33,"code":"M1-03","label":"حساب 3 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":34,"code":"M1-04","label":"حساب 4 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":35,"code":"M1-05","label":"حساب 5 — أول متوسط","gradeId":"m1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":36,"code":"M2-01","label":"حساب 1 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":37,"code":"M2-02","label":"حساب 2 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":38,"code":"M2-03","label":"حساب 3 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":39,"code":"M2-04","label":"حساب 4 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":40,"code":"M2-05","label":"حساب 5 — ثاني متوسط","gradeId":"m2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":41,"code":"M3-01","label":"حساب 1 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":42,"code":"M3-02","label":"حساب 2 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":43,"code":"M3-03","label":"حساب 3 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":44,"code":"M3-04","label":"حساب 4 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":45,"code":"M3-05","label":"حساب 5 — ثالث متوسط","gradeId":"m3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":46,"code":"H1-01","label":"حساب 1 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":47,"code":"H1-02","label":"حساب 2 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":48,"code":"H1-03","label":"حساب 3 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":49,"code":"H1-04","label":"حساب 4 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":50,"code":"H1-05","label":"حساب 5 — أول ثانوي","gradeId":"h1","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":51,"code":"H2-01","label":"حساب 1 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":52,"code":"H2-02","label":"حساب 2 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":53,"code":"H2-03","label":"حساب 3 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":54,"code":"H2-04","label":"حساب 4 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":55,"code":"H2-05","label":"حساب 5 — ثاني ثانوي","gradeId":"h2","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":56,"code":"H3-01","label":"حساب 1 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":57,"code":"H3-02","label":"حساب 2 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":58,"code":"H3-03","label":"حساب 3 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":59,"code":"H3-04","label":"حساب 4 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":60,"code":"H3-05","label":"حساب 5 — ثالث ثانوي","gradeId":"h3","allowedTerm":"all","active":true,"teacherId":"teacher_doaa"},{"id":61,"code":"F1-01","label":"حساب 1 — التأسيس","email":"tasis1@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":62,"code":"F1-02","label":"حساب 2 — التأسيس","email":"tasis2@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":63,"code":"F1-03","label":"حساب 3 — التأسيس","email":"tasis3@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":64,"code":"F1-04","label":"حساب 4 — التأسيس","email":"tasis4@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true,"teacherId":"teacher_doaa"},{"id":65,"code":"F1-05","label":"حساب 5 — التأسيس","email":"tasis5@layan.edu.sa","gradeId":"f1","allowedTerm":"all","meetUrl":"","scheduleTime":"","active":true,"teacherId":"teacher_doaa"}],"customSubjects":{"m3:term1":[{"id":"m3:term1:s1","name":"لغتي الخالدة"},{"id":"m3:term1:s2","name":"الرياضيات"},{"id":"m3:term1:s3","name":"العلوم"},{"id":"m3:term1:s4","name":"الدراسات الإسلامية"},{"id":"m3:term1:s5","name":"الدراسات الاجتماعية"},{"id":"m3:term1:s6","name":"اللغة الإنجليزية"},{"id":"m3:term1:s7","name":"المهارات الرقمية"},{"id":"m3:term1:s8","name":"التفكير الناقد"}],"m3:term2":[{"id":"m3:term2:s1","name":"لغتي الخالدة"},{"id":"m3:term2:s2","name":"الرياضيات"},{"id":"m3:term2:s3","name":"العلوم"},{"id":"m3:term2:s4","name":"الدراسات الإسلامية"},{"id":"m3:term2:s5","name":"الدراسات الاجتماعية"},{"id":"m3:term2:s6","name":"اللغة الإنجليزية"},{"id":"m3:term2:s7","name":"المهارات الرقمية"},{"id":"m3:term2:s8","name":"التفكير الناقد"}],"h1:term1":[{"id":"h1:term1:s1","name":"الكفايات اللغوية ١-١"},{"id":"h1:term1:s2","name":"الرياضيات ١-١"},{"id":"h1:term1:s3","name":"الفيزياء ١"},{"id":"h1:term1:s4","name":"الكيمياء ١"},{"id":"h1:term1:s5","name":"الأحياء ١"},{"id":"h1:term1:s6","name":"اللغة الإنجليزية (Mega Goal 1)"},{"id":"h1:term1:s7","name":"علم البيئة"},{"id":"h1:term1:s8","name":"التفكير الناقد"},{"id":"h1:term1:s9","name":"القدرات العامة (١) — الأساسيات"},{"id":"h1:term1:s10","name":"التحصيلي العلمي (١) — تأسيس"}],"h1:term2":[{"id":"h1:term2:s1","name":"الكفايات اللغوية ١-٢"},{"id":"h1:term2:s2","name":"الرياضيات ١-٢"},{"id":"h1:term2:s3","name":"الفيزياء ١ (تابع)"},{"id":"h1:term2:s4","name":"الكيمياء ١ (تابع)"},{"id":"h1:term2:s5","name":"الأحياء ١ (تابع)"},{"id":"h1:term2:s6","name":"اللغة الإنجليزية (Mega Goal 1)"},{"id":"h1:term2:s7","name":"علم البيئة (تابع)"},{"id":"h1:term2:s8","name":"التفكير الناقد (تابع)"},{"id":"h1:term2:s9","name":"القدرات العامة (٢) — المهارات"},{"id":"h1:term2:s10","name":"التحصيلي العلمي (٢) — تأسيس"}],"h2:term1":[{"id":"h2:term1:s1","name":"الكفايات اللغوية ٢-١"},{"id":"h2:term1:s2","name":"الرياضيات ٢-١"},{"id":"h2:term1:s3","name":"الفيزياء ٢"},{"id":"h2:term1:s4","name":"الكيمياء ٢-١"},{"id":"h2:term1:s5","name":"الأحياء ٢-١"},{"id":"h2:term1:s6","name":"اللغة الإنجليزية (Mega Goal 2)"},{"id":"h2:term1:s7","name":"التاريخ"},{"id":"h2:term1:s8","name":"القدرات العامة المتقدمة — الكمي"},{"id":"h2:term1:s9","name":"التحصيلي العلمي الشامل (١)"}],"h2:term2":[{"id":"h2:term2:s1","name":"الكفايات اللغوية ٢-٢"},{"id":"h2:term2:s2","name":"الرياضيات ٢-٢"},{"id":"h2:term2:s3","name":"الفيزياء ٢ (تابع)"},{"id":"h2:term2:s4","name":"الكيمياء ٢-٢"},{"id":"h2:term2:s5","name":"الأحياء ٢-٢"},{"id":"h2:term2:s6","name":"اللغة الإنجليزية (Mega Goal 2)"},{"id":"h2:term2:s7","name":"التاريخ (تابع)"},{"id":"h2:term2:s8","name":"القدرات العامة المتقدمة — اللفظي"},{"id":"h2:term2:s9","name":"التحصيلي العلمي الشامل (٢)"}],"h3:term1":[{"id":"h3:term1:s1","name":"الدراسات اللغوية والأدبية"},{"id":"h3:term1:s2","name":"الرياضيات ٣-١"},{"id":"h3:term1:s3","name":"الفيزياء ٣-١"},{"id":"h3:term1:s4","name":"الكيمياء ٣"},{"id":"h3:term1:s5","name":"علوم الأرض والفضاء (٣-١)"},{"id":"h3:term1:s6","name":"اللغة الإنجليزية (Mega Goal 3)"},{"id":"h3:term1:s7","name":"التقنية الرقمية ٣"},{"id":"h3:term1:s8","name":"القدرات العامة — التمكّن النهائي"},{"id":"h3:term1:s9","name":"التحصيلي العلمي — المحاكاة النهائية (١)"}],"h3:term2":[{"id":"h3:term2:s1","name":"الدراسات النقدية والبلاغية"},{"id":"h3:term2:s2","name":"الرياضيات ٣-٢"},{"id":"h3:term2:s3","name":"الفيزياء ٣-٢"},{"id":"h3:term2:s4","name":"الكيمياء العضوية والحيوية (٣)"},{"id":"h3:term2:s5","name":"علوم الأرض والفضاء (٣-٢)"},{"id":"h3:term2:s6","name":"اللغة الإنجليزية (Mega Goal 3.2)"},{"id":"h3:term2:s7","name":"التقنية الرقمية ٣ (تابع)"},{"id":"h3:term2:s8","name":"القدرات العامة — المراجعة النهائية"},{"id":"h3:term2:s9","name":"التحصيلي العلمي — المحاكاة النهائية (٢)"}],"f1:term1":[{"id":"f1:term1:s1","name":"التأسيس في لغتي (المستوى ١ — الحروف والحركات)"},{"id":"f1:term1:s2","name":"التأسيس في الرياضيات (المستوى ١ — الأعداد والجمع والطرح)"},{"id":"f1:term1:s3","name":"التأسيس في اللغة الإنجليزية (Phonics — المستوى ١)"}],"f1:term2":[{"id":"f1:term2:s1","name":"التأسيس في لغتي (المستوى ٢ — المدود والإملاء والقراءة)"},{"id":"f1:term2:s2","name":"التأسيس في الرياضيات (المستوى ٢ — القيمة المنزلية وجدول الضرب)"},{"id":"f1:term2:s3","name":"التأسيس في اللغة الإنجليزية (القراءة والجمل — المستوى ٢)"}]},"folderItems":{},"cloudSyncUrl":"https://script.google.com/macros/s/AKfycbyU-mmZoFYFBl1KaZisFKSW_6eWyYjEqmHWy_RQ12wxBuaM1SKYb9PNZaHzDWjRXp4/exec","cloudUpdatedAt":1798106015676,"adminName":"إدارة منصة ليان","adminPasscode":"Mahmoud77","teachers":[{"id":"teacher_doaa","name":"مس دعاء","code":"Layan2026","role":"teacher","active":true}]}</script>
   <script src="./seed_primary.js"></script>
   <script src="./seed_middle.js"></script>
   <script src="./seed_high.js"></script>
@@ -2937,6 +3044,26 @@
       return seed;
     }
 
+    function normalizeRoleStore(target, opts = {}) {
+      if (!target.adminName) target.adminName = "إدارة منصة ليان";
+      if (!target.adminPasscode) target.adminPasscode = "Mahmoud77";
+      target.teacherPasscode = target.adminPasscode;
+      if (!Array.isArray(target.teachers) || target.teachers.length === 0) {
+        target.teachers = [
+          { id: "teacher_doaa", name: "مس دعاء", code: "Layan2026", role: "teacher", active: true }
+        ];
+      }
+      const fallbackTid = target.teachers[0] ? target.teachers[0].id : "teacher_doaa";
+      if (Array.isArray(target.codes)) {
+        target.codes.forEach((c) => {
+          if (c && (opts.assignMissing || c.teacherId === undefined)) {
+            c.teacherId = fallbackTid;
+          }
+        });
+      }
+      return target;
+    }
+
     function loadStore() {
       const seed = loadSeedData();
       try {
@@ -2944,7 +3071,12 @@
         if (overlayRaw) {
           const ov = JSON.parse(overlayRaw);
           if (ov && typeof ov === "object") {
-            if (typeof ov.teacherPasscode === "string" && ov.teacherPasscode) seed.teacherPasscode = ov.teacherPasscode;
+            if (typeof ov.adminName === "string" && ov.adminName) seed.adminName = ov.adminName;
+            if (typeof ov.adminPasscode === "string" && ov.adminPasscode) {
+              seed.adminPasscode = ov.adminPasscode;
+              seed.teacherPasscode = ov.adminPasscode;
+            }
+            if (Array.isArray(ov.teachers) && ov.teachers.length > 0) seed.teachers = ov.teachers;
             if (typeof ov.adminPhone === "string") seed.adminPhone = ov.adminPhone;
             if (typeof ov.cloudSyncUrl === "string") seed.cloudSyncUrl = ov.cloudSyncUrl;
             if (typeof ov.cloudUpdatedAt === "number") seed.cloudUpdatedAt = ov.cloudUpdatedAt;
@@ -2959,24 +3091,23 @@
                 }
               });
             }
-            return seed;
+            return normalizeRoleStore(seed, { assignMissing: !Array.isArray(ov.teachers) });
           }
         }
         const savedRaw = localStorage.getItem(STORAGE_KEY);
         if (savedRaw) {
           const saved = JSON.parse(savedRaw);
           if (saved && Array.isArray(saved.codes) && saved.meet) {
-            seed.teacherPasscode = saved.teacherPasscode || seed.teacherPasscode;
             seed.adminPhone = saved.adminPhone ?? seed.adminPhone;
             seed.meet = saved.meet;
             seed.codes = saved.codes;
             if (saved.customSubjects) seed.customSubjects = saved.customSubjects;
             try { localStorage.removeItem(STORAGE_KEY); } catch {}
-            return seed;
+            return normalizeRoleStore(seed, { assignMissing: true });
           }
         }
       } catch {}
-      return seed;
+      return normalizeRoleStore(seed);
     }
 
     function buildSyncPayload(includeFolders = true) {
@@ -2990,7 +3121,10 @@
       }
       return {
         version: app.data.version,
-        teacherPasscode: app.data.teacherPasscode,
+        adminName: app.data.adminName || "إدارة منصة ليان",
+        adminPasscode: app.data.adminPasscode || "Mahmoud77",
+        teacherPasscode: app.data.adminPasscode || "Mahmoud77",
+        teachers: Array.isArray(app.data.teachers) ? app.data.teachers : [],
         adminPhone: app.data.adminPhone,
         cloudSyncUrl: app.data.cloudSyncUrl || "",
         cloudUpdatedAt: Number(app.data.cloudUpdatedAt || 0),
@@ -3073,10 +3207,17 @@ function doPost(e) {
 
     function applyCloudPayload(remote) {
       if (!remote || typeof remote !== "object" || !Array.isArray(remote.codes)) return false;
-      if (typeof remote.teacherPasscode === "string" && remote.teacherPasscode) app.data.teacherPasscode = remote.teacherPasscode;
+      const hadRemoteTeachers = Array.isArray(remote.teachers) && remote.teachers.length > 0;
+      if (typeof remote.adminName === "string" && remote.adminName) app.data.adminName = remote.adminName;
+      if (typeof remote.adminPasscode === "string" && remote.adminPasscode) {
+        app.data.adminPasscode = remote.adminPasscode;
+        app.data.teacherPasscode = remote.adminPasscode;
+      }
+      if (hadRemoteTeachers) app.data.teachers = remote.teachers;
       if (typeof remote.adminPhone === "string" && remote.adminPhone) app.data.adminPhone = remote.adminPhone;
       if (remote.meet && typeof remote.meet === "object") app.data.meet = { ...app.data.meet, ...remote.meet };
       app.data.codes = remote.codes;
+      normalizeRoleStore(app.data, { assignMissing: !hadRemoteTeachers });
       if (remote.customSubjects && typeof remote.customSubjects === "object") {
         app.data.customSubjects = { ...app.data.customSubjects, ...remote.customSubjects };
       }
@@ -3095,9 +3236,14 @@ function doPost(e) {
         const refreshed = app.data.codes.find((c) => Number(c.id) === Number(app.studentCodeObj.id) || c.code === app.studentCodeObj.code);
         if (refreshed) app.studentCodeObj = refreshed;
       }
+      if (app.teacherObj) {
+        const refreshedT = (app.data.teachers || []).find((t) => String(t.id) === String(app.teacherObj.id) || t.code === app.teacherObj.code);
+        if (refreshedT) app.teacherObj = refreshedT;
+      }
       saveStore({ skipCloud: true, preserveTimestamp: true });
       syncContactLinks();
-      if (app.activeView === "teacher") renderTeacherView();
+      if (app.activeView === "teacher" && app.adminLoggedIn) renderTeacherView();
+      else if (app.activeView === "teacher-portal" && app.teacherObj) renderTeacherPortalView();
       else if (app.activeView === "student") renderStudentView();
       else if (app.activeView === "landing") renderLanding();
       return true;
@@ -3132,7 +3278,7 @@ function doPost(e) {
         const remote = await resp.json();
         const remoteTs = Number(remote.updatedAt || remote.cloudUpdatedAt || 0);
         const localTs = Number(app.data.cloudUpdatedAt || 0);
-        if (remote && Array.isArray(remote.codes) && (!app.teacherLoggedIn || force || remoteTs > localTs)) {
+        if (remote && Array.isArray(remote.codes) && (!app.adminLoggedIn || force || remoteTs > localTs)) {
           applyCloudPayload(remote);
           refreshSyncBadges();
           if (!silent) showToast(`تم سحب ${remote.codes.length} حساباً من السحابة بنجاح`);
@@ -3227,12 +3373,364 @@ function doPost(e) {
       return app.data.customSubjects[key];
     }
 
-    function getFolderItems(subjectId, folderKey) {
-      return app.data.folderItems[`${subjectId}:${folderKey}`] || [];
+    function resolveSubjectIdForTerm(subjectId, termId) {
+      const sid = String(subjectId || "");
+      if (!termId || !sid) return sid;
+      if (/:term[12]:/.test(sid)) {
+        return sid.replace(/:term[12]:/, `:${termId}:`);
+      }
+      return sid;
     }
 
-    function getSubjectTotalItems(subjectId) {
-      return FOLDERS.reduce((sum, f) => sum + getFolderItems(subjectId, f.key).length, 0);
+    function getFolderItems(subjectId, folderKey, termId = null) {
+      const resolvedId = resolveSubjectIdForTerm(subjectId, termId);
+      return app.data.folderItems[`${resolvedId}:${folderKey}`] || [];
+    }
+
+    function getSubjectTotalItems(subjectId, termId = null) {
+      const resolvedId = resolveSubjectIdForTerm(subjectId, termId);
+      return FOLDERS.reduce((sum, f) => sum + getFolderItems(resolvedId, f.key).length, 0);
+    }
+
+    const QUESTION_BANK_SUBJECTS = new Set([
+      "f1:term1:s1", "f1:term1:s2", "f1:term1:s3", "f1:term2:s1", "f1:term2:s2", "f1:term2:s3",
+      "h1:term1:s1", "h1:term1:s2", "h1:term1:s3", "h1:term1:s4", "h1:term1:s5", "h1:term1:s6", "h1:term1:s7", "h1:term1:s8",
+      "h1:term2:s1", "h1:term2:s2", "h1:term2:s3", "h1:term2:s4", "h1:term2:s5", "h1:term2:s6", "h1:term2:s7", "h1:term2:s8",
+      "h2:term1:s1", "h2:term1:s2", "h2:term1:s3", "h2:term1:s4", "h2:term1:s5", "h2:term1:s6", "h2:term1:s7",
+      "h2:term2:s1", "h2:term2:s2", "h2:term2:s3", "h2:term2:s4", "h2:term2:s5", "h2:term2:s6", "h2:term2:s7",
+      "m1:term1:s1", "m1:term1:s2", "m1:term1:s3", "m1:term1:s6", "m1:term2:s1", "m1:term2:s2", "m1:term2:s3", "m1:term2:s6",
+      "m2:term1:s1", "m2:term1:s2", "m2:term1:s3", "m2:term1:s6", "m2:term2:s1", "m2:term2:s2", "m2:term2:s3", "m2:term2:s6",
+      "m3:term1:s1", "m3:term1:s2", "m3:term1:s3", "m3:term1:s6", "m3:term1:s8", "m3:term2:s1", "m3:term2:s2", "m3:term2:s3", "m3:term2:s6", "m3:term2:s8",
+      "p1:term1:s1", "p1:term1:s2", "p1:term1:s3", "p1:term1:s5", "p1:term2:s1", "p1:term2:s2", "p1:term2:s3", "p1:term2:s5",
+      "p2:term1:s1", "p2:term1:s2", "p2:term1:s3", "p2:term1:s5", "p2:term2:s1", "p2:term2:s2", "p2:term2:s3", "p2:term2:s5",
+      "p3:term1:s1", "p3:term1:s2", "p3:term1:s3", "p3:term1:s5", "p3:term2:s1", "p3:term2:s2", "p3:term2:s3", "p3:term2:s5",
+      "p4:term1:s1", "p4:term1:s2", "p4:term1:s3", "p4:term1:s6", "p4:term2:s1", "p4:term2:s2", "p4:term2:s3", "p4:term2:s6",
+      "p5:term1:s1", "p5:term1:s2", "p5:term1:s3", "p5:term1:s6", "p5:term2:s1", "p5:term2:s2", "p5:term2:s3", "p5:term2:s6",
+      "p6:term1:s1", "p6:term1:s2", "p6:term1:s3", "p6:term1:s6", "p6:term2:s1", "p6:term2:s2", "p6:term2:s3", "p6:term2:s6"
+    ]);
+    const QB_HISTORY_KEY = "layan_qbank_recent3_v1";
+    const QB_FOLDERS = new Set(["units", "reviews", "quizzes", "central"]);
+    const _qbankCache = new Map();
+
+    function ensureSubjectBankLoaded(subjectId, termId = null) {
+      const sid = resolveSubjectIdForTerm(subjectId, termId);
+      if (!QUESTION_BANK_SUBJECTS.has(sid)) return Promise.resolve(null);
+      const cached = _qbankCache.get(sid);
+      if (cached) {
+        return cached.promise || Promise.resolve(cached.data || null);
+      }
+      const safeName = sid.replace(/:/g, "_");
+      const promise = fetch(`./question-bank/${safeName}.json`)
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          if (!data || !Array.isArray(data.units)) throw new Error("Invalid question-bank format");
+          _qbankCache.set(sid, { status: "ready", data });
+          return data;
+        })
+        .catch(() => {
+          _qbankCache.set(sid, { status: "error", data: null });
+          return null;
+        })
+        .finally(() => {
+          if (app.activeView === "student" && resolveSubjectIdForTerm(app.studentSubjectId, app.studentTermId) === sid) {
+            renderStudentView();
+          } else if (app.activeView === "teacher-browse" && resolveSubjectIdForTerm(app.browseSubjectId, app.browseTermId) === sid) {
+            renderTeacherBrowseView();
+          }
+        });
+      _qbankCache.set(sid, { status: "loading", promise });
+      return promise;
+    }
+
+    function getBankStudentKey() {
+      if (app.studentCodeObj && app.studentCodeObj.code) {
+        return String(app.studentCodeObj.code).trim().toUpperCase();
+      }
+      if (app.adminLoggedIn) return "ADMIN";
+      if (app.teacherObj && app.teacherObj.id) return `TEACHER_${app.teacherObj.id}`;
+      return "GUEST";
+    }
+
+    function readQbHistoryStore() {
+      try {
+        const raw = localStorage.getItem(QB_HISTORY_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === "object" ? parsed : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function getRecentAttemptIds(historyKey) {
+      const store = readQbHistoryStore();
+      const key = `${getBankStudentKey()}::${historyKey}`;
+      const arr = store[key];
+      return Array.isArray(arr) ? arr.slice(-3) : [];
+    }
+
+    function recordAttemptQuestionIds(historyKey, ids) {
+      if (!historyKey || !Array.isArray(ids) || ids.length === 0) return;
+      try {
+        const store = readQbHistoryStore();
+        const key = `${getBankStudentKey()}::${historyKey}`;
+        const prev = Array.isArray(store[key]) ? store[key] : [];
+        prev.push(ids);
+        store[key] = prev.slice(-3);
+        localStorage.setItem(QB_HISTORY_KEY, JSON.stringify(store));
+      } catch {}
+    }
+
+    function convertBankQuestion(bq) {
+      return {
+        id: bq.id,
+        q: bq.question,
+        options: Array.isArray(bq.choices) ? [...bq.choices] : [],
+        answer: typeof bq.correctIndex === "number" ? bq.correctIndex : 0,
+        explain: bq.explanation || ""
+      };
+    }
+
+    function dedupBankQuestions(list) {
+      const seen = new Set();
+      const out = [];
+      for (const q of list) {
+        if (!q || !q.id || seen.has(q.id)) continue;
+        seen.add(q.id);
+        out.push(q);
+      }
+      return out;
+    }
+
+    function drawBankQuestionsForAttempt(item, count = 10) {
+      const spec = item && item.bankSpec;
+      if (!spec) return null;
+      const entry = _qbankCache.get(spec.subjectId);
+      const bank = entry && entry.status === "ready" ? entry.data : null;
+      if (!bank || !Array.isArray(bank.units)) return null;
+
+      const allUnits = bank.units;
+      const collectUnitQs = (u) =>
+        u && Array.isArray(u.lessons)
+          ? u.lessons.flatMap((l) => (Array.isArray(l.questions) ? l.questions : []))
+          : [];
+      const subjectRaw = allUnits.flatMap(collectUnitQs);
+
+      let primaryRaw = [];
+      let unitRaw = [];
+      if (spec.scope === "lesson") {
+        const u = allUnits[spec.unitIndex];
+        const l = u && Array.isArray(u.lessons) ? u.lessons[spec.lessonIndex] : null;
+        primaryRaw = l && Array.isArray(l.questions) ? l.questions : [];
+        unitRaw = collectUnitQs(u);
+      } else if (spec.scope === "unit") {
+        const u = allUnits[spec.unitIndex];
+        primaryRaw = collectUnitQs(u);
+        unitRaw = primaryRaw;
+      } else if (spec.scope === "central") {
+        const slot = Number(spec.centralSlot || 0);
+        const half = Math.max(1, Math.ceil(allUnits.length / 2));
+        if (slot === 0) {
+          primaryRaw = allUnits.slice(0, half).flatMap(collectUnitQs);
+          const easyMed = primaryRaw.filter((q) => q.difficulty === "easy" || q.difficulty === "medium");
+          if (easyMed.length >= count) primaryRaw = easyMed;
+        } else if (slot === 1) {
+          primaryRaw = allUnits.slice(0, half).flatMap(collectUnitQs);
+        } else if (slot === 2) {
+          const hardMed = subjectRaw.filter((q) => q.difficulty === "medium" || q.difficulty === "hard");
+          primaryRaw = hardMed.length >= count ? hardMed : subjectRaw;
+        } else {
+          primaryRaw = subjectRaw;
+        }
+        unitRaw = subjectRaw;
+      } else {
+        primaryRaw = subjectRaw;
+        unitRaw = subjectRaw;
+      }
+
+      const primaryPool = dedupBankQuestions(primaryRaw);
+      const unitPool = dedupBankQuestions(unitRaw);
+      const subjectPool = dedupBankQuestions(subjectRaw);
+      if (primaryPool.length === 0 && subjectPool.length === 0) return null;
+
+      const recentAttempts = getRecentAttemptIds(spec.historyKey);
+      const penaltyMap = new Map();
+      recentAttempts.forEach((arr, attIdx) => {
+        if (!Array.isArray(arr)) return;
+        const recencyWeight = (attIdx + 1) * 100;
+        arr.forEach((qid) => {
+          penaltyMap.set(qid, (penaltyMap.get(qid) || 0) + recencyWeight + 1);
+        });
+      });
+
+      const targetCount = Math.min(count, Math.max(primaryPool.length, unitPool.length, subjectPool.length));
+      const chosen = [];
+      const chosenIds = new Set();
+
+      const pickFromPool = (pool) => {
+        const remaining = pool.filter((q) => !chosenIds.has(q.id));
+        const tiers = new Map();
+        remaining.forEach((q) => {
+          const pen = penaltyMap.get(q.id) || 0;
+          if (!tiers.has(pen)) tiers.set(pen, []);
+          tiers.get(pen).push(q);
+        });
+        const sortedPens = Array.from(tiers.keys()).sort((a, b) => a - b);
+        for (const pen of sortedPens) {
+          const group = shuffleCopy(tiers.get(pen));
+          for (const q of group) {
+            if (chosen.length >= targetCount) return;
+            chosen.push(q);
+            chosenIds.add(q.id);
+          }
+        }
+      };
+
+      pickFromPool(primaryPool);
+      if (chosen.length < targetCount && unitPool.length > primaryPool.length) {
+        pickFromPool(unitPool);
+      }
+      if (chosen.length < targetCount && subjectPool.length > chosen.length) {
+        pickFromPool(subjectPool);
+      }
+
+      const finalQuestions = shuffleCopy(chosen).map((bq) => shuffleQuestionOptionsCopy(convertBankQuestion(bq)));
+      recordAttemptQuestionIds(spec.historyKey, finalQuestions.map((q) => q.id));
+      return {
+        questions: finalQuestions,
+        poolTotal: primaryPool.length,
+        recentSkipped: recentAttempts.flat().length
+      };
+    }
+
+    function getEffectiveFolderItems(subjectId, folderKey, termId = null) {
+      const resolvedId = resolveSubjectIdForTerm(subjectId, termId);
+      const seedItems = getFolderItems(resolvedId, folderKey);
+      if (!QB_FOLDERS.has(folderKey) || !QUESTION_BANK_SUBJECTS.has(resolvedId)) {
+        return seedItems;
+      }
+      const entry = _qbankCache.get(resolvedId);
+      if (!entry || entry.status !== "ready" || !entry.data) {
+        return seedItems;
+      }
+      const bank = entry.data;
+      const units = Array.isArray(bank.units) ? bank.units : [];
+      const bankItems = [];
+
+      if (folderKey === "units" || folderKey === "quizzes") {
+        const isHw = folderKey === "units";
+        units.forEach((u, ui) => {
+          const lessons = Array.isArray(u.lessons) ? u.lessons : [];
+          lessons.forEach((l, li) => {
+            const qLen = Array.isArray(l.questions) ? l.questions.length : 0;
+            if (qLen === 0) return;
+            bankItems.push({
+              unit: u.title,
+              title: isHw ? `واجب: ${l.title}` : `اختبار: ${l.title}`,
+              mode: "quiz",
+              description: `بنك الدرس: ${qLen} سؤال — تسحب كل محاولة 10 أسئلة عشوائية مختلفة دون تكرار`,
+              bankSpec: {
+                subjectId: resolvedId,
+                scope: "lesson",
+                unitIndex: ui,
+                lessonIndex: li,
+                historyKey: `${resolvedId}:u${ui}:l${li}`
+              }
+            });
+          });
+        });
+      } else if (folderKey === "reviews") {
+        let totalSubjectQs = 0;
+        units.forEach((u, ui) => {
+          const lessons = Array.isArray(u.lessons) ? u.lessons : [];
+          const uCount = lessons.reduce((acc, l) => acc + (Array.isArray(l.questions) ? l.questions.length : 0), 0);
+          totalSubjectQs += uCount;
+          if (uCount === 0) return;
+          bankItems.push({
+            unit: `بنوك مراجعة الوحدات`,
+            title: `بنك أسئلة ومراجعة: ${u.title}`,
+            mode: "bank",
+            description: `${uCount} سؤال في الوحدة — كل محاولة تسحب 10 أسئلة عشوائية متجددة`,
+            bankSpec: {
+              subjectId: resolvedId,
+              scope: "unit",
+              unitIndex: ui,
+              historyKey: `${resolvedId}:review:u${ui}`
+            }
+          });
+        });
+        if (totalSubjectQs > 0) {
+          const subjLabel = (bank.metadata && bank.metadata.subject) || "المادة";
+          bankItems.push({
+            unit: `المراجعة الشاملة`,
+            title: `💡 بنك الأسئلة والمراجعة الشاملة — ${subjLabel}`,
+            mode: "bank",
+            description: `${totalSubjectQs} سؤال شامل للمنهج — كل محاولة تسحب 10 أسئلة عشوائية متجددة`,
+            bankSpec: {
+              subjectId: resolvedId,
+              scope: "subject",
+              historyKey: `${resolvedId}:review:all`
+            }
+          });
+        }
+      } else if (folderKey === "central") {
+        const totalSubjectQs = units.reduce(
+          (acc, u) => acc + (Array.isArray(u.lessons) ? u.lessons.reduce((a, l) => a + (Array.isArray(l.questions) ? l.questions.length : 0), 0) : 0),
+          0
+        );
+        const centralBase = seedItems.length > 0
+          ? seedItems
+          : [
+              { unit: "الاختبارات المركزية — نافس (تشخيصي)", title: "🏆 الاختبار المركزي (١): المهارات التأسيسية" },
+              { unit: "الاختبارات المركزية — التقييم النصفي", title: "🏆 الاختبار المركزي (٢): تقييم منتصف الفصل" },
+              { unit: "الاختبارات المركزية — الفهم والتطبيق", title: "🏆 الاختبار المركزي (٣): مهارات الفهم والتطبيق" },
+              { unit: "الاختبارات المركزية — المحاكي النهائي", title: "🏆 الاختبار المركزي الشامل (٤): نهاية الفصل" }
+            ];
+        centralBase.forEach((baseIt, idx) => {
+          bankItems.push({
+            ...baseIt,
+            mode: "quiz",
+            description: baseIt.url
+              ? `اختبار تفاعلي متجدد من بنك المادة (${totalSubjectQs} سؤال) + نموذج PDF`
+              : `اختبار مركزي تفاعلي متجدد من بنك المادة (${totalSubjectQs} سؤال — 10 أسئلة كل محاولة)`,
+            bankSpec: {
+              subjectId: resolvedId,
+              scope: "central",
+              centralSlot: idx,
+              historyKey: `${resolvedId}:central:${idx}`
+            }
+          });
+        });
+      }
+
+      if (dirtyFolderKeys.has(`${resolvedId}:${folderKey}`) && Array.isArray(seedItems) && seedItems.length > 0) {
+        const bankTitles = new Set(bankItems.map((x) => x.title));
+        seedItems.forEach((it) => {
+          if (!bankTitles.has(it.title)) bankItems.push(it);
+        });
+      }
+      return bankItems.length > 0 ? bankItems : seedItems;
+    }
+
+    function getSubjectIcon(subjectName) {
+      const name = String(subjectName || "").trim();
+      const lower = name.toLowerCase();
+      if (/إسلام|القرآن|توحيد|فقه|حديث|تفسير/.test(name)) return "🕌";
+      if (/اجتماع|التاريخ|جغراف/.test(name)) return "🌍";
+      if (/إنجليز|انجليز/.test(name) || /english|phonics|mega\s*goal/.test(lower)) return "🔤";
+      if (/رقمية|حاسب/.test(name)) return "💻";
+      if (/رياضيات/.test(name)) return "🔢";
+      if (/فيزياء/.test(name)) return "⚡";
+      if (/كيمياء/.test(name)) return "⚗️";
+      if (/أحياء|بيئة/.test(name)) return "🧬";
+      if (/علوم/.test(name)) return "🔬";
+      if (/تفكير/.test(name)) return "🧠";
+      if (/قدرات/.test(name)) return "🎯";
+      if (/تحصيلي/.test(name)) return "🎓";
+      if (/لغتي|اللغة العربية|كفايات|نحو|بلاغة|أدب|دراسات لغوية|دراسات نقدية/.test(name)) return "📖";
+      return "📚";
     }
 
     function normalizeMeetUrl(raw) {
@@ -3251,7 +3749,7 @@ function doPost(e) {
     }
 
     function getActiveMeetUrl(stageId = null) {
-      if (!app.teacherLoggedIn && app.studentCodeObj && app.studentCodeObj.meetUrl) {
+      if (!app.adminLoggedIn && !app.teacherObj && app.studentCodeObj && app.studentCodeObj.meetUrl) {
         const priv = normalizeMeetUrl(app.studentCodeObj.meetUrl);
         if (priv) return priv;
       }
@@ -3859,7 +4357,10 @@ function doPost(e) {
       studentTermId: "term1",
       studentSubjectId: null,
       studentFolderKey: "book",
-      teacherLoggedIn: false,
+      adminLoggedIn: false,
+      teacherObj: null,
+      tpStudentsFilter: "all",
+      tpStudentsSearch: "",
       teacherActiveTab: "meet",
       teacherStageId: "primary",
       teacherGradeId: "p1",
@@ -3885,7 +4386,8 @@ function doPost(e) {
       try {
         const snap = {
           activeView: app.activeView || "landing",
-          teacherLoggedIn: Boolean(app.teacherLoggedIn),
+          adminLoggedIn: Boolean(app.adminLoggedIn),
+          teacherId: app.teacherObj ? String(app.teacherObj.id) : null,
           teacherActiveTab: app.teacherActiveTab || "meet",
           teacherStageId: app.teacherStageId || "primary",
           teacherGradeId: app.teacherGradeId || "p1",
@@ -3893,6 +4395,7 @@ function doPost(e) {
           teacherSubjectId: app.teacherSubjectId || null,
           teacherFolderKey: app.teacherFolderKey || "book",
           teacherCodesFilter: app.teacherCodesFilter || "all",
+          tpStudentsFilter: app.tpStudentsFilter || "all",
           browseStageId: app.browseStageId || "primary",
           browseGradeId: app.browseGradeId || "p1",
           browseTermId: app.browseTermId || "term1",
@@ -3913,8 +4416,9 @@ function doPost(e) {
         if (!raw) return false;
         const s = JSON.parse(raw);
         if (!s || typeof s !== "object") return false;
-        if (s.teacherLoggedIn) {
-          app.teacherLoggedIn = true;
+        if (s.adminLoggedIn) {
+          app.adminLoggedIn = true;
+          app.teacherObj = null;
           app.studentCodeObj = null;
           app.teacherActiveTab = s.teacherActiveTab || "meet";
           app.teacherStageId = s.teacherStageId || "primary";
@@ -3940,16 +4444,47 @@ function doPost(e) {
           }
           return true;
         }
+        if (s.teacherId) {
+          const foundT = (app.data.teachers || []).find((t) => String(t.id) === String(s.teacherId) && t.active !== false);
+          if (foundT) {
+            app.teacherObj = foundT;
+            app.adminLoggedIn = false;
+            app.studentCodeObj = null;
+            app.tpStudentsFilter = s.tpStudentsFilter || "all";
+            app.browseStageId = s.browseStageId || "primary";
+            app.browseGradeId = s.browseGradeId || "p1";
+            app.browseTermId = s.browseTermId || "term1";
+            app.browseSubjectId = s.browseSubjectId || null;
+            app.browseFolderKey = s.browseFolderKey || "book";
+            if (s.activeView === "teacher-browse") {
+              renderTeacherBrowseView();
+              setActiveView("teacher-browse");
+            } else if (s.activeView === "landing") {
+              renderLanding();
+              setActiveView("landing");
+            } else {
+              renderTeacherPortalView();
+              setActiveView("teacher-portal");
+            }
+            return true;
+          }
+        }
         if (s.studentCode) {
           const found = app.data.codes.find((c) => c.code.toUpperCase() === String(s.studentCode).toUpperCase() && c.active);
           if (found) {
             app.studentCodeObj = found;
-            app.teacherLoggedIn = false;
+            app.adminLoggedIn = false;
+            app.teacherObj = null;
             app.studentTermId = found.allowedTerm === "all" ? (s.studentTermId || "term1") : found.allowedTerm;
             app.studentSubjectId = s.studentSubjectId || null;
             app.studentFolderKey = s.studentFolderKey || "book";
-            renderStudentView();
-            setActiveView("student");
+            if (s.activeView === "landing") {
+              renderLanding();
+              setActiveView("landing");
+            } else {
+              renderStudentView();
+              setActiveView("student");
+            }
             return true;
           }
         }
@@ -3973,7 +4508,7 @@ function doPost(e) {
     function applyMeetBox(prefix, stageId = null) {
       const meet = app.data.meet;
       const resolvedUrl = getActiveMeetUrl(stageId);
-      const hasPrivateRoom = prefix === "student" && !app.teacherLoggedIn && Boolean(normalizeMeetUrl(app.studentCodeObj && app.studentCodeObj.meetUrl));
+      const hasPrivateRoom = prefix === "student" && !app.adminLoggedIn && !app.teacherObj && Boolean(normalizeMeetUrl(app.studentCodeObj && app.studentCodeObj.meetUrl));
       if ($(`${prefix}-meet-dot`)) $(`${prefix}-meet-dot`).className = `status-dot ${meet.status || "live"}`;
       if ($(`${prefix}-meet-status-text`)) $(`${prefix}-meet-status-text`).textContent = MEET_STATUS_LABELS[meet.status] || MEET_STATUS_LABELS.live;
       if ($(`${prefix}-meet-btn`)) {
@@ -4004,14 +4539,43 @@ function doPost(e) {
     }
 
     function setActiveView(name) {
+      // حماية صارمة: لوحة الإدارة لا تفتح إلا لحساب الإدارة فقط
+      if (name === "teacher" && !app.adminLoggedIn) {
+        if (app.teacherObj) {
+          showToast("عذراً، لوحة الإدارة مخصصة لإدارة منصة ليان فقط", true);
+          name = "teacher-portal";
+        } else {
+          name = "landing";
+        }
+      }
+      if (name === "teacher-portal" && !app.teacherObj) {
+        name = app.adminLoggedIn ? "teacher" : "landing";
+      }
+      if (name === "teacher-browse" && !app.adminLoggedIn && !app.teacherObj) {
+        name = "landing";
+      }
+
       app.activeView = name;
       $("landing-view").classList.toggle("hidden", name !== "landing");
       $("student-view").classList.toggle("hidden", name !== "student");
-      $("teacher-view").classList.toggle("hidden", name !== "teacher");
-      $("teacher-browse-view").classList.toggle("hidden", name !== "teacher-browse");
+      $("teacher-view").classList.toggle("hidden", name !== "teacher" || !app.adminLoggedIn);
+      if ($("teacher-portal-view")) {
+        $("teacher-portal-view").classList.toggle("hidden", name !== "teacher-portal" || !app.teacherObj);
+      }
+      $("teacher-browse-view").classList.toggle("hidden", name !== "teacher-browse" || (!app.adminLoggedIn && !app.teacherObj));
+
+      if ($("browse-back-admin-btn")) $("browse-back-admin-btn").classList.toggle("hidden", !app.adminLoggedIn);
+      if ($("browse-edit-subject-btn")) $("browse-edit-subject-btn").classList.toggle("hidden", !app.adminLoggedIn);
+      if ($("browse-back-teacher-portal-btn")) $("browse-back-teacher-portal-btn").classList.toggle("hidden", !app.teacherObj);
+      if ($("browse-role-badge")) {
+        $("browse-role-badge").textContent = app.adminLoggedIn
+          ? "وضع الإدارة — تصفح وتعديل لجميع المراحل"
+          : `حساب المعلمة (${app.teacherObj ? app.teacherObj.name : ""}) — استعراض المحتوى الدراسي`;
+      }
 
       const hasStudent = Boolean(app.studentCodeObj);
-      const isAuthed = hasStudent || app.teacherLoggedIn;
+      const hasStaff = Boolean(app.adminLoggedIn || app.teacherObj);
+      const isAuthed = hasStudent || hasStaff;
       $("nav-meet-btn").href = getActiveMeetUrl(
         hasStudent ? (GRADES.find((g) => g.id === app.studentCodeObj.gradeId)?.stageId || null) : null
       );
@@ -4029,14 +4593,21 @@ function doPost(e) {
         $("nav-student-badge").textContent = grade ? grade.name : "";
       }
       const browseBtn = $("nav-teacher-browse-btn");
-      browseBtn.classList.toggle("hidden", !app.teacherLoggedIn);
+      browseBtn.classList.toggle("hidden", !hasStaff);
       browseBtn.classList.toggle("active", name === "teacher-browse");
 
       const navTeacherBtn = $("nav-teacher-btn");
-      navTeacherBtn.textContent = app.teacherLoggedIn ? "لوحة المعلم/ة" : "تسجيل الدخول";
-      navTeacherBtn.classList.toggle("btn-login", !app.teacherLoggedIn);
-      navTeacherBtn.classList.toggle("btn-outline", app.teacherLoggedIn);
-      navTeacherBtn.classList.toggle("active", app.teacherLoggedIn && name === "teacher");
+      if (app.adminLoggedIn) {
+        navTeacherBtn.textContent = "لوحة الإدارة";
+      } else if (app.teacherObj) {
+        navTeacherBtn.textContent = `بوابة ${app.teacherObj.name}`;
+      } else {
+        navTeacherBtn.textContent = "تسجيل الدخول";
+      }
+      navTeacherBtn.classList.toggle("hidden", hasStudent && !hasStaff);
+      navTeacherBtn.classList.toggle("btn-login", !hasStaff);
+      navTeacherBtn.classList.toggle("btn-outline", hasStaff);
+      navTeacherBtn.classList.toggle("active", (app.adminLoggedIn && name === "teacher") || (Boolean(app.teacherObj) && name === "teacher-portal"));
       syncTopbarActionStates();
       saveSession();
     }
@@ -4105,17 +4676,18 @@ function doPost(e) {
         $(detailSectionId).classList.add("hidden");
         const grid = $(subjectsGridId);
         grid.innerHTML = "";
+        grid.dataset.termId = termId || "";
         if (subjects.length === 0) {
           grid.appendChild(el("div", "empty-folder", "لا توجد مواد مضافة لهذا الفصل حالياً."));
           return;
         }
         subjects.forEach((subj) => {
-          const total = getSubjectTotalItems(subj.id);
+          const total = getSubjectTotalItems(subj.id, termId);
           const card = el("button", "subject-card");
           card.type = "button";
           const top = el("div", "subject-card-top");
           top.append(
-            el("span", "subject-icon", subj.name.charAt(0)),
+            el("span", "subject-icon", getSubjectIcon(subj.name)),
             el("span", "pill pill-soft", total > 0 ? `${total} محتوى` : "7 مجلدات")
           );
           card.append(top, el("h3", "", subj.name), el("span", "subject-meta", "الكتاب • الوحدات • بنك الأسئلة • اختبارات • مركزية • فيديو • ألعاب"));
@@ -4130,10 +4702,15 @@ function doPost(e) {
       $(breadcrumbId).textContent = `${gradeName}  ›  ${TERM_LABELS[termId]}`;
       $(subjectNameId).textContent = activeSubject.name;
 
+      const resolvedActiveSubjId = resolveSubjectIdForTerm(activeSubject.id, termId);
+      if (QUESTION_BANK_SUBJECTS.has(resolvedActiveSubjId)) {
+        ensureSubjectBankLoaded(resolvedActiveSubjId, termId);
+      }
+
       const foldersGrid = $(foldersGridId);
       foldersGrid.innerHTML = "";
       FOLDERS.forEach((folder) => {
-        const items = getFolderItems(activeSubject.id, folder.key);
+        const items = getEffectiveFolderItems(activeSubject.id, folder.key, termId);
         const btn = el("button", `folder-card ${selectedFolderKey === folder.key ? "active" : ""}`);
         btn.type = "button";
         const head = el("div", "folder-card-head");
@@ -4147,7 +4724,14 @@ function doPost(e) {
       });
 
       const activeFolder = FOLDERS.find((f) => f.key === selectedFolderKey) || FOLDERS[0];
-      const items = getFolderItems(activeSubject.id, activeFolder.key);
+      const bankCacheEntry = _qbankCache.get(resolvedActiveSubjId);
+      const isBankLoading = Boolean(
+        QUESTION_BANK_SUBJECTS.has(resolvedActiveSubjId) &&
+        QB_FOLDERS.has(activeFolder.key) &&
+        bankCacheEntry &&
+        bankCacheEntry.status === "loading"
+      );
+      const items = getEffectiveFolderItems(activeSubject.id, activeFolder.key, termId);
       const contentCard = $(folderContentId);
       contentCard.innerHTML = "";
       if (activeSubject.id && activeSubject.id.startsWith("f1:")) {
@@ -4157,6 +4741,13 @@ function doPost(e) {
 
       if (activeFolder.key === "book") {
         renderInlineBookReader(items, contentCard);
+      }
+
+      if (isBankLoading) {
+        contentCard.appendChild(
+          el("div", "empty-folder", "⏳ جاري تحميل بنك الأسئلة لهذه المادة...")
+        );
+        return;
       }
 
       if (items.length === 0) {
@@ -4206,8 +4797,9 @@ function doPost(e) {
               actions.appendChild(link);
             }
           }
-          if (Array.isArray(item.questions) && item.questions.length > 0) {
-            const hwBtn = el("button", "btn btn-primary btn-sm", `حل واجب الدرس (${item.questions.length} سؤالاً)`);
+          if (item.bankSpec || (Array.isArray(item.questions) && item.questions.length > 0)) {
+            const hwLabel = item.bankSpec ? "حل واجب الدرس (10 أسئلة متجددة)" : `حل واجب الدرس (${item.questions.length} سؤالاً)`;
+            const hwBtn = el("button", "btn btn-primary btn-sm", hwLabel);
             hwBtn.type = "button";
             hwBtn.addEventListener("click", () => openQuizRunner({ ...item, mode: "bank" }));
             actions.appendChild(hwBtn);
@@ -4243,8 +4835,10 @@ function doPost(e) {
           playGameBtn.addEventListener("click", () => openGameRunner(item));
           actions.appendChild(playGameBtn);
         }
-        if ((mode === "quiz" || mode === "bank") && Array.isArray(item.questions) && item.questions.length > 0) {
-          const btnLabel = activeFolder.key === "central" ? "🏆 بدء الاختبار المركزي التفاعلي" : (mode === "bank" ? "فتح بنك الأسئلة التدريبي" : "بدء الاختبار التفاعلي");
+        if ((mode === "quiz" || mode === "bank") && (item.bankSpec || (Array.isArray(item.questions) && item.questions.length > 0))) {
+          const btnLabel = activeFolder.key === "central"
+            ? "🏆 بدء الاختبار المركزي التفاعلي"
+            : (mode === "bank" ? "فتح بنك الأسئلة التدريبي" : (activeFolder.key === "units" ? "حل واجب الدرس التفاعلي" : "بدء الاختبار التفاعلي"));
           const startBtn = el("button", "btn btn-primary btn-sm", btnLabel);
           startBtn.type = "button";
           startBtn.addEventListener("click", () => openQuizRunner({ ...item, mode }));
@@ -4302,7 +4896,7 @@ function doPost(e) {
 
     function shuffleQuestionOptionsCopy(q) {
       const opts = Array.isArray(q.options) ? q.options : [];
-      if (opts.length < 3 || typeof q.answer !== "number" || q.answer >= opts.length) return q;
+      if (opts.length < 2 || typeof q.answer !== "number" || q.answer < 0 || q.answer >= opts.length) return q;
       const indexed = opts.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
       for (let i = indexed.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -4315,25 +4909,43 @@ function doPost(e) {
       };
     }
 
-    function openQuizRunner(item) {
-      const rawQuestions = Array.isArray(item.questions) ? item.questions : [];
-      if (rawQuestions.length === 0) {
-        showToast("لا توجد أسئلة مضافة بعد", true);
-        return;
+    async function openQuizRunner(item) {
+      let questions = [];
+      let bankDrawInfo = null;
+      if (item && item.bankSpec) {
+        const entry = _qbankCache.get(item.bankSpec.subjectId);
+        if (!entry || entry.status === "loading") {
+          showToast("⏳ جاري تجهيز الأسئلة من البنك...");
+          await ensureSubjectBankLoaded(item.bankSpec.subjectId);
+        }
+        bankDrawInfo = drawBankQuestionsForAttempt(item, 10);
+        if (bankDrawInfo && Array.isArray(bankDrawInfo.questions) && bankDrawInfo.questions.length > 0) {
+          questions = bankDrawInfo.questions;
+        }
       }
-      const questions = rawQuestions.map(shuffleQuestionOptionsCopy);
+      if (questions.length === 0) {
+        const rawQuestions = Array.isArray(item && item.questions) ? item.questions : [];
+        if (rawQuestions.length === 0) {
+          showToast("لا توجد أسئلة مضافة بعد", true);
+          return;
+        }
+        questions = shuffleCopy(rawQuestions).map(shuffleQuestionOptionsCopy);
+      }
       app.quizSession = {
+        sourceItem: item,
         title: item.title,
         unit: item.unit || "",
         mode: item.mode === "bank" ? "bank" : "quiz",
+        isDynamicBank: Boolean(bankDrawInfo),
         questions,
         answers: new Array(questions.length).fill(null),
         checked: new Array(questions.length).fill(false),
         index: 0,
         finished: false
       };
-      $("quiz-mode-badge").textContent =
-        app.quizSession.mode === "bank" ? "بنك أسئلة تدريبي — تصحيح فوري" : "اختبار إلكتروني — النتيجة الفورية";
+      $("quiz-mode-badge").textContent = bankDrawInfo
+        ? `${app.quizSession.mode === "bank" ? "بنك أسئلة تدريبي" : "اختبار تفاعلي متجدد"} — 10 أسئلة عشوائية جديدة`
+        : (app.quizSession.mode === "bank" ? "بنك أسئلة تدريبي — تصحيح فوري" : "اختبار إلكتروني — النتيجة الفورية");
       $("quiz-modal-title").textContent = item.unit ? `${item.title} (${item.unit})` : item.title;
       $("quiz-runner-modal").classList.remove("hidden");
       renderQuizRunner();
@@ -4348,7 +4960,8 @@ function doPost(e) {
       if (app.studentCodeObj && app.studentCodeObj.label) {
         return String(app.studentCodeObj.label).trim();
       }
-      if (app.teacherLoggedIn) return "المعلم/ة";
+      if (app.adminLoggedIn) return app.data.adminName || "إدارة منصة ليان";
+      if (app.teacherObj && app.teacherObj.name) return String(app.teacherObj.name).trim();
       return "بطل منصة ليان";
     }
 
@@ -4447,9 +5060,9 @@ function doPost(e) {
         });
 
         const footer = el("div", "quiz-footer");
-        const retryBtn = el("button", "btn btn-primary", "إعادة المحاولة");
+        const retryBtn = el("button", "btn btn-primary", s.isDynamicBank ? "🔄 محاولة جديدة (أسئلة مختلفة)" : "إعادة المحاولة");
         retryBtn.type = "button";
-        retryBtn.addEventListener("click", () => openQuizRunner({ title: s.title, unit: s.unit, mode: s.mode, questions: s.questions }));
+        retryBtn.addEventListener("click", () => openQuizRunner(s.sourceItem || { title: s.title, unit: s.unit, mode: s.mode, questions: s.questions }));
         const closeBtn = el("button", "btn btn-outline", "إغلاق");
         closeBtn.type = "button";
         closeBtn.addEventListener("click", closeQuizRunner);
@@ -5228,12 +5841,14 @@ function doPost(e) {
     }
 
     function renderTeacherView() {
+      if (!app.adminLoggedIn) return;
       saveSession();
       document.querySelectorAll(".teacher-tabs .tab-btn").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === app.teacherActiveTab);
       });
-      ["meet", "content", "codes", "cloud", "settings"].forEach((tab) => {
-        $(`teacher-tab-${tab}`).classList.toggle("hidden", app.teacherActiveTab !== tab);
+      ["meet", "content", "codes", "teachers", "cloud", "settings"].forEach((tab) => {
+        const panel = $(`teacher-tab-${tab}`);
+        if (panel) panel.classList.toggle("hidden", app.teacherActiveTab !== tab);
       });
 
       if ($("t-cloud-sync-url")) $("t-cloud-sync-url").value = app.data.cloudSyncUrl || "";
@@ -5249,6 +5864,7 @@ function doPost(e) {
       $("t-meet-high").value = app.data.meet.highUrl || "";
 
       renderTeacherContentTab();
+      renderTeacherTeachersTab();
       renderTeacherCodesTab();
     }
 
@@ -5296,7 +5912,7 @@ function doPost(e) {
         pills.appendChild(el("span", "muted small", "لا توجد مواد في هذا الفصل."));
       } else {
         subjects.forEach((subj) => {
-          const total = getSubjectTotalItems(subj.id);
+          const total = getSubjectTotalItems(subj.id, app.teacherTermId);
           const btn = el(
             "button",
             `subject-pill ${subj.id === app.teacherSubjectId ? "active" : ""}`,
@@ -5440,8 +6056,196 @@ function doPost(e) {
       });
     }
 
+    function populateTeacherAssignSelect(selectEl, selectedVal = null) {
+      if (!selectEl) return;
+      const teachers = Array.isArray(app.data.teachers) ? app.data.teachers : [];
+      const curVal = selectedVal !== null ? selectedVal : selectEl.value;
+      selectEl.innerHTML = "";
+      const noneOpt = el("option", "", "بدون إسناد لمعلمة");
+      noneOpt.value = "";
+      selectEl.appendChild(noneOpt);
+      teachers.forEach((t) => {
+        const opt = el("option", "", t.active === false ? `${t.name} (موقوف)` : t.name);
+        opt.value = String(t.id);
+        selectEl.appendChild(opt);
+      });
+      if (curVal && teachers.some((t) => String(t.id) === String(curVal))) {
+        selectEl.value = String(curVal);
+      } else if (selectedVal === null && teachers.length > 0) {
+        const firstActive = teachers.find((t) => t.active !== false) || teachers[0];
+        selectEl.value = String(firstActive.id);
+      } else {
+        selectEl.value = "";
+      }
+    }
+
+    function renderTeacherTeachersTab() {
+      if (!app.adminLoggedIn) return;
+      const teachers = Array.isArray(app.data.teachers) ? app.data.teachers : [];
+      if ($("t-teachers-tab-btn")) {
+        $("t-teachers-tab-btn").textContent = `حسابات المعلمات (${teachers.length})`;
+      }
+      const list = $("t-teachers-list");
+      if (!list) return;
+      list.innerHTML = "";
+      if (teachers.length === 0) {
+        list.appendChild(el("div", "empty-folder", "لا توجد حسابات معلمات مضافة حالياً."));
+        return;
+      }
+      teachers.forEach((t) => {
+        const assignedCount = app.data.codes.filter((c) => String(c.teacherId || "") === String(t.id)).length;
+        const row = el("div", "code-row");
+        const meta = el("div", "code-meta");
+        const topLine = el("div", "topbar-actions");
+        topLine.append(
+          el("span", "code-badge", t.code),
+          el("strong", "", t.name),
+          el("span", `pill ${t.active !== false ? "pill-soft" : "pill-accent"}`, t.active !== false ? "مفعّلة" : "موقوفة"),
+          el("span", "pill pill-soft", `👩‍🏫 ${assignedCount} طالب/ة`)
+        );
+        const subLine = el("span", "muted small", `الدور: معلمة • المعرّف: ${t.id}`);
+        meta.append(topLine, subLine);
+
+        const actions = el("div", "code-actions");
+        const assignAllBtn = el("button", "btn btn-outline btn-sm", "إسناد جميع الطلاب لها");
+        assignAllBtn.type = "button";
+        assignAllBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
+          app.data.codes.forEach((c) => { c.teacherId = String(t.id); });
+          saveStore();
+          renderTeacherTeachersTab();
+          renderTeacherCodesTab();
+          showToast(`تم إسناد جميع الطلاب (${app.data.codes.length}) إلى ${t.name}`);
+        });
+
+        const copyBtn = el("button", "btn btn-outline btn-sm", "نسخ الرمز");
+        copyBtn.type = "button";
+        copyBtn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(t.code);
+            showToast(`تم نسخ رمز المعلمة: ${t.code}`);
+          } catch {
+            showToast(`رمز المعلمة: ${t.code}`);
+          }
+        });
+
+        const editBtn = el("button", "btn btn-outline btn-sm", "✏️ تعديل");
+        editBtn.type = "button";
+        editBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
+          $("edit-teacher-id").value = String(t.id);
+          $("edit-teacher-name").value = t.name || "";
+          $("edit-teacher-code").value = t.code || "";
+          $("edit-teacher-active").checked = t.active !== false;
+          $("edit-teacher-modal").classList.remove("hidden");
+        });
+
+        const toggleBtn = el("button", "btn btn-outline btn-sm", t.active !== false ? "إيقاف" : "تفعيل");
+        toggleBtn.type = "button";
+        toggleBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
+          t.active = t.active === false;
+          saveStore();
+          renderTeacherTeachersTab();
+          renderTeacherCodesTab();
+          showToast(t.active ? "تم تفعيل حساب المعلمة" : "تم إيقاف حساب المعلمة");
+        });
+
+        const delBtn = el("button", "btn btn-danger-soft btn-sm", "حذف");
+        delBtn.type = "button";
+        delBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
+          const idx = app.data.teachers.indexOf(t);
+          if (idx >= 0) app.data.teachers.splice(idx, 1);
+          app.data.codes.forEach((c) => {
+            if (String(c.teacherId || "") === String(t.id)) c.teacherId = "";
+          });
+          saveStore();
+          renderTeacherTeachersTab();
+          renderTeacherCodesTab();
+          showToast("تم حذف حساب المعلمة");
+        });
+
+        actions.append(assignAllBtn, copyBtn, editBtn, toggleBtn, delBtn);
+        row.append(meta, actions);
+        list.appendChild(row);
+      });
+    }
+
+    function renderTeacherPortalView() {
+      const teacher = app.teacherObj;
+      if (!teacher) return;
+      saveSession();
+      $("tp-welcome-title").textContent = `أهلاً بكِ، ${teacher.name} — بوابة المعلمة`;
+      $("tp-welcome-subtitle").textContent = `استعراض المحتوى الدراسي لجميع الصفوف، ومتابعة طلابكِ ودخول حصصهم المباشرة.`;
+
+      const filterSelect = $("tp-students-filter");
+      if (filterSelect && filterSelect.options.length === 0) {
+        const allOpt = el("option", "", "جميع الصفوف");
+        allOpt.value = "all";
+        filterSelect.appendChild(allOpt);
+        GRADES.forEach((g) => {
+          const opt = el("option", "", g.name);
+          opt.value = g.id;
+          filterSelect.appendChild(opt);
+        });
+      }
+      if (filterSelect) filterSelect.value = app.tpStudentsFilter || "all";
+
+      const assignedStudents = app.data.codes.filter(
+        (c) => String(c.teacherId || "") === String(teacher.id)
+      );
+      const qSearch = (app.tpStudentsSearch || "").trim().toLowerCase();
+      const visible = assignedStudents.filter((c) => {
+        if (app.tpStudentsFilter !== "all" && c.gradeId !== app.tpStudentsFilter) return false;
+        if (!qSearch) return true;
+        return String(c.label || "").toLowerCase().includes(qSearch);
+      });
+
+      $("tp-students-count").textContent =
+        visible.length === assignedStudents.length
+          ? `${assignedStudents.length} طالب وطالبة`
+          : `${visible.length} من ${assignedStudents.length}`;
+
+      const list = $("tp-students-list");
+      list.innerHTML = "";
+      if (visible.length === 0) {
+        list.appendChild(el("div", "empty-folder", "لا يوجد طلاب مطابقون للبحث أو الصف المحدد حالياً."));
+        return;
+      }
+
+      const gradeMap = Object.fromEntries(GRADES.map((g) => [g.id, g.name]));
+      visible.forEach((item) => {
+        const row = el("div", "code-row");
+        const meta = el("div", "code-meta");
+        const topLine = el("div", "topbar-actions");
+        topLine.append(
+          el("strong", "", item.label || "طالب"),
+          el("span", `pill ${item.active ? "pill-soft" : "pill-accent"}`, item.active ? "مفعّل" : "موقوف")
+        );
+        const subParts = [
+          gradeMap[item.gradeId] || item.gradeId,
+          TERM_LABELS[item.allowedTerm] || "الفصلين الأول والثاني"
+        ];
+        if (item.scheduleTime) subParts.push(`🕒 ${item.scheduleTime}`);
+        meta.append(topLine, el("span", "muted small", subParts.join(" • ")));
+
+        const actions = el("div", "code-actions");
+        const joinBtn = el("a", "btn btn-meet btn-sm", "🎥 دخول الحصة");
+        joinBtn.href = normalizeMeetUrl(item.meetUrl) || getMeetUrlForStage(GRADES.find((g) => g.id === item.gradeId)?.stageId || null);
+        joinBtn.target = "_blank";
+        joinBtn.rel = "noopener noreferrer";
+        actions.appendChild(joinBtn);
+        row.append(meta, actions);
+        list.appendChild(row);
+      });
+    }
+
     function renderTeacherCodesTab() {
+      if (!app.adminLoggedIn) return;
       $("t-codes-tab-btn").textContent = `حسابات الطلاب (${app.data.codes.length})`;
+      populateTeacherAssignSelect($("t-code-teacher"));
+      populateTeacherAssignSelect($("edit-code-teacher"));
 
       const gradeSelect = $("t-code-grade");
       if (gradeSelect.options.length === 0) {
@@ -5503,15 +6307,18 @@ function doPost(e) {
       }
 
       const gradeMap = Object.fromEntries(GRADES.map((g) => [g.id, g.name]));
+      const teacherMap = Object.fromEntries((app.data.teachers || []).map((t) => [String(t.id), t.name]));
       visibleCodes.forEach((item) => {
         const row = el("div", "code-row");
         const meta = el("div", "code-meta");
         const topLine = el("div", "topbar-actions");
         const hasPrivMeet = Boolean(normalizeMeetUrl(item.meetUrl));
+        const assignedTeacherName = item.teacherId ? (teacherMap[String(item.teacherId)] || "معلمة غير محددة") : "غير مسنَد";
         topLine.append(
           el("span", "code-badge", item.code),
           el("strong", "", item.label),
           el("span", `pill ${item.active ? "pill-soft" : "pill-accent"}`, item.active ? "مفعّل" : "موقوف"),
+          el("span", `pill ${item.teacherId ? "pill-soft" : ""}`, `👩‍🏫 ${assignedTeacherName}`),
           el("span", `pill ${hasPrivMeet ? "pill-soft" : ""}`, hasPrivMeet ? "🔒 غرفة خاصة" : "🌐 الرابط العام")
         );
         const subParts = [
@@ -5543,12 +6350,14 @@ function doPost(e) {
         const editBtn = el("button", "btn btn-outline btn-sm", "✏️ تعديل");
         editBtn.type = "button";
         editBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
           $("edit-code-id").value = String(item.id);
           $("edit-code-value").value = item.code || "";
           $("edit-code-label").value = item.label || "";
           $("edit-code-email").value = item.email || "";
           $("edit-code-grade").value = item.gradeId || "p1";
           $("edit-code-term").value = item.allowedTerm || "all";
+          populateTeacherAssignSelect($("edit-code-teacher"), String(item.teacherId || ""));
           if ($("edit-code-meet-url")) $("edit-code-meet-url").value = item.meetUrl || "";
           if ($("edit-code-schedule")) $("edit-code-schedule").value = item.scheduleTime || "";
           $("edit-code-active").checked = Boolean(item.active);
@@ -5558,19 +6367,23 @@ function doPost(e) {
         const toggleBtn = el("button", "btn btn-outline btn-sm", item.active ? "إيقاف" : "تفعيل");
         toggleBtn.type = "button";
         toggleBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
           item.active = !item.active;
           saveStore();
           renderTeacherCodesTab();
+          renderTeacherTeachersTab();
           showToast(item.active ? "تم تفعيل الحساب" : "تم إيقاف الحساب");
         });
 
         const delBtn = el("button", "btn btn-danger-soft btn-sm", "حذف");
         delBtn.type = "button";
         delBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
           const idx = app.data.codes.indexOf(item);
           if (idx >= 0) app.data.codes.splice(idx, 1);
           saveStore();
           renderTeacherCodesTab();
+          renderTeacherTeachersTab();
           showToast("تم حذف حساب الطالب");
         });
 
@@ -6376,10 +7189,16 @@ function doPost(e) {
     }
 
     function exportPublishableHtml() {
+      if (!app.adminLoggedIn) {
+        showToast("تصدير النسخة متاح لحساب الإدارة فقط", true);
+        return;
+      }
       const clone = document.documentElement.cloneNode(true);
       clone.querySelector("#landing-view").classList.remove("hidden");
       clone.querySelector("#student-view").classList.add("hidden");
       clone.querySelector("#teacher-view").classList.add("hidden");
+      const tpView = clone.querySelector("#teacher-portal-view");
+      if (tpView) tpView.classList.add("hidden");
       clone.querySelector("#teacher-browse-view").classList.add("hidden");
       clone.querySelector("#teacher-login-modal").classList.add("hidden");
       clone.querySelector("#quiz-runner-modal").classList.add("hidden");
@@ -6427,6 +7246,8 @@ function doPost(e) {
       clone.querySelector("#nav-split-btn").classList.remove("active");
       const ecModal = clone.querySelector("#edit-code-modal");
       if (ecModal) ecModal.classList.add("hidden");
+      const etModal = clone.querySelector("#edit-teacher-modal");
+      if (etModal) etModal.classList.add("hidden");
 
       const dirtyOnly = {};
       dirtyFolderKeys.forEach((k) => {
@@ -6434,7 +7255,10 @@ function doPost(e) {
       });
       const lightSeed = {
         version: app.data.version,
-        teacherPasscode: app.data.teacherPasscode,
+        adminName: app.data.adminName || "إدارة منصة ليان",
+        adminPasscode: app.data.adminPasscode || "Mahmoud77",
+        teacherPasscode: app.data.adminPasscode || "Mahmoud77",
+        teachers: Array.isArray(app.data.teachers) ? app.data.teachers : [],
         adminPhone: app.data.adminPhone,
         cloudSyncUrl: app.data.cloudSyncUrl || "",
         cloudUpdatedAt: Number(app.data.cloudUpdatedAt || Date.now()),
@@ -6693,20 +7517,30 @@ function doPost(e) {
 
     function bindEvents() {
       $("brand-home-btn").addEventListener("click", () => {
-        if (app.studentCodeObj) {
-          app.studentSubjectId = null;
-          renderStudentView();
-          setActiveView("student");
-        } else {
-          renderLanding();
-          setActiveView("landing");
+        renderLanding();
+        setActiveView("landing");
+      });
+
+      const goStudentHome = () => {
+        if (!app.studentCodeObj) return;
+        renderStudentView();
+        setActiveView("student");
+      };
+      $("nav-student-badge").addEventListener("click", goStudentHome);
+      $("nav-student-badge").addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          goStudentHome();
         }
       });
 
       $("nav-teacher-btn").addEventListener("click", () => {
-        if (app.teacherLoggedIn) {
+        if (app.adminLoggedIn) {
           renderTeacherView();
           setActiveView("teacher");
+        } else if (app.teacherObj) {
+          renderTeacherPortalView();
+          setActiveView("teacher-portal");
         } else {
           $("teacher-login-error").classList.add("hidden");
           $("teacher-passcode-input").value = "";
@@ -6776,22 +7610,45 @@ function doPost(e) {
           if (app.cloudSyncPromise) {
             try { await app.cloudSyncPromise; } catch {}
           }
-          const preFound = trimmed === app.data.teacherPasscode || app.data.codes.some(
-            (c) => c.code.toUpperCase() === trimmed.toUpperCase() || (c.email && c.email.trim().toLowerCase() === trimmed.toLowerCase())
-          );
+          const preFound = trimmed === app.data.adminPasscode
+            || (app.data.teachers || []).some((t) => String(t.code || "").trim() === trimmed)
+            || app.data.codes.some(
+              (c) => c.code.toUpperCase() === trimmed.toUpperCase() || (c.email && c.email.trim().toLowerCase() === trimmed.toLowerCase())
+            );
           if (!preFound) {
             await pullFromCloud({ force: true, silent: true });
           }
         }
 
-        if (trimmed === app.data.teacherPasscode) {
-          app.teacherLoggedIn = true;
+        if (trimmed === app.data.adminPasscode) {
+          app.adminLoggedIn = true;
+          app.teacherObj = null;
           app.studentCodeObj = null;
           if (inputEl) inputEl.value = "";
           if (closeModal) $("teacher-login-modal").classList.add("hidden");
           renderTeacherView();
           setActiveView("teacher");
-          showToast("تم دخول لوحة المعلم/ة");
+          showToast(`تم دخول ${app.data.adminName || "إدارة منصة ليان"}`);
+          return;
+        }
+
+        const foundTeacher = (app.data.teachers || []).find(
+          (t) => String(t.code || "").trim() === trimmed || String(t.code || "").trim().toUpperCase() === trimmed.toUpperCase()
+        );
+        if (foundTeacher) {
+          if (foundTeacher.active === false) {
+            errBox.textContent = "حساب المعلمة موقوف حالياً، يرجى التواصل مع إدارة منصة ليان";
+            errBox.classList.remove("hidden");
+            return;
+          }
+          app.teacherObj = foundTeacher;
+          app.adminLoggedIn = false;
+          app.studentCodeObj = null;
+          if (inputEl) inputEl.value = "";
+          if (closeModal) $("teacher-login-modal").classList.add("hidden");
+          renderTeacherPortalView();
+          setActiveView("teacher-portal");
+          showToast(`أهلاً بكِ ${foundTeacher.name} في منصة ليان`);
           return;
         }
 
@@ -6845,22 +7702,35 @@ function doPost(e) {
       });
 
       $("teacher-open-browse-btn").addEventListener("click", () => {
+        if (!app.adminLoggedIn && !app.teacherObj) return;
         app.browseSubjectId = null;
         renderTeacherBrowseView();
         setActiveView("teacher-browse");
       });
 
       $("nav-teacher-browse-btn").addEventListener("click", () => {
-        if (!app.teacherLoggedIn) return;
+        if (!app.adminLoggedIn && !app.teacherObj) return;
         app.browseSubjectId = null;
         renderTeacherBrowseView();
         setActiveView("teacher-browse");
       });
 
       $("browse-back-admin-btn").addEventListener("click", () => {
+        if (!app.adminLoggedIn) {
+          showToast("عذراً، لوحة الإدارة مخصصة لحساب الإدارة فقط", true);
+          return;
+        }
         renderTeacherView();
         setActiveView("teacher");
       });
+
+      if ($("browse-back-teacher-portal-btn")) {
+        $("browse-back-teacher-portal-btn").addEventListener("click", () => {
+          if (!app.teacherObj) return;
+          renderTeacherPortalView();
+          setActiveView("teacher-portal");
+        });
+      }
 
       $("browse-back-subjects").addEventListener("click", () => {
         app.browseSubjectId = null;
@@ -6868,6 +7738,10 @@ function doPost(e) {
       });
 
       $("browse-edit-subject-btn").addEventListener("click", () => {
+        if (!app.adminLoggedIn) {
+          showToast("التعديل متاح لحساب الإدارة فقط", true);
+          return;
+        }
         app.teacherStageId = app.browseStageId;
         app.teacherGradeId = app.browseGradeId;
         app.teacherTermId = app.browseTermId;
@@ -6884,11 +7758,47 @@ function doPost(e) {
       });
 
       $("teacher-logout-btn").addEventListener("click", () => {
-        app.teacherLoggedIn = false;
+        app.adminLoggedIn = false;
         renderLanding();
         setActiveView(app.studentCodeObj ? "student" : "landing");
-        showToast("تم تسجيل خروج المعلم/ة");
+        showToast("تم تسجيل خروج الإدارة");
       });
+
+      if ($("tp-open-browse-btn")) {
+        $("tp-open-browse-btn").addEventListener("click", () => {
+          if (!app.teacherObj) return;
+          app.browseSubjectId = null;
+          renderTeacherBrowseView();
+          setActiveView("teacher-browse");
+        });
+      }
+      if ($("tp-preview-home")) {
+        $("tp-preview-home").addEventListener("click", () => {
+          renderLanding();
+          setActiveView("landing");
+        });
+      }
+      if ($("tp-logout-btn")) {
+        $("tp-logout-btn").addEventListener("click", () => {
+          app.teacherObj = null;
+          renderLanding();
+          setActiveView(app.studentCodeObj ? "student" : "landing");
+          showToast("تم تسجيل خروج المعلمة");
+        });
+      }
+      if ($("tp-students-search")) {
+        $("tp-students-search").addEventListener("input", (e) => {
+          app.tpStudentsSearch = e.target.value;
+          renderTeacherPortalView();
+        });
+      }
+      if ($("tp-students-filter")) {
+        $("tp-students-filter").addEventListener("change", (e) => {
+          app.tpStudentsFilter = e.target.value;
+          renderTeacherPortalView();
+          saveSession();
+        });
+      }
 
       $("teacher-export-html-btn").addEventListener("click", exportPublishableHtml);
 
@@ -6901,6 +7811,7 @@ function doPost(e) {
 
       $("teacher-meet-form").addEventListener("submit", (e) => {
         e.preventDefault();
+        if (!app.adminLoggedIn) return;
         const url = $("t-meet-url").value.trim();
         if (!isValidHttpUrl(url)) {
           showToast("يرجى إدخال رابط Google Meet صحيح", true);
@@ -6939,6 +7850,7 @@ function doPost(e) {
 
       $("t-add-subject-form").addEventListener("submit", (e) => {
         e.preventDefault();
+        if (!app.adminLoggedIn) return;
         const name = $("t-new-subject-name").value.trim();
         if (!name) return;
         const list = ensureCustomSubjectsMutable(app.teacherGradeId, app.teacherTermId);
@@ -6952,7 +7864,7 @@ function doPost(e) {
       });
 
       $("t-delete-subject-btn").addEventListener("click", () => {
-        if (!app.teacherSubjectId) return;
+        if (!app.adminLoggedIn || !app.teacherSubjectId) return;
         const list = ensureCustomSubjectsMutable(app.teacherGradeId, app.teacherTermId);
         const idx = list.findIndex((s) => s.id === app.teacherSubjectId);
         if (idx >= 0) list.splice(idx, 1);
@@ -7112,6 +8024,10 @@ function doPost(e) {
 
       $("t-edit-code-form").addEventListener("submit", (e) => {
         e.preventDefault();
+        if (!app.adminLoggedIn) {
+          showToast("هذه الصلاحية لإدارة منصة ليان فقط", true);
+          return;
+        }
         const idNum = Number($("edit-code-id").value);
         const item = app.data.codes.find((c) => Number(c.id) === idNum);
         if (!item) return;
@@ -7121,6 +8037,7 @@ function doPost(e) {
         const rawMeet = $("edit-code-meet-url") ? $("edit-code-meet-url").value.trim() : "";
         const nextMeetUrl = rawMeet ? normalizeMeetUrl(rawMeet) : "";
         const nextSchedule = $("edit-code-schedule") ? $("edit-code-schedule").value.trim() : "";
+        const nextTeacherId = $("edit-code-teacher") ? $("edit-code-teacher").value : "";
         if (!nextCode || !nextLabel) {
           showToast("يرجى إدخال الرمز والاسم التعريفي", true);
           return;
@@ -7142,22 +8059,29 @@ function doPost(e) {
         item.email = nextEmail;
         item.gradeId = $("edit-code-grade").value;
         item.allowedTerm = $("edit-code-term").value;
+        item.teacherId = nextTeacherId;
         item.meetUrl = nextMeetUrl;
         item.scheduleTime = nextSchedule;
         item.active = $("edit-code-active").checked;
         saveStore();
         closeEditCodeModal();
         renderTeacherCodesTab();
+        renderTeacherTeachersTab();
         showToast("تم تعديل حساب الطالب وحفظه بنجاح");
       });
 
       $("t-create-code-form").addEventListener("submit", (e) => {
         e.preventDefault();
+        if (!app.adminLoggedIn) {
+          showToast("هذه الصلاحية لإدارة منصة ليان فقط", true);
+          return;
+        }
         let code = $("t-code-value").value.trim().toUpperCase();
         let label = $("t-code-label").value.trim();
         const email = ($("t-code-email") ? $("t-code-email").value : "").trim().toLowerCase();
         const gradeId = $("t-code-grade").value;
         const allowedTerm = $("t-code-term").value;
+        const teacherId = $("t-code-teacher") ? $("t-code-teacher").value : (app.data.teachers[0]?.id || "");
         const rawMeet = $("t-code-meet-url") ? $("t-code-meet-url").value.trim() : "";
         const meetUrl = rawMeet ? normalizeMeetUrl(rawMeet) : "";
         const scheduleTime = $("t-code-schedule") ? $("t-code-schedule").value.trim() : "";
@@ -7194,6 +8118,7 @@ function doPost(e) {
           email,
           gradeId,
           allowedTerm,
+          teacherId,
           meetUrl,
           scheduleTime,
           active: true
@@ -7205,14 +8130,101 @@ function doPost(e) {
         if ($("t-code-meet-url")) $("t-code-meet-url").value = "";
         if ($("t-code-schedule")) $("t-code-schedule").value = "";
         renderTeacherCodesTab();
+        renderTeacherTeachersTab();
         showToast(`تمت إضافة حساب الطالب (${code}) بنجاح`);
       });
 
+      if ($("t-generate-teacher-code-btn")) {
+        $("t-generate-teacher-code-btn").addEventListener("click", () => {
+          $("t-teacher-code").value = `T-${Math.floor(1000 + Math.random() * 9000)}`;
+        });
+      }
+      if ($("t-create-teacher-form")) {
+        $("t-create-teacher-form").addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (!app.adminLoggedIn) {
+            showToast("هذه الصلاحية لإدارة منصة ليان فقط", true);
+            return;
+          }
+          const name = $("t-teacher-name").value.trim();
+          const code = $("t-teacher-code").value.trim();
+          if (!name || !code) {
+            showToast("يرجى إدخال اسم المعلمة ورمز الدخول", true);
+            return;
+          }
+          if (code === app.data.adminPasscode) {
+            showToast("لا يمكن استخدام رمز الإدارة كرمز معلمة", true);
+            return;
+          }
+          if ((app.data.teachers || []).some((t) => String(t.code || "").trim().toUpperCase() === code.toUpperCase())
+            || app.data.codes.some((c) => String(c.code || "").trim().toUpperCase() === code.toUpperCase())) {
+            showToast("هذا الرمز مستخدم بالفعل لحساب آخر", true);
+            return;
+          }
+          app.data.teachers.push({
+            id: `teacher_${Date.now()}`,
+            name,
+            code,
+            role: "teacher",
+            active: true
+          });
+          saveStore();
+          $("t-teacher-name").value = "";
+          $("t-teacher-code").value = "";
+          renderTeacherTeachersTab();
+          renderTeacherCodesTab();
+          showToast(`تمت إضافة حساب المعلمة (${name}) بنجاح`);
+        });
+      }
+
+      const closeEditTeacherModal = () => $("edit-teacher-modal") && $("edit-teacher-modal").classList.add("hidden");
+      if ($("edit-teacher-close")) $("edit-teacher-close").addEventListener("click", closeEditTeacherModal);
+      if ($("edit-teacher-cancel")) $("edit-teacher-cancel").addEventListener("click", closeEditTeacherModal);
+      if ($("edit-teacher-backdrop")) $("edit-teacher-backdrop").addEventListener("click", closeEditTeacherModal);
+      if ($("t-edit-teacher-form")) {
+        $("t-edit-teacher-form").addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (!app.adminLoggedIn) {
+            showToast("هذه الصلاحية لإدارة منصة ليان فقط", true);
+            return;
+          }
+          const tid = $("edit-teacher-id").value;
+          const t = (app.data.teachers || []).find((x) => String(x.id) === String(tid));
+          if (!t) return;
+          const nextName = $("edit-teacher-name").value.trim();
+          const nextCode = $("edit-teacher-code").value.trim();
+          if (!nextName || !nextCode) {
+            showToast("يرجى إدخال الاسم والرمز", true);
+            return;
+          }
+          if (nextCode === app.data.adminPasscode) {
+            showToast("لا يمكن استخدام رمز الإدارة كرمز معلمة", true);
+            return;
+          }
+          if ((app.data.teachers || []).some((x) => String(x.id) !== String(tid) && String(x.code || "").trim().toUpperCase() === nextCode.toUpperCase())) {
+            showToast("هذا الرمز مستخدم لمعلمة أخرى بالفعل", true);
+            return;
+          }
+          t.name = nextName;
+          t.code = nextCode;
+          t.active = $("edit-teacher-active").checked;
+          saveStore();
+          closeEditTeacherModal();
+          renderTeacherTeachersTab();
+          renderTeacherCodesTab();
+          showToast("تم تعديل بيانات المعلمة بنجاح");
+        });
+      }
+
       $("teacher-passcode-form").addEventListener("submit", (e) => {
         e.preventDefault();
+        if (!app.adminLoggedIn) {
+          showToast("هذه الصلاحية لإدارة منصة ليان فقط", true);
+          return;
+        }
         const cur = $("t-current-passcode").value;
         const next = $("t-new-passcode").value.trim();
-        if (cur !== app.data.teacherPasscode) {
+        if (cur !== app.data.adminPasscode) {
           showToast("الرمز الحالي غير صحيح", true);
           return;
         }
@@ -7220,11 +8232,12 @@ function doPost(e) {
           showToast("الرمز الجديد يجب أن يكون 4 أحرف على الأقل", true);
           return;
         }
+        app.data.adminPasscode = next;
         app.data.teacherPasscode = next;
         saveStore();
         $("t-current-passcode").value = "";
         $("t-new-passcode").value = "";
-        showToast("تم تحديث رمز المعلم/ة بنجاح");
+        showToast("تم تحديث رمز الإدارة بنجاح");
       });
 
       if ($("t-sync-goto-cloud-btn")) {
@@ -7249,6 +8262,7 @@ function doPost(e) {
       if ($("t-cloud-sync-form")) {
         $("t-cloud-sync-form").addEventListener("submit", async (e) => {
           e.preventDefault();
+          if (!app.adminLoggedIn) return;
           const u = $("t-cloud-sync-url").value.trim();
           if (u && !isValidHttpUrl(u)) {
             showToast("يرجى إدخال رابط https صحيح من Google Apps Script", true);
@@ -7306,6 +8320,7 @@ function doPost(e) {
       }
 
       $("t-reset-local-btn").addEventListener("click", () => {
+        if (!app.adminLoggedIn) return;
         localStorage.removeItem(STORAGE_KEY);
         localStorage.removeItem(OVERLAY_KEY);
         dirtyFolderKeys.clear();

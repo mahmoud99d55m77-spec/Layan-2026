@@ -1,0 +1,4483 @@
+{
+  "metadata": {
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الرابع الابتدائي",
+    "semester": 2,
+    "subject": "اللغة الإنجليزية",
+    "sourceBook": "Top Goal 1",
+    "totalQuestions": 312
+  },
+  "units": [
+    {
+      "title": "Unit 5: Outdoor Fun (متعة في الهواء الطلق)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Nature Places (مفردات: أماكن في الطبيعة)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u5-l1-q001",
+              "question": "An ___ has water all around it.",
+              "choices": [
+                "desert",
+                "cave",
+                "countryside",
+                "island"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي island وتعني «جزيرة».",
+              "difficulty": "easy",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q002",
+              "question": "Many tall trees grow in the ___.",
+              "choices": [
+                "mountain",
+                "lake",
+                "forest",
+                "waterfall"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي forest وتعني «غابة».",
+              "difficulty": "easy",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q003",
+              "question": "What does \"countryside\" mean?",
+              "choices": [
+                "تل",
+                "حقل",
+                "أرض / يابسة",
+                "الريف"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة countryside تعني «الريف».",
+              "difficulty": "medium",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q004",
+              "question": "Choose the correct word: The ___ is very high; its top is in the clouds.",
+              "choices": [
+                "desert",
+                "island",
+                "lake",
+                "mountain"
+              ],
+              "correctIndex": 3,
+              "explanation": "نكمل بـ mountain لأنها تعني «جبل» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q005",
+              "question": "Which word means «شلال»?",
+              "choices": [
+                "waterfall",
+                "lake",
+                "island",
+                "mountain"
+              ],
+              "correctIndex": 0,
+              "explanation": "«شلال» بالإنجليزية هي waterfall.",
+              "difficulty": "easy",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q006",
+              "question": "True or false: \"land\" means «أرض / يابسة».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، land تعني «أرض / يابسة».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q007",
+              "question": "Which word means «تل»?",
+              "choices": [
+                "Earth",
+                "forest",
+                "hill",
+                "land"
+              ],
+              "correctIndex": 2,
+              "explanation": "«تل» بالإنجليزية هي hill.",
+              "difficulty": "hard",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q008",
+              "question": "Farmers grow wheat in the ___.",
+              "choices": [
+                "Earth",
+                "land",
+                "field",
+                "hill"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي field وتعني «حقل».",
+              "difficulty": "hard",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q009",
+              "question": "What does \"lake\" mean?",
+              "choices": [
+                "كهف",
+                "جزيرة",
+                "بحيرة",
+                "صحراء"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة lake تعني «بحيرة».",
+              "difficulty": "easy",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q010",
+              "question": "Which word means «صحراء»?",
+              "choices": [
+                "field",
+                "desert",
+                "countryside",
+                "cave"
+              ],
+              "correctIndex": 1,
+              "explanation": "«صحراء» بالإنجليزية هي desert.",
+              "difficulty": "medium",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q011",
+              "question": "Choose the correct word: Bears sleep in a dark ___ in winter.",
+              "choices": [
+                "hill",
+                "cave",
+                "field",
+                "countryside"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ cave لأنها تعني «كهف» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الطبيعة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l1-q012",
+              "question": "What does \"Earth\" mean?",
+              "choices": [
+                "جبل",
+                "غابة",
+                "شلال",
+                "كوكب الأرض"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة Earth تعني «كوكب الأرض».",
+              "difficulty": "easy",
+              "skill": "مفردات الطبيعة"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Verb + to Infinitive vs. Verb + -ing (قواعد: الفعل مع to والمصدر أو ing)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u5-l2-q001",
+              "question": "He forgot ___ his swimsuit.",
+              "choices": [
+                "bring",
+                "to bring",
+                "bringing bring",
+                "brings"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد forgot نستخدم to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q002",
+              "question": "I hate ___ near the waterfall. It is scary.",
+              "choices": [
+                "swimming",
+                "swims",
+                "swim to",
+                "swam"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد hate نستخدم الفعل مضافًا إليه ing.",
+              "difficulty": "easy",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q003",
+              "question": "I tried ___ the cave, but it was too dark.",
+              "choices": [
+                "explores",
+                "exploring explore",
+                "explore",
+                "to explore"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد tried نستخدم to + الفعل الأساسي بمعنى حاولت أن.",
+              "difficulty": "hard",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q004",
+              "question": "True or false: \"walking\" is the Simple Past of \"walk\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، walking صيغة ing من walk، والماضي هو walked.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q005",
+              "question": "She prefers ___ in the desert. (walk)",
+              "choices": [
+                "walking",
+                "walk to",
+                "walked",
+                "walks"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد prefers نستخدم الفعل مضافًا إليه ing.",
+              "difficulty": "medium",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q006",
+              "question": "Choose the correct sentence with \"finished\".",
+              "choices": [
+                "They finished to hike in the mountains.",
+                "They finished hikes in the mountains.",
+                "They finished hiking in the mountains.",
+                "They finished hike in the mountains."
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد finished نستخدم الفعل مضافًا إليه ing.",
+              "difficulty": "medium",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q007",
+              "question": "She wants ___ the day in the countryside.",
+              "choices": [
+                "spending spend",
+                "spend",
+                "to spend",
+                "spends"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد wants نستخدم to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q008",
+              "question": "I decided ___ to the countryside last week.",
+              "choices": [
+                "goes",
+                "go",
+                "going go",
+                "to go"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد decided نستخدم to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q009",
+              "question": "We need ___ a flag for the game.",
+              "choices": [
+                "finding find",
+                "finds",
+                "find",
+                "to find"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد need نستخدم to + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q010",
+              "question": "They enjoy ___ in the lake.",
+              "choices": [
+                "swims",
+                "swimming",
+                "swim to",
+                "swam"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد enjoy نستخدم الفعل مضافًا إليه ing.",
+              "difficulty": "easy",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q011",
+              "question": "Choose the correct sentence with \"decided\".",
+              "choices": [
+                "We decided to having lunch near the lake.",
+                "We decided have lunch near the lake.",
+                "We decided having lunch near the lake.",
+                "We decided to have lunch near the lake."
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد decided نستخدم to + الفعل الأساسي.",
+              "difficulty": "hard",
+              "skill": "Verb + to / -ing"
+            },
+            {
+              "id": "g4-eng-s2-u5-l2-q012",
+              "question": "We love ___ around the lake.",
+              "choices": [
+                "walking",
+                "walk to",
+                "walked",
+                "walks"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد love نستخدم الفعل مضافًا إليه ing.",
+              "difficulty": "easy",
+              "skill": "Verb + to / -ing"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: The Flag Hunt (القصة والاستماع: البحث عن العلم)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u5-l3-q001",
+              "question": "Which sentence is correct about riding a horse?",
+              "choices": [
+                "I tried rides a horse, but it was difficult.",
+                "I tried to riding a horse, but it was difficult.",
+                "I tried ride a horse, but it was difficult.",
+                "I tried to ride a horse, but it was difficult."
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد tried نستخدم to + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q002",
+              "question": "Read: \"Thank you! said Jose and Logan.\" Jose and Logan were ___.",
+              "choices": [
+                "angry",
+                "afraid",
+                "tired",
+                "thankful"
+              ],
+              "correctIndex": 3,
+              "explanation": "قول شكرًا يدل على الامتنان.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q003",
+              "question": "Read: \"The blue team closed their backpack so the flags would not fall.\" Why did they close the backpack?",
+              "choices": [
+                "To sleep",
+                "To hide from rain",
+                "So the flags would not fall",
+                "To carry water"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يعلل إغلاق الحقيبة بعدم سقوط الأعلام.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q004",
+              "question": "Read: \"The yellow team found four flags. The blue team found only one.\" Which team won?",
+              "choices": [
+                "No team",
+                "The blue team",
+                "Both teams",
+                "The yellow team"
+              ],
+              "correctIndex": 3,
+              "explanation": "الفريق الأصفر وجد أعلامًا أكثر ففاز.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q005",
+              "question": "Read: \"Daniel visited a forest on his vacation. He did not visit a waterfall.\" Daniel visited a ___.",
+              "choices": [
+                "forest",
+                "waterfall",
+                "desert",
+                "island"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يثبت الغابة وينفي الشلال.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q006",
+              "question": "Read: \"Jack likes going to the mountains. He loves climbing.\" Jack loves ___.",
+              "choices": [
+                "sleeping",
+                "swimming",
+                "climbing",
+                "fishing"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إنه يحب التسلق.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q007",
+              "question": "Read: \"Jack went fishing every day on vacation.\" How often did Jack go fishing?",
+              "choices": [
+                "On Fridays only",
+                "Every day",
+                "Once",
+                "Never"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر كل يوم.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q008",
+              "question": "Read: \"The children were going to have a flag hunt in the forest.\" Where was the flag hunt?",
+              "choices": [
+                "In a cave",
+                "On the beach",
+                "In the forest",
+                "At school"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إن البحث عن العلم في الغابة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q009",
+              "question": "Read: \"Logan and Jose gave a flag to the blue team.\" Logan and Jose were ___.",
+              "choices": [
+                "kind",
+                "lazy",
+                "mean",
+                "angry"
+              ],
+              "correctIndex": 0,
+              "explanation": "إعطاء العلم للفريق الآخر يدل على اللطف.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q010",
+              "question": "Read: \"We need to pick up our trash in the forest.\" Picking up trash keeps the forest ___.",
+              "choices": [
+                "dirty",
+                "clean",
+                "noisy",
+                "dark"
+              ],
+              "correctIndex": 1,
+              "explanation": "جمع القمامة يحافظ على نظافة الغابة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q011",
+              "question": "Read: \"It was boring and difficult, but also exciting and fun.\" The activity was ___.",
+              "choices": [
+                "very easy",
+                "exciting and fun",
+                "only boring",
+                "dangerous"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يصف النشاط بأنه مثير وممتع أيضًا.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u5-l3-q012",
+              "question": "True or false: A flag hunt is a game where teams look for flags.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، البحث عن العلم لعبة تبحث فيها الفرق عن الأعلام.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Describing Nature (مفردات: وصف الطبيعة)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u5-l4-q001",
+              "question": "True or false: \"theme park\" means «مدينة ملاهٍ».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، theme park تعني «مدينة ملاهٍ».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q002",
+              "question": "What does \"deep\" mean?",
+              "choices": [
+                "جاف",
+                "عميق",
+                "صلب / قاسٍ",
+                "عالٍ / مرتفع"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة deep تعني «عميق».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q003",
+              "question": "The forest is ___ to our house; we walk there.",
+              "choices": [
+                "snail",
+                "ground",
+                "close",
+                "low"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي close وتعني «قريب».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q004",
+              "question": "What does \"far\" mean?",
+              "choices": [
+                "بعيد",
+                "حلزون",
+                "قريب",
+                "منخفض"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة far تعني «بعيد».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q005",
+              "question": "Choose the correct word: A ___ moves very slowly with its shell.",
+              "choices": [
+                "scary",
+                "safe",
+                "ground",
+                "snail"
+              ],
+              "correctIndex": 3,
+              "explanation": "نكمل بـ snail لأنها تعني «حلزون» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q006",
+              "question": "This beach is ___ for children to swim.",
+              "choices": [
+                "safe",
+                "theme park",
+                "scary",
+                "deep"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي safe وتعني «آمن».",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q007",
+              "question": "Which word means «مخيف»?",
+              "choices": [
+                "theme park",
+                "hard",
+                "scary",
+                "deep"
+              ],
+              "correctIndex": 2,
+              "explanation": "«مخيف» بالإنجليزية هي scary.",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q008",
+              "question": "The rock is ___; you cannot break it.",
+              "choices": [
+                "far",
+                "dry",
+                "high",
+                "hard"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي hard وتعني «صلب / قاسٍ».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q009",
+              "question": "Which word means «جاف»?",
+              "choices": [
+                "close",
+                "far",
+                "high",
+                "dry"
+              ],
+              "correctIndex": 3,
+              "explanation": "«جاف» بالإنجليزية هي dry.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q010",
+              "question": "Choose the correct word: The mountain is 3,000 meters ___.",
+              "choices": [
+                "far",
+                "high",
+                "low",
+                "close"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ high لأنها تعني «عالٍ / مرتفع» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q011",
+              "question": "Which word means «منخفض»?",
+              "choices": [
+                "low",
+                "safe",
+                "snail",
+                "ground"
+              ],
+              "correctIndex": 0,
+              "explanation": "«منخفض» بالإنجليزية هي low.",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u5-l4-q012",
+              "question": "What does \"ground\" mean?",
+              "choices": [
+                "مخيف",
+                "الأرض / سطح الأرض",
+                "آمن",
+                "مدينة ملاهٍ"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة ground تعني «الأرض / سطح الأرض».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Could / Couldn't for Past Ability (قواعد: Could للقدرة في الماضي)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u5-l5-q001",
+              "question": "Could you run fast when you were five? — Yes, I ___.",
+              "choices": [
+                "couldn't",
+                "can yesterday",
+                "could",
+                "am"
+              ],
+              "correctIndex": 2,
+              "explanation": "الإجابة القصيرة المثبتة Yes, I could.",
+              "difficulty": "easy",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q002",
+              "question": "When we were at summer camp, we were strong and healthy, so we ___ walk in the forest every day.",
+              "choices": [
+                "couldn't",
+                "could",
+                "can yesterday",
+                "are"
+              ],
+              "correctIndex": 1,
+              "explanation": "القدرة في الماضي بـ could.",
+              "difficulty": "easy",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q003",
+              "question": "Could they climb the mountain? — No, they ___ because it was too high.",
+              "choices": [
+                "couldn't",
+                "could",
+                "can't yesterday",
+                "aren't"
+              ],
+              "correctIndex": 0,
+              "explanation": "الإجابة المنفية No, they couldn't.",
+              "difficulty": "easy",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q004",
+              "question": "I ___ ride a horse when I was five. It was too difficult.",
+              "choices": [
+                "could",
+                "couldn't",
+                "can",
+                "am not ride"
+              ],
+              "correctIndex": 1,
+              "explanation": "عدم القدرة في الماضي بـ couldn't.",
+              "difficulty": "easy",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q005",
+              "question": "When I was a baby, I ___ talk.",
+              "choices": [
+                "could",
+                "couldn't",
+                "am",
+                "can"
+              ],
+              "correctIndex": 1,
+              "explanation": "الرضيع لا يستطيع الكلام: couldn't talk.",
+              "difficulty": "hard",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q006",
+              "question": "She ___ swim when she was three, but now she can.",
+              "choices": [
+                "is",
+                "couldn't",
+                "can",
+                "could"
+              ],
+              "correctIndex": 1,
+              "explanation": "عدم القدرة في الماضي بـ couldn't.",
+              "difficulty": "easy",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q007",
+              "question": "Choose the correct sentence about sleeping outside.",
+              "choices": [
+                "They couldn't to sleep outside because it was noisy.",
+                "They don't could sleep outside yesterday.",
+                "They couldn't slept outside because it was noisy.",
+                "They couldn't sleep outside because it was noisy."
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد couldn't يأتي الفعل الأساسي sleep.",
+              "difficulty": "medium",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q008",
+              "question": "True or false: \"could\" talks about past ability.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، could تستخدم للقدرة في الماضي.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q009",
+              "question": "___ you swim when you were five?",
+              "choices": [
+                "Can yesterday",
+                "Are",
+                "Do swim",
+                "Could"
+              ],
+              "correctIndex": 3,
+              "explanation": "نسأل عن القدرة في الماضي بـ Could you...?",
+              "difficulty": "medium",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q010",
+              "question": "He was an athlete fifty years ago. He ___ run very fast.",
+              "choices": [
+                "couldn't",
+                "could",
+                "can yesterday",
+                "is"
+              ],
+              "correctIndex": 1,
+              "explanation": "القدرة في الماضي بـ could.",
+              "difficulty": "medium",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q011",
+              "question": "Choose the correct sentence about past ability with a bike.",
+              "choices": [
+                "I could rode a bike when I was six.",
+                "I could to ride a bike when I was six.",
+                "I could ride a bike when I was six.",
+                "I could riding a bike when I was six."
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد could يأتي الفعل الأساسي ride.",
+              "difficulty": "easy",
+              "skill": "Could للقدرة في الماضي"
+            },
+            {
+              "id": "g4-eng-s2-u5-l5-q012",
+              "question": "We ___ take a boat to the island because the sea was rough.",
+              "choices": [
+                "couldn't",
+                "can",
+                "are not take",
+                "could"
+              ],
+              "correctIndex": 0,
+              "explanation": "عدم القدرة في الماضي بـ couldn't.",
+              "difficulty": "medium",
+              "skill": "Could للقدرة في الماضي"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: A Vacation Blog and Qiddiya (القراءة والكتابة: مدونة إجازة والقدية)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u5-l6-q001",
+              "question": "True or false: Qiddiya is far from Riyadh, near the Red Sea.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، القدية مدينة جديدة قرب الرياض.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q002",
+              "question": "Read: \"The roller coaster will go very fast. It is scary and fun.\" The roller coaster is ___.",
+              "choices": [
+                "fast, scary and fun",
+                "slow and boring",
+                "under water",
+                "small and quiet"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يصف الأفعوانية بأنها سريعة ومخيفة وممتعة.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q003",
+              "question": "Read: \"They want to go back next summer.\" When do they want to go back?",
+              "choices": [
+                "Never",
+                "Next summer",
+                "Tomorrow",
+                "Next winter"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر الصيف القادم.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q004",
+              "question": "Read: \"Omar went to the beach on vacation. He could swim and play in the sand.\" Where did Omar go?",
+              "choices": [
+                "To a cave",
+                "To the mountains",
+                "To the beach",
+                "To a theme park"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إن عمر ذهب إلى الشاطئ.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q005",
+              "question": "Which word belongs to the \"un-\" family meaning \"not\"?",
+              "choices": [
+                "unhappy",
+                "under",
+                "uncle",
+                "unit"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة unhappy تعني غير سعيد وبادئتها un بمعنى النفي.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q006",
+              "question": "Complete: The ___ king is in the spring. (word family -ing)",
+              "choices": [
+                "kite",
+                "kind",
+                "kick",
+                "king"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة king من عائلة ing الصوتية.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q007",
+              "question": "Read: \"The Dragon Ball theme park will have a huge roller coaster.\" The park will have a ___.",
+              "choices": [
+                "forest",
+                "waterfall",
+                "lake",
+                "roller coaster"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أفعوانية ضخمة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q008",
+              "question": "Read: \"When it rained, they played board games inside.\" What did they do when it rained?",
+              "choices": [
+                "Played board games inside",
+                "Swam in the lake",
+                "Went fishing",
+                "Climbed a hill"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر لعب الألعاب اللوحية في الداخل.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q009",
+              "question": "Which is the best first sentence for a vacation blog?",
+              "choices": [
+                "Math is on Monday.",
+                "The cat is black.",
+                "Last summer, I went to the beach with my family.",
+                "I like my school bag."
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الأولى المناسبة تقدم موضوع الإجازة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q010",
+              "question": "Read: \"A new theme park is coming to Qiddiya, near Riyadh.\" Qiddiya is near ___.",
+              "choices": [
+                "the sea",
+                "AlUla",
+                "Riyadh",
+                "the desert of Egypt"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إن القدية قرب الرياض.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q011",
+              "question": "Read: \"Visitors want to have an adventure like Goku.\" Visitors want an ___.",
+              "choices": [
+                "lesson",
+                "exam",
+                "adventure",
+                "homework"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر أن الزوار يريدون مغامرة.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u5-l6-q012",
+              "question": "Which word is an -ing verb form?",
+              "choices": [
+                "ring",
+                "king",
+                "swimming",
+                "spring"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة swimming صيغة فعل بـ ing، أما البقية فأسماء تنتهي بحروف ing فقط.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: House Accidents (حوادث منزلية)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Health Problems (مفردات: مشكلات صحية)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u6-l1-q001",
+              "question": "What does \"cough\" mean?",
+              "choices": [
+                "سعال / يكح",
+                "مريض",
+                "سقوط / يقع",
+                "يؤلم / يصاب"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة cough تعني «سعال / يكح».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q002",
+              "question": "His ear hurts; he has an ___.",
+              "choices": [
+                "stomachache",
+                "toothache",
+                "earache",
+                "cough"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي earache وتعني «ألم في الأذن».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q003",
+              "question": "My ___ hurts when I carry heavy bags.",
+              "choices": [
+                "ill",
+                "X-ray",
+                "headache",
+                "back"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي back وتعني «ظهر».",
+              "difficulty": "hard",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q004",
+              "question": "Which word means «ألم في الأسنان»?",
+              "choices": [
+                "stomachache",
+                "toothache",
+                "fall",
+                "cough"
+              ],
+              "correctIndex": 1,
+              "explanation": "«ألم في الأسنان» بالإنجليزية هي toothache.",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q005",
+              "question": "Choose the correct word: I ate too much; I have a ___.",
+              "choices": [
+                "fall",
+                "stomachache",
+                "hurt",
+                "cough"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ stomachache لأنها تعني «ألم في المعدة» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q006",
+              "question": "What does \"cut\" mean?",
+              "choices": [
+                "جرح / يقطع",
+                "مريض",
+                "أشعة سينية",
+                "ظهر"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة cut تعني «جرح / يقطع».",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q007",
+              "question": "True or false: \"ill\" means «صداع».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، ill تعني «مريض» وليس «صداع».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q008",
+              "question": "Be careful! You might ___ off the chair.",
+              "choices": [
+                "cut",
+                "hurt",
+                "fall",
+                "sick"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي fall وتعني «سقوط / يقع».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q009",
+              "question": "Choose the correct word: He is ___; he cannot go to school today.",
+              "choices": [
+                "cut",
+                "sick",
+                "back",
+                "X-ray"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ sick لأنها تعني «مريض» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q010",
+              "question": "What does \"headache\" mean?",
+              "choices": [
+                "صداع",
+                "ألم في الأسنان",
+                "ألم في المعدة",
+                "ألم في الأذن"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة headache تعني «صداع».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q011",
+              "question": "Which word means «أشعة سينية»?",
+              "choices": [
+                "earache",
+                "ill",
+                "headache",
+                "X-ray"
+              ],
+              "correctIndex": 3,
+              "explanation": "«أشعة سينية» بالإنجليزية هي X-ray.",
+              "difficulty": "hard",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l1-q012",
+              "question": "Which word means «يؤلم / يصاب»?",
+              "choices": [
+                "cut",
+                "hurt",
+                "back",
+                "sick"
+              ],
+              "correctIndex": 1,
+              "explanation": "«يؤلم / يصاب» بالإنجليزية هي hurt.",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Have To, Must and Should (قواعد: الالتزام والنصيحة والمنع)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u6-l2-q001",
+              "question": "You ___ play outside today. You are sick. (advice)",
+              "choices": [
+                "shouldn't",
+                "should",
+                "must",
+                "have"
+              ],
+              "correctIndex": 0,
+              "explanation": "النصيحة بالنفي shouldn't أي لا ينبغي.",
+              "difficulty": "easy",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q002",
+              "question": "You ___ play with electricity. It is dangerous.",
+              "choices": [
+                "mustn't",
+                "must",
+                "have to",
+                "should"
+              ],
+              "correctIndex": 0,
+              "explanation": "المنع بـ mustn't لأن الكهرباء خطيرة.",
+              "difficulty": "medium",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q003",
+              "question": "I have a toothache. You ___ go to the dentist.",
+              "choices": [
+                "shoulds",
+                "have go",
+                "should",
+                "must to"
+              ],
+              "correctIndex": 2,
+              "explanation": "نصيحة بزيارة طبيب الأسنان بـ should.",
+              "difficulty": "hard",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q004",
+              "question": "Choose the correct sentence about the hospital rule.",
+              "choices": [
+                "You has to be quiet in the hospital.",
+                "You have to quiet in the hospital.",
+                "You have to be quiet in the hospital.",
+                "You have be quiet in the hospital."
+              ],
+              "correctIndex": 2,
+              "explanation": "have to يليها الفعل الأساسي be.",
+              "difficulty": "medium",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q005",
+              "question": "She ___ wear gloves to wash the dishes. It is not necessary.",
+              "choices": [
+                "mustn't",
+                "shouldn't",
+                "hasn't to",
+                "doesn't have to"
+              ],
+              "correctIndex": 3,
+              "explanation": "عدم الالتزام بـ doesn't have to أي لا يلزمها.",
+              "difficulty": "medium",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q006",
+              "question": "True or false: We use \"should\" only for prohibition.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، should تستخدم لإعطاء النصيحة، والمنع يكون بـ mustn't.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q007",
+              "question": "You ___ take this medicine. It will help you.",
+              "choices": [
+                "shoulds",
+                "should to",
+                "musts",
+                "should"
+              ],
+              "correctIndex": 3,
+              "explanation": "نعطي نصيحة بـ should + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q008",
+              "question": "You ___ look at any screens today. It is bad for your eyes.",
+              "choices": [
+                "mustn't",
+                "should",
+                "have",
+                "must"
+              ],
+              "correctIndex": 0,
+              "explanation": "المنع بـ mustn't أي يجب ألا.",
+              "difficulty": "easy",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q009",
+              "question": "You ___ sit down and wait in the hospital.",
+              "choices": [
+                "must to",
+                "has to you",
+                "shoulds",
+                "have to"
+              ],
+              "correctIndex": 3,
+              "explanation": "نعبر عن الالتزام بـ have to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q010",
+              "question": "We ___ take our medicine every day to get better.",
+              "choices": [
+                "shoulds",
+                "must to",
+                "must",
+                "musts"
+              ],
+              "correctIndex": 2,
+              "explanation": "الالتزام بـ must + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q011",
+              "question": "Choose the correct sentence about running in the hospital.",
+              "choices": [
+                "You don't must run in the hospital.",
+                "You mustn't run in the hospital.",
+                "You mustn't to run in the hospital.",
+                "You mustn't runs in the hospital."
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد mustn't يأتي الفعل الأساسي run.",
+              "difficulty": "hard",
+              "skill": "have to / must / should"
+            },
+            {
+              "id": "g4-eng-s2-u6-l2-q012",
+              "question": "You ___ stay in a dark room. Your eyes need rest. (obligation)",
+              "choices": [
+                "must",
+                "shoulds",
+                "has",
+                "must to"
+              ],
+              "correctIndex": 0,
+              "explanation": "نعبر عن الالتزام القوي بـ must + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "have to / must / should"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: A Strange Car Accident and Safety at Home (القصة والاستماع: حادث غريب والسلامة في المنزل)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u6-l3-q001",
+              "question": "Read: \"Dad needed the ice for his foot, not for his head.\" Dad needed ice for his ___.",
+              "choices": [
+                "back",
+                "head",
+                "foot",
+                "hand"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يثبت القدم وينفي الرأس.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q002",
+              "question": "Which is a safety rule at home?",
+              "choices": [
+                "Pull cables.",
+                "Don't touch dangerous products.",
+                "Leave toys on the stairs.",
+                "Play with electricity."
+              ],
+              "correctIndex": 1,
+              "explanation": "عدم لمس المنتجات الخطيرة قاعدة سلامة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q003",
+              "question": "True or false: It is safe for children to play with electricity.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، اللعب بالكهرباء خطير، ويجب ألا نلمس الأسلاك.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q004",
+              "question": "Read: \"But Dad fell into the flowers. His foot hurt a lot.\" Dad fell into the ___.",
+              "choices": [
+                "kitchen",
+                "pool",
+                "flowers",
+                "car"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إنه سقط في الزهور.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q005",
+              "question": "Read: \"Mom said: You have to pick up your toys in the yard.\" Mom wants the children to ___.",
+              "choices": [
+                "eat lunch",
+                "watch TV",
+                "pick up their toys",
+                "play outside"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأم تطلب جمع الألعاب من الساحة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q006",
+              "question": "Read: \"Alex and Lisa were playing in the yard with a toy car. Dad stepped on the toy car and fell.\" What did Dad step on?",
+              "choices": [
+                "A book",
+                "A ball",
+                "A cat",
+                "A toy car"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يقول إن الأب داس على سيارة لعبة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q007",
+              "question": "Read: \"Close and lock the front door at night.\" At night, we should ___ the front door.",
+              "choices": [
+                "close and lock",
+                "paint",
+                "open",
+                "leave wide"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر إغلاق الباب الأمامي وقفله.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q008",
+              "question": "A \"couch\" is a place where you ___.",
+              "choices": [
+                "cook food",
+                "take a shower",
+                "sit or lie down",
+                "wash dishes"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأريكة مكان للجلوس أو الاستلقاء.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q009",
+              "question": "Read: \"Dad was lying on the couch. The children brought some ice for his foot.\" What did the children bring?",
+              "choices": [
+                "Water",
+                "Medicine",
+                "Food",
+                "Ice"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر إحضار الثلج لقدمه.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q010",
+              "question": "Read: \"The children were in the yard, not in the house.\" Where were the children?",
+              "choices": [
+                "In the park",
+                "In the yard",
+                "At school",
+                "In the house"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يثبت الساحة وينفي المنزل.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q011",
+              "question": "Which sentence is correct about cables and electricity?",
+              "choices": [
+                "You mustn't to touch cables with electricity.",
+                "You mustn't touch cables with electricity.",
+                "You mustn't touches cables with electricity.",
+                "You don't must touch cables."
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد mustn't يأتي الفعل الأساسي touch.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u6-l3-q012",
+              "question": "Read: \"Always pick up your toys so no one falls.\" Picking up toys stops people from ___.",
+              "choices": [
+                "eating",
+                "falling",
+                "reading",
+                "sleeping"
+              ],
+              "correctIndex": 1,
+              "explanation": "جمع الألعاب يمنع سقوط الناس.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: At the Doctor (مفردات: عند الطبيب)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u6-l4-q001",
+              "question": "Which word means «معدة / بطن»?",
+              "choices": [
+                "medicine",
+                "take care",
+                "stomach",
+                "wrong"
+              ],
+              "correctIndex": 2,
+              "explanation": "«معدة / بطن» بالإنجليزية هي stomach.",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q002",
+              "question": "Choose the correct word: Put a ___ on the small cut.",
+              "choices": [
+                "band aid",
+                "stomach",
+                "put on",
+                "take off"
+              ],
+              "correctIndex": 0,
+              "explanation": "نكمل بـ band aid لأنها تعني «ضمادة لاصقة» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q003",
+              "question": "What does \"take off\" mean?",
+              "choices": [
+                "دواء",
+                "معدة / بطن",
+                "يخلع",
+                "يرتدي / يلبس"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة take off تعني «يخلع».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q004",
+              "question": "True or false: \"doctor\" means «طبيب».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، doctor تعني «طبيب».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q005",
+              "question": "The kitchen is ___ on the first floor.",
+              "choices": [
+                "band aid",
+                "all right",
+                "downstairs",
+                "take off"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي downstairs وتعني «في الطابق السفلي».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q006",
+              "question": "Please ___ your helmet when you ride a bike.",
+              "choices": [
+                "stomach",
+                "put on",
+                "medicine",
+                "take care"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي put on وتعني «يرتدي / يلبس».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q007",
+              "question": "Choose the correct word: Take this ___ and you will feel better.",
+              "choices": [
+                "take care",
+                "medicine",
+                "wrong",
+                "well"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ medicine لأنها تعني «دواء» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q008",
+              "question": "What does \"upstairs\" mean?",
+              "choices": [
+                "بخير / على ما يرام",
+                "ضمادة لاصقة",
+                "في الطابق السفلي",
+                "في الطابق العلوي"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة upstairs تعني «في الطابق العلوي».",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q009",
+              "question": "Which word means «بخير / على ما يرام»?",
+              "choices": [
+                "band aid",
+                "put on",
+                "all right",
+                "take off"
+              ],
+              "correctIndex": 2,
+              "explanation": "«بخير / على ما يرام» بالإنجليزية هي all right.",
+              "difficulty": "easy",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q010",
+              "question": "What is ___? You look sad.",
+              "choices": [
+                "upstairs",
+                "wrong",
+                "doctor",
+                "well"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي wrong وتعني «خطأ / مشكلة».",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q011",
+              "question": "Which word means «بخير / جيدًا»?",
+              "choices": [
+                "well",
+                "doctor",
+                "upstairs",
+                "downstairs"
+              ],
+              "correctIndex": 0,
+              "explanation": "«بخير / جيدًا» بالإنجليزية هي well.",
+              "difficulty": "hard",
+              "skill": "مفردات الصحة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l4-q012",
+              "question": "What does \"take care\" mean?",
+              "choices": [
+                "بخير / جيدًا",
+                "يعتني / انتبه",
+                "طبيب",
+                "خطأ / مشكلة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة take care تعني «يعتني / انتبه».",
+              "difficulty": "medium",
+              "skill": "مفردات الصحة"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Indefinite Pronouns (قواعد: الضمائر غير المحددة)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u6-l5-q001",
+              "question": "He heard ___ downstairs: a loud noise. He was afraid.",
+              "choices": [
+                "anything",
+                "everything",
+                "something",
+                "nothing"
+              ],
+              "correctIndex": 2,
+              "explanation": "في الجملة المثبتة something أي شيء ما.",
+              "difficulty": "hard",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q002",
+              "question": "Everything ___. My back, my leg, everything!",
+              "choices": [
+                "hurting",
+                "are hurt",
+                "hurt",
+                "hurts"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع Everything نستخدم الفعل المفرد hurts.",
+              "difficulty": "easy",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q003",
+              "question": "Choose the correct sentence about the empty bag.",
+              "choices": [
+                "I don't have something in my bag.",
+                "I don't have anything in my bag.",
+                "I don't have nothing in my bag.",
+                "I don't have everything in my bag."
+              ],
+              "correctIndex": 1,
+              "explanation": "في النفي نستخدم anything.",
+              "difficulty": "medium",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q004",
+              "question": "I don't see ___ in your eye.",
+              "choices": [
+                "nothing",
+                "something",
+                "anything",
+                "everything"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النفي نستخدم anything.",
+              "difficulty": "easy",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q005",
+              "question": "I have ___ in my eye. I cannot see well.",
+              "choices": [
+                "anything",
+                "nothing",
+                "everything",
+                "something"
+              ],
+              "correctIndex": 3,
+              "explanation": "في الجملة المثبتة نستخدم something أي شيء ما.",
+              "difficulty": "easy",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q006",
+              "question": "There was ___ at the door. I heard a knock.",
+              "choices": [
+                "anyone",
+                "someone",
+                "everyone",
+                "no one"
+              ],
+              "correctIndex": 1,
+              "explanation": "في الجملة المثبتة someone أي شخص ما.",
+              "difficulty": "easy",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q007",
+              "question": "True or false: We use \"anything\" in negative sentences.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، anything تستخدم غالبًا في الجمل المنفية والأسئلة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q008",
+              "question": "There is ___ wrong. You are fine.",
+              "choices": [
+                "anything",
+                "nothing",
+                "something",
+                "everything"
+              ],
+              "correctIndex": 1,
+              "explanation": "nothing wrong تعني لا يوجد شيء خطأ.",
+              "difficulty": "easy",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q009",
+              "question": "___ in my class has a stomachache today. We are all well.",
+              "choices": [
+                "Everyone",
+                "Someone",
+                "Anyone",
+                "No one"
+              ],
+              "correctIndex": 3,
+              "explanation": "No one تعني لا أحد.",
+              "difficulty": "medium",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q010",
+              "question": "___ is happy today. The whole class is smiling.",
+              "choices": [
+                "Someone",
+                "Anyone",
+                "No one",
+                "Everyone"
+              ],
+              "correctIndex": 3,
+              "explanation": "Everyone تعني الجميع.",
+              "difficulty": "hard",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q011",
+              "question": "We have ___ we need for the first aid kit: band aids, medicine, and gloves. Nothing is missing.",
+              "choices": [
+                "something",
+                "anything",
+                "nothing",
+                "everything"
+              ],
+              "correctIndex": 3,
+              "explanation": "everything تعني كل شيء نحتاجه.",
+              "difficulty": "medium",
+              "skill": "الضمائر غير المحددة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l5-q012",
+              "question": "Does ___ have a band aid? I cut my finger.",
+              "choices": [
+                "someone",
+                "everyone",
+                "anyone",
+                "no one"
+              ],
+              "correctIndex": 2,
+              "explanation": "في السؤال نستخدم anyone أي أي شخص.",
+              "difficulty": "easy",
+              "skill": "الضمائر غير المحددة"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: First Aid and Hygiene (القراءة والكتابة: الإسعافات الأولية والنظافة)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u6-l6-q001",
+              "question": "True or false: \"headache\" is made of one word only.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، headache كلمة مركبة من head وache.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q002",
+              "question": "Read: \"Wash your hands before you eat.\" This is a good ___ habit.",
+              "choices": [
+                "hygiene",
+                "playing",
+                "reading",
+                "sleeping"
+              ],
+              "correctIndex": 0,
+              "explanation": "غسل اليدين قبل الأكل عادة نظافة صحية.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q003",
+              "question": "Read: \"First, cover the cut to stop the bleeding.\" Why do we cover a cut first?",
+              "choices": [
+                "To wash it",
+                "To make it dirty",
+                "To stop the bleeding",
+                "To hide it"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يعلل تغطية الجرح بإيقاف النزيف.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q004",
+              "question": "The compound word \"earache\" is made of ___.",
+              "choices": [
+                "e + arache",
+                "ear + cake",
+                "ear + ache",
+                "eara + che"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة earache مركبة من ear وache.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q005",
+              "question": "The compound word \"toothache\" is made of ___.",
+              "choices": [
+                "tootha + che",
+                "too + thache",
+                "tooth + ache",
+                "tooth + cake"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة toothache مركبة من tooth وache.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q006",
+              "question": "Read: \"Finally, use a band aid.\" What do we use at the end?",
+              "choices": [
+                "A band aid",
+                "A helmet",
+                "Medicine only",
+                "Gloves"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر الضمادة في النهاية.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q007",
+              "question": "Which sentence is correct for a first-aid procedure?",
+              "choices": [
+                "First, cover the cut. Then, wash it.",
+                "First, wash it yesterday. Then, cover it tomorrow.",
+                "Cover the cut because first then.",
+                "First cover, then yesterday wash."
+              ],
+              "correctIndex": 0,
+              "explanation": "ترتيب الخطوات بـ First ثم Then.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q008",
+              "question": "Which is a good hygiene habit?",
+              "choices": [
+                "Never wash your hands.",
+                "Stay inside all day every day.",
+                "Cover your mouth when you cough.",
+                "Play on a tablet before sleep all night."
+              ],
+              "correctIndex": 2,
+              "explanation": "تغطية الفم عند السعال عادة صحية جيدة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q009",
+              "question": "Read: \"Sleep for ten hours a night and get regular exercise.\" Children need ___ hours of sleep.",
+              "choices": [
+                "ten",
+                "twenty",
+                "five",
+                "two"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر عشر ساعات.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q010",
+              "question": "Read: \"Then wash the cut with clean water.\" We wash a cut with ___ water.",
+              "choices": [
+                "hot soup",
+                "sea",
+                "dirty",
+                "clean"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر الماء النظيف.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q011",
+              "question": "The compound word \"upstairs\" is made of ___.",
+              "choices": [
+                "ups + tairs",
+                "up + tairs",
+                "u + pstairs",
+                "up + stairs"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة upstairs مركبة من up وstairs.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u6-l6-q012",
+              "question": "Read: \"Rest your eyes from time to time.\" Resting your eyes is good for your ___.",
+              "choices": [
+                "toys",
+                "shoes",
+                "health",
+                "homework"
+              ],
+              "correctIndex": 2,
+              "explanation": "إراحة العينين مفيدة للصحة.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 7: Wildlife (الحياة البرية)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Wild Animals (مفردات: حيوانات برية)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u7-l1-q001",
+              "question": "True or false: \"elephant\" means «فيل».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، elephant تعني «فيل».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q002",
+              "question": "The colorful ___ can talk and repeat words.",
+              "choices": [
+                "parrot",
+                "lion",
+                "polar bear",
+                "panda"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي parrot وتعني «ببغاء».",
+              "difficulty": "easy",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q003",
+              "question": "What does \"kangaroo\" mean?",
+              "choices": [
+                "باندا",
+                "أسد",
+                "ببغاء",
+                "كنغر"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة kangaroo تعني «كنغر».",
+              "difficulty": "easy",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q004",
+              "question": "Monkeys and tigers live in the ___.",
+              "choices": [
+                "asleep",
+                "jungle",
+                "danger",
+                "cage"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي jungle وتعني «غابة استوائية / أدغال».",
+              "difficulty": "easy",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q005",
+              "question": "Which word means «نمر»?",
+              "choices": [
+                "parrot",
+                "kangaroo",
+                "elephant",
+                "tiger"
+              ],
+              "correctIndex": 3,
+              "explanation": "«نمر» بالإنجليزية هي tiger.",
+              "difficulty": "hard",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q006",
+              "question": "Choose the correct word: The ___ is called the king of animals.",
+              "choices": [
+                "cage",
+                "lion",
+                "jungle",
+                "polar bear"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ lion لأنها تعني «أسد» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q007",
+              "question": "Which word means «باندا»?",
+              "choices": [
+                "panda",
+                "polar bear",
+                "lion",
+                "jungle"
+              ],
+              "correctIndex": 0,
+              "explanation": "«باندا» بالإنجليزية هي panda.",
+              "difficulty": "easy",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q008",
+              "question": "The small mouse is ___ of the cat.",
+              "choices": [
+                "kangaroo",
+                "elephant",
+                "tiger",
+                "frightened"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي frightened وتعني «خائف / مذعور».",
+              "difficulty": "hard",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q009",
+              "question": "What does \"asleep\" mean?",
+              "choices": [
+                "نمر",
+                "فيل",
+                "نائم",
+                "خائف / مذعور"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة asleep تعني «نائم».",
+              "difficulty": "medium",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q010",
+              "question": "Choose the correct word: There is ___ near the lion; do not go close.",
+              "choices": [
+                "frightened",
+                "tiger",
+                "asleep",
+                "danger"
+              ],
+              "correctIndex": 3,
+              "explanation": "نكمل بـ danger لأنها تعني «خطر» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q011",
+              "question": "What does \"polar bear\" mean?",
+              "choices": [
+                "غابة استوائية / أدغال",
+                "قفص",
+                "خطر",
+                "دب قطبي"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة polar bear تعني «دب قطبي».",
+              "difficulty": "easy",
+              "skill": "مفردات الحيوانات"
+            },
+            {
+              "id": "g4-eng-s2-u7-l1-q012",
+              "question": "Which word means «قفص»?",
+              "choices": [
+                "cage",
+                "asleep",
+                "danger",
+                "frightened"
+              ],
+              "correctIndex": 0,
+              "explanation": "«قفص» بالإنجليزية هي cage.",
+              "difficulty": "medium",
+              "skill": "مفردات الحيوانات"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Relative Clauses who, which, that, where, when, whose (قواعد: جمل الوصل)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u7-l2-q001",
+              "question": "This is the animal book ___ we got for our brother.",
+              "choices": [
+                "when",
+                "who",
+                "that",
+                "where"
+              ],
+              "correctIndex": 2,
+              "explanation": "نستخدم that للشيء.",
+              "difficulty": "medium",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q002",
+              "question": "This is the zoo ___ the pandas live.",
+              "choices": [
+                "who",
+                "when",
+                "which",
+                "where"
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم where للحديث عن مكان.",
+              "difficulty": "easy",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q003",
+              "question": "That is the teacher ___ helped the kittens on the street.",
+              "choices": [
+                "where",
+                "who",
+                "which",
+                "when"
+              ],
+              "correctIndex": 1,
+              "explanation": "نستخدم who للشخص.",
+              "difficulty": "hard",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q004",
+              "question": "That is the vet ___ works at the zoo.",
+              "choices": [
+                "who",
+                "when",
+                "which",
+                "where"
+              ],
+              "correctIndex": 0,
+              "explanation": "نستخدم who للحديث عن شخص.",
+              "difficulty": "easy",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q005",
+              "question": "That was the day ___ my cat had kittens.",
+              "choices": [
+                "which",
+                "who",
+                "where",
+                "when"
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم when للحديث عن وقت.",
+              "difficulty": "easy",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q006",
+              "question": "Choose the correct sentence about the girl and her dog.",
+              "choices": [
+                "This is the girl where dog is small.",
+                "This is the girl when dog is small.",
+                "This is the girl whose dog is small.",
+                "This is the girl who dog is small."
+              ],
+              "correctIndex": 2,
+              "explanation": "نستخدم whose للملكية قبل الاسم dog.",
+              "difficulty": "hard",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q007",
+              "question": "Australia is the place ___ kangaroos live.",
+              "choices": [
+                "whose",
+                "where",
+                "when",
+                "who"
+              ],
+              "correctIndex": 1,
+              "explanation": "نستخدم where للمكان.",
+              "difficulty": "medium",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q008",
+              "question": "This is the woman ___ parrot speaks English.",
+              "choices": [
+                "when",
+                "who",
+                "where",
+                "whose"
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم whose للملكية.",
+              "difficulty": "easy",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q009",
+              "question": "This is the tiger ___ is living in the zoo now.",
+              "choices": [
+                "where",
+                "that",
+                "when",
+                "who"
+              ],
+              "correctIndex": 1,
+              "explanation": "نستخدم that للحديث عن حيوان.",
+              "difficulty": "easy",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q010",
+              "question": "True or false: We use \"where\" to talk about a person.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، where للمكان، أما الشخص فنستخدم who.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q011",
+              "question": "Julie is the kangaroo ___ has a long tail.",
+              "choices": [
+                "that",
+                "whose",
+                "when",
+                "where"
+              ],
+              "correctIndex": 0,
+              "explanation": "نستخدم that للحديث عن حيوان.",
+              "difficulty": "easy",
+              "skill": "جمل الوصل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l2-q012",
+              "question": "Saturday is the day ___ we help animals in the shelter.",
+              "choices": [
+                "which",
+                "when",
+                "where",
+                "who"
+              ],
+              "correctIndex": 1,
+              "explanation": "نستخدم when للوقت.",
+              "difficulty": "medium",
+              "skill": "جمل الوصل"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: A Visit to the Animal Shelter (القصة والاستماع: زيارة ملجأ الحيوانات)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u7-l3-q001",
+              "question": "Read: \"Seth and Emma are at the animal shelter. Dr. Sullivan works there.\" Where are Seth and Emma?",
+              "choices": [
+                "At school",
+                "At the zoo only",
+                "At the animal shelter",
+                "At the beach"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إنهما في ملجأ الحيوانات.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q002",
+              "question": "True or false: A vet takes care of sick animals.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الطبيب البيطري يعتني بالحيوانات المريضة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q003",
+              "question": "Read: \"Dr. Sullivan decided to become a vet when she was a little girl.\" When did she decide?",
+              "choices": [
+                "Last year",
+                "At university only",
+                "Yesterday",
+                "When she was a little girl"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أنها قررت وهي طفلة صغيرة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q004",
+              "question": "Read: \"Dr. Sullivan takes care of sick animals.\" Dr. Sullivan is a ___.",
+              "choices": [
+                "teacher",
+                "vet",
+                "driver",
+                "farmer"
+              ],
+              "correctIndex": 1,
+              "explanation": "من يعتني بالحيوانات المريضة طبيب بيطري.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q005",
+              "question": "Read: \"The parrot needs someone to take care of him.\" The parrot needs ___.",
+              "choices": [
+                "care",
+                "a book",
+                "a car",
+                "a cage of gold"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر حاجة الببغاء إلى رعاية.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q006",
+              "question": "Read: \"Not all animals can be pets because some are wild.\" Wild animals ___ be pets.",
+              "choices": [
+                "cannot",
+                "should",
+                "must",
+                "always can"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يقول إن ليست كل الحيوانات تصلح حيوانات أليفة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q007",
+              "question": "Read: \"People who take care of pets need to be responsible and happy.\" Pet owners need to be ___.",
+              "choices": [
+                "lazy",
+                "responsible",
+                "careless",
+                "mean"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر المسؤولية.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q008",
+              "question": "Which sentence is correct about the animal shelter?",
+              "choices": [
+                "This is the shelter where Dr. Sullivan works.",
+                "This is the shelter when Dr. Sullivan works.",
+                "This is the shelter who Dr. Sullivan works.",
+                "This is the shelter whose Dr. Sullivan works."
+              ],
+              "correctIndex": 0,
+              "explanation": "نستخدم where للمكان shelter.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q009",
+              "question": "Read: \"If you take care of an animal, you must feed it every day.\" You must ___ your animal every day.",
+              "choices": [
+                "frighten",
+                "feed",
+                "leave",
+                "hide"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر إطعام الحيوان كل يوم.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q010",
+              "question": "Read: \"Pinky is a rabbit. She was very sick, but now she is better.\" Pinky is a ___.",
+              "choices": [
+                "rabbit",
+                "parrot",
+                "cat",
+                "panda"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يقول إن بينكي أرنب.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q011",
+              "question": "Read: \"Emma's favorite animal is the panda.\" What is Emma's favorite animal?",
+              "choices": [
+                "The kangaroo",
+                "The tiger",
+                "The lion",
+                "The panda"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر الباندا.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u7-l3-q012",
+              "question": "An animal shelter is a place where ___.",
+              "choices": [
+                "animals hunt people",
+                "cars are fixed",
+                "people take care of animals",
+                "children study math"
+              ],
+              "correctIndex": 2,
+              "explanation": "ملجأ الحيوانات مكان لرعايتها.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Describing Animals (مفردات: وصف الحيوانات)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u7-l4-q001",
+              "question": "Choose the correct word: Snails are ___; they move very slowly.",
+              "choices": [
+                "slow",
+                "fast",
+                "tortoise",
+                "giraffe"
+              ],
+              "correctIndex": 0,
+              "explanation": "نكمل بـ slow لأنها تعني «بطيء» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q002",
+              "question": "What does \"friendly\" mean?",
+              "choices": [
+                "جميل",
+                "بطيء",
+                "ودود",
+                "آمن"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة friendly تعني «ودود».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q003",
+              "question": "What does \"tall\" mean?",
+              "choices": [
+                "طويل",
+                "ذكي",
+                "حذر / منتبه",
+                "شجاع"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة tall تعني «طويل».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q004",
+              "question": "The ___ has a very long neck.",
+              "choices": [
+                "tortoise",
+                "tall",
+                "giraffe",
+                "turtle"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي giraffe وتعني «زرافة».",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q005",
+              "question": "Which word means «آمن»?",
+              "choices": [
+                "giraffe",
+                "safe",
+                "slow",
+                "fast"
+              ],
+              "correctIndex": 1,
+              "explanation": "«آمن» بالإنجليزية هي safe.",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q006",
+              "question": "Which word means «سلحفاة برية»?",
+              "choices": [
+                "turtle",
+                "tortoise",
+                "tall",
+                "smart"
+              ],
+              "correctIndex": 1,
+              "explanation": "«سلحفاة برية» بالإنجليزية هي tortoise.",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q007",
+              "question": "Choose the correct word: Be ___! Do not stand too close to the lion.",
+              "choices": [
+                "careful",
+                "safe",
+                "friendly",
+                "pretty"
+              ],
+              "correctIndex": 0,
+              "explanation": "نكمل بـ careful لأنها تعني «حذر / منتبه» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q008",
+              "question": "Which word means «شجاع»?",
+              "choices": [
+                "pretty",
+                "friendly",
+                "careful",
+                "brave"
+              ],
+              "correctIndex": 3,
+              "explanation": "«شجاع» بالإنجليزية هي brave.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q009",
+              "question": "The fish in the tank are colorful and ___.",
+              "choices": [
+                "fast",
+                "safe",
+                "slow",
+                "pretty"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي pretty وتعني «جميل».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q010",
+              "question": "What does \"fast\" mean?",
+              "choices": [
+                "زرافة",
+                "سريع",
+                "سلحفاة بحرية",
+                "سلحفاة برية"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة fast تعني «سريع».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q011",
+              "question": "My cat is ___; it knows a lot of tricks.",
+              "choices": [
+                "careful",
+                "smart",
+                "friendly",
+                "brave"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي smart وتعني «ذكي».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g4-eng-s2-u7-l4-q012",
+              "question": "True or false: \"turtle\" means «سلحفاة بحرية».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، turtle تعني «سلحفاة بحرية».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Comparatives and Superlatives with Adverbs (قواعد: المقارنة والتفضيل مع الظروف)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u7-l5-q001",
+              "question": "Rabbits are ___ than parrots. (cute)",
+              "choices": [
+                "more cute than the",
+                "cutest",
+                "cuter",
+                "cutely"
+              ],
+              "correctIndex": 2,
+              "explanation": "الصفة القصيرة cute تتحول إلى cuter في المقارنة.",
+              "difficulty": "easy",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q002",
+              "question": "Lions are one of the ___ animals in the world. (brave)",
+              "choices": [
+                "more brave",
+                "braver",
+                "bravely",
+                "bravest"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد one of the نستخدم صيغة التفضيل bravest.",
+              "difficulty": "hard",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q003",
+              "question": "The white rabbit is the ___ pet here! (cute)",
+              "choices": [
+                "cutely",
+                "cutest",
+                "cuter",
+                "more cute"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع the نستخدم cutest للتفضيل.",
+              "difficulty": "easy",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q004",
+              "question": "True or false: \"more quietly\" is the comparative of \"quietly\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، more quietly هي صيغة المقارنة من quietly.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q005",
+              "question": "Choose the correct sentence comparing cats and horses.",
+              "choices": [
+                "Cats walk quietlier than horses.",
+                "Cats walks more quietly than horses.",
+                "Cats walk more quietly than horses.",
+                "Cats walk most quietly than horses."
+              ],
+              "correctIndex": 2,
+              "explanation": "المقارنة بالظرف quietly تكون more quietly.",
+              "difficulty": "hard",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q006",
+              "question": "Cats are the ___ animals in the world. (friendly)",
+              "choices": [
+                "most friendly",
+                "more friendly",
+                "friendliest than",
+                "friendlyest"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع the نستخدم most friendly للتفضيل.",
+              "difficulty": "easy",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q007",
+              "question": "Giraffes are the ___ animals on the planet. (tall)",
+              "choices": [
+                "more tall",
+                "tally",
+                "taller",
+                "tallest"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع the نستخدم tallest للتفضيل.",
+              "difficulty": "easy",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q008",
+              "question": "Cats walk ___ than horses. (quietly)",
+              "choices": [
+                "more quietly",
+                "most quietly",
+                "quietlier",
+                "quietlyer"
+              ],
+              "correctIndex": 0,
+              "explanation": "الظرف الطويل quietly يأخذ more قبلها في المقارنة.",
+              "difficulty": "easy",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q009",
+              "question": "Tortoises walk ___ than snails. (slowly)",
+              "choices": [
+                "more slowly",
+                "slowlyer",
+                "slowlier",
+                "most slowly"
+              ],
+              "correctIndex": 0,
+              "explanation": "الظرف slowly يأخذ more في المقارنة.",
+              "difficulty": "easy",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q010",
+              "question": "Aisha is the ___ student in the class. (intelligent)",
+              "choices": [
+                "intelligentest",
+                "most intelligent",
+                "more intelligent",
+                "intelligently"
+              ],
+              "correctIndex": 1,
+              "explanation": "الصفة الطويلة intelligent تأخذ most في التفضيل.",
+              "difficulty": "medium",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q011",
+              "question": "Horses are ___ than cats. (friendly)",
+              "choices": [
+                "friendlyer",
+                "most friendly",
+                "more friendly",
+                "friendlier than the"
+              ],
+              "correctIndex": 2,
+              "explanation": "الصفة friendly الطويلة نسبيًا تأخذ more في هذا الدرس.",
+              "difficulty": "medium",
+              "skill": "المقارنة والتفضيل"
+            },
+            {
+              "id": "g4-eng-s2-u7-l5-q012",
+              "question": "The mouse is ___ than the frog. (fast)",
+              "choices": [
+                "fastest",
+                "more fast",
+                "faster",
+                "fastly"
+              ],
+              "correctIndex": 2,
+              "explanation": "الصفة القصيرة fast تتحول إلى faster.",
+              "difficulty": "medium",
+              "skill": "المقارنة والتفضيل"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: Animals of Australia (القراءة والكتابة: حيوانات أستراليا)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u7-l6-q001",
+              "question": "Read: \"Australia is a place that has many unique animals, like kangaroos.\" Kangaroos live in ___.",
+              "choices": [
+                "Australia",
+                "the sea",
+                "the Arctic",
+                "the desert of Arabia only"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر أن الكنغر يعيش في أستراليا.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q002",
+              "question": "The adjective form of \"danger\" is ___.",
+              "choices": [
+                "endanger",
+                "dangerly",
+                "dangerous",
+                "dangerousness"
+              ],
+              "correctIndex": 2,
+              "explanation": "الصفة من danger هي dangerous.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q003",
+              "question": "Read: \"Tigers live longer than elephants.\" Tigers live ___ than elephants.",
+              "choices": [
+                "faster",
+                "smaller",
+                "longer",
+                "shorter"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إن النمور تعيش أطول.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q004",
+              "question": "Which is a good sentence for an animal fact file?",
+              "choices": [
+                "I like my bag.",
+                "Math is difficult.",
+                "The park is near my house.",
+                "Kangaroos live in Australia and eat grass."
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة المناسبة لملف حقائق تذكر موطن الحيوان وغذاءه.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q005",
+              "question": "Read: \"King parrots are pretty birds that live in trees.\" King parrots live in ___.",
+              "choices": [
+                "trees",
+                "the sea",
+                "caves",
+                "the snow"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يقول إنها تعيش في الأشجار.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q006",
+              "question": "Read: \"African elephants are bigger than any other land animals.\" African elephants are the ___ land animals.",
+              "choices": [
+                "biggest",
+                "quietest",
+                "fastest",
+                "smallest"
+              ],
+              "correctIndex": 0,
+              "explanation": "أكبر من أي حيوان بري آخر يعني الأكبر.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q007",
+              "question": "Read: \"Reindeer live in bigger groups than tigers.\" Reindeer live in ___ groups.",
+              "choices": [
+                "no",
+                "smaller",
+                "bigger",
+                "tiny"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر مجموعات أكبر.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q008",
+              "question": "The noun form of \"careful\" is ___.",
+              "choices": [
+                "caringly",
+                "carefully",
+                "care",
+                "carelessness"
+              ],
+              "correctIndex": 2,
+              "explanation": "الاسم من careful هو care.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q009",
+              "question": "Choose the correct sentence about being careful with animals.",
+              "choices": [
+                "We need to be caringly with the animals.",
+                "We need to be carefully with the animals.",
+                "We need to be careful with the animals.",
+                "We need to be care with the animals."
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد be نستخدم الصفة careful.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q010",
+              "question": "The noun form of \"frighten\" is ___.",
+              "choices": [
+                "frighteningly",
+                "fright",
+                "frightened",
+                "frightens"
+              ],
+              "correctIndex": 1,
+              "explanation": "الاسم من frighten هو fright.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q011",
+              "question": "Read: \"Kangaroos are big, brown or grey animals with strong legs.\" Kangaroos have ___ legs.",
+              "choices": [
+                "weak",
+                "strong",
+                "short and thin",
+                "no"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يصف أرجل الكنغر بأنها قوية.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u7-l6-q012",
+              "question": "True or false: Kangaroos live in the Arctic snow.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الكنغر من حيوانات أستراليا المميزة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 8: Weather (الطقس)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Weather Words (مفردات: كلمات الطقس)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u8-l1-q001",
+              "question": "Which word means «مشمس»?",
+              "choices": [
+                "sunny",
+                "ice",
+                "wind",
+                "windy"
+              ],
+              "correctIndex": 0,
+              "explanation": "«مشمس» بالإنجليزية هي sunny.",
+              "difficulty": "medium",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q002",
+              "question": "Which word means «مطر / يمطر»?",
+              "choices": [
+                "snow",
+                "rainbow",
+                "sun",
+                "rain"
+              ],
+              "correctIndex": 3,
+              "explanation": "«مطر / يمطر» بالإنجليزية هي rain.",
+              "difficulty": "easy",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q003",
+              "question": "What does \"snow\" mean?",
+              "choices": [
+                "ثلج",
+                "رياح",
+                "مشمس",
+                "شمس"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة snow تعني «ثلج».",
+              "difficulty": "easy",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q004",
+              "question": "Choose the correct word: After the rain, we saw a colorful ___ in the sky.",
+              "choices": [
+                "snow",
+                "sun",
+                "rainbow",
+                "sunny"
+              ],
+              "correctIndex": 2,
+              "explanation": "نكمل بـ rainbow لأنها تعني «قوس قزح» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q005",
+              "question": "What does \"cloud\" mean?",
+              "choices": [
+                "مطر / يمطر",
+                "قوس قزح",
+                "غائم",
+                "سحابة / غيمة"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة cloud تعني «سحابة / غيمة».",
+              "difficulty": "easy",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q006",
+              "question": "Which word means «سماء»?",
+              "choices": [
+                "cloudy",
+                "sky",
+                "cloud",
+                "hot"
+              ],
+              "correctIndex": 1,
+              "explanation": "«سماء» بالإنجليزية هي sky.",
+              "difficulty": "hard",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q007",
+              "question": "The ___ is hot and bright today.",
+              "choices": [
+                "sunny",
+                "wind",
+                "sun",
+                "windy"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي sun وتعني «شمس».",
+              "difficulty": "easy",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q008",
+              "question": "Choose the correct word: The ___ is blowing the trees.",
+              "choices": [
+                "ice",
+                "wind",
+                "sky",
+                "windy"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكمل بـ wind لأنها تعني «رياح» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q009",
+              "question": "It is ___ today; we cannot see the sun.",
+              "choices": [
+                "cloudy",
+                "rain",
+                "rainbow",
+                "snow"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي cloudy وتعني «غائم».",
+              "difficulty": "easy",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q010",
+              "question": "True or false: \"hot\" means «سحابة / غيمة».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، hot تعني «حار» وليس «سحابة / غيمة».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q011",
+              "question": "What does \"windy\" mean?",
+              "choices": [
+                "حار",
+                "عاصف / كثير الرياح",
+                "سماء",
+                "جليد"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة windy تعني «عاصف / كثير الرياح».",
+              "difficulty": "medium",
+              "skill": "مفردات الطقس"
+            },
+            {
+              "id": "g4-eng-s2-u8-l1-q012",
+              "question": "Be careful; there is ___ on the road.",
+              "choices": [
+                "sky",
+                "ice",
+                "cloud",
+                "hot"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي ice وتعني «جليد».",
+              "difficulty": "hard",
+              "skill": "مفردات الطقس"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Future with Be Going To (قواعد: المستقبل بـ be going to)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u8-l2-q001",
+              "question": "We ___ going to be hot on Monday. It will be cold.",
+              "choices": [
+                "isn't",
+                "don't going",
+                "aren't",
+                "am not"
+              ],
+              "correctIndex": 2,
+              "explanation": "النفي مع We يكون aren't going to.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q002",
+              "question": "It ___ be cold, but it isn't going to rain.",
+              "choices": [
+                "is going to",
+                "going to is",
+                "are going to",
+                "am going to"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع It نستخدم is going to.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q003",
+              "question": "Choose the correct question about Tuesday weather.",
+              "choices": [
+                "What is weather going be like on Tuesday?",
+                "What is the weather go to be like on Tuesday?",
+                "What the weather is going to be like on Tuesday?",
+                "What is the weather going to be like on Tuesday?"
+              ],
+              "correctIndex": 3,
+              "explanation": "ترتيب السؤال الصحيح مع going to.",
+              "difficulty": "hard",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q004",
+              "question": "They ___ going to the beach tomorrow.",
+              "choices": [
+                "is",
+                "be",
+                "are",
+                "am"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع They نستخدم are going to.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q005",
+              "question": "I ___ going to ride my bike tomorrow.",
+              "choices": [
+                "am",
+                "are",
+                "is",
+                "be"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع I نستخدم am going to.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q006",
+              "question": "True or false: We use \"be going to\" to talk about yesterday.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، be going to تستخدم للمستقبل والتنبؤات، لا للماضي.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q007",
+              "question": "Choose the correct sentence about snow next week.",
+              "choices": [
+                "It is going to snow next week.",
+                "It going to snow next week.",
+                "It is going snow next week.",
+                "It is go to snow next week."
+              ],
+              "correctIndex": 0,
+              "explanation": "الصيغة الكاملة is going to + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q008",
+              "question": "What is the weather ___ be like this afternoon?",
+              "choices": [
+                "going",
+                "going to",
+                "goes to",
+                "go to"
+              ],
+              "correctIndex": 1,
+              "explanation": "صيغة المستقبل be going to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q009",
+              "question": "He ___ going to ski next winter. He does not like snow.",
+              "choices": [
+                "am not",
+                "aren't",
+                "doesn't going",
+                "isn't"
+              ],
+              "correctIndex": 3,
+              "explanation": "النفي مع He يكون isn't going to.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q010",
+              "question": "Are you going to swim next summer? — Yes, I ___.",
+              "choices": [
+                "are",
+                "am",
+                "do",
+                "is"
+              ],
+              "correctIndex": 1,
+              "explanation": "الإجابة القصيرة مع I تكون Yes, I am.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q011",
+              "question": "___ it going to rain on Friday?",
+              "choices": [
+                "Am",
+                "Does going",
+                "Is",
+                "Are"
+              ],
+              "correctIndex": 2,
+              "explanation": "السؤال مع It يبدأ بـ Is.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ going to"
+            },
+            {
+              "id": "g4-eng-s2-u8-l2-q012",
+              "question": "Is it going to be sunny tomorrow? — Yes, it ___.",
+              "choices": [
+                "does",
+                "are",
+                "is",
+                "am"
+              ],
+              "correctIndex": 2,
+              "explanation": "الإجابة القصيرة Yes, it is.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ going to"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: The Weather Dome (القصة والاستماع: قبة الطقس)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u8-l3-q001",
+              "question": "Read: \"In the cold climate, Layla cannot see anything because of the snow.\" The problem in the cold climate is ___.",
+              "choices": [
+                "sand",
+                "heat",
+                "snow",
+                "rain only"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر الثلج مشكلة في المناخ البارد.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q002",
+              "question": "Read: \"Zack had a flashlight in his backpack. It helped them see.\" What helped them see?",
+              "choices": [
+                "A map",
+                "An umbrella",
+                "A flashlight",
+                "A camera"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر المصباح اليدوي.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q003",
+              "question": "Which sentence is correct about tomorrow weather?",
+              "choices": [
+                "It are going to be sunny tomorrow.",
+                "It is going to be sunny tomorrow.",
+                "It is go to be sunny tomorrow.",
+                "It going to be sunny tomorrow."
+              ],
+              "correctIndex": 1,
+              "explanation": "الصيغة الصحيحة is going to be.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q004",
+              "question": "Read: \"On Wednesday, it is going to be rainy.\" What is the weather going to be on Wednesday?",
+              "choices": [
+                "Rainy",
+                "Hot",
+                "Snowy",
+                "Sunny"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر أن الأربعاء ممطر.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q005",
+              "question": "Read: \"Zack arrived late because he wanted to prepare his backpack.\" Why was Zack late?",
+              "choices": [
+                "Because he missed the bus",
+                "Because he prepared his backpack",
+                "Because he was sick",
+                "Because of rain"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يعلل التأخر بتجهيز الحقيبة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q006",
+              "question": "A \"climate\" is the weather of a place over a ___.",
+              "choices": [
+                "one hour",
+                "one minute",
+                "single day only",
+                "long time"
+              ],
+              "correctIndex": 3,
+              "explanation": "المناخ هو طقس مكان عبر زمن طويل.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q007",
+              "question": "Read: \"The children are going to visit the weather dome. They must prepare their backpacks.\" Where are the children going?",
+              "choices": [
+                "To the weather dome",
+                "To the beach",
+                "To the zoo",
+                "To school"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يقول إنهم سيزورون قبة الطقس.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q008",
+              "question": "Read: \"Am I hungry? Let us have some snacks.\" They want to eat ___.",
+              "choices": [
+                "snacks",
+                "lunch at home",
+                "nothing",
+                "ice cream only"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر تناول وجبات خفيفة.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q009",
+              "question": "Read: \"In the wet climate, it is going to rain a lot.\" The wet climate has a lot of ___.",
+              "choices": [
+                "snow",
+                "sun",
+                "wind only",
+                "rain"
+              ],
+              "correctIndex": 3,
+              "explanation": "المناخ الرطب فيه مطر كثير.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q010",
+              "question": "Read: \"They visit the hot climate. It is very hot and sunny.\" The hot climate is ___.",
+              "choices": [
+                "wet and rainy",
+                "hot and sunny",
+                "cold and snowy",
+                "windy and cloudy"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يصف المناخ الحار بأنه حار ومشمس.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q011",
+              "question": "Read: \"Zack likes the sun. He is happy in the hot climate.\" Zack is happy in the ___ climate.",
+              "choices": [
+                "snowy",
+                "cold",
+                "wet",
+                "hot"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أن زاك سعيد في المناخ الحار.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u8-l3-q012",
+              "question": "True or false: A weather dome shows different climates.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، قبة الطقس تعرض مناخات مختلفة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Seasons and Temperature (مفردات: الفصول ودرجة الحرارة)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u8-l4-q001",
+              "question": "What is the ___ like today?",
+              "choices": [
+                "season",
+                "sweater",
+                "beach",
+                "weather"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي weather وتعني «الطقس».",
+              "difficulty": "hard",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q002",
+              "question": "It is cold and snowy in ___.",
+              "choices": [
+                "summer",
+                "spring",
+                "fall",
+                "winter"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي winter وتعني «الشتاء».",
+              "difficulty": "easy",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q003",
+              "question": "Choose the correct word: Flowers grow in ___ after the rain.",
+              "choices": [
+                "warm",
+                "fall",
+                "temperature",
+                "spring"
+              ],
+              "correctIndex": 3,
+              "explanation": "نكمل بـ spring لأنها تعني «الربيع» وتناسب معنى الجملة.",
+              "difficulty": "easy",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q004",
+              "question": "The ___ today is 40 degrees; it is hot.",
+              "choices": [
+                "warm",
+                "cool",
+                "cold",
+                "temperature"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي temperature وتعني «درجة الحرارة».",
+              "difficulty": "easy",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q005",
+              "question": "What does \"season\" mean?",
+              "choices": [
+                "فصل من فصول السنة",
+                "الربيع",
+                "الشتاء",
+                "الصيف"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة season تعني «فصل من فصول السنة».",
+              "difficulty": "easy",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q006",
+              "question": "Which word means «الصيف»?",
+              "choices": [
+                "summer",
+                "temperature",
+                "spring",
+                "fall"
+              ],
+              "correctIndex": 0,
+              "explanation": "«الصيف» بالإنجليزية هي summer.",
+              "difficulty": "easy",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q007",
+              "question": "Choose the correct word: Autumn evenings are ___; wear a light jacket.",
+              "choices": [
+                "weather",
+                "cold",
+                "cool",
+                "sweater"
+              ],
+              "correctIndex": 2,
+              "explanation": "نكمل بـ cool لأنها تعني «بارد قليلًا / منعش» وتناسب معنى الجملة.",
+              "difficulty": "medium",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q008",
+              "question": "Which word means «سترة صوفية»?",
+              "choices": [
+                "beach",
+                "sweater",
+                "winter",
+                "season"
+              ],
+              "correctIndex": 1,
+              "explanation": "«سترة صوفية» بالإنجليزية هي sweater.",
+              "difficulty": "hard",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q009",
+              "question": "What does \"fall\" mean?",
+              "choices": [
+                "الخريف",
+                "دافئ",
+                "بارد قليلًا / منعش",
+                "درجة الحرارة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة fall تعني «الخريف».",
+              "difficulty": "easy",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q010",
+              "question": "What does \"cold\" mean?",
+              "choices": [
+                "الطقس",
+                "شاطئ",
+                "بارد",
+                "سترة صوفية"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة cold تعني «بارد».",
+              "difficulty": "medium",
+              "skill": "مفردات الفصول"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q011",
+              "question": "True or false: \"beach\" means «فصل من فصول السنة».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، beach تعني «شاطئ» وليس «فصل من فصول السنة».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u8-l4-q012",
+              "question": "Which word means «دافئ»?",
+              "choices": [
+                "weather",
+                "warm",
+                "cool",
+                "cold"
+              ],
+              "correctIndex": 1,
+              "explanation": "«دافئ» بالإنجليزية هي warm.",
+              "difficulty": "medium",
+              "skill": "مفردات الفصول"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Weather with Be in Present and Past (قواعد: الطقس مع be حاضرًا وماضيًا)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u8-l5-q001",
+              "question": "The weather ___ warm last week.",
+              "choices": [
+                "are",
+                "is today",
+                "was",
+                "be"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحديث عن الأسبوع الماضي بـ was.",
+              "difficulty": "hard",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q002",
+              "question": "What was the weather like yesterday? — It ___ cloudy.",
+              "choices": [
+                "was",
+                "is",
+                "be",
+                "are"
+              ],
+              "correctIndex": 0,
+              "explanation": "السؤال عن الأمس ماضيًا بـ was.",
+              "difficulty": "easy",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q003",
+              "question": "What is the weather like today? — It ___ sunny.",
+              "choices": [
+                "was",
+                "is",
+                "be",
+                "were"
+              ],
+              "correctIndex": 1,
+              "explanation": "السؤال عن اليوم حاضرًا بـ is.",
+              "difficulty": "easy",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q004",
+              "question": "It is snowy today and the temperature ___ about -10 degrees.",
+              "choices": [
+                "is",
+                "was",
+                "be",
+                "were"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحديث عن اليوم حاضرًا بـ is.",
+              "difficulty": "easy",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q005",
+              "question": "It ___ windy yesterday. It was calm.",
+              "choices": [
+                "be not",
+                "wasn't",
+                "isn't today",
+                "aren't"
+              ],
+              "correctIndex": 1,
+              "explanation": "النفي ماضيًا مع It يكون wasn't.",
+              "difficulty": "easy",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q006",
+              "question": "It was cloudy yesterday, but today it ___ sunny.",
+              "choices": [
+                "were",
+                "is",
+                "was",
+                "be"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحديث عن اليوم حاضرًا بـ is.",
+              "difficulty": "medium",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q007",
+              "question": "True or false: \"What was the weather like?\" asks about the past.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، What was the weather like? سؤال عن طقس الماضي.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q008",
+              "question": "It ___ hot today. It is cold.",
+              "choices": [
+                "be not",
+                "isn't",
+                "aren't",
+                "wasn't yesterday"
+              ],
+              "correctIndex": 1,
+              "explanation": "النفي حاضرًا مع It يكون isn't.",
+              "difficulty": "easy",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q009",
+              "question": "Choose the correct question about the past.",
+              "choices": [
+                "What was the weather like on Monday?",
+                "What were the weather like on Monday?",
+                "What weather was like on Monday?",
+                "What is the weather like yesterday?"
+              ],
+              "correctIndex": 0,
+              "explanation": "سؤال الماضي بـ was مع the weather المفرد.",
+              "difficulty": "easy",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q010",
+              "question": "Yesterday it ___ rainy, but today it is sunny.",
+              "choices": [
+                "are",
+                "was",
+                "be",
+                "is"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحديث عن الأمس ماضيًا بـ was.",
+              "difficulty": "hard",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q011",
+              "question": "Was it rainy on Sunday? — Yes, it ___.",
+              "choices": [
+                "were",
+                "is",
+                "did",
+                "was"
+              ],
+              "correctIndex": 3,
+              "explanation": "الإجابة القصيرة ماضيًا Yes, it was.",
+              "difficulty": "medium",
+              "skill": "الطقس حاضرًا وماضيًا"
+            },
+            {
+              "id": "g4-eng-s2-u8-l5-q012",
+              "question": "Choose the correct sentence asking about today weather.",
+              "choices": [
+                "What is the weather likes today?",
+                "What is weather like today is?",
+                "What weather is like today?",
+                "What is the weather like today?"
+              ],
+              "correctIndex": 3,
+              "explanation": "ترتيب سؤال الطقس الصحيح.",
+              "difficulty": "medium",
+              "skill": "الطقس حاضرًا وماضيًا"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: Global Warming and Logos (القراءة والكتابة: الاحترار العالمي والشعارات)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u8-l6-q001",
+              "question": "The adjective form of \"sun\" is ___.",
+              "choices": [
+                "sunny",
+                "sunly",
+                "suns",
+                "sunness"
+              ],
+              "correctIndex": 0,
+              "explanation": "الصفة من sun هي sunny.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q002",
+              "question": "Read: \"Alaska is near the Arctic. In the past, the weather was very cold.\" Alaska is near the ___.",
+              "choices": [
+                "equator",
+                "Red Sea",
+                "desert",
+                "Arctic"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يقول إن ألاسكا قرب القطب الشمالي.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q003",
+              "question": "Which is a good sentence for a paragraph about your favorite season?",
+              "choices": [
+                "I like my shoes.",
+                "The cat is small.",
+                "My favorite season is winter because it is cold.",
+                "Math is on Sunday."
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة المناسبة تقدم الفصل المفضل وسببه.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q004",
+              "question": "Read: \"A logo uses images, words, or shapes to tell a story.\" A logo can use ___.",
+              "choices": [
+                "only sounds",
+                "only colors of snow",
+                "only numbers",
+                "images, words, or shapes"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر الصور والكلمات والأشكال.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q005",
+              "question": "Read: \"NEOM is a new project on the Red Sea coast of Saudi Arabia.\" NEOM is on the ___ coast.",
+              "choices": [
+                "Red Sea",
+                "Arctic",
+                "Pacific",
+                "Atlantic"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر ساحل البحر الأحمر.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q006",
+              "question": "The ___ (n) is hot and bright. It is ___ (adj) today.",
+              "choices": [
+                "cloud / cloudy",
+                "sun / sunny",
+                "rain / rainy",
+                "sunny / sun"
+              ],
+              "correctIndex": 1,
+              "explanation": "الاسم sun والصفة sunny.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q007",
+              "question": "True or false: Global warming makes the weather warmer.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الاحترار العالمي يجعل الطقس أدفأ.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q008",
+              "question": "Read: \"In the past, forests were cool. Now they are hot and dry.\" Forests now are ___.",
+              "choices": [
+                "dark",
+                "snowy",
+                "hot and dry",
+                "cool and wet"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يصف الغابات الآن بأنها حارة وجافة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q009",
+              "question": "Read: \"Polar bears are in danger because the ice is melting.\" Polar bears are in danger because ___.",
+              "choices": [
+                "it snows a lot",
+                "the ice is melting",
+                "the sea is cold",
+                "there are many fish"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يعلل الخطر بذوبان الجليد.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q010",
+              "question": "The adjective form of \"rain\" is ___.",
+              "choices": [
+                "rains",
+                "rainness",
+                "rainly",
+                "rainy"
+              ],
+              "correctIndex": 3,
+              "explanation": "الصفة من rain هي rainy.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q011",
+              "question": "The adjective form of \"cloud\" is ___.",
+              "choices": [
+                "cloudness",
+                "cloudly",
+                "cloudy",
+                "clouds"
+              ],
+              "correctIndex": 2,
+              "explanation": "الصفة من cloud هي cloudy.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g4-eng-s2-u8-l6-q012",
+              "question": "Read: \"Now the weather is warmer because of global warming.\" The weather is warmer because of ___.",
+              "choices": [
+                "cold wind",
+                "more snow",
+                "global warming",
+                "less sun"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يعلل الدفء بالاحترار العالمي.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Goodbye! (إلى اللقاء!)",
+      "lessons": [
+        {
+          "title": "Story: On the Island — The Scary Tiger (القصة: في الجزيرة — النمر المخيف)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u9-l1-q001",
+              "question": "Read: \"Tang and Bud climbed the hill the next day.\" What did Tang and Bud do?",
+              "choices": [
+                "Rode a bike",
+                "Went shopping",
+                "Climbed the hill",
+                "Swam in the lake"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر تسلق التل.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q002",
+              "question": "Read: \"It is not a tiger. It is my cat, Benny. He is very friendly!\" Benny is a ___.",
+              "choices": [
+                "monkey",
+                "lion",
+                "tiger",
+                "cat"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يقول إن بيني قطة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q003",
+              "question": "Read: \"Our bags are packed. We are ready to go today!\" They are ready to ___.",
+              "choices": [
+                "cook",
+                "study",
+                "go",
+                "sleep"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إنهم جاهزون للذهاب.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q004",
+              "question": "Read: \"Whose house is that? — It is Uncle Joe's.\" The house belongs to ___.",
+              "choices": [
+                "Bud",
+                "Uncle Joe",
+                "Aunt Sally",
+                "Tang"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يقول إن المنزل للعم جو.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q005",
+              "question": "Read: \"We are going to the island in the red helicopter.\" How do they get to the island?",
+              "choices": [
+                "On foot",
+                "By bus",
+                "By boat",
+                "By helicopter"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر الهليكوبتر الحمراء.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q006",
+              "question": "True or false: Benny is a dangerous tiger.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، بيني قطة ودودة وليس نمرًا خطيرًا.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q007",
+              "question": "Read: \"Uncle Joe invited us to the island.\" Who invited them?",
+              "choices": [
+                "The teacher",
+                "Uncle Joe",
+                "Aunt Sally",
+                "Grandpa"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن العم جو دعاهم.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q008",
+              "question": "Read: \"It is vacation time! We are going to the island.\" Where are they going?",
+              "choices": [
+                "To school",
+                "To the zoo",
+                "To the mall",
+                "To the island"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يقول إنهم ذاهبون إلى الجزيرة.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q009",
+              "question": "Read: \"He forgot to send a map of the island.\" What did he forget to send?",
+              "choices": [
+                "A letter",
+                "A map",
+                "A photo",
+                "A bag"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر نسيان إرسال الخريطة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q010",
+              "question": "Read: \"Bud is frightened because he thinks there is a tiger.\" Why is Bud frightened?",
+              "choices": [
+                "He thinks there is a tiger",
+                "He is hungry",
+                "It is raining",
+                "He lost his bag"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يعلل خوف باد باعتقاده وجود نمر.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q011",
+              "question": "Read: \"It is going to be hot there, so take your shorts.\" They take shorts because it is going to be ___.",
+              "choices": [
+                "rainy",
+                "cold",
+                "snowy",
+                "hot"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يعلل أخذ الشورت بالحر.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g4-eng-s2-u9-l1-q012",
+              "question": "Which sentence is correct about sleeping on a mountain?",
+              "choices": [
+                "We are going to sleep on a mountain.",
+                "We are go to sleep on a mountain.",
+                "We going to sleep on a mountain.",
+                "We is going to sleep on a mountain."
+              ],
+              "correctIndex": 0,
+              "explanation": "الصيغة الصحيحة are going to + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Do You Remember? Year Review (هل تتذكر؟ مراجعة العام)",
+          "questions": [
+            {
+              "id": "g4-eng-s2-u9-l2-q001",
+              "question": "___ I can play with my cousins, I love vacation time.",
+              "choices": [
+                "When",
+                "Because",
+                "So",
+                "But"
+              ],
+              "correctIndex": 1,
+              "explanation": "نستخدم because لذكر السبب.",
+              "difficulty": "medium",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q002",
+              "question": "What is Samantha doing on the playground? — She ___ with the children.",
+              "choices": [
+                "plays yesterday",
+                "is playing",
+                "playing is",
+                "play every day"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحدث الجارٍ الآن بالمضارع المستمر is playing.",
+              "difficulty": "easy",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q003",
+              "question": "Choose the correct sentence about Uncle Joe island.",
+              "choices": [
+                "This is the island whose Uncle Joe lives.",
+                "This is the island when Uncle Joe lives.",
+                "This is the island who Uncle Joe lives.",
+                "This is the island where Uncle Joe lives."
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم where للمكان island.",
+              "difficulty": "medium",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q004",
+              "question": "What was the weather like in Alaska in the past? — It ___ very cold.",
+              "choices": [
+                "are",
+                "was",
+                "is today",
+                "be"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحديث عن الماضي بـ was.",
+              "difficulty": "easy",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q005",
+              "question": "It ___ windy tomorrow. Take a jacket.",
+              "choices": [
+                "are going to be",
+                "is going to be",
+                "is go to be",
+                "going to be"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع It نستخدم is going to be.",
+              "difficulty": "medium",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q006",
+              "question": "What does Alba like to do with her family? Choose the best answer form.",
+              "choices": [
+                "She liking helping her grandparents.",
+                "She is like helping her grandparents.",
+                "She like helping her grandparents.",
+                "She likes helping her grandparents."
+              ],
+              "correctIndex": 3,
+              "explanation": "مع She نستخدم likes + الفعل مضافًا إليه ing.",
+              "difficulty": "easy",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q007",
+              "question": "When I am on vacation, I like ___ in the sea.",
+              "choices": [
+                "swam",
+                "swims",
+                "swim to",
+                "swimming"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد like نستخدم الفعل مضافًا إليه ing.",
+              "difficulty": "hard",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q008",
+              "question": "What animal does Dr. Sullivan like? — She likes the ___ because it needs care.",
+              "choices": [
+                "parrot is",
+                "parrot",
+                "parrots are",
+                "parroting"
+              ],
+              "correctIndex": 1,
+              "explanation": "نحتاج اسمًا مفردًا بعد the.",
+              "difficulty": "easy",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q009",
+              "question": "Why did Peter and Colin go shopping? — Because they ___ a present.",
+              "choices": [
+                "wanted to buy",
+                "want buy yesterday",
+                "wanting to buy",
+                "wants to buy"
+              ],
+              "correctIndex": 0,
+              "explanation": "الماضي wanted to buy يناسب السؤال بـ did.",
+              "difficulty": "easy",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q010",
+              "question": "Choose the correct sentence from the goodbye poem.",
+              "choices": [
+                "We don't will forget any of you!",
+                "We won't forget any of you!",
+                "We won't forgot any of you!",
+                "We won't forget some of you not!"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد won't يأتي الفعل الأساسي forget، وany في النفي.",
+              "difficulty": "hard",
+              "skill": "مراجعة العام"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q011",
+              "question": "True or false: \"Goodbye\" is a word we say when we leave.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، Goodbye كلمة نقولها عند المغادرة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g4-eng-s2-u9-l2-q012",
+              "question": "Why did Dad need ice on his foot? — Because he ___ on a toy car.",
+              "choices": [
+                "stepping",
+                "step yesterday",
+                "steps",
+                "stepped"
+              ],
+              "correctIndex": 3,
+              "explanation": "الماضي من step هو stepped بتضعيف p.",
+              "difficulty": "easy",
+              "skill": "مراجعة العام"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

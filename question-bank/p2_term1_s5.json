@@ -1,0 +1,3633 @@
+{
+  "metadata": {
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الثاني الابتدائي",
+    "semester": 1,
+    "subject": "اللغة الإنجليزية",
+    "sourceBook": "We Can 2",
+    "totalQuestions": 252
+  },
+  "units": [
+    {
+      "title": "Introduction: Classroom English (المقدمة: إنجليزية الفصل)",
+      "lessons": [
+        {
+          "title": "Classroom English (عبارات الفصل)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u0-l1-q001",
+              "question": "The teacher says in the morning: \"Good ___.\"",
+              "choices": [
+                "job",
+                "morning",
+                "bye",
+                "night"
+              ],
+              "correctIndex": 1,
+              "explanation": "نقول في الصباح: Good morning أي صباح الخير.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q002",
+              "question": "\"Welcome to ___.\" (the place where you learn)",
+              "choices": [
+                "class",
+                "game",
+                "seat",
+                "pair"
+              ],
+              "correctIndex": 0,
+              "explanation": "Welcome to class تعني: أهلًا بكم في الفصل.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q003",
+              "question": "You want to play. You say: \"Let's play a ___.\"",
+              "choices": [
+                "morning",
+                "game",
+                "class",
+                "pair"
+              ],
+              "correctIndex": 1,
+              "explanation": "Let's play a game تعني: هيا نلعب لعبة.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q004",
+              "question": "Your friend has a good plan. You say: \"Good ___!\"",
+              "choices": [
+                "morning",
+                "idea",
+                "job",
+                "bye"
+              ],
+              "correctIndex": 1,
+              "explanation": "Good idea تعني: فكرة جيدة!",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q005",
+              "question": "The teacher says: \"___ me.\" (look at me)",
+              "choices": [
+                "Finish",
+                "Stop",
+                "Watch",
+                "Listen"
+              ],
+              "correctIndex": 2,
+              "explanation": "Watch me تعني: شاهدني/انظر إليّ.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q006",
+              "question": "\"Make ___.\" (work with one friend)",
+              "choices": [
+                "classes",
+                "ideas",
+                "pairs",
+                "games"
+              ],
+              "correctIndex": 2,
+              "explanation": "Make pairs تعني: كوّنوا ثنائيات.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q007",
+              "question": "The teacher asks: \"Are you ___?\" (ready to begin)",
+              "choices": [
+                "ready",
+                "great",
+                "welcome",
+                "finished"
+              ],
+              "correctIndex": 0,
+              "explanation": "Are you ready? تعني: هل أنت مستعد؟",
+              "difficulty": "medium",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q008",
+              "question": "\"Let's do it ___.\" (one more time)",
+              "choices": [
+                "again",
+                "ready",
+                "stop",
+                "great"
+              ],
+              "correctIndex": 0,
+              "explanation": "Let's do it again تعني: هيا نفعله مرة أخرى.",
+              "difficulty": "medium",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q009",
+              "question": "\"Please ___ to me.\" (use your ears)",
+              "choices": [
+                "listen",
+                "finish",
+                "watch",
+                "start"
+              ],
+              "correctIndex": 0,
+              "explanation": "Please listen to me تعني: من فضلك استمع إليّ.",
+              "difficulty": "medium",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q010",
+              "question": "You did very good work. The teacher says: \"Wow! Good ___!\"",
+              "choices": [
+                "game",
+                "class",
+                "job",
+                "idea"
+              ],
+              "correctIndex": 2,
+              "explanation": "Good job تعني: أحسنت! عمل رائع.",
+              "difficulty": "medium",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q011",
+              "question": "Which sentence tells you to stop?",
+              "choices": [
+                "Make pairs.",
+                "Let's start!",
+                "Okay! Stop!",
+                "Watch me."
+              ],
+              "correctIndex": 2,
+              "explanation": "Okay! Stop! تعني: حسنًا! توقف!",
+              "difficulty": "hard",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g2-eng-s1-u0-l1-q012",
+              "question": "True or false: \"You were great!\" means \"كنت رائعًا!\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، You were great تعني: كنت رائعًا!",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 1: Feelings (المشاعر)",
+      "lessons": [
+        {
+          "title": "Talk Time: How Are You? (كيف حالك؟)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u1-l1-q001",
+              "question": "You meet your friend. You say: \"___!\"",
+              "choices": [
+                "Good-bye",
+                "Hello",
+                "Sorry",
+                "Thank you"
+              ],
+              "correctIndex": 1,
+              "explanation": "عند لقاء صديق نقول Hello أي مرحبًا.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q002",
+              "question": "\"Hi. How ___ you?\"",
+              "choices": [
+                "are",
+                "be",
+                "am",
+                "is"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقول: How are you? أي كيف حالك؟",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q003",
+              "question": "\"How are you?\" — \"I'm ___, thanks.\" (very good)",
+              "choices": [
+                "scared",
+                "sleepy",
+                "great",
+                "hungry"
+              ],
+              "correctIndex": 2,
+              "explanation": "I'm great تعني: أنا بخير جدًا.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q004",
+              "question": "\"How are you?\" — \"I'm ___.\" (good)",
+              "choices": [
+                "thirsty",
+                "hot",
+                "fine",
+                "cold"
+              ],
+              "correctIndex": 2,
+              "explanation": "I'm fine تعني: أنا بخير.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q005",
+              "question": "\"It's nice to ___ you.\" (meet a new friend)",
+              "choices": [
+                "eat",
+                "wear",
+                "watch",
+                "meet"
+              ],
+              "correctIndex": 3,
+              "explanation": "It's nice to meet you تعني: سعيد بلقائك.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q006",
+              "question": "Your friend says: \"It's nice to meet you.\" You say: \"It's nice to meet you, ___.\"",
+              "choices": [
+                "to",
+                "today",
+                "two",
+                "too"
+              ],
+              "correctIndex": 3,
+              "explanation": "نرد: It's nice to meet you, too أي وأنا أيضًا سعيد بلقائك.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q007",
+              "question": "\"I'm great, thanks. And ___?\"",
+              "choices": [
+                "you",
+                "me",
+                "it",
+                "he"
+              ],
+              "correctIndex": 0,
+              "explanation": "And you? تعني: وأنت؟",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q008",
+              "question": "The first boy in line says: \"I'm ___!\"",
+              "choices": [
+                "second",
+                "first",
+                "fifth",
+                "third"
+              ],
+              "correctIndex": 1,
+              "explanation": "الأول في الصف يقول: I'm first أي أنا الأول.",
+              "difficulty": "medium",
+              "skill": "أعداد ترتيبية"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q009",
+              "question": "The boy after the first boy says: \"I'm ___!\"",
+              "choices": [
+                "second",
+                "tenth",
+                "fourth",
+                "first"
+              ],
+              "correctIndex": 0,
+              "explanation": "الثاني يقول: I'm second أي أنا الثاني.",
+              "difficulty": "medium",
+              "skill": "أعداد ترتيبية"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q010",
+              "question": "Which word means \"الثالث\"?",
+              "choices": [
+                "three",
+                "third",
+                "thirty",
+                "thirteen"
+              ],
+              "correctIndex": 1,
+              "explanation": "third تعني الثالث.",
+              "difficulty": "medium",
+              "skill": "أعداد ترتيبية"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q011",
+              "question": "Ali is number 5 in line. He says: \"I'm ___!\"",
+              "choices": [
+                "fifteen",
+                "five",
+                "fifty",
+                "fifth"
+              ],
+              "correctIndex": 3,
+              "explanation": "الخامس يقول: I'm fifth.",
+              "difficulty": "hard",
+              "skill": "أعداد ترتيبية"
+            },
+            {
+              "id": "g2-eng-s1-u1-l1-q012",
+              "question": "True or false: \"Welcome to our class\" means \"أهلًا بكم في فصلنا\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، Welcome to our class تعني أهلًا بكم في فصلنا.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Listening: If You're Happy and You Know It",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u1-l2-q001",
+              "question": "\"If you're ___ and you know it, clap your hands.\"",
+              "choices": [
+                "sleepy",
+                "cold",
+                "happy",
+                "hungry"
+              ],
+              "correctIndex": 2,
+              "explanation": "happy تعني سعيد، وهي كلمة الأنشودة.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q002",
+              "question": "What does \"happy\" mean?",
+              "choices": [
+                "جائع",
+                "نعسان",
+                "خائف",
+                "سعيد"
+              ],
+              "correctIndex": 3,
+              "explanation": "happy تعني سعيد.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q003",
+              "question": "\"Clap your ___.\" (you have ten fingers on them)",
+              "choices": [
+                "ears",
+                "hands",
+                "feet",
+                "eyes"
+              ],
+              "correctIndex": 1,
+              "explanation": "Clap your hands تعني: صفّق بيديك.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q004",
+              "question": "\"Stamp your ___.\" (you walk with it)",
+              "choices": [
+                "nose",
+                "head",
+                "foot",
+                "hand"
+              ],
+              "correctIndex": 2,
+              "explanation": "Stamp your foot تعني: اضرب بقدمك الأرض.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q005",
+              "question": "\"Nod your ___.\" (it is on top of your body)",
+              "choices": [
+                "hand",
+                "foot",
+                "head",
+                "chest"
+              ],
+              "correctIndex": 2,
+              "explanation": "Nod your head تعني: حرّك رأسك.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q006",
+              "question": "\"Snap your ___.\"",
+              "choices": [
+                "toes",
+                "hands",
+                "fingers",
+                "feet"
+              ],
+              "correctIndex": 2,
+              "explanation": "Snap your fingers تعني: طقطق بأصابعك.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q007",
+              "question": "\"Thump your ___.\" (the front of your body)",
+              "choices": [
+                "foot",
+                "nose",
+                "head",
+                "chest"
+              ],
+              "correctIndex": 3,
+              "explanation": "Thump your chest تعني: اضرب صدرك بخفة.",
+              "difficulty": "medium",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q008",
+              "question": "\"Then your ___ will surely show it.\"",
+              "choices": [
+                "leg",
+                "hand",
+                "foot",
+                "face"
+              ],
+              "correctIndex": 3,
+              "explanation": "face تعني وجه.",
+              "difficulty": "medium",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q009",
+              "question": "Which word means \"يدان\"?",
+              "choices": [
+                "feet",
+                "fingers",
+                "hands",
+                "toes"
+              ],
+              "correctIndex": 2,
+              "explanation": "hands تعني يدان.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q010",
+              "question": "Find the odd word out. (feelings and body parts)",
+              "choices": [
+                "head",
+                "hands",
+                "happy",
+                "chest"
+              ],
+              "correctIndex": 2,
+              "explanation": "happy صفة للمشاعر، والبقية أجزاء من الجسم.",
+              "difficulty": "medium",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q011",
+              "question": "F is the ___ letter of the alphabet.",
+              "choices": [
+                "seventh",
+                "eighth",
+                "fifth",
+                "sixth"
+              ],
+              "correctIndex": 3,
+              "explanation": "حرف F هو الحرف السادس: sixth.",
+              "difficulty": "hard",
+              "skill": "أعداد ترتيبية"
+            },
+            {
+              "id": "g2-eng-s1-u1-l2-q012",
+              "question": "True or false: G is the seventh letter of the alphabet.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، G هو الحرف السابع: seventh.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Words in Action: What's the Matter? (ما المشكلة؟)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u1-l3-q001",
+              "question": "You want to eat. You say: \"I'm ___.\"",
+              "choices": [
+                "hungry",
+                "scared",
+                "sleepy",
+                "thirsty"
+              ],
+              "correctIndex": 0,
+              "explanation": "hungry تعني جائع.",
+              "difficulty": "easy",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q002",
+              "question": "You want to drink water. You say: \"I'm ___.\"",
+              "choices": [
+                "thirsty",
+                "cold",
+                "hungry",
+                "hot"
+              ],
+              "correctIndex": 0,
+              "explanation": "thirsty تعني عطشان.",
+              "difficulty": "easy",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q003",
+              "question": "The sun is very hot. You say: \"I'm ___.\"",
+              "choices": [
+                "sleepy",
+                "hot",
+                "fine",
+                "cold"
+              ],
+              "correctIndex": 1,
+              "explanation": "hot تعني أشعر بالحر.",
+              "difficulty": "easy",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q004",
+              "question": "It is snowing. You say: \"I'm ___.\"",
+              "choices": [
+                "hungry",
+                "hot",
+                "cold",
+                "great"
+              ],
+              "correctIndex": 2,
+              "explanation": "cold تعني أشعر بالبرد.",
+              "difficulty": "easy",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q005",
+              "question": "You want to sleep. You say: \"I'm ___.\"",
+              "choices": [
+                "thirsty",
+                "happy",
+                "scared",
+                "sleepy"
+              ],
+              "correctIndex": 3,
+              "explanation": "sleepy تعني نعسان.",
+              "difficulty": "easy",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q006",
+              "question": "You see a big snake. You say: \"I'm ___.\"",
+              "choices": [
+                "sleepy",
+                "fine",
+                "hungry",
+                "scared"
+              ],
+              "correctIndex": 3,
+              "explanation": "scared تعني خائف.",
+              "difficulty": "easy",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q007",
+              "question": "Your friend looks sad. You ask: \"What's the ___?\"",
+              "choices": [
+                "matter",
+                "game",
+                "class",
+                "morning"
+              ],
+              "correctIndex": 0,
+              "explanation": "What's the matter? تعني: ما المشكلة؟",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q008",
+              "question": "What does \"thirsty\" mean?",
+              "choices": [
+                "نعسان",
+                "خائف",
+                "عطشان",
+                "جائع"
+              ],
+              "correctIndex": 2,
+              "explanation": "thirsty تعني عطشان.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q009",
+              "question": "He is yawning. He is ___.",
+              "choices": [
+                "hot",
+                "hungry",
+                "sleepy",
+                "thirsty"
+              ],
+              "correctIndex": 2,
+              "explanation": "التثاؤب علامة النعاس: sleepy.",
+              "difficulty": "medium",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q010",
+              "question": "Which word is the opposite of \"hot\"?",
+              "choices": [
+                "hungry",
+                "warm",
+                "sleepy",
+                "cold"
+              ],
+              "correctIndex": 3,
+              "explanation": "عكس hot هو cold أي بارد.",
+              "difficulty": "medium",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q011",
+              "question": "Sara is drinking water. She is ___.",
+              "choices": [
+                "scared",
+                "hungry",
+                "sleepy",
+                "thirsty"
+              ],
+              "correctIndex": 3,
+              "explanation": "من يشرب الماء يكون عطشان: thirsty.",
+              "difficulty": "hard",
+              "skill": "مشاعر"
+            },
+            {
+              "id": "g2-eng-s1-u1-l3-q012",
+              "question": "True or false: \"I'm hungry\" means \"أنا جائع\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، I'm hungry تعني أنا جائع.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: a / a_e and i / i_e (cap–cape, pin–pine)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u1-l4-q001",
+              "question": "Which word starts with the \"cl\" sound?",
+              "choices": [
+                "lock",
+                "cap",
+                "tap",
+                "clap"
+              ],
+              "correctIndex": 3,
+              "explanation": "clap تبدأ بصوت cl.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q002",
+              "question": "Which word means \"قبعة\"?",
+              "choices": [
+                "cap",
+                "clap",
+                "lock",
+                "clock"
+              ],
+              "correctIndex": 0,
+              "explanation": "cap تعني قبعة.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q003",
+              "question": "\"cap\" means ___.",
+              "choices": [
+                "ساعة",
+                "قفل",
+                "صنبور",
+                "قبعة"
+              ],
+              "correctIndex": 3,
+              "explanation": "cap تعني قبعة.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q004",
+              "question": "\"clock\" means ___.",
+              "choices": [
+                "قبعة",
+                "ساعة",
+                "مفتاح",
+                "باب"
+              ],
+              "correctIndex": 1,
+              "explanation": "clock تعني ساعة.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q005",
+              "question": "Which word has the short \"a\" sound, like \"cap\"?",
+              "choices": [
+                "cape",
+                "tap",
+                "tape",
+                "pine"
+              ],
+              "correctIndex": 1,
+              "explanation": "tap فيها صوت a قصير مثل cap.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q006",
+              "question": "Which word has the long \"a_e\" sound, like \"cape\"?",
+              "choices": [
+                "tap",
+                "cap",
+                "pin",
+                "tape"
+              ],
+              "correctIndex": 3,
+              "explanation": "tape فيها صوت a طويل مثل cape.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q007",
+              "question": "Which word has the short \"i\" sound, like \"pin\"?",
+              "choices": [
+                "cape",
+                "time",
+                "pine",
+                "ink"
+              ],
+              "correctIndex": 3,
+              "explanation": "ink فيها صوت i قصير مثل pin.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q008",
+              "question": "Which word has the long \"i_e\" sound, like \"pine\"?",
+              "choices": [
+                "pin",
+                "time",
+                "Tim",
+                "ink"
+              ],
+              "correctIndex": 1,
+              "explanation": "time فيها صوت i طويل مثل pine.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q009",
+              "question": "Choose the correct spelling of the word that means \"تفاحة\".",
+              "choices": [
+                "apple",
+                "appel",
+                "applee",
+                "aple"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة: apple.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q010",
+              "question": "\"iron\" starts with the letter ___.",
+              "choices": [
+                "I",
+                "E",
+                "A",
+                "O"
+              ],
+              "correctIndex": 0,
+              "explanation": "iron تبدأ بحرف I.",
+              "difficulty": "medium",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q011",
+              "question": "Find the odd word out. (short and long a)",
+              "choices": [
+                "cape",
+                "tap",
+                "map",
+                "cap"
+              ],
+              "correctIndex": 0,
+              "explanation": "cape فيها a طويلة، والبقية a قصيرة.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u1-l4-q012",
+              "question": "True or false: \"pin\" and \"pine\" have the same vowel sound.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، pin فيها i قصيرة وpine فيها i طويلة.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Things We Wear (ملابسنا)",
+      "lessons": [
+        {
+          "title": "Talk Time: Whose Hat Is This? (لمن هذه القبعة؟)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u2-l1-q001",
+              "question": "You like your friend's hat. You say: \"Wow! I ___ your hat!\"",
+              "choices": [
+                "like",
+                "see",
+                "have",
+                "wear"
+              ],
+              "correctIndex": 0,
+              "explanation": "I like your hat تعني: تعجبني قبعتك!",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q002",
+              "question": "Your friend says: \"I like your hat!\" You say: \"___ you!\"",
+              "choices": [
+                "Welcome",
+                "Thank",
+                "Sorry",
+                "Please"
+              ],
+              "correctIndex": 1,
+              "explanation": "نرد على الإعجاب بقول: Thank you أي شكرًا لك.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q003",
+              "question": "You want to know the owner of a hat. You ask: \"___ hat is this?\"",
+              "choices": [
+                "What",
+                "Where",
+                "Whose",
+                "Who"
+              ],
+              "correctIndex": 2,
+              "explanation": "Whose hat is this? تعني: لمن هذه القبعة؟",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q004",
+              "question": "The hat is yours. You say: \"It's ___.\"",
+              "choices": [
+                "mine",
+                "me",
+                "my",
+                "I"
+              ],
+              "correctIndex": 0,
+              "explanation": "It's mine تعني: إنها لي.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q005",
+              "question": "The hat is not yours. You say: \"It's not ___.\"",
+              "choices": [
+                "me",
+                "hat",
+                "my",
+                "mine"
+              ],
+              "correctIndex": 3,
+              "explanation": "It's not mine تعني: ليست لي.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q006",
+              "question": "\"It's my hat\" = \"It's ___.\"",
+              "choices": [
+                "me",
+                "I",
+                "my",
+                "mine"
+              ],
+              "correctIndex": 3,
+              "explanation": "It's my hat تعني نفس معنى It's mine.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q007",
+              "question": "\"Thank you.\" — \"You're ___.\"",
+              "choices": [
+                "sorry",
+                "great",
+                "please",
+                "welcome"
+              ],
+              "correctIndex": 3,
+              "explanation": "الرد على Thank you هو You're welcome أي عفوًا.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q008",
+              "question": "Which word asks about the owner?",
+              "choices": [
+                "When",
+                "Where",
+                "Whose",
+                "How"
+              ],
+              "correctIndex": 2,
+              "explanation": "Whose تسأل عن صاحب الشيء.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q009",
+              "question": "\"Whose ___ is this?\" (you wear it on your feet)",
+              "choices": [
+                "shoe",
+                "blouse",
+                "skirt",
+                "hat"
+              ],
+              "correctIndex": 0,
+              "explanation": "shoe تعني حذاء.",
+              "difficulty": "medium",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q010",
+              "question": "Labeeba is wearing a red ___. (on her head)",
+              "choices": [
+                "sweater",
+                "shoe",
+                "skirt",
+                "hat"
+              ],
+              "correctIndex": 3,
+              "explanation": "القبعة تلبس على الرأس: hat.",
+              "difficulty": "medium",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q011",
+              "question": "Which sentence is correct? (about a hat)",
+              "choices": [
+                "It's mine not.",
+                "It's not mine.",
+                "It not mine.",
+                "It's not my."
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة الصحيحة: It's not mine.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l1-q012",
+              "question": "True or false: \"Whose hat is this?\" asks about the owner of the hat.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، السؤال يسأل عن صاحب القبعة.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Listening: Who Is Wearing Green?",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u2-l2-q001",
+              "question": "\"Who is ___ green today?\"",
+              "choices": [
+                "wearing",
+                "watching",
+                "eating",
+                "playing"
+              ],
+              "correctIndex": 0,
+              "explanation": "Who is wearing green? تعني: من يلبس الأخضر؟",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q002",
+              "question": "What color is the grass?",
+              "choices": [
+                "red",
+                "green",
+                "yellow",
+                "blue"
+              ],
+              "correctIndex": 1,
+              "explanation": "العشب لونه أخضر: green.",
+              "difficulty": "easy",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q003",
+              "question": "\"I am wearing green ___.\"",
+              "choices": [
+                "today",
+                "now",
+                "yesterday",
+                "tomorrow"
+              ],
+              "correctIndex": 0,
+              "explanation": "today تعني اليوم.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q004",
+              "question": "\"Look at ___!\" (look at me)",
+              "choices": [
+                "me",
+                "mine",
+                "my",
+                "I"
+              ],
+              "correctIndex": 0,
+              "explanation": "Look at me تعني: انظر إليّ.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q005",
+              "question": "\"Who's wearing blue today?\" — \"I ___!\"",
+              "choices": [
+                "are",
+                "be",
+                "am",
+                "is"
+              ],
+              "correctIndex": 2,
+              "explanation": "نرد: I am! أي أنا!",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q006",
+              "question": "\"Who's wearing blue today?\" — \"I'm ___!\" (not me)",
+              "choices": [
+                "no",
+                "not",
+                "never",
+                "none"
+              ],
+              "correctIndex": 1,
+              "explanation": "نرد: I'm not! أي لست أنا!",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q007",
+              "question": "\"Who's\" = ___",
+              "choices": [
+                "Who is",
+                "Who are",
+                "Whose",
+                "Who was"
+              ],
+              "correctIndex": 0,
+              "explanation": "Who's اختصار Who is.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q008",
+              "question": "Which word means \"أبيض\"?",
+              "choices": [
+                "blue",
+                "black",
+                "white",
+                "green"
+              ],
+              "correctIndex": 2,
+              "explanation": "white تعني أبيض.",
+              "difficulty": "medium",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q009",
+              "question": "\"The grass is ___.\"",
+              "choices": [
+                "grass",
+                "green",
+                "girl",
+                "great"
+              ],
+              "correctIndex": 1,
+              "explanation": "The grass is green تعني: العشب أخضر.",
+              "difficulty": "medium",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q010",
+              "question": "\"It's ___!\" (very good)",
+              "choices": [
+                "great",
+                "gray",
+                "grass",
+                "green"
+              ],
+              "correctIndex": 0,
+              "explanation": "It's great تعني: إنه رائع!",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q011",
+              "question": "Find the odd word out. (colors and wearing)",
+              "choices": [
+                "blue",
+                "red",
+                "green",
+                "wearing"
+              ],
+              "correctIndex": 3,
+              "explanation": "wearing فعل، والبقية ألوان.",
+              "difficulty": "hard",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l2-q012",
+              "question": "True or false: \"Who is wearing green?\" asks about a color.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، السؤال عن من يلبس اللون الأخضر.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Words in Action: I'm Wearing... (أنا ألبس...)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u2-l3-q001",
+              "question": "\"I'm wearing a ___.\" (on your head, with a front part)",
+              "choices": [
+                "shoe",
+                "skirt",
+                "cap",
+                "sweater"
+              ],
+              "correctIndex": 2,
+              "explanation": "cap تعني قبعة رياضية.",
+              "difficulty": "easy",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q002",
+              "question": "You wear ___ on your eyes on a sunny day.",
+              "choices": [
+                "sunglasses",
+                "jeans",
+                "shoes",
+                "a skirt"
+              ],
+              "correctIndex": 0,
+              "explanation": "sunglasses تعني نظارة شمسية.",
+              "difficulty": "easy",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q003",
+              "question": "\"I'm wearing a ___.\" (short sleeves)",
+              "choices": [
+                "T-shirt",
+                "sweater",
+                "blouse",
+                "jacket"
+              ],
+              "correctIndex": 0,
+              "explanation": "T-shirt تعني قميصًا قصير الأكمام.",
+              "difficulty": "easy",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q004",
+              "question": "You wear a ___ when it is cold, over your shirt.",
+              "choices": [
+                "cap",
+                "skirt",
+                "jacket",
+                "T-shirt"
+              ],
+              "correctIndex": 2,
+              "explanation": "jacket تعني سترة/جاكيت.",
+              "difficulty": "easy",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q005",
+              "question": "\"I'm wearing ___.\" (blue pants)",
+              "choices": [
+                "a hat",
+                "shoes",
+                "sunglasses",
+                "jeans"
+              ],
+              "correctIndex": 3,
+              "explanation": "jeans تعني بنطلون جينز.",
+              "difficulty": "easy",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q006",
+              "question": "You wear ___ on your feet.",
+              "choices": [
+                "a hat",
+                "a blouse",
+                "sunglasses",
+                "shoes"
+              ],
+              "correctIndex": 3,
+              "explanation": "shoes تعني أحذية.",
+              "difficulty": "easy",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q007",
+              "question": "A girl wears a ___ with a blouse. (not pants)",
+              "choices": [
+                "jacket",
+                "T-shirt",
+                "cap",
+                "skirt"
+              ],
+              "correctIndex": 3,
+              "explanation": "skirt تعني تنورة.",
+              "difficulty": "medium",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q008",
+              "question": "A warm top for winter is a ___.",
+              "choices": [
+                "shoe",
+                "cap",
+                "skirt",
+                "sweater"
+              ],
+              "correctIndex": 3,
+              "explanation": "sweater تعني كنزة صوفية.",
+              "difficulty": "medium",
+              "skill": "ملابس"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q009",
+              "question": "Which word means \"بلوزة\"?",
+              "choices": [
+                "skirt",
+                "blouse",
+                "jacket",
+                "sweater"
+              ],
+              "correctIndex": 1,
+              "explanation": "blouse تعني بلوزة.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q010",
+              "question": "\"I'm wearing a cap ___ sunglasses today.\"",
+              "choices": [
+                "or",
+                "but",
+                "and",
+                "not"
+              ],
+              "correctIndex": 2,
+              "explanation": "نستخدم and لربط شيئين نلبسهما.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q011",
+              "question": "Find the odd word out. (things you wear)",
+              "choices": [
+                "shoes",
+                "cap",
+                "hat",
+                "sunglasses"
+              ],
+              "correctIndex": 0,
+              "explanation": "shoes تلبس في القدمين، والبقية على الرأس/العينين.",
+              "difficulty": "hard",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l3-q012",
+              "question": "True or false: You wear shoes on your feet.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الأحذية تلبس في القدمين.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: P and B, pl and bl",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u2-l4-q001",
+              "question": "Which word starts with the letter P?",
+              "choices": [
+                "parrot",
+                "bear",
+                "bed",
+                "banana"
+              ],
+              "correctIndex": 0,
+              "explanation": "parrot تبدأ بحرف p.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q002",
+              "question": "Which word starts with the letter B?",
+              "choices": [
+                "pen",
+                "parrot",
+                "panda",
+                "bear"
+              ],
+              "correctIndex": 3,
+              "explanation": "bear تبدأ بحرف b.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q003",
+              "question": "\"panda\" starts with the letter ___.",
+              "choices": [
+                "P",
+                "D",
+                "T",
+                "B"
+              ],
+              "correctIndex": 0,
+              "explanation": "panda تبدأ بحرف P.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q004",
+              "question": "\"banana\" starts with the letter ___.",
+              "choices": [
+                "B",
+                "M",
+                "P",
+                "N"
+              ],
+              "correctIndex": 0,
+              "explanation": "banana تبدأ بحرف B.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q005",
+              "question": "Which word starts with \"pl\"?",
+              "choices": [
+                "blue",
+                "bear",
+                "black",
+                "plane"
+              ],
+              "correctIndex": 3,
+              "explanation": "plane تبدأ بـ pl.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q006",
+              "question": "Which word starts with \"bl\"?",
+              "choices": [
+                "pen",
+                "plane",
+                "plate",
+                "blue"
+              ],
+              "correctIndex": 3,
+              "explanation": "blue تبدأ بـ bl.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q007",
+              "question": "\"The ___ is blue.\" (you eat from it)",
+              "choices": [
+                "pen",
+                "panda",
+                "plane",
+                "plate"
+              ],
+              "correctIndex": 3,
+              "explanation": "plate تعني طبق.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q008",
+              "question": "Choose the correct spelling of the word that means \"طائرة\".",
+              "choices": [
+                "plan",
+                "palne",
+                "plane",
+                "plaine"
+              ],
+              "correctIndex": 2,
+              "explanation": "التهجئة الصحيحة: plane.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q009",
+              "question": "Which word means \"أسود\"?",
+              "choices": [
+                "brown",
+                "blue",
+                "black",
+                "green"
+              ],
+              "correctIndex": 2,
+              "explanation": "black تعني أسود.",
+              "difficulty": "medium",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q010",
+              "question": "Find the odd word out. (words with p and b)",
+              "choices": [
+                "panda",
+                "pen",
+                "parrot",
+                "bear"
+              ],
+              "correctIndex": 3,
+              "explanation": "bear تبدأ بـ b، والبقية تبدأ بـ p.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q011",
+              "question": "\"bed\" finishes with the letter ___.",
+              "choices": [
+                "e",
+                "d",
+                "b",
+                "p"
+              ],
+              "correctIndex": 1,
+              "explanation": "bed تنتهي بحرف d.",
+              "difficulty": "hard",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g2-eng-s1-u2-l4-q012",
+              "question": "True or false: \"plane\" and \"plate\" both start with \"pl\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الكلمتان تبدآن بـ pl.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Things We Do (أشياء نفعلها)",
+      "lessons": [
+        {
+          "title": "Talk Time: Can I Speak to Joe? (هل أستطيع التحدث إلى جو؟)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u3-l1-q001",
+              "question": "On the phone you say: \"Hello. Can I ___ to Joe?\"",
+              "choices": [
+                "play",
+                "speak",
+                "watch",
+                "eat"
+              ],
+              "correctIndex": 1,
+              "explanation": "Can I speak to Joe? تعني: هل أستطيع التحدث إلى جو؟",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q002",
+              "question": "Joe answers the phone. He says: \"___.\" (I am Joe)",
+              "choices": [
+                "Eating",
+                "Playing",
+                "Watching",
+                "Speaking"
+              ],
+              "correctIndex": 3,
+              "explanation": "Speaking تعني: معك/أنا المتحدث.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q003",
+              "question": "\"What are you ___?\"",
+              "choices": [
+                "going",
+                "doing",
+                "eating",
+                "watching"
+              ],
+              "correctIndex": 1,
+              "explanation": "What are you doing? تعني: ماذا تفعل الآن؟",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q004",
+              "question": "\"I'm doing my ___.\" (school work at home)",
+              "choices": [
+                "homework",
+                "snacks",
+                "football",
+                "karate"
+              ],
+              "correctIndex": 0,
+              "explanation": "homework تعني الواجب المنزلي.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q005",
+              "question": "\"He's ___ TV.\"",
+              "choices": [
+                "eating",
+                "watching",
+                "doing",
+                "playing"
+              ],
+              "correctIndex": 1,
+              "explanation": "watching TV تعني يشاهد التلفاز.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q006",
+              "question": "\"I'm eating ___.\" (small food)",
+              "choices": [
+                "football",
+                "karate",
+                "snacks",
+                "homework"
+              ],
+              "correctIndex": 2,
+              "explanation": "snacks تعني وجبات خفيفة.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q007",
+              "question": "\"What's your dad ___?\"",
+              "choices": [
+                "speaking",
+                "eating",
+                "doing",
+                "watching"
+              ],
+              "correctIndex": 2,
+              "explanation": "What's your dad doing? تعني: ماذا يفعل والدك؟",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q008",
+              "question": "\"Hi, Labeeb! I'm ___ my homework.\"",
+              "choices": [
+                "playing",
+                "eating",
+                "watching",
+                "doing"
+              ],
+              "correctIndex": 3,
+              "explanation": "doing my homework تعني أعمل واجبي.",
+              "difficulty": "medium",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q009",
+              "question": "Your friend is eating snacks. You say: \"Lucky ___!\"",
+              "choices": [
+                "he",
+                "it",
+                "you",
+                "me"
+              ],
+              "correctIndex": 2,
+              "explanation": "Lucky you! تعني: يا لحظك!",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q010",
+              "question": "Which word means \"هاتف\"?",
+              "choices": [
+                "photo",
+                "phone",
+                "elephant",
+                "phonics"
+              ],
+              "correctIndex": 1,
+              "explanation": "phone تعني هاتف.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q011",
+              "question": "Which sentence is correct? (watching TV)",
+              "choices": [
+                "She watch TV.",
+                "She's watch TV.",
+                "She watching TV.",
+                "She's watching TV."
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة الصحيحة: She's watching TV.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l1-q012",
+              "question": "True or false: \"What are you doing?\" asks about an action now.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، السؤال عن فعل يحدث الآن.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Listening: What Are You Doing?",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u3-l2-q001",
+              "question": "\"I'm doing ___.\" (a sport with hands and feet, no ball)",
+              "choices": [
+                "football",
+                "homework",
+                "snacks",
+                "karate"
+              ],
+              "correctIndex": 3,
+              "explanation": "doing karate تعني أمارس الكاراتيه.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q002",
+              "question": "\"I'm playing ___.\" (a sport with a ball and feet)",
+              "choices": [
+                "karate",
+                "football",
+                "homework",
+                "TV"
+              ],
+              "correctIndex": 1,
+              "explanation": "playing football تعني ألعب كرة القدم.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q003",
+              "question": "We say \"playing\" with sports with a ___.",
+              "choices": [
+                "book",
+                "phone",
+                "hat",
+                "ball"
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم playing مع رياضات الكرة.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q004",
+              "question": "We say \"doing\" with karate because it has no ___.",
+              "choices": [
+                "ball",
+                "shoes",
+                "hands",
+                "feet"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكاراتيه بلا كرة، فنقول doing karate.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q005",
+              "question": "\"What are you doing?\" — \"I'm ___ karate.\"",
+              "choices": [
+                "playing",
+                "eating",
+                "doing",
+                "watching"
+              ],
+              "correctIndex": 2,
+              "explanation": "نقول doing karate.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q006",
+              "question": "\"And how about ___?\"",
+              "choices": [
+                "it",
+                "you",
+                "me",
+                "he"
+              ],
+              "correctIndex": 1,
+              "explanation": "And how about you? تعني: وماذا عنك؟",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q007",
+              "question": "\"I'm playing ___.\" (a ball sport with hands and a basket)",
+              "choices": [
+                "homework",
+                "basketball",
+                "karate",
+                "snacks"
+              ],
+              "correctIndex": 1,
+              "explanation": "playing basketball تعني ألعب كرة السلة.",
+              "difficulty": "medium",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q008",
+              "question": "Which word means \"كرة قدم\"?",
+              "choices": [
+                "homework",
+                "football",
+                "karate",
+                "basketball"
+              ],
+              "correctIndex": 1,
+              "explanation": "football تعني كرة قدم.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q009",
+              "question": "Find the odd word out. (sports)",
+              "choices": [
+                "tennis",
+                "football",
+                "karate",
+                "basketball"
+              ],
+              "correctIndex": 2,
+              "explanation": "karate بلا كرة، والبقية رياضات بالكرة.",
+              "difficulty": "medium",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q010",
+              "question": "\"I think it's ___.\" (correct)",
+              "choices": [
+                "ready",
+                "true",
+                "false",
+                "great"
+              ],
+              "correctIndex": 1,
+              "explanation": "true تعني صحيح.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q011",
+              "question": "Which sentence is correct? (playing football)",
+              "choices": [
+                "I'm playing football.",
+                "I'm play football.",
+                "I'm doing football.",
+                "I playing football."
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة الصحيحة: I'm playing football.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l2-q012",
+              "question": "True or false: We say \"doing karate\", not \"playing karate\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، نقول doing karate لأنها بلا كرة.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Words in Action: Actions Now (أفعال الآن)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u3-l3-q001",
+              "question": "\"I'm ___ my homework.\"",
+              "choices": [
+                "watching",
+                "playing",
+                "eating",
+                "doing"
+              ],
+              "correctIndex": 3,
+              "explanation": "doing my homework تعني أعمل واجبي.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q002",
+              "question": "\"She's ___ TV.\"",
+              "choices": [
+                "eating",
+                "doing",
+                "playing",
+                "watching"
+              ],
+              "correctIndex": 3,
+              "explanation": "watching TV تعني تشاهد التلفاز.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q003",
+              "question": "\"He's ___ snacks.\"",
+              "choices": [
+                "eating",
+                "playing",
+                "watching",
+                "doing"
+              ],
+              "correctIndex": 0,
+              "explanation": "eating snacks تعني يأكل وجبات خفيفة.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q004",
+              "question": "\"I'm ___ computer games.\"",
+              "choices": [
+                "eating",
+                "watching",
+                "doing",
+                "playing"
+              ],
+              "correctIndex": 3,
+              "explanation": "playing computer games تعني ألعب ألعاب الحاسوب.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q005",
+              "question": "\"He's ___ football.\"",
+              "choices": [
+                "watching",
+                "doing",
+                "eating",
+                "playing"
+              ],
+              "correctIndex": 3,
+              "explanation": "playing football تعني يلعب كرة القدم.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q006",
+              "question": "\"She's ___ karate.\"",
+              "choices": [
+                "eating",
+                "doing",
+                "watching",
+                "playing"
+              ],
+              "correctIndex": 1,
+              "explanation": "doing karate تعني تمارس الكاراتيه.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q007",
+              "question": "Which word ends with \"-ing\"?",
+              "choices": [
+                "watches",
+                "watch",
+                "watching",
+                "watched"
+              ],
+              "correctIndex": 2,
+              "explanation": "watching تنتهي بـ ing.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q008",
+              "question": "\"ring\" and \"wing\" end with the sound ___.",
+              "choices": [
+                "-ant",
+                "-ink",
+                "-ing",
+                "-ake"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمتان تنتهيان بصوت ing.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q009",
+              "question": "Which word means \"جناح\"?",
+              "choices": [
+                "king",
+                "sing",
+                "ring",
+                "wing"
+              ],
+              "correctIndex": 3,
+              "explanation": "wing تعني جناح.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q010",
+              "question": "\"He's\" = ___",
+              "choices": [
+                "His",
+                "He is",
+                "He was",
+                "He are"
+              ],
+              "correctIndex": 1,
+              "explanation": "He's اختصار He is.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q011",
+              "question": "Ali is at his computer. He is playing ___.",
+              "choices": [
+                "computer games",
+                "football",
+                "karate",
+                "snacks"
+              ],
+              "correctIndex": 0,
+              "explanation": "من عند الحاسوب يلعب ألعاب الحاسوب.",
+              "difficulty": "hard",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u3-l3-q012",
+              "question": "True or false: \"She's eating snacks\" means \"هي تأكل وجبات خفيفة\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الجملة تعني هي تأكل وجبات خفيفة.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: T and D, tr and dr",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u3-l4-q001",
+              "question": "Which word starts with the letter T?",
+              "choices": [
+                "doll",
+                "tiger",
+                "duck",
+                "door"
+              ],
+              "correctIndex": 1,
+              "explanation": "tiger تبدأ بحرف t.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q002",
+              "question": "Which word starts with the letter D?",
+              "choices": [
+                "door",
+                "tiger",
+                "telephone",
+                "tomato"
+              ],
+              "correctIndex": 0,
+              "explanation": "door تبدأ بحرف d.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q003",
+              "question": "\"tomato\" starts with the letter ___.",
+              "choices": [
+                "D",
+                "P",
+                "T",
+                "B"
+              ],
+              "correctIndex": 2,
+              "explanation": "tomato تبدأ بحرف T.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q004",
+              "question": "\"duck\" starts with the letter ___.",
+              "choices": [
+                "G",
+                "D",
+                "B",
+                "T"
+              ],
+              "correctIndex": 1,
+              "explanation": "duck تبدأ بحرف D.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q005",
+              "question": "Which word starts with \"tr\"?",
+              "choices": [
+                "tree",
+                "door",
+                "drink",
+                "dress"
+              ],
+              "correctIndex": 0,
+              "explanation": "tree تبدأ بـ tr.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q006",
+              "question": "Which word starts with \"dr\"?",
+              "choices": [
+                "truck",
+                "dress",
+                "tree",
+                "tiger"
+              ],
+              "correctIndex": 1,
+              "explanation": "dress تبدأ بـ dr.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q007",
+              "question": "\"truck\" starts with ___.",
+              "choices": [
+                "t",
+                "d",
+                "tr",
+                "dr"
+              ],
+              "correctIndex": 2,
+              "explanation": "truck تبدأ بـ tr.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q008",
+              "question": "\"drink\" starts with ___.",
+              "choices": [
+                "d",
+                "tr",
+                "t",
+                "dr"
+              ],
+              "correctIndex": 3,
+              "explanation": "drink تبدأ بـ dr.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q009",
+              "question": "Which word means \"دمية\"?",
+              "choices": [
+                "door",
+                "dog",
+                "doll",
+                "duck"
+              ],
+              "correctIndex": 2,
+              "explanation": "doll تعني دمية.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q010",
+              "question": "Choose the correct spelling of the word that means \"شجرة\".",
+              "choices": [
+                "tree",
+                "tere",
+                "tre",
+                "treee"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة: tree.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q011",
+              "question": "Find the odd word out. (words with t and d)",
+              "choices": [
+                "tiger",
+                "telephone",
+                "tomato",
+                "duck"
+              ],
+              "correctIndex": 3,
+              "explanation": "duck تبدأ بـ d، والبقية تبدأ بـ t.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u3-l4-q012",
+              "question": "True or false: \"tree\" and \"truck\" both start with \"tr\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الكلمتان تبدآن بـ tr.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Beautiful Nature (الطبيعة الجميلة)",
+      "lessons": [
+        {
+          "title": "Talk Time: Look! It's Beautiful! (انظر! إنه جميل!)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u4-l1-q001",
+              "question": "\"Look! It's a ___!\" (a long animal with no legs)",
+              "choices": [
+                "tree",
+                "snake",
+                "bag",
+                "flower"
+              ],
+              "correctIndex": 1,
+              "explanation": "snake تعني ثعبان.",
+              "difficulty": "easy",
+              "skill": "طبيعة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q002",
+              "question": "\"It's ___!\" (not short)",
+              "choices": [
+                "short",
+                "long",
+                "small",
+                "weak"
+              ],
+              "correctIndex": 1,
+              "explanation": "long تعني طويل.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q003",
+              "question": "\"It's ___!\" (not long)",
+              "choices": [
+                "long",
+                "short",
+                "strong",
+                "big"
+              ],
+              "correctIndex": 1,
+              "explanation": "short تعني قصير.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q004",
+              "question": "\"Look! It's a plastic ___!\"",
+              "choices": [
+                "snake",
+                "hill",
+                "flower",
+                "bag"
+              ],
+              "correctIndex": 3,
+              "explanation": "plastic bag تعني كيس بلاستيكي.",
+              "difficulty": "easy",
+              "skill": "طبيعة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q005",
+              "question": "A flower is ___.",
+              "choices": [
+                "beautiful",
+                "weak",
+                "ugly",
+                "noisy"
+              ],
+              "correctIndex": 0,
+              "explanation": "beautiful تعني جميل.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q006",
+              "question": "A plastic bag in nature is ___.",
+              "choices": [
+                "strong",
+                "beautiful",
+                "quiet",
+                "ugly"
+              ],
+              "correctIndex": 3,
+              "explanation": "ugly تعني قبيح.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q007",
+              "question": "\"Look at the beautiful ___.\"",
+              "choices": [
+                "rock",
+                "bag",
+                "flower",
+                "snake"
+              ],
+              "correctIndex": 2,
+              "explanation": "flower تعني زهرة.",
+              "difficulty": "medium",
+              "skill": "طبيعة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q008",
+              "question": "Which word is the opposite of \"beautiful\"?",
+              "choices": [
+                "ugly",
+                "nice",
+                "great",
+                "pretty"
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس beautiful هو ugly.",
+              "difficulty": "medium",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q009",
+              "question": "Which word is the opposite of \"long\"?",
+              "choices": [
+                "tall",
+                "short",
+                "small",
+                "big"
+              ],
+              "correctIndex": 1,
+              "explanation": "عكس long هو short.",
+              "difficulty": "medium",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q010",
+              "question": "\"snake\" starts with ___.",
+              "choices": [
+                "sh",
+                "sm",
+                "sn",
+                "st"
+              ],
+              "correctIndex": 2,
+              "explanation": "snake تبدأ بـ sn.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q011",
+              "question": "\"show\" starts with ___.",
+              "choices": [
+                "sn",
+                "sh",
+                "th",
+                "ch"
+              ],
+              "correctIndex": 1,
+              "explanation": "show تبدأ بـ sh.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l1-q012",
+              "question": "True or false: \"snow\" starts with \"sn\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، snow تبدأ بـ sn.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Listening: I Love the Mountains",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u4-l2-q001",
+              "question": "\"I love the ___.\" (very high land)",
+              "choices": [
+                "stars",
+                "flowers",
+                "hills",
+                "mountains"
+              ],
+              "correctIndex": 3,
+              "explanation": "mountains تعني جبال.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q002",
+              "question": "\"I love the rolling ___.\"",
+              "choices": [
+                "flowers",
+                "stars",
+                "hills",
+                "mountains"
+              ],
+              "correctIndex": 2,
+              "explanation": "hills تعني تلال.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q003",
+              "question": "\"I love the ___.\" (beautiful plants)",
+              "choices": [
+                "flowers",
+                "mountains",
+                "hills",
+                "stars"
+              ],
+              "correctIndex": 0,
+              "explanation": "flowers تعني أزهار.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q004",
+              "question": "\"The campfire when all the ___ are out.\"",
+              "choices": [
+                "mountains",
+                "hills",
+                "stars",
+                "flowers"
+              ],
+              "correctIndex": 2,
+              "explanation": "stars تعني نجوم.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q005",
+              "question": "\"I sit and look, I look and ___.\"",
+              "choices": [
+                "run",
+                "smile",
+                "sing",
+                "sleep"
+              ],
+              "correctIndex": 1,
+              "explanation": "smile تعني أبتسم.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q006",
+              "question": "\"I'm happy to be under this ___.\"",
+              "choices": [
+                "sky",
+                "tree",
+                "star",
+                "hill"
+              ],
+              "correctIndex": 0,
+              "explanation": "sky تعني سماء.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q007",
+              "question": "September, October, November are in ___.",
+              "choices": [
+                "winter",
+                "fall",
+                "spring",
+                "summer"
+              ],
+              "correctIndex": 1,
+              "explanation": "أشهر سبتمبر وأكتوبر ونوفمبر في الخريف: fall.",
+              "difficulty": "medium",
+              "skill": "فصول السنة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q008",
+              "question": "December, January, February are in ___.",
+              "choices": [
+                "winter",
+                "spring",
+                "summer",
+                "fall"
+              ],
+              "correctIndex": 0,
+              "explanation": "ديسمبر ويناير وفبراير في الشتاء: winter.",
+              "difficulty": "medium",
+              "skill": "فصول السنة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q009",
+              "question": "March, April, May are in ___.",
+              "choices": [
+                "fall",
+                "spring",
+                "winter",
+                "summer"
+              ],
+              "correctIndex": 1,
+              "explanation": "مارس وأبريل ومايو في الربيع: spring.",
+              "difficulty": "medium",
+              "skill": "فصول السنة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q010",
+              "question": "June, July, August are in ___.",
+              "choices": [
+                "fall",
+                "winter",
+                "spring",
+                "summer"
+              ],
+              "correctIndex": 3,
+              "explanation": "يونيو ويوليو وأغسطس في الصيف: summer.",
+              "difficulty": "medium",
+              "skill": "فصول السنة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q011",
+              "question": "Which word ends with the /s/ sound, like \"cats\"? (animals in nature)",
+              "choices": [
+                "hills",
+                "flowers",
+                "ducks",
+                "mountains"
+              ],
+              "correctIndex": 2,
+              "explanation": "ducks تنتهي بصوت /s/ مثل cats.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l2-q012",
+              "question": "True or false: \"faces\" ends with the /iz/ sound.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، faces تنتهي بصوت /iz/.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Words in Action: Opposites (المتضادات)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u4-l3-q001",
+              "question": "Which word is the opposite of \"big\"?",
+              "choices": [
+                "noisy",
+                "strong",
+                "long",
+                "small"
+              ],
+              "correctIndex": 3,
+              "explanation": "عكس big هو small أي صغير.",
+              "difficulty": "easy",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q002",
+              "question": "Which word is the opposite of \"small\"?",
+              "choices": [
+                "big",
+                "short",
+                "quiet",
+                "weak"
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس small هو big أي كبير.",
+              "difficulty": "easy",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q003",
+              "question": "Which word is the opposite of \"quiet\"?",
+              "choices": [
+                "noisy",
+                "weak",
+                "short",
+                "small"
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس quiet هو noisy أي صاخب.",
+              "difficulty": "easy",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q004",
+              "question": "Which word is the opposite of \"noisy\"?",
+              "choices": [
+                "long",
+                "big",
+                "quiet",
+                "strong"
+              ],
+              "correctIndex": 2,
+              "explanation": "عكس noisy هو quiet أي هادئ.",
+              "difficulty": "easy",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q005",
+              "question": "Which word is the opposite of \"weak\"?",
+              "choices": [
+                "small",
+                "short",
+                "quiet",
+                "strong"
+              ],
+              "correctIndex": 3,
+              "explanation": "عكس weak هو strong أي قوي.",
+              "difficulty": "easy",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q006",
+              "question": "Which word is the opposite of \"strong\"?",
+              "choices": [
+                "weak",
+                "big",
+                "long",
+                "noisy"
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس strong هو weak أي ضعيف.",
+              "difficulty": "easy",
+              "skill": "متضادات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q007",
+              "question": "An elephant is ___.",
+              "choices": [
+                "quiet",
+                "small",
+                "big",
+                "weak"
+              ],
+              "correctIndex": 2,
+              "explanation": "الفيل كبير: big.",
+              "difficulty": "medium",
+              "skill": "صفات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q008",
+              "question": "A mouse is ___.",
+              "choices": [
+                "long",
+                "small",
+                "big",
+                "strong"
+              ],
+              "correctIndex": 1,
+              "explanation": "الفأر صغير: small.",
+              "difficulty": "medium",
+              "skill": "صفات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q009",
+              "question": "\"It's big! It's gray. It's an ___.\"",
+              "choices": [
+                "mouse",
+                "duck",
+                "elephant",
+                "snake"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحيوان الكبير الرمادي هو الفيل: elephant.",
+              "difficulty": "medium",
+              "skill": "طبيعة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q010",
+              "question": "What does \"strong\" mean?",
+              "choices": [
+                "صاخب",
+                "ضعيف",
+                "هادئ",
+                "قوي"
+              ],
+              "correctIndex": 3,
+              "explanation": "strong تعني قوي.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q011",
+              "question": "Find the odd word out. (opposites and animals)",
+              "choices": [
+                "big",
+                "elephant",
+                "long",
+                "small"
+              ],
+              "correctIndex": 1,
+              "explanation": "elephant اسم حيوان، والبقية صفات.",
+              "difficulty": "hard",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l3-q012",
+              "question": "True or false: \"quiet\" is the opposite of \"noisy\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، quiet عكس noisy.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: C and G, gr / cr / gl / cl",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u4-l4-q001",
+              "question": "Which word means \"قطة\"?",
+              "choices": [
+                "goat",
+                "gorilla",
+                "cat",
+                "girl"
+              ],
+              "correctIndex": 2,
+              "explanation": "cat تعني قطة.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q002",
+              "question": "Which word starts with the letter G?",
+              "choices": [
+                "cake",
+                "goat",
+                "cap",
+                "cat"
+              ],
+              "correctIndex": 1,
+              "explanation": "goat تبدأ بحرف g.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q003",
+              "question": "\"cake\" starts with the letter ___.",
+              "choices": [
+                "C",
+                "K",
+                "S",
+                "G"
+              ],
+              "correctIndex": 0,
+              "explanation": "cake تبدأ بحرف C.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q004",
+              "question": "\"girl\" starts with the letter ___.",
+              "choices": [
+                "Y",
+                "J",
+                "G",
+                "C"
+              ],
+              "correctIndex": 2,
+              "explanation": "girl تبدأ بحرف G.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q005",
+              "question": "Which word starts with \"gr\"?",
+              "choices": [
+                "glass",
+                "crab",
+                "grass",
+                "class"
+              ],
+              "correctIndex": 2,
+              "explanation": "grass تبدأ بـ gr.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q006",
+              "question": "Which word starts with \"cr\"?",
+              "choices": [
+                "grass",
+                "glass",
+                "crab",
+                "class"
+              ],
+              "correctIndex": 2,
+              "explanation": "crab تبدأ بـ cr.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q007",
+              "question": "Which word starts with \"gl\"?",
+              "choices": [
+                "crab",
+                "class",
+                "grass",
+                "glass"
+              ],
+              "correctIndex": 3,
+              "explanation": "glass تبدأ بـ gl.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q008",
+              "question": "Which word starts with \"cl\"?",
+              "choices": [
+                "glass",
+                "class",
+                "grass",
+                "crab"
+              ],
+              "correctIndex": 1,
+              "explanation": "class تبدأ بـ cl.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q009",
+              "question": "Which word means \"غوريلا\"?",
+              "choices": [
+                "cat",
+                "gorilla",
+                "goat",
+                "girl"
+              ],
+              "correctIndex": 1,
+              "explanation": "gorilla تعني غوريلا.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q010",
+              "question": "Choose the correct spelling of the word that means \"عشب\".",
+              "choices": [
+                "gras",
+                "grass",
+                "grasss",
+                "grss"
+              ],
+              "correctIndex": 1,
+              "explanation": "التهجئة الصحيحة: grass.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q011",
+              "question": "Find the odd word out. (words with c and g)",
+              "choices": [
+                "goat",
+                "cat",
+                "cake",
+                "cap"
+              ],
+              "correctIndex": 0,
+              "explanation": "goat تبدأ بـ g، والبقية تبدأ بـ c.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u4-l4-q012",
+              "question": "True or false: \"glass\" and \"grass\" start with the same two letters.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، glass تبدأ بـ gl وgrass تبدأ بـ gr.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Friends, Actions, Things (الأصدقاء والأفعال والأشياء)",
+      "lessons": [
+        {
+          "title": "Talk Time: This Is My Friend (هذا صديقي)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u5-l1-q001",
+              "question": "\"Good ___ , Ali.\" (in the morning)",
+              "choices": [
+                "evening",
+                "night",
+                "morning",
+                "afternoon"
+              ],
+              "correctIndex": 2,
+              "explanation": "في الصباح نقول Good morning.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q002",
+              "question": "\"___ Jake?\" (where is he?)",
+              "choices": [
+                "How's",
+                "Where's",
+                "What's",
+                "Who's"
+              ],
+              "correctIndex": 1,
+              "explanation": "Where's Jake? تعني: أين جيك؟",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q003",
+              "question": "\"He can't come. He's ___ his brother.\"",
+              "choices": [
+                "watching",
+                "eating",
+                "playing",
+                "helping"
+              ],
+              "correctIndex": 3,
+              "explanation": "helping his brother تعني يساعد أخاه.",
+              "difficulty": "easy",
+              "skill": "أفعال"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q004",
+              "question": "\"This is my ___, Omar.\"",
+              "choices": [
+                "teacher",
+                "brother",
+                "friend",
+                "dad"
+              ],
+              "correctIndex": 2,
+              "explanation": "friend تعني صديق.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q005",
+              "question": "\"Nice to ___ you, Omar!\"",
+              "choices": [
+                "help",
+                "see",
+                "meet",
+                "watch"
+              ],
+              "correctIndex": 2,
+              "explanation": "Nice to meet you تعني سعيد بلقائك.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q006",
+              "question": "\"Ready? Let's go to the new computer ___!\"",
+              "choices": [
+                "store",
+                "house",
+                "park",
+                "school"
+              ],
+              "correctIndex": 0,
+              "explanation": "computer store تعني متجر الحاسوب.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q007",
+              "question": "At 2 o'clock in the afternoon you say: \"Good ___!\"",
+              "choices": [
+                "afternoon",
+                "morning",
+                "night",
+                "evening"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد الظهر نقول Good afternoon.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q008",
+              "question": "In the evening you say: \"Good ___!\"",
+              "choices": [
+                "night",
+                "morning",
+                "afternoon",
+                "evening"
+              ],
+              "correctIndex": 3,
+              "explanation": "في المساء نقول Good evening.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q009",
+              "question": "Before bed you say: \"___!\"",
+              "choices": [
+                "Hello",
+                "Goodnight",
+                "Good afternoon",
+                "Good morning"
+              ],
+              "correctIndex": 1,
+              "explanation": "قبل النوم نقول Goodnight أي تصبح على خير.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q010",
+              "question": "\"Let's go to ___!\" (you learn there)",
+              "choices": [
+                "bed",
+                "TV",
+                "lunch",
+                "school"
+              ],
+              "correctIndex": 3,
+              "explanation": "Let's go to school تعني هيا نذهب إلى المدرسة.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q011",
+              "question": "Which sentence is correct? (coming to meet friends)",
+              "choices": [
+                "He can't comes.",
+                "He can't coming.",
+                "He can't come.",
+                "He not can come."
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: He can't come.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l1-q012",
+              "question": "True or false: \"Good evening\" is for the morning.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، Good evening للمساء، وللصباح Good morning.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Listening: We're Playing, We're Cycling",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u5-l2-q001",
+              "question": "\"Our friends are here and ___.\"",
+              "choices": [
+                "eating",
+                "laughing",
+                "reading",
+                "sleeping"
+              ],
+              "correctIndex": 1,
+              "explanation": "laughing تعني يضحكون.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q002",
+              "question": "\"They're jumping; they're ___.\" (on bicycles)",
+              "choices": [
+                "walking",
+                "cycling",
+                "sitting",
+                "talking"
+              ],
+              "correctIndex": 1,
+              "explanation": "cycling تعني يركبون الدراجات.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q003",
+              "question": "\"There's Omar, he's ___.\" (on his feet)",
+              "choices": [
+                "sitting",
+                "cycling",
+                "walking",
+                "jumping"
+              ],
+              "correctIndex": 2,
+              "explanation": "walking تعني يمشي.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q004",
+              "question": "\"His friend, Ali, is ___.\" (saying words)",
+              "choices": [
+                "walking",
+                "talking",
+                "cycling",
+                "jumping"
+              ],
+              "correctIndex": 1,
+              "explanation": "talking تعني يتحدث.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q005",
+              "question": "\"He's laughing; he's not ___.\"",
+              "choices": [
+                "laughing",
+                "talking",
+                "cycling",
+                "walking"
+              ],
+              "correctIndex": 2,
+              "explanation": "he's not cycling تعني إنه لا يركب الدراجة.",
+              "difficulty": "easy",
+              "skill": "أنشودة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q006",
+              "question": "\"Are you ___?\"",
+              "choices": [
+                "playing",
+                "played",
+                "plays",
+                "play"
+              ],
+              "correctIndex": 0,
+              "explanation": "Are you playing? تعني هل تلعب؟",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q007",
+              "question": "\"We're not playing; they're not ___.\"",
+              "choices": [
+                "cycles",
+                "cycling",
+                "cycled",
+                "cycle"
+              ],
+              "correctIndex": 1,
+              "explanation": "they're not cycling تعني إنهم لا يركبون الدراجات.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q008",
+              "question": "\"They're\" = ___",
+              "choices": [
+                "Their",
+                "They was",
+                "They are",
+                "They is"
+              ],
+              "correctIndex": 2,
+              "explanation": "They're اختصار They are.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q009",
+              "question": "\"Is he playing?\" — \"No, he ___.\"",
+              "choices": [
+                "are",
+                "am",
+                "isn't",
+                "is"
+              ],
+              "correctIndex": 2,
+              "explanation": "نرد بالنفي: No, he isn't.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q010",
+              "question": "\"Where is he?\" — \"He's at ___.\"",
+              "choices": [
+                "cycling",
+                "home",
+                "talking",
+                "playing"
+              ],
+              "correctIndex": 1,
+              "explanation": "at home تعني في المنزل.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q011",
+              "question": "Which sentence is correct? (playing and talking)",
+              "choices": [
+                "We is talking.",
+                "We're talk.",
+                "We're talking.",
+                "We talking."
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة الصحيحة: We're talking.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l2-q012",
+              "question": "True or false: \"They're cycling\" means \"هم يركبون الدراجات\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الجملة تعني هم يركبون الدراجات.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Words in Action: Lemons Are Sour (الليمون حامض)",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u5-l3-q001",
+              "question": "\"Apples are ___!\"",
+              "choices": [
+                "salty",
+                "hot",
+                "sweet",
+                "sour"
+              ],
+              "correctIndex": 2,
+              "explanation": "sweet تعني حلو.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q002",
+              "question": "\"Lemons are ___.\"",
+              "choices": [
+                "cold",
+                "sweet",
+                "salty",
+                "sour"
+              ],
+              "correctIndex": 3,
+              "explanation": "sour تعني حامض.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q003",
+              "question": "\"Cherries are ___!\"",
+              "choices": [
+                "sour",
+                "hot",
+                "salty",
+                "sweet"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكرز حلو: sweet.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q004",
+              "question": "\"My soup is ___!\"",
+              "choices": [
+                "hot",
+                "sour",
+                "cold",
+                "sweet"
+              ],
+              "correctIndex": 0,
+              "explanation": "hot تعني ساخن.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q005",
+              "question": "\"Ice-cream is ___.\"",
+              "choices": [
+                "hot",
+                "cold",
+                "sour",
+                "salty"
+              ],
+              "correctIndex": 1,
+              "explanation": "cold تعني بارد.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q006",
+              "question": "\"Chips are ___.\"",
+              "choices": [
+                "salty",
+                "cold",
+                "sweet",
+                "sour"
+              ],
+              "correctIndex": 0,
+              "explanation": "salty تعني مالح.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q007",
+              "question": "\"Chips are salty, and they're ___!\" (good to eat)",
+              "choices": [
+                "tasty",
+                "weak",
+                "cold",
+                "sour"
+              ],
+              "correctIndex": 0,
+              "explanation": "tasty تعني لذيذ.",
+              "difficulty": "medium",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q008",
+              "question": "\"Is it sweet or ___?\"",
+              "choices": [
+                "salty",
+                "sour",
+                "hot",
+                "cold"
+              ],
+              "correctIndex": 1,
+              "explanation": "السؤال عن الحلو أو الحامض: sweet or sour?",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q009",
+              "question": "\"What color is it?\" — \"It's ___.\" (a lemon)",
+              "choices": [
+                "red",
+                "blue",
+                "green",
+                "yellow"
+              ],
+              "correctIndex": 3,
+              "explanation": "الليمون أصفر: yellow.",
+              "difficulty": "medium",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q010",
+              "question": "\"Do you want ___?\" (one lemon)",
+              "choices": [
+                "one",
+                "some",
+                "them",
+                "it"
+              ],
+              "correctIndex": 0,
+              "explanation": "Do you want one? تعني هل تريد واحدًا؟",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q011",
+              "question": "\"I don't like lemons. I like ___.\"",
+              "choices": [
+                "lemons",
+                "oranges",
+                "chips",
+                "soup"
+              ],
+              "correctIndex": 1,
+              "explanation": "oranges تعني برتقال.",
+              "difficulty": "hard",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l3-q012",
+              "question": "True or false: \"Lemons are sweet.\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الليمون حامض: Lemons are sour.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: Plural -s, Have and Whose",
+          "questions": [
+            {
+              "id": "g2-eng-s1-u5-l4-q001",
+              "question": "\"Do you have ___?\" (red fruit)",
+              "choices": [
+                "sandwiches",
+                "apples",
+                "carrots",
+                "orange juice"
+              ],
+              "correctIndex": 1,
+              "explanation": "apples تعني تفاح.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q002",
+              "question": "\"Do you have ___?\" (bread with food inside)",
+              "choices": [
+                "sandwiches",
+                "carrots",
+                "pens",
+                "apples"
+              ],
+              "correctIndex": 0,
+              "explanation": "sandwiches تعني شطائر.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q003",
+              "question": "\"Do you have orange ___?\"",
+              "choices": [
+                "apples",
+                "sandwiches",
+                "juice",
+                "carrots"
+              ],
+              "correctIndex": 2,
+              "explanation": "orange juice تعني عصير برتقال.",
+              "difficulty": "easy",
+              "skill": "أطعمة"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q004",
+              "question": "\"Do you have apples?\" — \"No, I ___.\"",
+              "choices": [
+                "do",
+                "is",
+                "don't",
+                "am"
+              ],
+              "correctIndex": 2,
+              "explanation": "نرد بالنفي: No, I don't.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q005",
+              "question": "\"Do you have sandwiches?\" — \"Yes, I ___.\"",
+              "choices": [
+                "do",
+                "am",
+                "don't",
+                "is"
+              ],
+              "correctIndex": 0,
+              "explanation": "نرد بالإثبات: Yes, I do.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q006",
+              "question": "\"She ___ sandwiches and orange juice.\"",
+              "choices": [
+                "have",
+                "has",
+                "is",
+                "are"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع she نقول has.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q007",
+              "question": "\"She has orange juice ___ she doesn't have apples.\"",
+              "choices": [
+                "not",
+                "and",
+                "or",
+                "but"
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم but للتباين: لكن.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q008",
+              "question": "\"She has sandwiches ___ orange juice.\" (both)",
+              "choices": [
+                "but",
+                "not",
+                "or",
+                "and"
+              ],
+              "correctIndex": 3,
+              "explanation": "نستخدم and لربط شيئين موجودين.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q009",
+              "question": "\"Whose hat is that?\" — \"Maybe it's ___.\"",
+              "choices": [
+                "Noura's",
+                "her",
+                "Nouras",
+                "Noura"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقول Noura's أي قبعة نورة.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q010",
+              "question": "Which word ends with the /iz/ sound?",
+              "choices": [
+                "sandwiches",
+                "carrots",
+                "pens",
+                "apples"
+              ],
+              "correctIndex": 0,
+              "explanation": "sandwiches تنتهي بصوت /iz/.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q011",
+              "question": "Which word ends with the /s/ sound, like \"cats\"? (food)",
+              "choices": [
+                "carrots",
+                "apples",
+                "pens",
+                "sandwiches"
+              ],
+              "correctIndex": 0,
+              "explanation": "carrots تنتهي بصوت /s/.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g2-eng-s1-u5-l4-q012",
+              "question": "True or false: \"She doesn't have apples\" means \"ليس لديها تفاح\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الجملة تعني ليس لديها تفاح.",
+              "difficulty": "hard",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

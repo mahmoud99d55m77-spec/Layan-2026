@@ -1,0 +1,5110 @@
+{
+  "metadata": {
+    "stage": "مرحلة التأسيس",
+    "grade": "المستوى الأول",
+    "semester": "المستوى الأول",
+    "subject": "الرياضيات",
+    "sourceBook": "تأسيس رياضيات مرحلة أولى — كراسة التأسيس في الرياضيات (من الصفر)، منصة ليان التعليمية",
+    "totalQuestions": 360
+  },
+  "units": [
+    {
+      "title": "الوحدة 1: الأعداد من الصفر إلى العشرة والعدّ",
+      "lessons": [
+        {
+          "title": "الأعداد 0–10 ومدلولها",
+          "questions": [
+            {
+              "id": "found-math-l1-u1-l1-q001",
+              "question": "كم نجمة في الشكل؟ ★ ★ ★ ★ ★ ★ ★ ★ ★",
+              "choices": [
+                "6",
+                "9",
+                "10",
+                "11"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعدّ النجوم واحدة واحدة نجدها 9.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q002",
+              "question": "ما العدد الذي يُقرأ «أربعة»؟",
+              "choices": [
+                "6",
+                "8",
+                "4",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "«أربعة» هو العدد 4.",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q003",
+              "question": "ما اسم العدد 3 بالحروف؟",
+              "choices": [
+                "أربعة",
+                "ستة",
+                "ثلاثة",
+                "ثمانية"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد 3 يُقرأ «ثلاثة».",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q004",
+              "question": "ما العدد الذي يُقرأ «اثنان»؟",
+              "choices": [
+                "4",
+                "6",
+                "9",
+                "2"
+              ],
+              "correctIndex": 3,
+              "explanation": "«اثنان» هو العدد 2.",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q005",
+              "question": "كم نجمة في الشكل؟ ★ ★",
+              "choices": [
+                "2",
+                "7",
+                "4",
+                "0"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعدّ النجوم واحدة واحدة نجدها 2.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q006",
+              "question": "ما اسم العدد 7 بالحروف؟",
+              "choices": [
+                "ثمانية",
+                "عشرة",
+                "واحد",
+                "سبعة"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد 7 يُقرأ «سبعة».",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q007",
+              "question": "ما العدد الذي يُقرأ «ستة»؟",
+              "choices": [
+                "8",
+                "6",
+                "10",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "«ستة» هو العدد 6.",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q008",
+              "question": "مع ليلى 5 تفاحات ومع أخيها 5 تفاحات، كم تفاحة معهما معًا؟",
+              "choices": [
+                "13",
+                "7",
+                "20",
+                "10"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 + 5 = 10.",
+              "difficulty": "hard",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q009",
+              "question": "كم نجمة في الشكل؟ ★ ★ ★ ★",
+              "choices": [
+                "4",
+                "9",
+                "1",
+                "3"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعدّ النجوم واحدة واحدة نجدها 4.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q010",
+              "question": "ما اسم العدد 0 بالحروف؟",
+              "choices": [
+                "واحد",
+                "ثلاثة",
+                "صفر",
+                "خمسة"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد 0 يُقرأ «صفر».",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q011",
+              "question": "صح أم خطأ؟ العدد صفر يعني لا يوجد شيء.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الصفر يدل على عدم وجود شيء.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q012",
+              "question": "ما العدد الذي يُقرأ «ثمانية»؟",
+              "choices": [
+                "8",
+                "10",
+                "1",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "«ثمانية» هو العدد 8.",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q013",
+              "question": "صح أم خطأ؟ العدد 8 أكبر من العدد 10.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 أصغر من 10.",
+              "difficulty": "hard",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q014",
+              "question": "ما اسم العدد 9 بالحروف؟",
+              "choices": [
+                "عشرة",
+                "تسعة",
+                "واحد",
+                "ثلاثة"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 9 يُقرأ «تسعة».",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q015",
+              "question": "لا توجد أي كرة في الصندوق، فكم كرة فيه؟",
+              "choices": [
+                "2",
+                "10",
+                "5",
+                "0"
+              ],
+              "correctIndex": 3,
+              "explanation": "الصفر يعني لا يوجد شيء.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q016",
+              "question": "حزمة واحدة كاملة من العيدان فيها كم عودًا إذا كانت الحزمة عشرة؟",
+              "choices": [
+                "10",
+                "15",
+                "13",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "الحزمة الواحدة تساوي 10.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q017",
+              "question": "ما اسم العدد 10 بالحروف؟",
+              "choices": [
+                "صفر",
+                "اثنان",
+                "أربعة",
+                "عشرة"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد 10 يُقرأ «عشرة».",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q018",
+              "question": "كم نجمة في الشكل؟ ★ ★ ★ ★ ★ ★ ★",
+              "choices": [
+                "2",
+                "7",
+                "4",
+                "10"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعدّ النجوم واحدة واحدة نجدها 7.",
+              "difficulty": "medium",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q019",
+              "question": "ما العدد الذي يُقرأ «واحد»؟",
+              "choices": [
+                "3",
+                "5",
+                "1",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "«واحد» هو العدد 1.",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            },
+            {
+              "id": "found-math-l1-u1-l1-q020",
+              "question": "ما اسم العدد 5 بالحروف؟",
+              "choices": [
+                "ستة",
+                "خمسة",
+                "ثمانية",
+                "عشرة"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 5 يُقرأ «خمسة».",
+              "difficulty": "easy",
+              "skill": "الأعداد 0–10 ومدلولها"
+            }
+          ]
+        },
+        {
+          "title": "كتابة الأعداد حتى 20 وعدّ الأشياء",
+          "questions": [
+            {
+              "id": "found-math-l1-u1-l2-q001",
+              "question": "ما العدد الذي يأتي بعد 19 مباشرة؟",
+              "choices": [
+                "21",
+                "20",
+                "18",
+                "23"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد 19 يأتي 20.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q002",
+              "question": "ما العدد الذي يأتي بعد 11 مباشرة؟",
+              "choices": [
+                "7",
+                "14",
+                "10",
+                "12"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد 11 يأتي 12.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q003",
+              "question": "ما العدد الذي يأتي بعد 15 مباشرة؟",
+              "choices": [
+                "26",
+                "16",
+                "19",
+                "17"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد 15 يأتي 16.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q004",
+              "question": "ما العدد الناقص في التسلسل: 16، 17، ___، 19؟",
+              "choices": [
+                "17",
+                "19",
+                "18",
+                "16"
+              ],
+              "correctIndex": 2,
+              "explanation": "نعدّ واحدًا واحدًا: 16، 17، 18، 19.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q005",
+              "question": "عدد يأتي بعد 18 وقبل 20، ما هو؟",
+              "choices": [
+                "29",
+                "14",
+                "22",
+                "19"
+              ],
+              "correctIndex": 3,
+              "explanation": "بين 18 و20 يقع 19.",
+              "difficulty": "hard",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q006",
+              "question": "عدّت نور الأشكال فوجدت ● ● ● ● ● ● ● ● كم شكلًا عدّت؟",
+              "choices": [
+                "18",
+                "8",
+                "7",
+                "13"
+              ],
+              "correctIndex": 1,
+              "explanation": "عدد الدوائر 8.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q007",
+              "question": "ما العدد الناقص في التسلسل: 12، 13، ___، 15؟",
+              "choices": [
+                "12",
+                "19",
+                "9",
+                "14"
+              ],
+              "correctIndex": 3,
+              "explanation": "نعدّ واحدًا واحدًا: 12، 13، 14، 15.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q008",
+              "question": "عدّت نور الأشكال فوجدت ● ● ● ● ● ● ● ● ● ● ● ● ● كم شكلًا عدّت؟",
+              "choices": [
+                "13",
+                "18",
+                "16",
+                "11"
+              ],
+              "correctIndex": 0,
+              "explanation": "عدد الدوائر 13.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q009",
+              "question": "ما العدد الذي يأتي بعد 6 مباشرة؟",
+              "choices": [
+                "5",
+                "10",
+                "7",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد 6 يأتي 7.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q010",
+              "question": "ما العدد الناقص في التسلسل: 7، 8، ___، 10؟",
+              "choices": [
+                "8",
+                "11",
+                "10",
+                "9"
+              ],
+              "correctIndex": 3,
+              "explanation": "نعدّ واحدًا واحدًا: 7، 8، 9، 10.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q011",
+              "question": "ما العدد الناقص في التسلسل: 2، 3، ___، 5؟",
+              "choices": [
+                "7",
+                "4",
+                "2",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "نعدّ واحدًا واحدًا: 2، 3، 4، 5.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q012",
+              "question": "ما العدد الذي يأتي قبل 10 مباشرة؟",
+              "choices": [
+                "12",
+                "10",
+                "9",
+                "14"
+              ],
+              "correctIndex": 2,
+              "explanation": "قبل 10 يأتي 9.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q013",
+              "question": "صح أم خطأ؟ العدد الذي يأتي بعد 9 هو 10.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "في العدّ بعد 9 يأتي 10.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q014",
+              "question": "ما العدد الذي يأتي قبل 5 مباشرة؟",
+              "choices": [
+                "7",
+                "14",
+                "9",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "قبل 5 يأتي 4.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q015",
+              "question": "عدّت نور الأشكال فوجدت ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● كم شكلًا عدّت؟",
+              "choices": [
+                "12",
+                "17",
+                "15",
+                "16"
+              ],
+              "correctIndex": 1,
+              "explanation": "عدد الدوائر 17.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q016",
+              "question": "في التسلسل 14، 15، 16، ___ ما العدد الناقص؟",
+              "choices": [
+                "14",
+                "17",
+                "18",
+                "19"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد 16 يأتي 17.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q017",
+              "question": "ما العدد الذي يأتي قبل 14 مباشرة؟",
+              "choices": [
+                "18",
+                "13",
+                "14",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "قبل 14 يأتي 13.",
+              "difficulty": "easy",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q018",
+              "question": "صح أم خطأ؟ العدد الذي يأتي قبل 13 هو 14.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "قبل 13 يأتي 12، وبعده يأتي 14.",
+              "difficulty": "hard",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q019",
+              "question": "ما العدد الذي يأتي قبل 20 مباشرة؟",
+              "choices": [
+                "24",
+                "19",
+                "17",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "قبل 20 يأتي 19.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            },
+            {
+              "id": "found-math-l1-u1-l2-q020",
+              "question": "رتّب خالد 9 كتب ثم أضاف كتابين، كم كتابًا صار عنده؟",
+              "choices": [
+                "1",
+                "21",
+                "11",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 + 2 = 11.",
+              "difficulty": "medium",
+              "skill": "كتابة الأعداد حتى 20 وعدّ الأشياء"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 2: لوحة المئة والعدّ القفزي",
+      "lessons": [
+        {
+          "title": "الأعداد حتى 100 والسابق والتالي",
+          "questions": [
+            {
+              "id": "found-math-l1-u2-l1-q001",
+              "question": "ما العدد السابق للعدد 50 في لوحة المئة؟",
+              "choices": [
+                "50",
+                "54",
+                "59",
+                "49"
+              ],
+              "correctIndex": 3,
+              "explanation": "السابق قبل 50 هو 49.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q002",
+              "question": "ما العدد الواقع بين 44 و46 في لوحة المئة؟",
+              "choices": [
+                "44",
+                "55",
+                "45",
+                "48"
+              ],
+              "correctIndex": 2,
+              "explanation": "بين 44 و46 يقع 45.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q003",
+              "question": "عدد سابقُه 39 وتاليه 41، ما هو؟",
+              "choices": [
+                "40",
+                "39",
+                "42",
+                "50"
+              ],
+              "correctIndex": 0,
+              "explanation": "بين 39 و41 يقع 40.",
+              "difficulty": "hard",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q004",
+              "question": "ما العدد التالي للعدد 46 في لوحة المئة؟",
+              "choices": [
+                "50",
+                "47",
+                "42",
+                "48"
+              ],
+              "correctIndex": 1,
+              "explanation": "التالي بعد 46 هو 47.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q005",
+              "question": "بدأ آدم من 18 ثم قفز 10 إلى الأمام في لوحة المئة، أين وصل؟",
+              "choices": [
+                "30",
+                "27",
+                "25",
+                "28"
+              ],
+              "correctIndex": 3,
+              "explanation": "18 + 10 = 28.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q006",
+              "question": "صح أم خطأ؟ العدد التالي للعدد 49 هو 40.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "التالي بعد 49 هو 50.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q007",
+              "question": "في لوحة المئة، ما العدد الذي يقع أسفل العدد 13 مباشرة؟",
+              "choices": [
+                "28",
+                "21",
+                "33",
+                "23"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد أسفل 13 أكبر منه بعشرة: 13 + 10 = 23.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q008",
+              "question": "في لوحة المئة، العدد أعلى 44 هو؟",
+              "choices": [
+                "32",
+                "39",
+                "34",
+                "36"
+              ],
+              "correctIndex": 2,
+              "explanation": "44 − 10 = 34.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q009",
+              "question": "صح أم خطأ؟ كل صف في لوحة المئة يزيد بمقدار 10 عن الصف الذي يسبقه.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "النزول صفًا في اللوحة يعني زيادة 10.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q010",
+              "question": "في لوحة المئة، ما العدد الذي يقع أسفل العدد 27 مباشرة؟",
+              "choices": [
+                "38",
+                "42",
+                "35",
+                "37"
+              ],
+              "correctIndex": 3,
+              "explanation": "العدد أسفل 27 أكبر منه بعشرة: 27 + 10 = 37.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q011",
+              "question": "ما العدد السابق للعدد 30 في لوحة المئة؟",
+              "choices": [
+                "28",
+                "29",
+                "39",
+                "19"
+              ],
+              "correctIndex": 1,
+              "explanation": "السابق قبل 30 هو 29.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q012",
+              "question": "ما العدد التالي للعدد 24 في لوحة المئة؟",
+              "choices": [
+                "28",
+                "25",
+                "20",
+                "26"
+              ],
+              "correctIndex": 1,
+              "explanation": "التالي بعد 24 هو 25.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q013",
+              "question": "ما العدد السابق للعدد 42 في لوحة المئة؟",
+              "choices": [
+                "36",
+                "51",
+                "41",
+                "40"
+              ],
+              "correctIndex": 2,
+              "explanation": "السابق قبل 42 هو 41.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q014",
+              "question": "ما العدد التالي للعدد 15 في لوحة المئة؟",
+              "choices": [
+                "17",
+                "26",
+                "13",
+                "16"
+              ],
+              "correctIndex": 3,
+              "explanation": "التالي بعد 15 هو 16.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q015",
+              "question": "ما العدد السابق للعدد 21 في لوحة المئة؟",
+              "choices": [
+                "23",
+                "18",
+                "15",
+                "20"
+              ],
+              "correctIndex": 3,
+              "explanation": "السابق قبل 21 هو 20.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q016",
+              "question": "في لوحة المئة، ما العدد الذي يقع أعلى العدد 48 مباشرة؟",
+              "choices": [
+                "37",
+                "39",
+                "38",
+                "35"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد أعلى 48 أصغر منه بعشرة: 48 − 10 = 38.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q017",
+              "question": "ما العدد التالي للعدد 33 في لوحة المئة؟",
+              "choices": [
+                "31",
+                "34",
+                "39",
+                "37"
+              ],
+              "correctIndex": 1,
+              "explanation": "التالي بعد 33 هو 34.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q018",
+              "question": "في لوحة المئة، العدد أسفل 29 هو؟",
+              "choices": [
+                "39",
+                "29",
+                "42",
+                "44"
+              ],
+              "correctIndex": 0,
+              "explanation": "29 + 10 = 39.",
+              "difficulty": "hard",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q019",
+              "question": "في لوحة المئة، ما العدد الذي يقع أعلى العدد 35 مباشرة؟",
+              "choices": [
+                "23",
+                "26",
+                "25",
+                "27"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد أعلى 35 أصغر منه بعشرة: 35 − 10 = 25.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            },
+            {
+              "id": "found-math-l1-u2-l1-q020",
+              "question": "في لوحة المئة، ما العدد الذي يقع أسفل العدد 38 مباشرة؟",
+              "choices": [
+                "38",
+                "50",
+                "48",
+                "53"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد أسفل 38 أكبر منه بعشرة: 38 + 10 = 48.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100 والسابق والتالي"
+            }
+          ]
+        },
+        {
+          "title": "العدّ القفزي بالاثنينات والخمسات والعشرات",
+          "questions": [
+            {
+              "id": "found-math-l1-u2-l2-q001",
+              "question": "أكمل العدّ القفزي: 5، 10، 15، ___",
+              "choices": [
+                "19",
+                "22",
+                "20",
+                "17"
+              ],
+              "correctIndex": 2,
+              "explanation": "نزيد 5 كل مرة فيأتي 20.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q002",
+              "question": "إذا بدأنا من 3 وعددنا بالاثنينات ثلاث قفزات، أين نصل؟",
+              "choices": [
+                "9",
+                "10",
+                "4",
+                "14"
+              ],
+              "correctIndex": 0,
+              "explanation": "3 + 2 + 2 + 2 = 9.",
+              "difficulty": "hard",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q003",
+              "question": "ما العدد الناقص في العدّ القفزي: 6، 8، 10، ___، 14؟",
+              "choices": [
+                "14",
+                "12",
+                "2",
+                "22"
+              ],
+              "correctIndex": 1,
+              "explanation": "نزيد 2 كل مرة فيكون الناقص 12.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q004",
+              "question": "ما العدد الناقص في العدّ القفزي: 5، 10، ___، 20، 25؟",
+              "choices": [
+                "15",
+                "5",
+                "14",
+                "12"
+              ],
+              "correctIndex": 0,
+              "explanation": "نزيد 5 كل مرة فيكون الناقص 15.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q005",
+              "question": "عدّ يوسف بالعشرات من 10 إلى 50، كم عددًا قال؟",
+              "choices": [
+                "10",
+                "15",
+                "5",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "قال: 10، 20، 30، 40، 50 وهي خمسة أعداد.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q006",
+              "question": "في العدّ بالخمسات، ما العدد الذي يأتي بعد 45؟",
+              "choices": [
+                "45",
+                "40",
+                "50",
+                "52"
+              ],
+              "correctIndex": 2,
+              "explanation": "45 + 5 = 50.",
+              "difficulty": "hard",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q007",
+              "question": "أكمل العدّ القفزي: 10، 20، 30، ___",
+              "choices": [
+                "38",
+                "41",
+                "40",
+                "30"
+              ],
+              "correctIndex": 2,
+              "explanation": "نزيد 10 كل مرة فيأتي 40.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q008",
+              "question": "أكمل العدّ القفزي: 4، 6، 8، ___",
+              "choices": [
+                "20",
+                "10",
+                "5",
+                "11"
+              ],
+              "correctIndex": 1,
+              "explanation": "نزيد 2 كل مرة فيأتي 10.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q009",
+              "question": "ما العدد الناقص في العدّ القفزي: 2، 4، 6، ___، 10؟",
+              "choices": [
+                "3",
+                "9",
+                "10",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "نزيد 2 كل مرة فيكون الناقص 8.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q010",
+              "question": "بدأت ليلى من 6 وعددت بالاثنينات قفزتين، أين وصلت؟",
+              "choices": [
+                "9",
+                "20",
+                "10",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 + 2 + 2 = 10.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q011",
+              "question": "عدّ عمر بالخمسات من 20: 20، 25، 30، ___ ما العدد التالي؟",
+              "choices": [
+                "40",
+                "38",
+                "35",
+                "34"
+              ],
+              "correctIndex": 2,
+              "explanation": "نزيد 5 كل مرة فيأتي 35.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q012",
+              "question": "ما العدد الناقص في العدّ القفزي: 10، 20، 30، 40، ___؟",
+              "choices": [
+                "52",
+                "50",
+                "45",
+                "48"
+              ],
+              "correctIndex": 1,
+              "explanation": "نزيد 10 كل مرة فيكون الناقص 50.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q013",
+              "question": "عدّت مريم بالخمسات: 5، 10، 15، 20، ___ ما العدد التالي؟",
+              "choices": [
+                "25",
+                "28",
+                "30",
+                "20"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد 20 تأتي 25 في العدّ بالخمسات.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q014",
+              "question": "أكمل العدّ القفزي: 15، 20، 25، ___",
+              "choices": [
+                "30",
+                "32",
+                "35",
+                "25"
+              ],
+              "correctIndex": 0,
+              "explanation": "نزيد 5 كل مرة فيأتي 30.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q015",
+              "question": "في العدّ بالعشرات، ما العدد الذي يأتي قبل 80؟",
+              "choices": [
+                "72",
+                "67",
+                "69",
+                "70"
+              ],
+              "correctIndex": 3,
+              "explanation": "80 − 10 = 70.",
+              "difficulty": "medium",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q016",
+              "question": "صح أم خطأ؟ في العدّ بالاثنينات يأتي بعد 12 العدد 14.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 + 2 = 14.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q017",
+              "question": "أكمل العدّ القفزي: 30، 40، 50، ___",
+              "choices": [
+                "63",
+                "57",
+                "59",
+                "60"
+              ],
+              "correctIndex": 3,
+              "explanation": "نزيد 10 كل مرة فيأتي 60.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q018",
+              "question": "صح أم خطأ؟ في العدّ بالعشرات يأتي بعد 60 العدد 65.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "60 + 10 = 70.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q019",
+              "question": "أكمل العدّ القفزي: 2، 4، 6، ___",
+              "choices": [
+                "9",
+                "5",
+                "8",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "نزيد 2 كل مرة فيأتي 8.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            },
+            {
+              "id": "found-math-l1-u2-l2-q020",
+              "question": "عدّت سارة بالاثنينات من 10: 10، 12، 14، ___ ما العدد التالي؟",
+              "choices": [
+                "16",
+                "26",
+                "11",
+                "13"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 + 2×3 = 16.",
+              "difficulty": "easy",
+              "skill": "العدّ القفزي بالاثنينات والخمسات والعشرات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 3: الآحاد والعشرات والمقارنة والترتيب",
+      "lessons": [
+        {
+          "title": "القيمة المنزلية والصيغة التحليلية",
+          "questions": [
+            {
+              "id": "found-math-l1-u3-l1-q001",
+              "question": "كم عشرةً في العدد 79؟",
+              "choices": [
+                "5",
+                "17",
+                "7",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "رقم العشرات في 79 هو 7.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q002",
+              "question": "كم عشرةً في العدد 46؟",
+              "choices": [
+                "2",
+                "4",
+                "7",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "رقم العشرات في 46 هو 4.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q003",
+              "question": "كم عشرةً في العدد 62؟",
+              "choices": [
+                "4",
+                "1",
+                "6",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "رقم العشرات في 62 هو 6.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q004",
+              "question": "كم آحادًا في العدد 58؟",
+              "choices": [
+                "9",
+                "18",
+                "5",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "رقم الآحاد في 58 هو 8.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q005",
+              "question": "صح أم خطأ؟ في العدد 47 يوجد 4 عشرات و7 آحاد.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "47 = 40 + 7.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q006",
+              "question": "عدد فيه 7 عشرات و2 آحاد، ما هو؟",
+              "choices": [
+                "82",
+                "73",
+                "72",
+                "70"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 عشرات و2 آحاد تكوّن 72.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q007",
+              "question": "كم آحادًا في العدد 45؟",
+              "choices": [
+                "4",
+                "5",
+                "0",
+                "6"
+              ],
+              "correctIndex": 1,
+              "explanation": "رقم الآحاد في 45 هو 5.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q008",
+              "question": "عدد فيه 5 عشرات و9 آحاد، ما هو؟",
+              "choices": [
+                "69",
+                "59",
+                "62",
+                "56"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 عشرات و9 آحاد تكوّن 59.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q009",
+              "question": "كم عشرةً في العدد 31؟",
+              "choices": [
+                "8",
+                "1",
+                "5",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "رقم العشرات في 31 هو 3.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q010",
+              "question": "كم آحادًا في العدد 37؟",
+              "choices": [
+                "12",
+                "5",
+                "9",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "رقم الآحاد في 37 هو 7.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q011",
+              "question": "كم آحادًا في العدد 24؟",
+              "choices": [
+                "2",
+                "14",
+                "9",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "رقم الآحاد في 24 هو 4.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q012",
+              "question": "ما الصيغة التحليلية للعدد 53؟",
+              "choices": [
+                "30 + 5",
+                "50 + 5",
+                "3 + 3",
+                "50 + 3"
+              ],
+              "correctIndex": 3,
+              "explanation": "53 = 50 + 3.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q013",
+              "question": "صح أم خطأ؟ قيمة الرقم 5 في العدد 52 هي 5.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "الرقم 5 في العشرات فقيمته 50.",
+              "difficulty": "hard",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q014",
+              "question": "ما الصيغة التحليلية للعدد 28؟",
+              "choices": [
+                "20 + 8",
+                "80 + 2",
+                "20 + 2",
+                "8 + 8"
+              ],
+              "correctIndex": 0,
+              "explanation": "28 = 20 + 8.",
+              "difficulty": "easy",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q015",
+              "question": "ما قيمة الرقم 6 في العدد 64؟",
+              "choices": [
+                "63",
+                "60",
+                "57",
+                "50"
+              ],
+              "correctIndex": 1,
+              "explanation": "الرقم 6 في منزلة العشرات فقيمته 60.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q016",
+              "question": "عدد آحاده 8 وعشراته 3، ما هو؟",
+              "choices": [
+                "35",
+                "37",
+                "28",
+                "38"
+              ],
+              "correctIndex": 3,
+              "explanation": "3 عشرات و8 آحاد = 38.",
+              "difficulty": "hard",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q017",
+              "question": "ما الصيغة التحليلية للعدد 67؟",
+              "choices": [
+                "60 + 7",
+                "70 + 6",
+                "60 + 6",
+                "7 + 7"
+              ],
+              "correctIndex": 0,
+              "explanation": "67 = 60 + 7.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q018",
+              "question": "ما قيمة الرقم 3 في العدد 38؟",
+              "choices": [
+                "32",
+                "27",
+                "30",
+                "40"
+              ],
+              "correctIndex": 2,
+              "explanation": "الرقم 3 في منزلة العشرات فقيمته 30.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q019",
+              "question": "عدد فيه 4 عشرات و6 آحاد، ما هو؟",
+              "choices": [
+                "45",
+                "46",
+                "49",
+                "43"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 عشرات و6 آحاد تكوّن 46.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            },
+            {
+              "id": "found-math-l1-u3-l1-q020",
+              "question": "35 = 30 + ___ ما العدد الناقص؟",
+              "choices": [
+                "5",
+                "2",
+                "6",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "35 = 30 + 5.",
+              "difficulty": "medium",
+              "skill": "القيمة المنزلية والصيغة التحليلية"
+            }
+          ]
+        },
+        {
+          "title": "مقارنة الأعداد",
+          "questions": [
+            {
+              "id": "found-math-l1-u3-l2-q001",
+              "question": "صح أم خطأ؟ العدد 19 أكبر من العدد 21.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "19 أصغر من 21.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q002",
+              "question": "أي العددين أكبر: 33 أم 29؟",
+              "choices": [
+                "36",
+                "23",
+                "33",
+                "32"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأكبر هو 33.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q003",
+              "question": "ما الرمز المناسب في الفراغ: 27 ___ 31؟",
+              "choices": [
+                ">",
+                "=",
+                "+",
+                "<"
+              ],
+              "correctIndex": 3,
+              "explanation": "27 < 31.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q004",
+              "question": "ما الرمز المناسب: 20 + 5 ___ 25؟",
+              "choices": [
+                "=",
+                ">",
+                "<",
+                "+"
+              ],
+              "correctIndex": 0,
+              "explanation": "20 + 5 = 25.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q005",
+              "question": "أي العددين أصغر: 47 أم 40؟",
+              "choices": [
+                "43",
+                "35",
+                "37",
+                "40"
+              ],
+              "correctIndex": 3,
+              "explanation": "الأصغر هو 40.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q006",
+              "question": "مع عمر 36 ملصقًا ومع خالد 63 ملصقًا، من معه ملصقات أكثر؟ اكتب عدد ملصقاته.",
+              "choices": [
+                "65",
+                "63",
+                "68",
+                "60"
+              ],
+              "correctIndex": 1,
+              "explanation": "63 أكبر من 36.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q007",
+              "question": "أي الأعداد أكبر من 45 وأصغر من 55 وفيه 9 آحاد؟",
+              "choices": [
+                "48",
+                "49",
+                "51",
+                "47"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 49 آحاده 9 وهو بين 45 و55.",
+              "difficulty": "hard",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q008",
+              "question": "أي العددين أكبر: 18 أم 12؟",
+              "choices": [
+                "18",
+                "17",
+                "23",
+                "21"
+              ],
+              "correctIndex": 0,
+              "explanation": "الأكبر هو 18.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q009",
+              "question": "عدد أكبر من 48 وأصغر من 50، ما هو؟",
+              "choices": [
+                "39",
+                "48",
+                "49",
+                "54"
+              ],
+              "correctIndex": 2,
+              "explanation": "بين 48 و50 يقع 49.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q010",
+              "question": "أي مقارنة صحيحة؟",
+              "choices": [
+                "38 < 29",
+                "29 = 38",
+                "29 > 38",
+                "38 > 29"
+              ],
+              "correctIndex": 3,
+              "explanation": "38 أكبر من 29 لأن عشراته أكبر.",
+              "difficulty": "hard",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q011",
+              "question": "أي الأعداد الآتية هو الأكبر: 23، 32، 19، 28؟",
+              "choices": [
+                "32",
+                "42",
+                "34",
+                "30"
+              ],
+              "correctIndex": 0,
+              "explanation": "بمقارنة العشرات نجد 32 هو الأكبر.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q012",
+              "question": "ما الرمز المناسب في الفراغ: 40 ___ 40؟",
+              "choices": [
+                ">",
+                "<",
+                "=",
+                "+"
+              ],
+              "correctIndex": 2,
+              "explanation": "40 = 40.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q013",
+              "question": "ما الرمز المناسب في الفراغ: 14 ___ 9؟",
+              "choices": [
+                "<",
+                "=",
+                ">",
+                "+"
+              ],
+              "correctIndex": 2,
+              "explanation": "14 > 9.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q014",
+              "question": "أي الأعداد الآتية هو الأصغر: 41، 14، 44، 40؟",
+              "choices": [
+                "24",
+                "17",
+                "15",
+                "14"
+              ],
+              "correctIndex": 3,
+              "explanation": "14 أصغر الأعداد لأن عشراته 1.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q015",
+              "question": "صح أم خطأ؟ العدد 52 أكبر من العدد 25.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "عشرات 52 هي 5 وهي أكبر من 2.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q016",
+              "question": "أي العددين أكبر: 39 أم 41؟",
+              "choices": [
+                "44",
+                "38",
+                "42",
+                "41"
+              ],
+              "correctIndex": 3,
+              "explanation": "41 أكبر من 39.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q017",
+              "question": "ما الرمز المناسب: 9 + 6 ___ 14؟",
+              "choices": [
+                "<",
+                "=",
+                ">",
+                "+"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 + 6 = 15 وهو أكبر من 14.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q018",
+              "question": "ما الرمز المناسب في الفراغ: 56 ___ 65؟",
+              "choices": [
+                ">",
+                "=",
+                "<",
+                "+"
+              ],
+              "correctIndex": 2,
+              "explanation": "56 < 65.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q019",
+              "question": "ما الرمز المناسب: 44 ___ 44؟",
+              "choices": [
+                ">",
+                "=",
+                "<",
+                "+"
+              ],
+              "correctIndex": 1,
+              "explanation": "44 يساوي 44.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l2-q020",
+              "question": "أي العددين أصغر: 25 أم 52؟",
+              "choices": [
+                "25",
+                "22",
+                "24",
+                "20"
+              ],
+              "correctIndex": 0,
+              "explanation": "الأصغر هو 25.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد"
+            }
+          ]
+        },
+        {
+          "title": "ترتيب الأعداد",
+          "questions": [
+            {
+              "id": "found-math-l1-u3-l3-q001",
+              "question": "أصغر عدد في المجموعة 55، 45، 54، 44 هو؟",
+              "choices": [
+                "34",
+                "45",
+                "43",
+                "44"
+              ],
+              "correctIndex": 3,
+              "explanation": "44 هو الأصغر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q002",
+              "question": "في الترتيب التنازلي: 70، ___، 50، 40 ما العدد الناقص؟",
+              "choices": [
+                "60",
+                "59",
+                "50",
+                "55"
+              ],
+              "correctIndex": 0,
+              "explanation": "ننقص 10 كل مرة فيأتي 60.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q003",
+              "question": "صح أم خطأ؟ الترتيب 50، 40، 30 ترتيب تصاعدي.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "هذا ترتيب تنازلي لأنه يبدأ بالأكبر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q004",
+              "question": "ما الترتيب الصحيح تنازليًا (من الأكبر إلى الأصغر) للأعداد: 25، 60، 18، 44؟",
+              "choices": [
+                "44، 60، 25، 18",
+                "60، 44، 18، 25",
+                "60، 44، 25، 18",
+                "18، 25، 44، 60"
+              ],
+              "correctIndex": 2,
+              "explanation": "الترتيب الصحيح هو 60، 44، 25، 18.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q005",
+              "question": "ما الترتيب الصحيح تنازليًا (من الأكبر إلى الأصغر) للأعداد: 71، 17، 70، 27، 77؟",
+              "choices": [
+                "71، 77، 70، 27، 17",
+                "77، 71، 70، 27، 17",
+                "77، 71، 70، 17، 27",
+                "17، 27، 70، 71، 77"
+              ],
+              "correctIndex": 1,
+              "explanation": "الترتيب الصحيح هو 77، 71، 70، 27، 17.",
+              "difficulty": "hard",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q006",
+              "question": "ما الترتيب الصحيح تصاعديًا (من الأصغر إلى الأكبر) للأعداد: 63، 36، 60، 39، 66؟",
+              "choices": [
+                "36، 39، 60، 63، 66",
+                "39، 36، 60، 63، 66",
+                "36، 39، 60، 66، 63",
+                "66، 63، 60، 39، 36"
+              ],
+              "correctIndex": 0,
+              "explanation": "الترتيب الصحيح هو 36، 39، 60، 63، 66.",
+              "difficulty": "hard",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q007",
+              "question": "رتّبنا الأعداد 21، 12، 20 تصاعديًا، ما العدد الأوسط؟",
+              "choices": [
+                "15",
+                "17",
+                "20",
+                "30"
+              ],
+              "correctIndex": 2,
+              "explanation": "الترتيب: 12، 20، 21 فالأوسط 20.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q008",
+              "question": "ما الترتيب الصحيح تنازليًا (من الأكبر إلى الأصغر) للأعداد: 56، 65، 50، 59؟",
+              "choices": [
+                "59، 65، 56، 50",
+                "65، 59، 50، 56",
+                "50، 56، 59، 65",
+                "65، 59، 56، 50"
+              ],
+              "correctIndex": 3,
+              "explanation": "الترتيب الصحيح هو 65، 59، 56، 50.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q009",
+              "question": "أصغر عدد في المجموعة 38، 83، 33، 80 هو؟",
+              "choices": [
+                "33",
+                "36",
+                "43",
+                "31"
+              ],
+              "correctIndex": 0,
+              "explanation": "33 هو الأصغر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q010",
+              "question": "ما الترتيب الصحيح تصاعديًا (من الأصغر إلى الأكبر) للأعداد: 7، 14، 11؟",
+              "choices": [
+                "7، 11، 14",
+                "11، 7، 14",
+                "7، 14، 11",
+                "14، 11، 7"
+              ],
+              "correctIndex": 0,
+              "explanation": "الترتيب الصحيح هو 7، 11، 14.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q011",
+              "question": "ما الترتيب الصحيح تصاعديًا (من الأصغر إلى الأكبر) للأعداد: 42، 15، 30، 9؟",
+              "choices": [
+                "9، 15، 30، 42",
+                "15، 9، 30، 42",
+                "9، 15، 42، 30",
+                "42، 30، 15، 9"
+              ],
+              "correctIndex": 0,
+              "explanation": "الترتيب الصحيح هو 9، 15، 30، 42.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q012",
+              "question": "ما الترتيب الصحيح تنازليًا (من الأكبر إلى الأصغر) للأعداد: 30، 18، 25؟",
+              "choices": [
+                "30، 25، 18",
+                "25، 30، 18",
+                "30، 18، 25",
+                "18، 25، 30"
+              ],
+              "correctIndex": 0,
+              "explanation": "الترتيب الصحيح هو 30، 25، 18.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q013",
+              "question": "أكبر عدد في المجموعة 17، 71، 27، 72 هو؟",
+              "choices": [
+                "72",
+                "67",
+                "71",
+                "82"
+              ],
+              "correctIndex": 0,
+              "explanation": "72 هو الأكبر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q014",
+              "question": "ما الترتيب الصحيح تصاعديًا (من الأصغر إلى الأكبر) للأعداد: 33، 27، 51، 19؟",
+              "choices": [
+                "27، 19، 33، 51",
+                "19، 27، 33، 51",
+                "19، 27، 51، 33",
+                "51، 33، 27، 19"
+              ],
+              "correctIndex": 1,
+              "explanation": "الترتيب الصحيح هو 19، 27، 33، 51.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q015",
+              "question": "ما الترتيب الصحيح تنازليًا (من الأكبر إلى الأصغر) للأعداد: 40، 35، 48؟",
+              "choices": [
+                "40، 48، 35",
+                "48، 35، 40",
+                "35، 40، 48",
+                "48، 40، 35"
+              ],
+              "correctIndex": 3,
+              "explanation": "الترتيب الصحيح هو 48، 40، 35.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q016",
+              "question": "أكبر عدد في المجموعة 49، 94، 44، 90 هو؟",
+              "choices": [
+                "89",
+                "94",
+                "91",
+                "95"
+              ],
+              "correctIndex": 1,
+              "explanation": "94 هو الأكبر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q017",
+              "question": "صح أم خطأ؟ الترتيب التصاعدي يبدأ من العدد الأصغر.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "تصاعديًا يعني من الأصغر إلى الأكبر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q018",
+              "question": "في التسلسل: 20، 30، ___، 50 إذا كنا نزيد 10 كل مرة، ما العدد الناقص؟",
+              "choices": [
+                "45",
+                "38",
+                "40",
+                "41"
+              ],
+              "correctIndex": 2,
+              "explanation": "نزيد 10 كل مرة فيأتي 40.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q019",
+              "question": "في التسلسل: 12، 18، ___، 30 إذا كنا نزيد 6 كل مرة، ما العدد الناقص؟",
+              "choices": [
+                "25",
+                "24",
+                "27",
+                "14"
+              ],
+              "correctIndex": 1,
+              "explanation": "24 أكبر من 18 وأصغر من 30.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد"
+            },
+            {
+              "id": "found-math-l1-u3-l3-q020",
+              "question": "ما الترتيب الصحيح تصاعديًا (من الأصغر إلى الأكبر) للأعداد: 15، 9، 22؟",
+              "choices": [
+                "15، 9، 22",
+                "9، 22، 15",
+                "22، 15، 9",
+                "9، 15، 22"
+              ],
+              "correctIndex": 3,
+              "explanation": "الترتيب الصحيح هو 9، 15، 22.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 4: الجمع التأسيسي",
+      "lessons": [
+        {
+          "title": "أصدقاء العشرة والجمع ضمن 20",
+          "questions": [
+            {
+              "id": "found-math-l1-u4-l1-q001",
+              "question": "ما ناتج 6 + 2؟",
+              "choices": [
+                "8",
+                "6",
+                "5",
+                "13"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 + 2 = 8.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q002",
+              "question": "5 + ___ = 10 ما العدد الناقص؟",
+              "choices": [
+                "5",
+                "7",
+                "2",
+                "6"
+              ],
+              "correctIndex": 0,
+              "explanation": "لنكمل 5 إلى 10 نضيف 5.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q003",
+              "question": "ما ناتج 11 + 8؟",
+              "choices": [
+                "20",
+                "19",
+                "24",
+                "14"
+              ],
+              "correctIndex": 1,
+              "explanation": "11 + 8 = 19.",
+              "difficulty": "hard",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q004",
+              "question": "ما ناتج 7 + 5؟",
+              "choices": [
+                "7",
+                "2",
+                "17",
+                "12"
+              ],
+              "correctIndex": 3,
+              "explanation": "7 + 5 = 12.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q005",
+              "question": "ما ناتج 9 + 7؟",
+              "choices": [
+                "16",
+                "18",
+                "17",
+                "15"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 + 7 = 16.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q006",
+              "question": "ما ناتج 8 + 6؟",
+              "choices": [
+                "14",
+                "12",
+                "9",
+                "17"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 + 6 = 14.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q007",
+              "question": "4 + 6 = ؟",
+              "choices": [
+                "8",
+                "5",
+                "20",
+                "10"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 و6 من أصدقاء العشرة ومجموعهما 10.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q008",
+              "question": "مع سارة 8 أقلام واشترت 5 أقلام أخرى، كم قلمًا صار معها؟",
+              "choices": [
+                "13",
+                "10",
+                "15",
+                "16"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 + 5 = 13.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q009",
+              "question": "8 + ___ = 10 ما العدد الناقص؟",
+              "choices": [
+                "3",
+                "2",
+                "4",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "لنكمل 8 إلى 10 نضيف 2.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q010",
+              "question": "2 + ___ = 10 ما العدد الناقص؟",
+              "choices": [
+                "3",
+                "8",
+                "13",
+                "18"
+              ],
+              "correctIndex": 1,
+              "explanation": "لنكمل 2 إلى 10 نضيف 8.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q011",
+              "question": "ما ناتج 9 + 9؟",
+              "choices": [
+                "17",
+                "16",
+                "18",
+                "23"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 + 9 = 18.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q012",
+              "question": "ما ناتج 6 + 6؟",
+              "choices": [
+                "17",
+                "12",
+                "15",
+                "22"
+              ],
+              "correctIndex": 1,
+              "explanation": "6 + 6 = 12.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q013",
+              "question": "ما ناتج 5 + 0؟",
+              "choices": [
+                "2",
+                "5",
+                "3",
+                "8"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 + 0 = 5.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q014",
+              "question": "صح أم خطأ؟ ناتج 6 + 4 يساوي 10.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 و4 من أصدقاء العشرة.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q015",
+              "question": "ما ناتج 3 + 4؟",
+              "choices": [
+                "9",
+                "4",
+                "8",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "3 + 4 = 7.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q016",
+              "question": "ما ناتج 7 + 4 + 3؟",
+              "choices": [
+                "14",
+                "17",
+                "13",
+                "19"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 + 3 = 10 ثم 10 + 4 = 14.",
+              "difficulty": "hard",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q017",
+              "question": "1 + 9 = ؟",
+              "choices": [
+                "11",
+                "5",
+                "10",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "1 و9 من أصدقاء العشرة ومجموعهما 10.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q018",
+              "question": "6 + 4 = ؟",
+              "choices": [
+                "10",
+                "5",
+                "20",
+                "9"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 و4 من أصدقاء العشرة ومجموعهما 10.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q019",
+              "question": "صح أم خطأ؟ ناتج 9 + 5 يساوي 13.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 + 5 = 14.",
+              "difficulty": "medium",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u4-l1-q020",
+              "question": "3 + 7 = ؟",
+              "choices": [
+                "15",
+                "12",
+                "10",
+                "13"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 و7 من أصدقاء العشرة ومجموعهما 10.",
+              "difficulty": "easy",
+              "skill": "أصدقاء العشرة والجمع ضمن 20"
+            }
+          ]
+        },
+        {
+          "title": "الجمع العمودي ومسائل لفظية",
+          "questions": [
+            {
+              "id": "found-math-l1-u4-l2-q001",
+              "question": "اجمع عموديًا: 37 + 26 = ؟",
+              "choices": [
+                "62",
+                "64",
+                "68",
+                "63"
+              ],
+              "correctIndex": 3,
+              "explanation": "نجمع الآحاد ثم العشرات: 37 + 26 = 63.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q002",
+              "question": "اجمع عموديًا: 23 + 14 = ؟",
+              "choices": [
+                "27",
+                "37",
+                "34",
+                "32"
+              ],
+              "correctIndex": 1,
+              "explanation": "نجمع الآحاد ثم العشرات: 23 + 14 = 37.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q003",
+              "question": "عدد إذا أضفنا إليه 24 صار 57، ما هو؟",
+              "choices": [
+                "34",
+                "36",
+                "33",
+                "35"
+              ],
+              "correctIndex": 2,
+              "explanation": "57 − 24 = 33.",
+              "difficulty": "hard",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q004",
+              "question": "مع ليلى 35 تفاحات وأعطاه والده 27 تفاحات أخرى، كم صار معه؟",
+              "choices": [
+                "61",
+                "67",
+                "62",
+                "60"
+              ],
+              "correctIndex": 2,
+              "explanation": "35 + 27 = 62.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q005",
+              "question": "في مكتبة الفصل 34 كتابًا أضيفت إليها 25 كتابًا، كم كتابًا صار فيها؟",
+              "choices": [
+                "57",
+                "54",
+                "62",
+                "59"
+              ],
+              "correctIndex": 3,
+              "explanation": "34 + 25 = 59.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q006",
+              "question": "مع سارة 14 أقلام وأعطاه والده 12 أقلام أخرى، كم صار معه؟",
+              "choices": [
+                "28",
+                "26",
+                "21",
+                "27"
+              ],
+              "correctIndex": 1,
+              "explanation": "14 + 12 = 26.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q007",
+              "question": "صح أم خطأ؟ عند الجمع العمودي نبدأ بجمع الآحاد ثم العشرات.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نبدأ دائمًا بمنزلة الآحاد.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q008",
+              "question": "اجمع: 27 + 52 = ؟",
+              "choices": [
+                "89",
+                "76",
+                "84",
+                "79"
+              ],
+              "correctIndex": 3,
+              "explanation": "27 + 52 = 79.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q009",
+              "question": "ما مجموع 62 و17؟",
+              "choices": [
+                "80",
+                "74",
+                "79",
+                "84"
+              ],
+              "correctIndex": 2,
+              "explanation": "62 + 17 = 79.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q010",
+              "question": "اشترى عمر كرة بـ 28 ريالًا ولعبة بـ 45 ريالًا، كم دفع في المجموع؟",
+              "choices": [
+                "72",
+                "75",
+                "83",
+                "73"
+              ],
+              "correctIndex": 3,
+              "explanation": "28 + 45 = 73 ريالًا.",
+              "difficulty": "hard",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q011",
+              "question": "ما ناتج 46 + 37؟",
+              "choices": [
+                "82",
+                "73",
+                "80",
+                "83"
+              ],
+              "correctIndex": 3,
+              "explanation": "46 + 37 = 83 مع إعادة تجميع الآحاد.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q012",
+              "question": "اجمع عموديًا: 51 + 28 = ؟",
+              "choices": [
+                "77",
+                "89",
+                "78",
+                "79"
+              ],
+              "correctIndex": 3,
+              "explanation": "نجمع الآحاد ثم العشرات: 51 + 28 = 79.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q013",
+              "question": "اجمع عموديًا: 28 + 15 = ؟",
+              "choices": [
+                "43",
+                "53",
+                "33",
+                "40"
+              ],
+              "correctIndex": 0,
+              "explanation": "نجمع الآحاد ثم العشرات: 28 + 15 = 43.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q014",
+              "question": "اجمع: 31 + 26 = ؟",
+              "choices": [
+                "52",
+                "57",
+                "59",
+                "54"
+              ],
+              "correctIndex": 1,
+              "explanation": "31 + 26 = 57.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q015",
+              "question": "صح أم خطأ؟ ناتج 38 + 25 يساوي 62.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "38 + 25 = 63.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q016",
+              "question": "اجمع عموديًا: 49 + 34 = ؟",
+              "choices": [
+                "73",
+                "83",
+                "81",
+                "82"
+              ],
+              "correctIndex": 1,
+              "explanation": "نجمع الآحاد ثم العشرات: 49 + 34 = 83.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q017",
+              "question": "مع عمر 26 كرات وأعطاه والده 18 كرات أخرى، كم صار معه؟",
+              "choices": [
+                "46",
+                "39",
+                "47",
+                "44"
+              ],
+              "correctIndex": 3,
+              "explanation": "26 + 18 = 44.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q018",
+              "question": "ما مجموع 53 و29؟",
+              "choices": [
+                "82",
+                "92",
+                "81",
+                "80"
+              ],
+              "correctIndex": 0,
+              "explanation": "53 + 29 = 82.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q019",
+              "question": "اجمع عموديًا: 45 + 32 = ؟",
+              "choices": [
+                "76",
+                "77",
+                "72",
+                "75"
+              ],
+              "correctIndex": 1,
+              "explanation": "نجمع الآحاد ثم العشرات: 45 + 32 = 77.",
+              "difficulty": "easy",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u4-l2-q020",
+              "question": "اجمع: 44 + 38 = ؟",
+              "choices": [
+                "82",
+                "84",
+                "83",
+                "92"
+              ],
+              "correctIndex": 0,
+              "explanation": "44 + 38 = 82.",
+              "difficulty": "medium",
+              "skill": "الجمع العمودي ومسائل لفظية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 5: الطرح التأسيسي",
+      "lessons": [
+        {
+          "title": "حقائق الطرح والطرح ضمن 20",
+          "questions": [
+            {
+              "id": "found-math-l1-u5-l1-q001",
+              "question": "عدد إذا طرحنا منه 8 بقي 9، ما هو؟",
+              "choices": [
+                "27",
+                "17",
+                "22",
+                "20"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 + 8 = 17.",
+              "difficulty": "hard",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q002",
+              "question": "صح أم خطأ؟ ناتج 15 − 9 يساوي 5.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "15 − 9 = 6.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q003",
+              "question": "12 − ___ = 4 ما العدد الناقص؟",
+              "choices": [
+                "8",
+                "5",
+                "6",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 − 4 = 8.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q004",
+              "question": "ما ناتج 17 − 5 − 4؟",
+              "choices": [
+                "8",
+                "10",
+                "13",
+                "6"
+              ],
+              "correctIndex": 0,
+              "explanation": "17 − 5 = 12 ثم 12 − 4 = 8.",
+              "difficulty": "hard",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q005",
+              "question": "إذا كان 5 + 3 = 8 فما ناتج 8 − 3؟",
+              "choices": [
+                "15",
+                "5",
+                "6",
+                "4"
+              ],
+              "correctIndex": 1,
+              "explanation": "من عائلة الحقائق: 8 − 3 = 5.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q006",
+              "question": "اطرح: 20 − 5 = ؟",
+              "choices": [
+                "10",
+                "16",
+                "17",
+                "15"
+              ],
+              "correctIndex": 3,
+              "explanation": "20 − 5 = 15.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q007",
+              "question": "ما ناتج 10 − 4؟",
+              "choices": [
+                "6",
+                "4",
+                "5",
+                "16"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 − 4 = 6.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q008",
+              "question": "كان مع مريم 13 ملصقًا أعطت صديقتها 6 ملصقات، كم ملصقًا بقي معها؟",
+              "choices": [
+                "7",
+                "6",
+                "8",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "13 − 6 = 7.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q009",
+              "question": "ما ناتج 8 − 5؟",
+              "choices": [
+                "2",
+                "6",
+                "3",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "8 − 5 = 3.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q010",
+              "question": "ما ناتج 9 − 3؟",
+              "choices": [
+                "8",
+                "5",
+                "6",
+                "1"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 − 3 = 6.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q011",
+              "question": "17 − ___ = 9 ما العدد الناقص؟",
+              "choices": [
+                "8",
+                "13",
+                "11",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "17 − 9 = 8.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q012",
+              "question": "اطرح: 16 − 8 = ؟",
+              "choices": [
+                "18",
+                "3",
+                "11",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "16 − 8 = 8.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q013",
+              "question": "ما ناتج 15 − 6؟",
+              "choices": [
+                "7",
+                "10",
+                "19",
+                "9"
+              ],
+              "correctIndex": 3,
+              "explanation": "15 − 6 = 9.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q014",
+              "question": "صح أم خطأ؟ ناتج 12 − 5 يساوي 7.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 − 5 = 7.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q015",
+              "question": "ما ناتج 7 − 0؟",
+              "choices": [
+                "9",
+                "10",
+                "7",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 − 0 = 7.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q016",
+              "question": "اطرح: 14 − 7 = ؟",
+              "choices": [
+                "9",
+                "7",
+                "5",
+                "4"
+              ],
+              "correctIndex": 1,
+              "explanation": "14 − 7 = 7.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q017",
+              "question": "ما ناتج 18 − 9؟",
+              "choices": [
+                "9",
+                "7",
+                "4",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "18 − 9 = 9.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q018",
+              "question": "15 − ___ = 7 ما العدد الناقص؟",
+              "choices": [
+                "18",
+                "11",
+                "6",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "15 − 7 = 8.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q019",
+              "question": "ما ناتج 19 − 8؟",
+              "choices": [
+                "1",
+                "12",
+                "10",
+                "11"
+              ],
+              "correctIndex": 3,
+              "explanation": "19 − 8 = 11.",
+              "difficulty": "medium",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            },
+            {
+              "id": "found-math-l1-u5-l1-q020",
+              "question": "إذا كان 6 + 4 = 10 فما ناتج 10 − 6؟",
+              "choices": [
+                "4",
+                "9",
+                "7",
+                "3"
+              ],
+              "correctIndex": 0,
+              "explanation": "من عائلة الحقائق: 10 − 6 = 4.",
+              "difficulty": "easy",
+              "skill": "حقائق الطرح والطرح ضمن 20"
+            }
+          ]
+        },
+        {
+          "title": "الطرح العمودي ومسائل لفظية",
+          "questions": [
+            {
+              "id": "found-math-l1-u5-l2-q001",
+              "question": "اطرح عموديًا: 70 − 24 = ؟",
+              "choices": [
+                "36",
+                "47",
+                "46",
+                "49"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح الآحاد ثم العشرات: 70 − 24 = 46.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q002",
+              "question": "اطرح عموديًا: 48 − 23 = ؟",
+              "choices": [
+                "35",
+                "30",
+                "27",
+                "25"
+              ],
+              "correctIndex": 3,
+              "explanation": "نطرح الآحاد ثم العشرات: 48 − 23 = 25.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q003",
+              "question": "ما الفرق بين 89 و54؟",
+              "choices": [
+                "25",
+                "36",
+                "34",
+                "35"
+              ],
+              "correctIndex": 3,
+              "explanation": "89 − 54 = 35.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q004",
+              "question": "في سلة 42 تفاحة أُخذ منها 17 تفاحة، كم تفاحة بقيت؟",
+              "choices": [
+                "27",
+                "23",
+                "35",
+                "25"
+              ],
+              "correctIndex": 3,
+              "explanation": "42 − 17 = 25.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q005",
+              "question": "ما ناتج 81 − 46؟",
+              "choices": [
+                "33",
+                "45",
+                "35",
+                "37"
+              ],
+              "correctIndex": 2,
+              "explanation": "81 − 46 = 35 مع الاستلاف.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q006",
+              "question": "في حافلة 25 راكبًا نزل منهم 11 راكبًا في المحطة، كم راكبًا بقي في الحافلة؟",
+              "choices": [
+                "9",
+                "14",
+                "11",
+                "19"
+              ],
+              "correctIndex": 1,
+              "explanation": "25 − 11 = 14.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q007",
+              "question": "صح أم خطأ؟ ناتج 52 − 27 يساوي 24.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "52 − 27 = 25.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q008",
+              "question": "اطرح: 58 − 26 = ؟",
+              "choices": [
+                "32",
+                "37",
+                "30",
+                "42"
+              ],
+              "correctIndex": 0,
+              "explanation": "58 − 26 = 32.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q009",
+              "question": "ما الفرق بين 72 و38؟",
+              "choices": [
+                "34",
+                "24",
+                "29",
+                "37"
+              ],
+              "correctIndex": 0,
+              "explanation": "72 − 38 = 34.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q010",
+              "question": "عدد إذا طرحنا منه 29 بقي 34، ما هو؟",
+              "choices": [
+                "61",
+                "63",
+                "66",
+                "64"
+              ],
+              "correctIndex": 1,
+              "explanation": "34 + 29 = 63.",
+              "difficulty": "hard",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q011",
+              "question": "كان في الصندوق 60 قلمًا أخذ المعلم 23 قلمًا ثم أخذ 15 قلمًا أخرى، كم قلمًا بقي؟",
+              "choices": [
+                "12",
+                "22",
+                "17",
+                "32"
+              ],
+              "correctIndex": 1,
+              "explanation": "60 − 23 − 15 = 22.",
+              "difficulty": "hard",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q012",
+              "question": "اطرح عموديًا: 95 − 41 = ؟",
+              "choices": [
+                "57",
+                "44",
+                "54",
+                "51"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح الآحاد ثم العشرات: 95 − 41 = 54.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q013",
+              "question": "اطرح عموديًا: 54 − 28 = ؟",
+              "choices": [
+                "26",
+                "21",
+                "24",
+                "28"
+              ],
+              "correctIndex": 0,
+              "explanation": "نطرح الآحاد ثم العشرات: 54 − 28 = 26.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q014",
+              "question": "اطرح: 85 − 29 = ؟",
+              "choices": [
+                "46",
+                "57",
+                "61",
+                "56"
+              ],
+              "correctIndex": 3,
+              "explanation": "85 − 29 = 56.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q015",
+              "question": "اطرح: 67 − 34 = ؟",
+              "choices": [
+                "32",
+                "31",
+                "33",
+                "43"
+              ],
+              "correctIndex": 2,
+              "explanation": "67 − 34 = 33.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q016",
+              "question": "اطرح عموديًا: 63 − 37 = ؟",
+              "choices": [
+                "36",
+                "28",
+                "26",
+                "25"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح الآحاد ثم العشرات: 63 − 37 = 26.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q017",
+              "question": "مع عمر 50 ريالًا اشترى كتابًا بـ 18 ريالًا، كم ريالًا تبقى معه؟",
+              "choices": [
+                "32",
+                "35",
+                "30",
+                "22"
+              ],
+              "correctIndex": 0,
+              "explanation": "50 − 18 = 32 ريالًا.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q018",
+              "question": "صح أم خطأ؟ للتحقق من الطرح نجمع الناتج مع المطروح.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "إذا صحّ الجمع كان الطرح صحيحًا.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q019",
+              "question": "اطرح عموديًا: 76 − 35 = ؟",
+              "choices": [
+                "42",
+                "41",
+                "40",
+                "43"
+              ],
+              "correctIndex": 1,
+              "explanation": "نطرح الآحاد ثم العشرات: 76 − 35 = 41.",
+              "difficulty": "easy",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u5-l2-q020",
+              "question": "اطرح: 93 − 57 = ؟",
+              "choices": [
+                "41",
+                "36",
+                "26",
+                "33"
+              ],
+              "correctIndex": 1,
+              "explanation": "93 − 57 = 36.",
+              "difficulty": "medium",
+              "skill": "الطرح العمودي ومسائل لفظية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 6: جداول الضرب",
+      "lessons": [
+        {
+          "title": "مفهوم الضرب وجداول 1–5",
+          "questions": [
+            {
+              "id": "found-math-l1-u6-l1-q001",
+              "question": "في 4 صفوف، في كل صف 5 مقاعد، كم مقعدًا في الصفوف؟",
+              "choices": [
+                "30",
+                "20",
+                "25",
+                "19"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 5 = 20.",
+              "difficulty": "hard",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q002",
+              "question": "ما ناتج 2 × 3؟",
+              "choices": [
+                "4",
+                "7",
+                "6",
+                "16"
+              ],
+              "correctIndex": 2,
+              "explanation": "2 × 3 = 6.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q003",
+              "question": "إذا كان 3 × 5 = 15 فما ناتج 5 × 3؟",
+              "choices": [
+                "15",
+                "20",
+                "16",
+                "14"
+              ],
+              "correctIndex": 0,
+              "explanation": "الضرب إبدالي: 5 × 3 = 15.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q004",
+              "question": "صح أم خطأ؟ ناتج 5 × 4 يساوي 24.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 × 4 = 20.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q005",
+              "question": "في 3 مجموعات، في كل مجموعة 4 نجوم، كم نجمة في المجموعات كلها؟",
+              "choices": [
+                "15",
+                "12",
+                "10",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "3 × 4 = 12.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q006",
+              "question": "ما ناتج 5 × 6؟",
+              "choices": [
+                "32",
+                "35",
+                "25",
+                "30"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 × 6 = 30.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q007",
+              "question": "احسب: 5 × 8 = ؟",
+              "choices": [
+                "40",
+                "37",
+                "50",
+                "45"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 × 8 = 40.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q008",
+              "question": "ما ناتج 2 × 7؟",
+              "choices": [
+                "14",
+                "17",
+                "15",
+                "24"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 × 7 = 14.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q009",
+              "question": "ما ناتج 3 × 4؟",
+              "choices": [
+                "9",
+                "13",
+                "10",
+                "12"
+              ],
+              "correctIndex": 3,
+              "explanation": "3 × 4 = 12.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q010",
+              "question": "ما ناتج 5 × 5؟",
+              "choices": [
+                "26",
+                "15",
+                "28",
+                "25"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 × 5 = 25.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q011",
+              "question": "صح أم خطأ؟ الضرب جمع متكرر.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "مثلًا 3 × 4 يعني 4 + 4 + 4.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q012",
+              "question": "ما ناتج 9 × 0؟",
+              "choices": [
+                "1",
+                "5",
+                "10",
+                "0"
+              ],
+              "correctIndex": 3,
+              "explanation": "الضرب في صفر يساوي صفرًا.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q013",
+              "question": "أي عبارة تعني 5 + 5 + 5؟",
+              "choices": [
+                "5 × 5",
+                "3 + 5",
+                "15 × 3",
+                "3 × 5"
+              ],
+              "correctIndex": 3,
+              "explanation": "جمع 5 ثلاث مرات يعني 3 × 5.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q014",
+              "question": "ما ناتج 5 × 3؟",
+              "choices": [
+                "14",
+                "25",
+                "18",
+                "15"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 × 3 = 15.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q015",
+              "question": "احسب: 4 × 5 = ؟",
+              "choices": [
+                "30",
+                "20",
+                "19",
+                "18"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 5 = 20.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q016",
+              "question": "احسب: 3 × 6 = ؟",
+              "choices": [
+                "21",
+                "18",
+                "19",
+                "17"
+              ],
+              "correctIndex": 1,
+              "explanation": "3 × 6 = 18.",
+              "difficulty": "medium",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q017",
+              "question": "ما ناتج 4 × 2؟",
+              "choices": [
+                "10",
+                "8",
+                "9",
+                "13"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 2 = 8.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q018",
+              "question": "ما ناتج 7 × 1؟",
+              "choices": [
+                "2",
+                "7",
+                "6",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "الضرب في 1 يعطي العدد نفسه.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q019",
+              "question": "ما ناتج 4 + 4 + 4؟",
+              "choices": [
+                "12",
+                "2",
+                "14",
+                "17"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 + 4 + 4 = 12 وهو 3 × 4.",
+              "difficulty": "easy",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            },
+            {
+              "id": "found-math-l1-u6-l1-q020",
+              "question": "ما العدد الناقص: 2 × ___ = 14؟",
+              "choices": [
+                "10",
+                "9",
+                "17",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "2 × 7 = 14.",
+              "difficulty": "hard",
+              "skill": "مفهوم الضرب وجداول 1–5"
+            }
+          ]
+        },
+        {
+          "title": "جداول 6–10 ومربعات الأعداد",
+          "questions": [
+            {
+              "id": "found-math-l1-u6-l2-q001",
+              "question": "ما ناتج 10 × 4؟",
+              "choices": [
+                "41",
+                "35",
+                "40",
+                "42"
+              ],
+              "correctIndex": 2,
+              "explanation": "10 × 4 = 40.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q002",
+              "question": "ما ناتج 6 × 2؟",
+              "choices": [
+                "2",
+                "15",
+                "7",
+                "12"
+              ],
+              "correctIndex": 3,
+              "explanation": "6 × 2 = 12.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q003",
+              "question": "احسب: 9 × 2 = ؟",
+              "choices": [
+                "17",
+                "18",
+                "23",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 × 2 = 18.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q004",
+              "question": "ما مربع العدد 4 أي 4 × 4؟",
+              "choices": [
+                "17",
+                "15",
+                "16",
+                "14"
+              ],
+              "correctIndex": 2,
+              "explanation": "4 × 4 = 16.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q005",
+              "question": "ما مربع العدد 5 أي 5 × 5؟",
+              "choices": [
+                "25",
+                "24",
+                "15",
+                "35"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 × 5 = 25.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q006",
+              "question": "ما مربع العدد 2 أي 2 × 2؟",
+              "choices": [
+                "4",
+                "1",
+                "6",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 × 2 = 4.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q007",
+              "question": "ما العدد الناقص: 7 × ___ = 35؟",
+              "choices": [
+                "8",
+                "7",
+                "5",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 × 5 = 35.",
+              "difficulty": "hard",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q008",
+              "question": "ما ناتج 9 × 4؟",
+              "choices": [
+                "36",
+                "38",
+                "46",
+                "41"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 × 4 = 36.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q009",
+              "question": "في 10 أكياس، في كل كيس 6 حلوى، كم حلوى في الأكياس؟",
+              "choices": [
+                "60",
+                "55",
+                "63",
+                "57"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 × 6 = 60.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q010",
+              "question": "احسب: 8 × 5 = ؟",
+              "choices": [
+                "42",
+                "39",
+                "30",
+                "40"
+              ],
+              "correctIndex": 3,
+              "explanation": "8 × 5 = 40.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q011",
+              "question": "احسب: 7 × 4 = ؟",
+              "choices": [
+                "28",
+                "26",
+                "31",
+                "30"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 × 4 = 28.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q012",
+              "question": "ما ناتج 8 × 2؟",
+              "choices": [
+                "18",
+                "17",
+                "16",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "8 × 2 = 16.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q013",
+              "question": "ما ناتج 9 × 3؟",
+              "choices": [
+                "22",
+                "27",
+                "24",
+                "17"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 × 3 = 27.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q014",
+              "question": "صح أم خطأ؟ مربع العدد 4 هو 12.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 4 = 16.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q015",
+              "question": "صح أم خطأ؟ ناتج 10 × 7 يساوي 70.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الضرب في 10 يضيف صفرًا إلى العدد.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q016",
+              "question": "ما ناتج 6 × 5؟",
+              "choices": [
+                "30",
+                "25",
+                "40",
+                "28"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 × 5 = 30.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q017",
+              "question": "ما مربع العدد 3 أي 3 × 3؟",
+              "choices": [
+                "7",
+                "9",
+                "8",
+                "14"
+              ],
+              "correctIndex": 1,
+              "explanation": "3 × 3 = 9.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q018",
+              "question": "ما ناتج 6 × 6؟",
+              "choices": [
+                "38",
+                "26",
+                "36",
+                "39"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 × 6 = 36 وهو مربع 6.",
+              "difficulty": "hard",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q019",
+              "question": "ما ناتج 7 × 3؟",
+              "choices": [
+                "21",
+                "16",
+                "23",
+                "22"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 × 3 = 21.",
+              "difficulty": "easy",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            },
+            {
+              "id": "found-math-l1-u6-l2-q020",
+              "question": "ما ناتج 8 × 3؟",
+              "choices": [
+                "22",
+                "23",
+                "24",
+                "25"
+              ],
+              "correctIndex": 2,
+              "explanation": "8 × 3 = 24.",
+              "difficulty": "medium",
+              "skill": "جداول 6–10 ومربعات الأعداد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 7: القسمة التأسيسية",
+      "lessons": [
+        {
+          "title": "مفهوم القسمة والتوزيع بالتساوي",
+          "questions": [
+            {
+              "id": "found-math-l1-u7-l1-q001",
+              "question": "مع ليلى 14 حلوى وزّعتها على أختين بالتساوي، كم حلوى أخذت كل واحدة؟",
+              "choices": [
+                "4",
+                "7",
+                "10",
+                "12"
+              ],
+              "correctIndex": 1,
+              "explanation": "14 ÷ 2 = 7.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q002",
+              "question": "إذا وزّعنا 12 قلمًا على 4 طلاب بالتساوي، فأي عبارة تمثل ذلك؟",
+              "choices": [
+                "12 ÷ 4",
+                "12 × 4",
+                "12 + 4",
+                "4 ÷ 12"
+              ],
+              "correctIndex": 0,
+              "explanation": "التوزيع بالتساوي يعني القسمة: 12 ÷ 4.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q003",
+              "question": "صح أم خطأ؟ ناتج 15 ÷ 3 يساوي 6.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "15 ÷ 3 = 5 لأن 5 × 3 = 15.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q004",
+              "question": "وزّعنا 15 نجمة على 5 مجموعات بالتساوي، كم نجمة في كل مجموعة؟",
+              "choices": [
+                "3",
+                "8",
+                "0",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "15 ÷ 5 = 3.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q005",
+              "question": "لأن 3 × 4 = 12 فما ناتج 12 ÷ 3؟",
+              "choices": [
+                "3",
+                "14",
+                "4",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "القسمة عكس الضرب: 12 ÷ 3 = 4.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q006",
+              "question": "وزّعنا 28 كرة على 4 صناديق بالتساوي، كم كرة في كل صندوق؟",
+              "choices": [
+                "4",
+                "17",
+                "7",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "28 ÷ 4 = 7.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q007",
+              "question": "وزّعنا 20 نجمة على 4 مجموعات بالتساوي، كم نجمة في كل مجموعة؟",
+              "choices": [
+                "4",
+                "0",
+                "5",
+                "15"
+              ],
+              "correctIndex": 2,
+              "explanation": "20 ÷ 4 = 5.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q008",
+              "question": "وزّعنا 10 نجمة على 2 مجموعات بالتساوي، كم نجمة في كل مجموعة؟",
+              "choices": [
+                "0",
+                "8",
+                "7",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "10 ÷ 2 = 5.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q009",
+              "question": "قسّم 25 كرة على 5 أطفال بالتساوي، كم كرة يأخذ كل طفل؟",
+              "choices": [
+                "3",
+                "10",
+                "7",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "25 ÷ 5 = 5.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q010",
+              "question": "كم مجموعة من 5 في العدد 30؟",
+              "choices": [
+                "16",
+                "4",
+                "8",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "30 ÷ 5 = 6 مجموعات.",
+              "difficulty": "hard",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q011",
+              "question": "وزّعنا 32 كرة على 4 صناديق بالتساوي، كم كرة في كل صندوق؟",
+              "choices": [
+                "13",
+                "8",
+                "3",
+                "10"
+              ],
+              "correctIndex": 1,
+              "explanation": "32 ÷ 4 = 8.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q012",
+              "question": "قسّم 16 كرة على 4 أطفال بالتساوي، كم كرة يأخذ كل طفل؟",
+              "choices": [
+                "6",
+                "2",
+                "9",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "16 ÷ 4 = 4.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q013",
+              "question": "وزّعنا 8 نجمة على 4 مجموعات بالتساوي، كم نجمة في كل مجموعة؟",
+              "choices": [
+                "2",
+                "4",
+                "3",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 ÷ 4 = 2.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q014",
+              "question": "وزّعنا 9 نجمة على 3 مجموعات بالتساوي، كم نجمة في كل مجموعة؟",
+              "choices": [
+                "3",
+                "13",
+                "0",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 ÷ 3 = 3.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q015",
+              "question": "وزّعنا 12 نجمة على 3 مجموعات بالتساوي، كم نجمة في كل مجموعة؟",
+              "choices": [
+                "6",
+                "4",
+                "2",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "12 ÷ 3 = 4.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q016",
+              "question": "وزّعنا 40 كرة على 5 صناديق بالتساوي، كم كرة في كل صندوق؟",
+              "choices": [
+                "13",
+                "3",
+                "6",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "40 ÷ 5 = 8.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q017",
+              "question": "صح أم خطأ؟ القسمة هي توزيع الكل بالتساوي.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نوزّع العدد على مجموعات متساوية.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q018",
+              "question": "قسّم 18 كرة على 3 أطفال بالتساوي، كم كرة يأخذ كل طفل؟",
+              "choices": [
+                "6",
+                "4",
+                "7",
+                "9"
+              ],
+              "correctIndex": 0,
+              "explanation": "18 ÷ 3 = 6.",
+              "difficulty": "easy",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q019",
+              "question": "وزّع معلم 24 هدية على 6 طلاب بالتساوي، كم هدية أخذ كل طالب؟",
+              "choices": [
+                "2",
+                "7",
+                "4",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "24 ÷ 6 = 4 هدايا.",
+              "difficulty": "hard",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            },
+            {
+              "id": "found-math-l1-u7-l1-q020",
+              "question": "وزّعنا 21 كرة على 3 صناديق بالتساوي، كم كرة في كل صندوق؟",
+              "choices": [
+                "7",
+                "5",
+                "2",
+                "9"
+              ],
+              "correctIndex": 0,
+              "explanation": "21 ÷ 3 = 7.",
+              "difficulty": "medium",
+              "skill": "مفهوم القسمة والتوزيع بالتساوي"
+            }
+          ]
+        },
+        {
+          "title": "تدريبات القسمة ومسائل لفظية",
+          "questions": [
+            {
+              "id": "found-math-l1-u7-l2-q001",
+              "question": "ما ناتج 30 ÷ 5؟",
+              "choices": [
+                "6",
+                "3",
+                "9",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "30 ÷ 5 = 6 لأن 6 × 5 = 30.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q002",
+              "question": "ما العدد الناقص: ___ ÷ 4 = 6؟",
+              "choices": [
+                "24",
+                "22",
+                "26",
+                "23"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 × 4 = 24.",
+              "difficulty": "hard",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q003",
+              "question": "ما ناتج 49 ÷ 7؟",
+              "choices": [
+                "5",
+                "7",
+                "10",
+                "4"
+              ],
+              "correctIndex": 1,
+              "explanation": "49 ÷ 7 = 7.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q004",
+              "question": "احسب: 28 ÷ 4 = ؟",
+              "choices": [
+                "17",
+                "7",
+                "8",
+                "12"
+              ],
+              "correctIndex": 1,
+              "explanation": "28 ÷ 4 = 7.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q005",
+              "question": "وزّع خالد 21 كتابًا على 3 رفوف بالتساوي، كم كتابًا في كل رف؟",
+              "choices": [
+                "4",
+                "6",
+                "7",
+                "17"
+              ],
+              "correctIndex": 2,
+              "explanation": "21 ÷ 3 = 7.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q006",
+              "question": "احسب: 40 ÷ 5 = ؟",
+              "choices": [
+                "11",
+                "5",
+                "8",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "40 ÷ 5 = 8.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q007",
+              "question": "ما ناتج 20 ÷ 4؟",
+              "choices": [
+                "5",
+                "8",
+                "15",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "20 ÷ 4 = 5 لأن 5 × 4 = 20.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q008",
+              "question": "صح أم خطأ؟ ناتج 20 ÷ 5 يساوي 4.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 5 = 20.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q009",
+              "question": "ما العدد الناقص: 32 ÷ ___ = 8؟",
+              "choices": [
+                "7",
+                "4",
+                "14",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "32 ÷ 4 = 8.",
+              "difficulty": "hard",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q010",
+              "question": "في 5 أكياس 45 حلوى موزعة بالتساوي، كم حلوى في كل كيس؟",
+              "choices": [
+                "8",
+                "11",
+                "9",
+                "14"
+              ],
+              "correctIndex": 2,
+              "explanation": "45 ÷ 5 = 9.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q011",
+              "question": "اقسم: 27 ÷ 3 = ؟",
+              "choices": [
+                "7",
+                "4",
+                "8",
+                "9"
+              ],
+              "correctIndex": 3,
+              "explanation": "27 ÷ 3 = 9.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q012",
+              "question": "اقسم: 12 ÷ 6 = ؟",
+              "choices": [
+                "7",
+                "0",
+                "3",
+                "2"
+              ],
+              "correctIndex": 3,
+              "explanation": "12 ÷ 6 = 2.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q013",
+              "question": "احسب: 18 ÷ 2 = ؟",
+              "choices": [
+                "12",
+                "6",
+                "14",
+                "9"
+              ],
+              "correctIndex": 3,
+              "explanation": "18 ÷ 2 = 9.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q014",
+              "question": "ما ناتج 42 ÷ 6؟",
+              "choices": [
+                "2",
+                "8",
+                "7",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "42 ÷ 6 = 7.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q015",
+              "question": "ما ناتج 35 ÷ 7؟",
+              "choices": [
+                "5",
+                "10",
+                "4",
+                "15"
+              ],
+              "correctIndex": 0,
+              "explanation": "35 ÷ 7 = 5 لأن 5 × 7 = 35.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q016",
+              "question": "صح أم خطأ؟ ناتج 36 ÷ 6 يساوي 7.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "36 ÷ 6 = 6.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q017",
+              "question": "ما ناتج 10 ÷ 2؟",
+              "choices": [
+                "8",
+                "0",
+                "2",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "10 ÷ 2 = 5 لأن 5 × 2 = 10.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q018",
+              "question": "ما ناتج 24 ÷ 6؟",
+              "choices": [
+                "14",
+                "4",
+                "9",
+                "1"
+              ],
+              "correctIndex": 1,
+              "explanation": "24 ÷ 6 = 4 لأن 4 × 6 = 24.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q019",
+              "question": "ما ناتج 36 ÷ 4؟",
+              "choices": [
+                "11",
+                "8",
+                "9",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "36 ÷ 4 = 9.",
+              "difficulty": "medium",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            },
+            {
+              "id": "found-math-l1-u7-l2-q020",
+              "question": "ما ناتج 15 ÷ 3؟",
+              "choices": [
+                "7",
+                "5",
+                "4",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "15 ÷ 3 = 5 لأن 5 × 3 = 15.",
+              "difficulty": "easy",
+              "skill": "تدريبات القسمة ومسائل لفظية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 8: الكسور والساعة والأشكال",
+      "lessons": [
+        {
+          "title": "الكسور البسيطة",
+          "questions": [
+            {
+              "id": "found-math-l1-u8-l1-q001",
+              "question": "صح أم خطأ؟ المقام هو العدد الأعلى في الكسر.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "المقام هو العدد الأسفل ويدل على كل الأجزاء.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q002",
+              "question": "في الكسر 1/3 ما المقام؟",
+              "choices": [
+                "1",
+                "3",
+                "5",
+                "8"
+              ],
+              "correctIndex": 1,
+              "explanation": "المقام هو العدد الأسفل وهو 3.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q003",
+              "question": "ما الكسر الذي يعبّر عن الثلث؟",
+              "choices": [
+                "1/2",
+                "1/4",
+                "1/3",
+                "2/4"
+              ],
+              "correctIndex": 2,
+              "explanation": "الثلث يُكتب 1/3.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q004",
+              "question": "ما ربع العدد 8؟",
+              "choices": [
+                "7",
+                "2",
+                "12",
+                "1"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 ÷ 4 = 2.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q005",
+              "question": "شكل قُسّم إلى 4 أجزاء متساوية وظُلّل جزء واحد، ما الكسر المظلّل؟",
+              "choices": [
+                "1/2",
+                "1/4",
+                "3/4",
+                "4/1"
+              ],
+              "correctIndex": 1,
+              "explanation": "جزء واحد من أربعة أجزاء يعني 1/4.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q006",
+              "question": "شكل قُسّم إلى 3 أجزاء متساوية وظُلّل جزءان، ما الكسر المظلّل؟",
+              "choices": [
+                "1/3",
+                "3/2",
+                "2/4",
+                "2/3"
+              ],
+              "correctIndex": 3,
+              "explanation": "جزءان من ثلاثة أجزاء يعني 2/3.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q007",
+              "question": "أي كسر يساوي نصف الشكل إذا قُسّم إلى 4 أجزاء؟",
+              "choices": [
+                "1/4",
+                "2/4",
+                "3/4",
+                "4/4"
+              ],
+              "correctIndex": 1,
+              "explanation": "جزءان من أربعة يساويان النصف.",
+              "difficulty": "hard",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q008",
+              "question": "في الكسر 3/4 ما البسط؟",
+              "choices": [
+                "1",
+                "0",
+                "3",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "البسط هو العدد الأعلى وهو 3.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q009",
+              "question": "في الكسر 2/4 كم جزءًا مظلّلًا من الشكل؟",
+              "choices": [
+                "2",
+                "5",
+                "0",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "البسط 2 يعني جزأين مظلّلين.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q010",
+              "question": "شكل فيه 4 أجزاء متساوية، ظُلّل منها 3 أجزاء، كم جزءًا غير مظلّل؟",
+              "choices": [
+                "4",
+                "1",
+                "6",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 − 3 = 1.",
+              "difficulty": "hard",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q011",
+              "question": "أي كسر أكبر: 1/2 أم 1/4؟",
+              "choices": [
+                "1/4",
+                "1/2",
+                "متساويان",
+                "لا يمكن المقارنة"
+              ],
+              "correctIndex": 1,
+              "explanation": "النصف أكبر من الربع.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q012",
+              "question": "ما الكسر الذي يعبّر عن الربع؟",
+              "choices": [
+                "1/4",
+                "1/2",
+                "1/3",
+                "3/4"
+              ],
+              "correctIndex": 0,
+              "explanation": "الربع يُكتب 1/4.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q013",
+              "question": "ما الكسر الذي يعبّر عن النصف؟",
+              "choices": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "3/4"
+              ],
+              "correctIndex": 0,
+              "explanation": "النصف يُكتب 1/2.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q014",
+              "question": "قُسّمت بيتزا إلى 4 أجزاء متساوية أكلت سارة جزءًا واحدًا، كم جزءًا بقي؟",
+              "choices": [
+                "13",
+                "2",
+                "6",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 − 1 = 3 أجزاء.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q015",
+              "question": "صح أم خطأ؟ البسط هو عدد الأجزاء المظلّلة.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "البسط يدل على الأجزاء المأخوذة أو المظلّلة.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q016",
+              "question": "ما ثلث العدد 9؟",
+              "choices": [
+                "3",
+                "5",
+                "4",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 ÷ 3 = 3.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q017",
+              "question": "ما نصف العدد 10؟",
+              "choices": [
+                "4",
+                "3",
+                "7",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "10 ÷ 2 = 5.",
+              "difficulty": "medium",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q018",
+              "question": "ما الكسر الذي يعبّر عن ثلاثة أرباع؟",
+              "choices": [
+                "1/4",
+                "1/3",
+                "2/4",
+                "3/4"
+              ],
+              "correctIndex": 3,
+              "explanation": "ثلاثة أرباع تُكتب 3/4.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q019",
+              "question": "ما نصف العدد 6؟",
+              "choices": [
+                "3",
+                "13",
+                "0",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 ÷ 2 = 3.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            },
+            {
+              "id": "found-math-l1-u8-l1-q020",
+              "question": "شكل قُسّم إلى جزأين متساويين وظُلّل جزء واحد، ما الكسر المظلّل؟",
+              "choices": [
+                "1/4",
+                "1/2",
+                "2/2",
+                "1/3"
+              ],
+              "correctIndex": 1,
+              "explanation": "جزء واحد من جزأين يعني 1/2.",
+              "difficulty": "easy",
+              "skill": "الكسور البسيطة"
+            }
+          ]
+        },
+        {
+          "title": "قراءة الساعة",
+          "questions": [
+            {
+              "id": "found-math-l1-u8-l2-q001",
+              "question": "درس مدته نصف ساعة ودرس آخر مدته نصف ساعة، كم دقيقة مدتهما معًا؟",
+              "choices": [
+                "57",
+                "60",
+                "63",
+                "55"
+              ],
+              "correctIndex": 1,
+              "explanation": "30 + 30 = 60 دقيقة.",
+              "difficulty": "hard",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q002",
+              "question": "نام آدم الساعة 9:00 واستيقظ بعد ساعتين للمراجعة، كم كانت الساعة؟",
+              "choices": [
+                "10:00",
+                "12:00",
+                "9:30",
+                "11:00"
+              ],
+              "correctIndex": 3,
+              "explanation": "9:00 وبعد ساعتين 11:00.",
+              "difficulty": "hard",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q003",
+              "question": "كم دقيقة في نصف ساعة؟",
+              "choices": [
+                "28",
+                "27",
+                "31",
+                "30"
+              ],
+              "correctIndex": 3,
+              "explanation": "نصف 60 دقيقة هو 30 دقيقة.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q004",
+              "question": "العقرب القصير بين 2 و3 والعقرب الطويل على 6، كم الساعة؟",
+              "choices": [
+                "2:00",
+                "2:15",
+                "2:30",
+                "3:30"
+              ],
+              "correctIndex": 2,
+              "explanation": "الطويل على 6 يعني نصف ساعة بعد 2.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q005",
+              "question": "العقرب القصير على 5 والعقرب الطويل على 12، كم الساعة؟",
+              "choices": [
+                "5:30",
+                "5:00",
+                "12:05",
+                "6:00"
+              ],
+              "correctIndex": 1,
+              "explanation": "الطويل على 12 يعني تمام الساعة 5.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q006",
+              "question": "العقرب القصير بين 6 و7 والعقرب الطويل على 6، كم الساعة؟",
+              "choices": [
+                "6:00",
+                "6:15",
+                "6:30",
+                "7:30"
+              ],
+              "correctIndex": 2,
+              "explanation": "الطويل على 6 يعني نصف ساعة بعد 6.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q007",
+              "question": "صح أم خطأ؟ العقرب الطويل على 12 يعني نصف ساعة.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "الطويل على 12 يعني تمام الساعة.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q008",
+              "question": "العقرب القصير على 3 والعقرب الطويل على 12، كم الساعة؟",
+              "choices": [
+                "3:30",
+                "12:03",
+                "4:00",
+                "3:00"
+              ],
+              "correctIndex": 3,
+              "explanation": "الطويل على 12 يعني تمام الساعة 3.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q009",
+              "question": "العقرب القصير بين 12 و1 والعقرب الطويل على 6، كم الساعة؟",
+              "choices": [
+                "12:30",
+                "12:00",
+                "12:15",
+                "1:30"
+              ],
+              "correctIndex": 0,
+              "explanation": "الطويل على 6 يعني نصف ساعة بعد 12.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q010",
+              "question": "ما الوقت الذي يعني «الثالثة تمامًا»؟",
+              "choices": [
+                "3:30",
+                "3:00",
+                "12:03",
+                "3:15"
+              ],
+              "correctIndex": 1,
+              "explanation": "الثالثة تمامًا هي 3:00.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q011",
+              "question": "العقرب القصير على 11 والعقرب الطويل على 12، كم الساعة؟",
+              "choices": [
+                "11:00",
+                "11:30",
+                "12:11",
+                "12:00"
+              ],
+              "correctIndex": 0,
+              "explanation": "الطويل على 12 يعني تمام الساعة 11.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q012",
+              "question": "العقرب القصير بين 9 و10 والعقرب الطويل على 6، كم الساعة؟",
+              "choices": [
+                "9:00",
+                "9:15",
+                "10:30",
+                "9:30"
+              ],
+              "correctIndex": 3,
+              "explanation": "الطويل على 6 يعني نصف ساعة بعد 9.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q013",
+              "question": "العقرب القصير على 8 والعقرب الطويل على 12، كم الساعة؟",
+              "choices": [
+                "8:30",
+                "12:08",
+                "9:00",
+                "8:00"
+              ],
+              "correctIndex": 3,
+              "explanation": "الطويل على 12 يعني تمام الساعة 8.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q014",
+              "question": "كم دقيقة في الساعة الواحدة؟",
+              "choices": [
+                "58",
+                "63",
+                "65",
+                "60"
+              ],
+              "correctIndex": 3,
+              "explanation": "الساعة الواحدة فيها 60 دقيقة.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q015",
+              "question": "بدأ الدرس الساعة 8:00 وانتهى بعد ساعة، متى انتهى؟",
+              "choices": [
+                "8:30",
+                "9:00",
+                "10:00",
+                "7:00"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد ساعة من 8:00 تأتي 9:00.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q016",
+              "question": "إذا كانت الساعة 4:30 فأين يكون العقرب الطويل؟",
+              "choices": [
+                "على 6",
+                "على 12",
+                "على 3",
+                "على 9"
+              ],
+              "correctIndex": 0,
+              "explanation": "النصف يعني العقرب الطويل على 6.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q017",
+              "question": "إذا كانت الساعة 7:00 فأين يكون العقرب القصير؟",
+              "choices": [
+                "على 7",
+                "على 12",
+                "على 6",
+                "بين 7 و8"
+              ],
+              "correctIndex": 0,
+              "explanation": "العقرب القصير يدل على الساعات فيكون على 7.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q018",
+              "question": "ما الوقت الذي يعني «السادسة والنصف»؟",
+              "choices": [
+                "6:00",
+                "6:15",
+                "6:30",
+                "7:30"
+              ],
+              "correctIndex": 2,
+              "explanation": "السادسة والنصف هي 6:30.",
+              "difficulty": "easy",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q019",
+              "question": "صح أم خطأ؟ العقرب القصير يدل على الساعات.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "القصير للساعات والطويل للدقائق.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            },
+            {
+              "id": "found-math-l1-u8-l2-q020",
+              "question": "كم ساعة في اليوم الواحد؟",
+              "choices": [
+                "23",
+                "29",
+                "21",
+                "24"
+              ],
+              "correctIndex": 3,
+              "explanation": "اليوم الواحد فيه 24 ساعة.",
+              "difficulty": "medium",
+              "skill": "قراءة الساعة"
+            }
+          ]
+        },
+        {
+          "title": "الأشكال الهندسية والمجسمات",
+          "questions": [
+            {
+              "id": "found-math-l1-u8-l3-q001",
+              "question": "شكل له 3 أضلاع، ما هو؟",
+              "choices": [
+                "مربع",
+                "مستطيل",
+                "مثلث",
+                "دائرة"
+              ],
+              "correctIndex": 2,
+              "explanation": "الشكل ذو الأضلاع الثلاثة هو المثلث.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q002",
+              "question": "كم ضلعًا للمثلث؟",
+              "choices": [
+                "13",
+                "1",
+                "3",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "المثلث له 3 أضلاع.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q003",
+              "question": "كم وجهًا دائريًا للأسطوانة؟",
+              "choices": [
+                "12",
+                "2",
+                "1",
+                "0"
+              ],
+              "correctIndex": 1,
+              "explanation": "للأسطوانة وجهان دائريان.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q004",
+              "question": "مجسّم يتدحرج بسهولة كالكرة، ما هو؟",
+              "choices": [
+                "مكعب",
+                "مخروط",
+                "كرة",
+                "أسطوانة"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكرة تتدحرج بسهولة.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q005",
+              "question": "مجسّم له رأس واحد وقاعدة دائرية، ما هو؟",
+              "choices": [
+                "كرة",
+                "مكعب",
+                "أسطوانة",
+                "مخروط"
+              ],
+              "correctIndex": 3,
+              "explanation": "المخروط له رأس واحد وقاعدة دائرية.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q006",
+              "question": "شكل لا أضلاع له ويشبه العجلة، ما هو؟",
+              "choices": [
+                "مربع",
+                "دائرة",
+                "مثلث",
+                "مستطيل"
+              ],
+              "correctIndex": 1,
+              "explanation": "الدائرة لا أضلاع لها.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q007",
+              "question": "صح أم خطأ؟ للمستطيل 4 أضلاع.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "المستطيل شكل رباعي الأضلاع.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q008",
+              "question": "أي مجسّم يشبه النرد؟",
+              "choices": [
+                "كرة",
+                "مخروط",
+                "أسطوانة",
+                "مكعب"
+              ],
+              "correctIndex": 3,
+              "explanation": "النرد على شكل مكعب.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q009",
+              "question": "مجموع أضلاع مثلث ومربع كم؟",
+              "choices": [
+                "17",
+                "10",
+                "7",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 + 4 = 7 أضلاع.",
+              "difficulty": "hard",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q010",
+              "question": "كم رأسًا للمخروط؟",
+              "choices": [
+                "4",
+                "1",
+                "0",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "المخروط له رأس واحد.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q011",
+              "question": "مجسّم له وجهان دائريان كعلبة العصير، ما هو؟",
+              "choices": [
+                "مخروط",
+                "كرة",
+                "أسطوانة",
+                "مكعب"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأسطوانة لها وجهان دائريان.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q012",
+              "question": "كم ضلعًا للمستطيل؟",
+              "choices": [
+                "5",
+                "2",
+                "4",
+                "14"
+              ],
+              "correctIndex": 2,
+              "explanation": "المستطيل له 4 أضلاع.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q013",
+              "question": "كم ضلعًا للدائرة؟",
+              "choices": [
+                "10",
+                "1",
+                "0",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "الدائرة لا أضلاع لها.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q014",
+              "question": "أي شكل يشبه باب الغرفة؟",
+              "choices": [
+                "دائرة",
+                "مثلث",
+                "مستطيل",
+                "كرة"
+              ],
+              "correctIndex": 2,
+              "explanation": "الباب على شكل مستطيل.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q015",
+              "question": "صح أم خطأ؟ للمثلث 4 أضلاع.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "المثلث له 3 أضلاع.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q016",
+              "question": "شكل أضلاعه الأربعة متساوية، ما هو؟",
+              "choices": [
+                "مثلث",
+                "دائرة",
+                "مربع",
+                "مستطيل"
+              ],
+              "correctIndex": 2,
+              "explanation": "المربع أضلاعه الأربعة متساوية.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q017",
+              "question": "كم وجهًا للمكعب؟",
+              "choices": [
+                "6",
+                "8",
+                "1",
+                "11"
+              ],
+              "correctIndex": 0,
+              "explanation": "المكعب له 6 أوجه.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q018",
+              "question": "مع نور شكلان: مثلثان، كم ضلعًا فيهما معًا؟",
+              "choices": [
+                "8",
+                "5",
+                "6",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 + 3 = 6 أضلاع.",
+              "difficulty": "hard",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q019",
+              "question": "كم ضلعًا للمربع؟",
+              "choices": [
+                "4",
+                "2",
+                "5",
+                "14"
+              ],
+              "correctIndex": 0,
+              "explanation": "المربع له 4 أضلاع متساوية.",
+              "difficulty": "easy",
+              "skill": "الأشكال الهندسية والمجسمات"
+            },
+            {
+              "id": "found-math-l1-u8-l3-q020",
+              "question": "كم ضلعًا لمربعين معًا؟",
+              "choices": [
+                "8",
+                "3",
+                "7",
+                "13"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 + 4 = 8 أضلاع.",
+              "difficulty": "medium",
+              "skill": "الأشكال الهندسية والمجسمات"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

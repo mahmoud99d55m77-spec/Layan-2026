@@ -1,0 +1,5678 @@
+{
+ "metadata": {
+  "stage": "المرحلة المتوسطة",
+  "grade": "الصف الثالث المتوسط",
+  "semester": 1,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "Super Goal 3",
+  "totalQuestions": 400
+ },
+ "units": [
+  {
+   "title": "Unit 1: Lifestyles (أنماط الحياة)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u1-l1-q001",
+       "question": "What does \"lifestyle\" mean?",
+       "choices": [
+        "نمط الحياة",
+        "شديد الحماس لشيء",
+        "إبهام",
+        "نباتي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة lifestyle تعني «نمط الحياة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q002",
+       "question": "What does \"fitness\" mean?",
+       "choices": [
+        "شاي الأعشاب",
+        "اللياقة البدنية",
+        "مليء بالتحدي",
+        "فخور"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة fitness تعني «اللياقة البدنية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q003",
+       "question": "What does \"addict\" mean?",
+       "choices": [
+        "لغز",
+        "بدني",
+        "مدمن",
+        "بشكل متكرر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة addict تعني «مدمن».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q004",
+       "question": "What does \"fanatic\" mean?",
+       "choices": [
+        "إبهام",
+        "نباتي",
+        "نادرًا",
+        "شديد الحماس لشيء"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة fanatic تعني «شديد الحماس لشيء».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q005",
+       "question": "What does \"herbal tea\" mean?",
+       "choices": [
+        "شاي الأعشاب",
+        "مليء بالتحدي",
+        "فخور",
+        "بانتظام"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة herbal tea تعني «شاي الأعشاب».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q006",
+       "question": "Which word means «لغز»?",
+       "choices": [
+        "physical",
+        "puzzle",
+        "frequently",
+        "occasionally"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة puzzle تعني «لغز».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q007",
+       "question": "Which word means «إبهام»?",
+       "choices": [
+        "vegetarian",
+        "seldom",
+        "thumb",
+        "overdo"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة thumb تعني «إبهام».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q008",
+       "question": "Which word means «مليء بالتحدي»?",
+       "choices": [
+        "proud",
+        "regularly",
+        "lifestyle",
+        "challenging"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة challenging تعني «مليء بالتحدي».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q009",
+       "question": "Choose the correct word: Regular exercise improves your ___ and keeps you healthy.",
+       "choices": [
+        "fitness",
+        "puzzle",
+        "thumb",
+        "addict"
+       ],
+       "correctIndex": 0,
+       "explanation": "التمرين المنتظم يحسّن اللياقة البدنية fitness.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q010",
+       "question": "Choose the correct word: He is an Internet ___; he spends ten hours online every day.",
+       "choices": [
+        "fanatic",
+        "addict",
+        "vegetarian",
+        "lifestyle"
+       ],
+       "correctIndex": 1,
+       "explanation": "من يقضي عشر ساعات يوميًا على الإنترنت يُوصف بأنه مدمن addict.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q011",
+       "question": "Choose the correct word: This sudoku is very ___; it took me an hour to solve it.",
+       "choices": [
+        "physical",
+        "proud",
+        "challenging",
+        "vegetarian"
+       ],
+       "correctIndex": 2,
+       "explanation": "اللغز الذي يستغرق ساعة لحلّه مليء بالتحدي challenging.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q012",
+       "question": "Choose the correct word: She drinks ___ instead of coffee in the evening.",
+       "choices": [
+        "puzzle",
+        "fitness",
+        "thumb",
+        "herbal tea"
+       ],
+       "correctIndex": 3,
+       "explanation": "المشروب البديل عن القهوة هو شاي الأعشاب herbal tea.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q013",
+       "question": "A: How often do you work out? B: ___",
+       "choices": [
+        "Three times a week.",
+        "For two hours.",
+        "Twice a day ago.",
+        "I am proud."
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال How often يُجاب عنه بعدد المرات: ثلاث مرات أسبوعيًا.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q014",
+       "question": "A: Do you drink coffee? B: ___ I prefer herbal tea.",
+       "choices": [
+        "All the time, every hour.",
+        "Hardly ever.",
+        "Yes, yesterday.",
+        "Twice."
+       ],
+       "correctIndex": 1,
+       "explanation": "تفضيل شاي الأعشاب يعني أنه نادرًا ما يشرب القهوة: Hardly ever.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q015",
+       "question": "A: You look tired. B: ___ I seldom sleep before midnight.",
+       "choices": [
+        "Turn me off,",
+        "Exercise freak,",
+        "You see,",
+        "Anyway good,"
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة You see تُستخدم لبدء تفسير السبب.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q016",
+       "question": "True or false: \"seldom\" means «نادرًا».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، seldom تعني نادرًا.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u1-l1-q017",
+       "question": "True or false: \"proud\" means «متعب».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، proud تعني فخور، ومتعب تعني tired.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u1-l2-q001",
+       "question": "She ___ to the gym three times a week.",
+       "choices": [
+        "go",
+        "going",
+        "gone",
+        "goes"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع she نضيف s للفعل في المضارع البسيط: goes.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q002",
+       "question": "They ___ vegetarian meals every day.",
+       "choices": [
+        "eat",
+        "eats",
+        "eating",
+        "eaten"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع they يأتي الفعل في صورته الأساسية: eat.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q003",
+       "question": "___ you often drink herbal tea?",
+       "choices": [
+        "Does",
+        "Do",
+        "Are",
+        "Is"
+       ],
+       "correctIndex": 1,
+       "explanation": "سؤال المضارع البسيط مع you يبدأ بـ Do.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q004",
+       "question": "I ___ eat meat; I am a vegetarian.",
+       "choices": [
+        "always",
+        "usually",
+        "never",
+        "often"
+       ],
+       "correctIndex": 2,
+       "explanation": "النباتي لا يأكل اللحم أبدًا: never.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q005",
+       "question": "How ___ do you exercise? — Twice a week.",
+       "choices": [
+        "much",
+        "long",
+        "many",
+        "often"
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن عدد المرات يكون بـ How often.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q006",
+       "question": "All of the students ___ in class today.",
+       "choices": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "All of + جمع يأخذ فعلًا جمعًا: are.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q007",
+       "question": "How ___ time do you spend online every day?",
+       "choices": [
+        "many",
+        "much",
+        "often",
+        "long"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة time غير معدودة، فيُسأل عنها بـ How much.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q008",
+       "question": "How ___ do you sleep at night? — About seven hours.",
+       "choices": [
+        "often",
+        "much",
+        "long",
+        "many"
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن مدة النوم يكون بـ How long.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q009",
+       "question": "She is ___ late for school.",
+       "choices": [
+        "rare",
+        "rarer",
+        "rareness",
+        "rarely"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد فعل be يأتي ظرف التكرار rarely.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q010",
+       "question": "Both of my friends ___ tennis every Friday.",
+       "choices": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+       ],
+       "correctIndex": 0,
+       "explanation": "Both تعني الاثنين معًا، فيأخذ الفعل صورة الجمع: play.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q011",
+       "question": "Neither of the two brothers ___ meat.",
+       "choices": [
+        "eat",
+        "eats",
+        "eating",
+        "eaten"
+       ],
+       "correctIndex": 1,
+       "explanation": "Neither تعامل معاملة المفرد: eats.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q012",
+       "question": "None of the water in the bottle ___ clean now.",
+       "choices": [
+        "are",
+        "be",
+        "is",
+        "being"
+       ],
+       "correctIndex": 2,
+       "explanation": "None of + اسم غير معدود يأخذ is.",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q013",
+       "question": "Which sentence is correct? (Unit 1 grammar)",
+       "choices": [
+        "He seldom spend less than an hour at the gym.",
+        "Seldom he spends less than an hour at the gym.",
+        "He spends seldom less than an hour at the gym.",
+        "He seldom spends less than an hour at the gym."
+       ],
+       "correctIndex": 3,
+       "explanation": "ظرف التكرار seldom يأتي قبل الفعل الرئيسي، والفعل مع he ينتهي بـ s.",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q014",
+       "question": "She hardly ever eats junk food, ___ she?",
+       "choices": [
+        "does",
+        "doesn't",
+        "isn't",
+        "has"
+       ],
+       "correctIndex": 0,
+       "explanation": "hardly ever تحمل معنى النفي، فيكون السؤال الذيلي مثبتًا: does she?",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q015",
+       "question": "Both answers ___ correct, but neither answer ___ complete.",
+       "choices": [
+        "is / are",
+        "are / is",
+        "are / are",
+        "is / is"
+       ],
+       "correctIndex": 1,
+       "explanation": "Both جمع فتأخذ are، وneither مفرد فتأخذ is.",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وظروف التكرار وall/both/neither/none"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q016",
+       "question": "True or false: Adverbs of frequency usually come before the main verb.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، ظرف التكرار يأتي عادة قبل الفعل الرئيسي.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u1-l2-q017",
+       "question": "True or false: In formal grammar we say \"Neither of the boys are here.\"",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، neither مفرد فيُقال is here.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u1-l3-q001",
+       "question": "A: What do you do to stay fit? B: ___",
+       "choices": [
+        "I am a thumb.",
+        "Yesterday twice.",
+        "I work out at the gym regularly.",
+        "Never mind the puzzle."
+       ],
+       "correctIndex": 2,
+       "explanation": "التمرين المنتظم في النادي هو وسيلة الحفاظ على اللياقة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q002",
+       "question": "A: How many hours a day do you sleep? B: ___",
+       "choices": [
+        "Twice a week.",
+        "Very frequently.",
+        "I seldom.",
+        "About eight hours."
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال عدد الساعات يُجاب عنه بعدد الساعات.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q003",
+       "question": "A: Are you a vegetarian? B: ___",
+       "choices": [
+        "Yes, I hardly ever eat meat.",
+        "Yes, I eat meat all the time.",
+        "No, I am a puzzle.",
+        "Yes, twice a week meat."
+       ],
+       "correctIndex": 0,
+       "explanation": "النباتي نادرًا ما يأكل اللحم.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q004",
+       "question": "A: How much money do you spend a week on food? B: ___",
+       "choices": [
+        "Three times.",
+        "About two hundred riyals.",
+        "Every day twice.",
+        "I am proud of it."
+       ],
+       "correctIndex": 1,
+       "explanation": "سؤال How much money يُجاب عنه بمبلغ.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q005",
+       "question": "A: Do you enjoy challenging puzzles? B: ___",
+       "choices": [
+        "No, I am seldom.",
+        "Yes, it is a thumb.",
+        "Yes, I solve one every evening.",
+        "I overdo yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "حل لغز كل مساء يدل على الاستمتاع بالألغاز.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q006",
+       "question": "A: How long do you spend on the Internet? B: ___",
+       "choices": [
+        "Twice.",
+        "Frequently day.",
+        "I am online yesterday.",
+        "Less than an hour a day."
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال How long يُجاب عنه بمدة زمنية.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q007",
+       "question": "A: Your brother is really into fitness, isn't he? B: ___",
+       "choices": [
+        "Yes, he's an exercise freak.",
+        "Yes, he seldom exercises.",
+        "No, he is a herbal tea.",
+        "Yes, he turns me off."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة exercise freak تصف شديد الاهتمام بالتمرين.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q008",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" What is the passage mainly about?",
+       "choices": [
+        "The history of coffee drinking",
+        "The lifestyles and health habits of college students",
+        "How to buy a good phone",
+        "The best gyms for students"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يتحدث عن عادات طلاب الجامعة الصحية ونمط حياتهم.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q009",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" How many hours of sleep do doctors recommend for adults?",
+       "choices": [
+        "Five or six hours",
+        "Three to four hours",
+        "Seven to nine hours",
+        "Ten to twelve hours"
+       ],
+       "correctIndex": 2,
+       "explanation": "يذكر النص أن الأطباء ينصحون بسبع إلى تسع ساعات.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q010",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" Why do many students sleep only five or six hours?",
+       "choices": [
+        "They exercise all night",
+        "They eat breakfast early",
+        "They work at a gym",
+        "They study late and use their phones in bed"
+       ],
+       "correctIndex": 3,
+       "explanation": "السبب المذكور هو الدراسة المتأخرة واستخدام الهاتف في السرير.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q011",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" What did the survey show about breakfast?",
+       "choices": [
+        "Most students seldom eat breakfast",
+        "All students eat a big breakfast",
+        "Students never drink coffee",
+        "Breakfast makes students tired"
+       ],
+       "correctIndex": 0,
+       "explanation": "أظهر الاستطلاع أن معظم الطلاب نادرًا ما يتناولون الفطور.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q012",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Regular exercise gives students more energy",
+        "Coffee gives students better grades than breakfast",
+        "Many students use phones in bed",
+        "Adults need seven to nine hours of sleep"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص لا يقول إن القهوة تحسّن الدرجات أكثر من الفطور.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q013",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" Students who exercise regularly probably ___.",
+       "choices": [
+        "sleep only three hours",
+        "never study at night",
+        "have more energy during the day",
+        "hate breakfast"
+       ],
+       "correctIndex": 2,
+       "explanation": "يذكر النص أن من يتمرنون بانتظام لديهم طاقة أكبر عادة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q014",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" In the passage, the word \"seldom\" is closest in meaning to ___.",
+       "choices": [
+        "often",
+        "always",
+        "usually",
+        "rarely"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة seldom تعني نادرًا، وهي مرادف rarely.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q015",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" The writer probably wants students to ___.",
+       "choices": [
+        "improve their sleep and eating habits",
+        "stop going to college",
+        "drink more coffee",
+        "use phones in bed"
+       ],
+       "correctIndex": 0,
+       "explanation": "هدف الكاتب تشجيع الطلاب على تحسين عادات النوم والأكل.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q016",
+       "question": "Read: \"Many college students sleep only five or six hours a night because they study late and use their phones in bed. Doctors say adults need seven to nine hours of sleep. Students who exercise regularly and eat breakfast usually have more energy and get better grades. However, a survey showed that most students seldom eat breakfast and often drink coffee instead.\" Which title best fits the passage?",
+       "choices": [
+        "The Invention of the Phone",
+        "Do College Students Have a Healthy Lifestyle?",
+        "A Trip to the Gym",
+        "Coffee Around the World"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب يسأل عن صحة نمط حياة طلاب الجامعة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l3-q017",
+       "question": "True or false: \"How often\" asks about frequency.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، How often تسأل عن عدد مرات حدوث الفعل.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u1-l4-q001",
+       "question": "Which sentence is correct? (Key words: works, out, at)",
+       "choices": [
+        "arthur works out at the gym regularly.",
+        "Arthur works out at the gym regularly",
+        "Arthur works out at the gym regularly.",
+        "works out at the gym regularly Arthur."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q002",
+       "question": "Which sentence is correct? (Key words: hardly, ever, eats)",
+       "choices": [
+        "refaa hardly ever eats meat.",
+        "Refaa hardly ever eats meat",
+        "hardly ever eats meat Refaa.",
+        "Refaa hardly ever eats meat."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q003",
+       "question": "Which sentence is correct? (Key words: paints, for, two)",
+       "choices": [
+        "Noura paints for two hours every evening.",
+        "noura paints for two hours every evening.",
+        "Noura paints for two hours every evening",
+        "paints for two hours every evening Noura."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q004",
+       "question": "Which sentence is correct? (Key words: rarely, takes, a)",
+       "choices": [
+        "martin rarely takes a vacation.",
+        "Martin rarely takes a vacation.",
+        "Martin rarely takes a vacation",
+        "rarely takes a vacation Martin."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q005",
+       "question": "Choose the correct word order: regularly / gym / the / at / out / works / Arthur",
+       "choices": [
+        "regularly gym the at out works Arthur.",
+        "at the gym regularly Arthur works out.",
+        "Arthur works out at the gym regularly.",
+        "regularly works out at the gym Arthur."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q006",
+       "question": "Choose the correct word order: meat / eats / ever / hardly / Refaa",
+       "choices": [
+        "meat eats ever hardly Refaa.",
+        "ever eats meat Refaa hardly.",
+        "meat hardly ever eats Refaa.",
+        "Refaa hardly ever eats meat."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q007",
+       "question": "Choose the correct word order: evening / every / hours / two / for / paints / Noura",
+       "choices": [
+        "Noura paints for two hours every evening.",
+        "evening every hours two for paints Noura.",
+        "two hours every evening Noura paints for.",
+        "evening paints for two hours every Noura."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q008",
+       "question": "Which word does NOT belong with \"lifestyle\", \"fitness\" and \"addict\"?",
+       "choices": [
+        "lifestyle",
+        "antique",
+        "fitness",
+        "addict"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما antique فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q009",
+       "question": "Which word does NOT belong with \"fanatic\", \"herbal tea\" and \"puzzle\"?",
+       "choices": [
+        "fanatic",
+        "herbal tea",
+        "hairbrush",
+        "puzzle"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما hairbrush فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q010",
+       "question": "Which is the correct spelling of «نباتي»?",
+       "choices": [
+        "vegeatrian",
+        "vegetrian",
+        "vegetaarian",
+        "vegetarian"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «نباتي» هو vegetarian.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q011",
+       "question": "Which is the correct spelling of «مليء بالتحدي»?",
+       "choices": [
+        "challenging",
+        "chalelnging",
+        "challnging",
+        "challeenging"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «مليء بالتحدي» هو challenging.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q012",
+       "question": "Which is the correct spelling of «أحيانًا»?",
+       "choices": [
+        "occasoinally",
+        "occasionally",
+        "occasinally",
+        "occasioonally"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «أحيانًا» هو occasionally.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q013",
+       "question": "Which is the best topic sentence for a report about young people's habits?",
+       "choices": [
+        "Yesterday I bought a new phone.",
+        "My brother is tall and kind.",
+        "Many young people in my country have healthy daily habits.",
+        "The gym is near the school gate."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الرئيسة للتقرير يجب أن تقدّم موضوع عادات الشباب.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q014",
+       "question": "Which question is best for a survey about exercise habits?",
+       "choices": [
+        "What is your favorite color?",
+        "Where is the gym built?",
+        "Who invented exercise?",
+        "How often do you exercise each week?"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال الاستطلاع عن عادات التمرين يكون عن عدد المرات أسبوعيًا.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q015",
+       "question": "True or false: Every sentence should begin with a capital letter.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، تبدأ كل جملة بحرف كبير.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u1-l4-q016",
+       "question": "True or false: The sentence \"i seldom sleep.\" is written correctly.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الضمير I يُكتب دائمًا بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Life Stories (قصص الحياة)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u2-l1-q001",
+       "question": "What does \"appointment\" mean?",
+       "choices": [
+        "موعد",
+        "مجتمع",
+        "موظف",
+        "قيادة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة appointment تعني «موعد».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q002",
+       "question": "What does \"attitude\" mean?",
+       "choices": [
+        "تبرع",
+        "موقف أو اتجاه",
+        "منشأة أو مرفق",
+        "مولود جديد"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة attitude تعني «موقف أو اتجاه».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q003",
+       "question": "What does \"colleague\" mean?",
+       "choices": [
+        "جهد",
+        "رضيع",
+        "زميل عمل",
+        "عملية جراحية"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة colleague تعني «زميل عمل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q004",
+       "question": "What does \"community\" mean?",
+       "choices": [
+        "موظف",
+        "قيادة",
+        "مدير المدرسة",
+        "مجتمع"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة community تعني «مجتمع».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q005",
+       "question": "What does \"donation\" mean?",
+       "choices": [
+        "تبرع",
+        "منشأة أو مرفق",
+        "مولود جديد",
+        "توأم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة donation تعني «تبرع».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q006",
+       "question": "Which word means «جهد»?",
+       "choices": [
+        "infant",
+        "effort",
+        "operation",
+        "outstanding"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة effort تعني «جهد».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q007",
+       "question": "Which word means «موظف»?",
+       "choices": [
+        "leadership",
+        "principal",
+        "employee",
+        "hopeful"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة employee تعني «موظف».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q008",
+       "question": "Which word means «منشأة أو مرفق»?",
+       "choices": [
+        "newborn",
+        "twin",
+        "appointment",
+        "facility"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة facility تعني «منشأة أو مرفق».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q009",
+       "question": "Choose the correct word: The doctor gave the patient an ___ for next Tuesday.",
+       "choices": [
+        "appointment",
+        "donation",
+        "effort",
+        "twin"
+       ],
+       "correctIndex": 0,
+       "explanation": "الطبيب يعطي المريض موعدًا appointment.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q010",
+       "question": "Choose the correct word: She made a generous ___ to help poor families in her town.",
+       "choices": [
+        "operation",
+        "donation",
+        "facility",
+        "infant"
+       ],
+       "correctIndex": 1,
+       "explanation": "مساعدة الفقراء بالمال تبرع donation.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q011",
+       "question": "Choose the correct word: The new sports ___ has a swimming pool and a large gym.",
+       "choices": [
+        "attitude",
+        "colleague",
+        "facility",
+        "newborn"
+       ],
+       "correctIndex": 2,
+       "explanation": "المبنى الرياضي منشأة facility.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q012",
+       "question": "Choose the correct word: He received an award for his ___ work at the hospital.",
+       "choices": [
+        "hopeful",
+        "newborn",
+        "twin",
+        "outstanding"
+       ],
+       "correctIndex": 3,
+       "explanation": "الجائزة تُمنح للعمل المتميز outstanding.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q013",
+       "question": "A: I got the job! B: ___",
+       "choices": [
+        "Congratulations! I wish you all the best.",
+        "I am sorry to hear that.",
+        "Never mind.",
+        "What a pity!"
+       ],
+       "correctIndex": 0,
+       "explanation": "الحصول على وظيفة يُهنَّأ عليه بـ Congratulations.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q014",
+       "question": "A: When were you born? B: ___",
+       "choices": [
+        "I am born yesterday.",
+        "I was born in 2010.",
+        "I born in Riyadh school.",
+        "I was birth in 2010."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن سنة الولادة يُجاب بـ was born في سنة كذا.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q015",
+       "question": "A: She finally got her big break as a singer. B: ___",
+       "choices": [
+        "That means she broke her leg.",
+        "That means she stopped singing.",
+        "That means her big chance finally came.",
+        "That means she was late."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة big break تعني الفرصة الكبيرة المنتظرة.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q016",
+       "question": "True or false: \"twin\" means «توأم».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، twin تعني توأم.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u2-l1-q017",
+       "question": "True or false: \"principal\" means «زميل عمل».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، principal تعني مدير المدرسة، وزميل العمل colleague.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u2-l2-q001",
+       "question": "He ___ born in Jeddah in 2009.",
+       "choices": [
+        "were",
+        "is",
+        "are",
+        "was"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع he في الماضي نستخدم was، وتعبير الولادة was born.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q002",
+       "question": "They ___ to school by bus yesterday.",
+       "choices": [
+        "went",
+        "go",
+        "goes",
+        "gone"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة yesterday تدل على الماضي البسيط: went.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q003",
+       "question": "She ___ her homework last night.",
+       "choices": [
+        "finish",
+        "finished",
+        "finishes",
+        "finishing"
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة last night تدل على الماضي: finished.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q004",
+       "question": "___ you visit your grandfather last weekend?",
+       "choices": [
+        "Do",
+        "Does",
+        "Did",
+        "Are"
+       ],
+       "correctIndex": 2,
+       "explanation": "سؤال الماضي البسيط يبدأ بـ Did.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q005",
+       "question": "He didn't ___ to the meeting yesterday.",
+       "choices": [
+        "came",
+        "comes",
+        "coming",
+        "come"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد didn't يأتي الفعل في صورته الأساسية: come.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q006",
+       "question": "The bridge ___ in 1998.",
+       "choices": [
+        "was built",
+        "built",
+        "builds",
+        "building"
+       ],
+       "correctIndex": 0,
+       "explanation": "الجسر بُني، فهو مبني للمجهول: was built.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q007",
+       "question": "I ___ play football every day when I was young, but now I don't.",
+       "choices": [
+        "use to",
+        "used to",
+        "am used",
+        "using to"
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة used to تعبّر عن عادة في الماضي توقفت.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q008",
+       "question": "When she ___ a child, she lived in a small village.",
+       "choices": [
+        "is",
+        "are",
+        "was",
+        "be"
+       ],
+       "correctIndex": 2,
+       "explanation": "جملة when عن الماضي تأخذ was مع she.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q009",
+       "question": "The awards ___ to the best students last week.",
+       "choices": [
+        "was given",
+        "gave",
+        "gives",
+        "were given"
+       ],
+       "correctIndex": 3,
+       "explanation": "الجوائز أُعطيت، والفاعل جمع: were given.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q010",
+       "question": "The results ___ announced yesterday.",
+       "choices": [
+        "were",
+        "was",
+        "is",
+        "are"
+       ],
+       "correctIndex": 0,
+       "explanation": "النتائج أُعلنت أمس، والفاعل جمع: were announced.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q011",
+       "question": "She was awarded a prize ___ she was only twelve.",
+       "choices": [
+        "because",
+        "when",
+        "so that",
+        "unless"
+       ],
+       "correctIndex": 1,
+       "explanation": "جملة when تربط الحدث بزمن حدوثه.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q012",
+       "question": "Which sentence is correct? (Unit 2 grammar)",
+       "choices": [
+        "He is born in 2010 and grow up in Riyadh.",
+        "He born in 2010 and grew up in Riyadh.",
+        "He was born in 2010 and grew up in Riyadh.",
+        "He was born in 2010 and growed up in Riyadh."
+       ],
+       "correctIndex": 2,
+       "explanation": "الماضي من grow هو grew، والولادة was born.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q013",
+       "question": "The hospital ___ by a famous doctor fifty years ago.",
+       "choices": [
+        "founded",
+        "founds",
+        "founding",
+        "was founded"
+       ],
+       "correctIndex": 3,
+       "explanation": "المستشفى أُسس، فالمبني للمجهول was founded.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q014",
+       "question": "Did she ___ to work in a bank? — Yes, she did, but she left in 2020.",
+       "choices": [
+        "use",
+        "used",
+        "uses",
+        "using"
+       ],
+       "correctIndex": 0,
+       "explanation": "في السؤال بـ Did نستخدم use to بصورتها الأساسية.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q015",
+       "question": "When the principal arrived, the students ___ in the hall.",
+       "choices": [
+        "waits",
+        "were waiting",
+        "wait",
+        "waiting"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث مستمر في الماضي عند وصول المدير: were waiting.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط والمبني للمجهول وused to وجمل when"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q016",
+       "question": "True or false: \"Used to\" describes a past habit that stopped.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، used to لعادة ماضية توقفت.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u2-l2-q017",
+       "question": "True or false: We say \"He born in 2010\" in correct English.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الصواب He was born in 2010.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u2-l3-q001",
+       "question": "A: Where did you grow up? B: ___",
+       "choices": [
+        "I grow up yesterday.",
+        "I am growing up tomorrow.",
+        "I grew up in a small town near Taif.",
+        "I grew in the garden."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن مكان النشأة يُجاب بـ grew up في مكان.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q002",
+       "question": "A: What did your grandfather use to do? B: ___",
+       "choices": [
+        "He use to works teacher.",
+        "He is used work yesterday.",
+        "He used working tomorrow.",
+        "He used to work as a teacher."
+       ],
+       "correctIndex": 3,
+       "explanation": "الحديث عن مهنة سابقة يكون بـ used to.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q003",
+       "question": "A: Congratulations on your award! B: ___",
+       "choices": [
+        "Thank you very much.",
+        "I am sorry.",
+        "Never mind.",
+        "What a pity!"
+       ],
+       "correctIndex": 0,
+       "explanation": "الرد على التهنئة هو الشكر.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q004",
+       "question": "A: When did she join the company? B: ___",
+       "choices": [
+        "She joins it tomorrow.",
+        "She joined it in 2015.",
+        "She is join in 2015.",
+        "She joined it every day."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال بـ When عن الماضي يُجاب بسنة محددة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q005",
+       "question": "A: Did you get in touch with your old colleague? B: ___",
+       "choices": [
+        "Yes, I call him tomorrow.",
+        "No, he is a twin.",
+        "Yes, I called him last night.",
+        "Yes, I am in touch yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة get in touch تعني التواصل، والاتصال كان الليلة الماضية.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q006",
+       "question": "A: The baby was born yesterday. B: ___",
+       "choices": [
+        "I am sorry to hear that.",
+        "What a pity!",
+        "Never mind.",
+        "Congratulations! I wish you all the best."
+       ],
+       "correctIndex": 3,
+       "explanation": "ولادة مولود تُقابل بالتهنئة والتمنيات الطيبة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q007",
+       "question": "A: He turned up late to his own party. B: ___",
+       "choices": [
+        "Yes, he arrived an hour after the guests.",
+        "Yes, he turned the music up.",
+        "No, he was born late.",
+        "Yes, he is outstanding."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة turned up تعني حضر أو وصل.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q008",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" What is the passage mainly about?",
+       "choices": [
+        "The history of Riyadh's markets",
+        "The life story of King Abdulaziz",
+        "How to build a city",
+        "The life of a famous singer"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يعرض قصة حياة الملك عبدالعزيز.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q009",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" When was King Abdulaziz born?",
+       "choices": [
+        "In 1902",
+        "In 1932",
+        "In 1876",
+        "In 1800"
+       ],
+       "correctIndex": 2,
+       "explanation": "يذكر النص أنه وُلد عام 1876.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q010",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" What happened in 1902?",
+       "choices": [
+        "He founded the Kingdom",
+        "He was born",
+        "He left with his family",
+        "He returned and took back Riyadh"
+       ],
+       "correctIndex": 3,
+       "explanation": "في عام 1902 عاد واستعاد الرياض.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q011",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" When was the Kingdom of Saudi Arabia founded?",
+       "choices": [
+        "In 1932",
+        "In 1876",
+        "In 1902",
+        "In 1950"
+       ],
+       "correctIndex": 0,
+       "explanation": "يذكر النص تأسيس المملكة عام 1932.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q012",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "He was born in Riyadh",
+        "He united the regions before he was born",
+        "He had strong leadership",
+        "He returned with a few men"
+       ],
+       "correctIndex": 1,
+       "explanation": "لا يمكن أن يوحد المناطق قبل ولادته، فهذه ليست صحيحة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q013",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" People remember King Abdulaziz mainly for ___.",
+       "choices": [
+        "his singing voice",
+        "building a hospital",
+        "his leadership and uniting the country",
+        "writing novels"
+       ],
+       "correctIndex": 2,
+       "explanation": "يذكره الناس لقيادته وتوحيده البلاد.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q014",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" In the passage, \"united\" is closest in meaning to ___.",
+       "choices": [
+        "divided",
+        "forgot",
+        "left",
+        "brought together"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة united تعني وحّد أو جمع معًا.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q015",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" The events in the passage are presented ___.",
+       "choices": [
+        "in chronological order",
+        "from newest to oldest",
+        "with no time order",
+        "as a list of opinions"
+       ],
+       "correctIndex": 0,
+       "explanation": "الأحداث مرتبة زمنيًا من الولادة إلى التأسيس.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q016",
+       "question": "Read: \"King Abdulaziz was born in Riyadh in 1876. When he was a young man, he left the city with his family, but he never forgot his home. In 1902, he returned and took back the city with only a few men. Later, he united many regions and founded the Kingdom of Saudi Arabia in 1932. People remember him for his strong leadership and his efforts to build a united country.\" Which title best fits the passage?",
+       "choices": [
+        "A Famous Singer",
+        "The King of Saudi Arabia",
+        "Life in a Village",
+        "The First Hospital"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب هو ملك السعودية كما في درس القراءة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l3-q017",
+       "question": "True or false: \"Congratulations!\" is used to wish someone well.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، Congratulations للتهنئة وتمني الخير.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u2-l4-q001",
+       "question": "Which sentence is correct? (Key words: was, born, in)",
+       "choices": [
+        "she was born in Jeddah in 2010.",
+        "She was born in Jeddah in 2010",
+        "She was born in Jeddah in 2010.",
+        "was born in Jeddah in 2010 She."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q002",
+       "question": "Which sentence is correct? (Key words: used, to, play)",
+       "choices": [
+        "he used to play football every day.",
+        "He used to play football every day",
+        "used to play football every day He.",
+        "He used to play football every day."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q003",
+       "question": "Which sentence is correct? (Key words: award, was, given)",
+       "choices": [
+        "The award was given to an outstanding student.",
+        "the award was given to an outstanding student.",
+        "The award was given to an outstanding student",
+        "award was given to an outstanding student The."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q004",
+       "question": "Which sentence is correct? (Key words: grew, up, in)",
+       "choices": [
+        "they grew up in a small community.",
+        "They grew up in a small community.",
+        "They grew up in a small community",
+        "grew up in a small community They."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q005",
+       "question": "Choose the correct word order: 2010 / in / Jeddah / in / born / was / She",
+       "choices": [
+        "2010 in Jeddah in born was She.",
+        "in Jeddah in 2010 She was born.",
+        "She was born in Jeddah in 2010.",
+        "2010 was born in Jeddah in She."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q006",
+       "question": "Choose the correct word order: day / every / football / play / to / used / He",
+       "choices": [
+        "day every football play to used He.",
+        "play football every day He used to.",
+        "day used to play football every He.",
+        "He used to play football every day."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q007",
+       "question": "Choose the correct word order: student / outstanding / an / to / given / was / award / The",
+       "choices": [
+        "The award was given to an outstanding student.",
+        "student outstanding an to given was award The.",
+        "to an outstanding student The award was given.",
+        "student award was given to an outstanding The."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q008",
+       "question": "Which word does NOT belong with \"appointment\", \"attitude\" and \"colleague\"?",
+       "choices": [
+        "appointment",
+        "brake pedal",
+        "attitude",
+        "colleague"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما brake pedal فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q009",
+       "question": "Which word does NOT belong with \"community\", \"donation\" and \"effort\"?",
+       "choices": [
+        "community",
+        "donation",
+        "choice",
+        "effort"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما choice فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q010",
+       "question": "Which is the correct spelling of «قيادة»?",
+       "choices": [
+        "leadreship",
+        "leadeship",
+        "leaderrship",
+        "leadership"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «قيادة» هو leadership.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q011",
+       "question": "Which is the correct spelling of «موعد»?",
+       "choices": [
+        "appointment",
+        "apponitment",
+        "appoitment",
+        "appoinntment"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «موعد» هو appointment.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q012",
+       "question": "Which is the correct spelling of «متميز»?",
+       "choices": [
+        "outsatnding",
+        "outstanding",
+        "outstnding",
+        "outstaanding"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «متميز» هو outstanding.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q013",
+       "question": "Which sentence is best to begin a biography?",
+       "choices": [
+        "In conclusion, he was great.",
+        "Yesterday I went shopping.",
+        "He was born in a small village in 1980.",
+        "My favorite food is rice."
+       ],
+       "correctIndex": 2,
+       "explanation": "السيرة الذاتية تبدأ عادة بالولادة والنشأة.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q014",
+       "question": "Which word best shows the order of life events?",
+       "choices": [
+        "However, he moved to the capital.",
+        "Although he moved to the capital.",
+        "Unless he moved to the capital.",
+        "After that, he moved to the capital."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة After that تدل على ترتيب الأحداث زمنيًا.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q015",
+       "question": "True or false: A biography usually presents events in time order.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، السيرة تعرض الأحداث بترتيب زمني.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u2-l4-q016",
+       "question": "True or false: The sentence \"she was born in jeddah.\" is written correctly.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، تبدأ الجملة وأسماء المدن بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: When Are You Traveling? (متى ستسافر؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u3-l1-q001",
+       "question": "What does \"baggage\" mean?",
+       "choices": [
+        "أمتعة",
+        "مغادرة",
+        "سائل",
+        "حقيبة سفر"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة baggage تعني «أمتعة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q002",
+       "question": "What does \"boarding pass\" mean?",
+       "choices": [
+        "رحلة جوية",
+        "بطاقة صعود الطائرة",
+        "السلامة",
+        "تأشيرة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة boarding pass تعني «بطاقة صعود الطائرة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q003",
+       "question": "What does \"carry-on\" mean?",
+       "choices": [
+        "بوابة الصعود",
+        "شخص غريب",
+        "حقيبة يد للطائرة",
+        "متأخر"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة carry-on تعني «حقيبة يد للطائرة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q004",
+       "question": "What does \"departure\" mean?",
+       "choices": [
+        "سائل",
+        "حقيبة سفر",
+        "ضروري",
+        "مغادرة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة departure تعني «مغادرة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q005",
+       "question": "What does \"flight\" mean?",
+       "choices": [
+        "رحلة جوية",
+        "السلامة",
+        "تأشيرة",
+        "مطلوب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة flight تعني «رحلة جوية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q006",
+       "question": "Which word means «بوابة الصعود»?",
+       "choices": [
+        "stranger",
+        "gate",
+        "delayed",
+        "pack"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة gate تعني «بوابة الصعود».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q007",
+       "question": "Which word means «سائل»?",
+       "choices": [
+        "suitcase",
+        "necessary",
+        "liquid",
+        "miss"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة liquid تعني «سائل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q008",
+       "question": "Which word means «السلامة»?",
+       "choices": [
+        "visa",
+        "required",
+        "baggage",
+        "safety"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة safety تعني «السلامة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q009",
+       "question": "Choose the correct word: Please show your ___ before you get on the plane.",
+       "choices": [
+        "boarding pass",
+        "suitcase",
+        "liquid",
+        "stranger"
+       ],
+       "correctIndex": 0,
+       "explanation": "بطاقة صعود الطائرة boarding pass تُعرض قبل الصعود.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q010",
+       "question": "Choose the correct word: Our flight was ___ for two hours because of bad weather.",
+       "choices": [
+        "necessary",
+        "delayed",
+        "required",
+        "packed"
+       ],
+       "correctIndex": 1,
+       "explanation": "تأخرت الرحلة بسبب الطقس: delayed.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q011",
+       "question": "Choose the correct word: You need a ___ to enter some countries.",
+       "choices": [
+        "gate",
+        "baggage",
+        "visa",
+        "safety"
+       ],
+       "correctIndex": 2,
+       "explanation": "التأشيرة visa لازمة لدخول بعض الدول.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q012",
+       "question": "Choose the correct word: Hurry up, or we will ___ the flight!",
+       "choices": [
+        "pack",
+        "delay",
+        "require",
+        "miss"
+       ],
+       "correctIndex": 3,
+       "explanation": "التأخر قد يجعلنا نفوّت الرحلة: miss.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q013",
+       "question": "A: May I see your ticket, please? B: ___",
+       "choices": [
+        "Sure, here it is.",
+        "No, I am delayed.",
+        "Yes, I am a stranger.",
+        "It is necessary yesterday."
+       ],
+       "correctIndex": 0,
+       "explanation": "الرد المهذب على طلب رؤية التذكرة: Sure, here it is.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q014",
+       "question": "A: I'm worried about the long flight. B: ___",
+       "choices": [
+        "That won't be necessary.",
+        "Don't worry. You'll be all right.",
+        "I missed it.",
+        "It is required."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة Don't worry لطمأنة القلق.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q015",
+       "question": "A: Shall I carry your bag for you? B: ___",
+       "choices": [
+        "Yes, I am delayed.",
+        "No, it is a gate.",
+        "That won't be necessary, thanks.",
+        "Sure, I missed it."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة That won't be necessary تعني لا داعي لذلك.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q016",
+       "question": "True or false: \"baggage\" means «أمتعة».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، baggage تعني أمتعة.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u3-l1-q017",
+       "question": "True or false: \"gate\" means «تأشيرة».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، gate تعني بوابة، والتأشيرة visa.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u3-l2-q001",
+       "question": "Look! The plane ___ off now.",
+       "choices": [
+        "take",
+        "took",
+        "taken",
+        "is taking"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة now تدل على المضارع المستمر: is taking.",
+       "difficulty": "easy",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q002",
+       "question": "We ___ to Dubai tomorrow. We already bought the tickets.",
+       "choices": [
+        "are going to travel",
+        "travels",
+        "traveled",
+        "traveling"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطة مستقبلية مؤكدة بالتذاكر: are going to travel.",
+       "difficulty": "easy",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q003",
+       "question": "I think it ___ rain tomorrow.",
+       "choices": [
+        "is",
+        "will",
+        "was",
+        "be"
+       ],
+       "correctIndex": 1,
+       "explanation": "التنبؤ بالمستقبل يكون بـ will.",
+       "difficulty": "easy",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q004",
+       "question": "She ___ her suitcase right now.",
+       "choices": [
+        "packs",
+        "packed",
+        "is packing",
+        "pack"
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة right now تدل على المضارع المستمر.",
+       "difficulty": "easy",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q005",
+       "question": "They are studying Arabic ___ work in Saudi Arabia.",
+       "choices": [
+        "for to",
+        "because to",
+        "so to",
+        "to"
+       ],
+       "correctIndex": 3,
+       "explanation": "المصدر to + فعل يعبّر عن الغرض.",
+       "difficulty": "easy",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q006",
+       "question": "As soon as the plane lands, he ___ us.",
+       "choices": [
+        "will phone",
+        "phoned",
+        "phone",
+        "phoning"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد as soon as للمستقبل نستخدم will في الجملة الرئيسة.",
+       "difficulty": "easy",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q007",
+       "question": "Before you leave, ___ your passport.",
+       "choices": [
+        "checks",
+        "check",
+        "checked",
+        "checking"
+       ],
+       "correctIndex": 1,
+       "explanation": "فعل الأمر في صورته الأساسية: check.",
+       "difficulty": "medium",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q008",
+       "question": "The passengers are walking ___ the gate.",
+       "choices": [
+        "between",
+        "under",
+        "toward",
+        "since"
+       ],
+       "correctIndex": 2,
+       "explanation": "حرف الجر toward يعني باتجاه البوابة.",
+       "difficulty": "medium",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q009",
+       "question": "He ran ___ the stairs to catch the flight.",
+       "choices": [
+        "into",
+        "between",
+        "since",
+        "up"
+       ],
+       "correctIndex": 3,
+       "explanation": "صعد الدرج جريًا: ran up the stairs.",
+       "difficulty": "medium",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q010",
+       "question": "We will wait here ___ the flight is called.",
+       "choices": [
+        "until",
+        "since",
+        "because",
+        "unless"
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة until تعني حتى يُنادى على الرحلة.",
+       "difficulty": "medium",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q011",
+       "question": "She is leaving ___ Friday morning.",
+       "choices": [
+        "in",
+        "on",
+        "at",
+        "since"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع أيام الأسبوع نستخدم on.",
+       "difficulty": "medium",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q012",
+       "question": "Which sentence is correct? (Unit 3 grammar)",
+       "choices": [
+        "I going to visit my uncle next week.",
+        "I am go to visit my uncle next week.",
+        "I am going to visit my uncle next week.",
+        "I is going to visit my uncle next week."
+       ],
+       "correctIndex": 2,
+       "explanation": "المستقبل بـ going to يحتاج فعل be المناسب: I am going to.",
+       "difficulty": "hard",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q013",
+       "question": "After he ___ his baggage, he will go to the gate.",
+       "choices": [
+        "will check",
+        "checked",
+        "check",
+        "checks"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد after للمستقبل نستخدم المضارع البسيط: checks.",
+       "difficulty": "hard",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q014",
+       "question": "The children are running ___ the airport happily.",
+       "choices": [
+        "around",
+        "between",
+        "since",
+        "until"
+       ],
+       "correctIndex": 0,
+       "explanation": "حرف الجر around يعني حول المطار أو في أنحائه.",
+       "difficulty": "hard",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q015",
+       "question": "He packed a small bag ___ he could carry it on the plane.",
+       "choices": [
+        "because",
+        "so that",
+        "unless",
+        "although"
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة so that تعبّر عن الغرض: لكي يستطيع حملها.",
+       "difficulty": "hard",
+       "skill": "المضارع المستمر والمستقبل بـgoing to وwill وحروف جر الحركة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q016",
+       "question": "True or false: \"Going to\" can express a future plan.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، going to تعبّر عن خطة مستقبلية.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u3-l2-q017",
+       "question": "True or false: We say \"I am go to travel tomorrow\" in correct English.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، الصواب I am going to travel.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u3-l3-q001",
+       "question": "A: When are you traveling? B: ___",
+       "choices": [
+        "Yesterday morning.",
+        "I travel last week.",
+        "Next Friday, in the morning.",
+        "At the gate yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن موعد السفر القادم يُجاب بوقت مستقبلي.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q002",
+       "question": "A: Where is gate 12? B: ___",
+       "choices": [
+        "It is delayed.",
+        "I missed it.",
+        "Sure, here it is.",
+        "Go straight and turn left."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن مكان البوابة يُجاب باتجاهات.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q003",
+       "question": "A: Is this your first flight? B: ___",
+       "choices": [
+        "Yes, I am a little nervous.",
+        "Yes, I was delayed yesterday.",
+        "No, it is a suitcase.",
+        "Yes, gate twelve."
+       ],
+       "correctIndex": 0,
+       "explanation": "الرحلة الأولى قد تسبب قليلًا من التوتر.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q004",
+       "question": "A: Can I take this liquid in my carry-on? B: ___",
+       "choices": [
+        "Yes, liquids are gates.",
+        "Only if it is in a small container.",
+        "No, it is a visa.",
+        "Sure, miss the flight."
+       ],
+       "correctIndex": 1,
+       "explanation": "السوائل في حقيبة اليد يجب أن تكون في عبوات صغيرة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q005",
+       "question": "A: Our flight is delayed. B: ___",
+       "choices": [
+        "Let's miss it happily.",
+        "I am a stranger.",
+        "Let's wait near the gate.",
+        "Pack the gate."
+       ],
+       "correctIndex": 2,
+       "explanation": "عند تأخر الرحلة ننتظر قرب البوابة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q006",
+       "question": "A: Did you pack your passport? B: ___",
+       "choices": [
+        "Yes, I pack yesterday gate.",
+        "No, it is delayed.",
+        "Yes, I am a boarding pass.",
+        "Yes, it is in my carry-on."
+       ],
+       "correctIndex": 3,
+       "explanation": "جواز السفر يوضع في حقيبة اليد.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q007",
+       "question": "A: I'm going to study Arabic in Saudi Arabia. B: ___",
+       "choices": [
+        "That's great! You'll learn it quickly there.",
+        "That won't be necessary.",
+        "Don't worry, you missed it.",
+        "It is required yesterday."
+       ],
+       "correctIndex": 0,
+       "explanation": "الرد المشجع على خطة الدراسة هو التهنئة والتشجيع.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q008",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" What is the passage mainly about?",
+       "choices": [
+        "The history of airplanes",
+        "Students who travel to Saudi Arabia to study Arabic",
+        "How to pack a suitcase",
+        "Famous airports in the world"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن طلاب يسافرون لدراسة العربية في السعودية.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q009",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" Why do students choose Saudi Arabia?",
+       "choices": [
+        "It has the biggest airport",
+        "Flights are always free",
+        "People speak Arabic there every day",
+        "It never rains there"
+       ],
+       "correctIndex": 2,
+       "explanation": "يختارونها لأن العربية تُتحدث فيها يوميًا.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q010",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" What must students get before they travel?",
+       "choices": [
+        "A new car",
+        "A boarding gate",
+        "A hotel room only",
+        "A visa"
+       ],
+       "correctIndex": 3,
+       "explanation": "يجب الحصول على تأشيرة قبل السفر.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q011",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" When do the students practice speaking?",
+       "choices": [
+        "In the afternoon",
+        "Before sunrise only",
+        "On the plane",
+        "At the airport gate"
+       ],
+       "correctIndex": 0,
+       "explanation": "يمارسون المحادثة بعد الظهر مع السكان المحليين.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q012",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Students come from many countries",
+        "Students study only at night",
+        "Students pack baggage before traveling",
+        "Living in the country helps learning"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يقول إنهم يدرسون صباحًا، لا ليلًا فقط.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q013",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" Most students believe that living in the country ___.",
+       "choices": [
+        "makes learning impossible",
+        "is not necessary at all",
+        "helps them learn Arabic faster",
+        "stops them from speaking"
+       ],
+       "correctIndex": 2,
+       "explanation": "يعتقد معظمهم أن العيش في البلد يسرّع التعلم.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q014",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" In the passage, \"local people\" means ___.",
+       "choices": [
+        "strangers at the airport",
+        "pilots on the plane",
+        "students from abroad",
+        "people who live in the place"
+       ],
+       "correctIndex": 3,
+       "explanation": "السكان المحليون هم من يعيشون في المكان.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q015",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" The writer's purpose is probably to ___.",
+       "choices": [
+        "inform readers about studying Arabic abroad",
+        "sell airplane tickets",
+        "warn against all travel",
+        "describe a suitcase"
+       ],
+       "correctIndex": 0,
+       "explanation": "هدف الكاتب الإخبار عن دراسة العربية في الخارج.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q016",
+       "question": "Read: \"Every year, thousands of students travel to Saudi Arabia to study Arabic. They come from many countries because they want to learn the language in a place where people speak it every day. Before they travel, students must get a visa and pack their baggage carefully. In Saudi Arabia, they study in the morning and practice speaking with local people in the afternoon. Most students say that living in the country helps them learn faster.\" Which title best fits the passage?",
+       "choices": [
+        "The Delayed Flight",
+        "Study Arabic in Saudi Arabia",
+        "My New Suitcase",
+        "At the Airport Gate"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب هو دراسة العربية في السعودية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l3-q017",
+       "question": "True or false: \"Don't worry\" is used to reassure someone.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، Don't worry لطمأنة الشخص القلق.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u3-l4-q001",
+       "question": "Which sentence is correct? (Key words: flight, leaves, at)",
+       "choices": [
+        "our flight leaves at seven in the morning.",
+        "Our flight leaves at seven in the morning",
+        "Our flight leaves at seven in the morning.",
+        "flight leaves at seven in the morning Our."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q002",
+       "question": "Which sentence is correct? (Key words: is, packing, her)",
+       "choices": [
+        "she is packing her suitcase now.",
+        "She is packing her suitcase now",
+        "is packing her suitcase now She.",
+        "She is packing her suitcase now."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q003",
+       "question": "Which sentence is correct? (Key words: are, going, to)",
+       "choices": [
+        "We are going to travel next Friday.",
+        "we are going to travel next Friday.",
+        "We are going to travel next Friday",
+        "are going to travel next Friday We."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q004",
+       "question": "Which sentence is correct? (Key words: show, your, boarding)",
+       "choices": [
+        "please show your boarding pass at the gate.",
+        "Please show your boarding pass at the gate.",
+        "Please show your boarding pass at the gate",
+        "show your boarding pass at the gate Please."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q005",
+       "question": "Choose the correct word order: morning / the / in / seven / at / leaves / flight / Our",
+       "choices": [
+        "morning the in seven at leaves flight Our.",
+        "seven in the morning Our flight leaves at.",
+        "Our flight leaves at seven in the morning.",
+        "morning flight leaves at seven in the Our."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q006",
+       "question": "Choose the correct word order: now / suitcase / her / packing / is / She",
+       "choices": [
+        "now suitcase her packing is She.",
+        "her suitcase now She is packing.",
+        "now is packing her suitcase She.",
+        "She is packing her suitcase now."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q007",
+       "question": "Choose the correct word order: Friday / next / travel / to / going / are / We",
+       "choices": [
+        "We are going to travel next Friday.",
+        "Friday next travel to going are We.",
+        "to travel next Friday We are going.",
+        "Friday are going to travel next We."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q008",
+       "question": "Which word does NOT belong with \"baggage\", \"boarding pass\" and \"carry-on\"?",
+       "choices": [
+        "baggage",
+        "editor",
+        "boarding pass",
+        "carry-on"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما editor فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q009",
+       "question": "Which word does NOT belong with \"departure\", \"flight\" and \"gate\"?",
+       "choices": [
+        "departure",
+        "flight",
+        "custom",
+        "gate"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما custom فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q010",
+       "question": "Which is the correct spelling of «حقيبة يد للطائرة»?",
+       "choices": [
+        "caryr-on",
+        "carr-on",
+        "carryy-on",
+        "carry-on"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «حقيبة يد للطائرة» هو carry-on.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q011",
+       "question": "Which is the correct spelling of «مغادرة»?",
+       "choices": [
+        "departure",
+        "deprature",
+        "depature",
+        "deparrture"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «مغادرة» هو departure.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q012",
+       "question": "Which is the correct spelling of «ضروري»?",
+       "choices": [
+        "necsesary",
+        "necessary",
+        "necesary",
+        "necesssary"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «ضروري» هو necessary.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q013",
+       "question": "Which is the best opening for an email to a friend about your trip?",
+       "choices": [
+        "In conclusion, the trip ended.",
+        "Gate twelve is on the left.",
+        "Dear Sara, I am writing to tell you about my trip.",
+        "My suitcase is blue and big."
+       ],
+       "correctIndex": 2,
+       "explanation": "رسالة الصديق تبدأ بتحية وذكر الغرض.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q014",
+       "question": "Which sentence shows a future plan?",
+       "choices": [
+        "I studied in Riyadh last year.",
+        "I study in Riyadh every day.",
+        "I was studying yesterday.",
+        "I am going to study in Riyadh next year."
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة going to تدل على خطة مستقبلية.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q015",
+       "question": "True or false: An email to a friend can begin with \"Dear\" and a name.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، تبدأ الرسالة الودية بـ Dear ثم الاسم.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u3-l4-q016",
+       "question": "True or false: The sentence \"we are going to travel.\" is written correctly.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: We.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: What Do I Need to Buy? (ماذا أحتاج أن أشتري؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u4-l1-q001",
+       "question": "What does \"appetizer\" mean?",
+       "choices": [
+        "مقبلات",
+        "منتج ألبان",
+        "خس",
+        "فراولة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة appetizer تعني «مقبلات».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q002",
+       "question": "What does \"ingredient\" mean?",
+       "choices": [
+        "مأكولات بحرية",
+        "مكوّن",
+        "فطر",
+        "بطيخ"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة ingredient تعني «مكوّن».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q003",
+       "question": "What does \"recipe\" mean?",
+       "choices": [
+        "خيار",
+        "أناناس",
+        "وصفة طبخ",
+        "زبادي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة recipe تعني «وصفة طبخ».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q004",
+       "question": "What does \"dairy product\" mean?",
+       "choices": [
+        "خس",
+        "فراولة",
+        "يغلي أو يسلق",
+        "منتج ألبان"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة dairy product تعني «منتج ألبان».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q005",
+       "question": "What does \"seafood\" mean?",
+       "choices": [
+        "مأكولات بحرية",
+        "فطر",
+        "بطيخ",
+        "يشوي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة seafood تعني «مأكولات بحرية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q006",
+       "question": "Which word means «خيار»?",
+       "choices": [
+        "pineapple",
+        "cucumber",
+        "yogurt",
+        "bake"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة cucumber تعني «خيار».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q007",
+       "question": "Which word means «خس»?",
+       "choices": [
+        "strawberry",
+        "boil",
+        "lettuce",
+        "dozen"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة lettuce تعني «خس».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q008",
+       "question": "Which word means «فطر»?",
+       "choices": [
+        "watermelon",
+        "grill",
+        "appetizer",
+        "mushroom"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة mushroom تعني «فطر».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q009",
+       "question": "Choose the correct word: Flour is the main ___ of this cake.",
+       "choices": [
+        "ingredient",
+        "appetizer",
+        "recipe",
+        "dairy product"
+       ],
+       "correctIndex": 0,
+       "explanation": "الدقيق مكوّن رئيس في الكعكة: ingredient.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q010",
+       "question": "Choose the correct word: Follow the ___ carefully to make this soup.",
+       "choices": [
+        "cucumber",
+        "recipe",
+        "lettuce",
+        "yogurt"
+       ],
+       "correctIndex": 1,
+       "explanation": "اتباع وصفة الطبخ recipe لصنع الحساء.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q011",
+       "question": "Choose the correct word: Shrimp and fish are kinds of ___.",
+       "choices": [
+        "dairy products",
+        "appetizers",
+        "seafood",
+        "ingredients"
+       ],
+       "correctIndex": 2,
+       "explanation": "الروبيان والسمك من المأكولات البحرية seafood.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q012",
+       "question": "Choose the correct word: First, ___ the eggs in hot water for ten minutes.",
+       "choices": [
+        "bake",
+        "grill",
+        "spread",
+        "boil"
+       ],
+       "correctIndex": 3,
+       "explanation": "سلق البيض في الماء الساخن هو boil.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q013",
+       "question": "A: Do you need any help? B: ___",
+       "choices": [
+        "Yes, please. Where is the rice?",
+        "No, I am a recipe.",
+        "Yes, I boil yesterday.",
+        "It is a dozen."
+       ],
+       "correctIndex": 0,
+       "explanation": "عرض المساعدة يُقبل بطلب مكان الأرز.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q014",
+       "question": "A: Would you like some more soup? B: ___",
+       "choices": [
+        "Yes, I am a cucumber.",
+        "No, thanks. I've had more than enough.",
+        "No, it is a recipe.",
+        "I can't wait yesterday."
+       ],
+       "correctIndex": 1,
+       "explanation": "رفض المزيد بأدب: لقد أكلت أكثر من الكفاية.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q015",
+       "question": "A: Everything is ready for dinner. B: ___",
+       "choices": [
+        "I am under control yesterday.",
+        "You guys are ingredients.",
+        "Great! I can't wait to eat.",
+        "It is a dozen soup."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة I can't wait تعني لا أطيق الانتظار شوقًا.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q016",
+       "question": "True or false: \"yogurt\" means «زبادي».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، yogurt تعني زبادي.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u4-l1-q017",
+       "question": "True or false: \"lettuce\" means «خيار».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، lettuce تعني خس، والخيار cucumber.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u4-l2-q001",
+       "question": "There are ___ apples in the basket.",
+       "choices": [
+        "much",
+        "a little",
+        "any",
+        "many"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة apples معدودة جمع، فتأخذ many.",
+       "difficulty": "easy",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q002",
+       "question": "How ___ rice do we need?",
+       "choices": [
+        "much",
+        "many",
+        "few",
+        "dozen"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة rice غير معدودة، فتأخذ much.",
+       "difficulty": "easy",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q003",
+       "question": "We have ___ eggs, so we can make an omelet.",
+       "choices": [
+        "a little",
+        "a few",
+        "much",
+        "any"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة eggs معدودة، وa few تعني عددًا قليلًا يكفي.",
+       "difficulty": "easy",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q004",
+       "question": "There is ___ milk in the fridge, enough for tea.",
+       "choices": [
+        "a few",
+        "many",
+        "a little",
+        "few"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة milk غير معدودة، فتأخذ a little.",
+       "difficulty": "easy",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q005",
+       "question": "She bought a ___ eggs at the market.",
+       "choices": [
+        "kilo",
+        "cup",
+        "teaspoon",
+        "dozen"
+       ],
+       "correctIndex": 3,
+       "explanation": "الدزينة dozen تُستخدم مع البيض المعدود.",
+       "difficulty": "easy",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q006",
+       "question": "Is there ___ here who can help me?",
+       "choices": [
+        "anyone",
+        "anything",
+        "anywhere",
+        "anyhow"
+       ],
+       "correctIndex": 0,
+       "explanation": "في السؤال عن شخص نستخدم anyone.",
+       "difficulty": "easy",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q007",
+       "question": "The man ___ sells vegetables is very kind.",
+       "choices": [
+        "which",
+        "who",
+        "where",
+        "when"
+       ],
+       "correctIndex": 1,
+       "explanation": "اسم الموصول who للعاقل.",
+       "difficulty": "medium",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q008",
+       "question": "This is the recipe ___ my mother taught me.",
+       "choices": [
+        "who",
+        "where",
+        "that",
+        "when"
+       ],
+       "correctIndex": 2,
+       "explanation": "اسم الموصول that لغير العاقل.",
+       "difficulty": "medium",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q009",
+       "question": "We bought a lot of food ___ we were having guests.",
+       "choices": [
+        "so",
+        "but",
+        "unless",
+        "because"
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة because تذكر السبب: لأن عندنا ضيوفًا.",
+       "difficulty": "medium",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q010",
+       "question": "The soup was hot, ___ we waited before eating.",
+       "choices": [
+        "so",
+        "because",
+        "unless",
+        "until"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة so تذكر النتيجة: لذلك انتظرنا.",
+       "difficulty": "medium",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q011",
+       "question": "First wash the vegetables, ___ cut them.",
+       "choices": [
+        "because",
+        "then",
+        "unless",
+        "so that"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة then تدل على الخطوة التالية في التسلسل.",
+       "difficulty": "medium",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q012",
+       "question": "Which sentence is correct? (Unit 4 grammar)",
+       "choices": [
+        "There aren't much sugar in the bowl.",
+        "There isn't many sugar in the bowl.",
+        "There isn't much sugar in the bowl.",
+        "There isn't a few sugar in the bowl."
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة sugar غير معدودة فتأخذ isn't much.",
+       "difficulty": "hard",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q013",
+       "question": "We have ___ time, so we must hurry.",
+       "choices": [
+        "a few",
+        "many",
+        "few",
+        "little"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة little دون a تعني وقتًا قليلًا لا يكفي، فيجب الإسراع.",
+       "difficulty": "hard",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q014",
+       "question": "He put a ___ salt in the soup.",
+       "choices": [
+        "teaspoon of",
+        "dozen",
+        "kilo of eggs",
+        "cup of eggs"
+       ],
+       "correctIndex": 0,
+       "explanation": "الملعقة الصغيرة teaspoon of مناسبة للملح.",
+       "difficulty": "hard",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q015",
+       "question": "There is nothing ___ in the fridge; it is completely empty.",
+       "choices": [
+        "leaves",
+        "left",
+        "leaving",
+        "leave"
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة nothing left تعني لم يتبقَّ شيء.",
+       "difficulty": "hard",
+       "skill": "تعبيرات الكمية والضمائر المبهمة وأسماء الموصول وbecause/so"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q016",
+       "question": "True or false: We use \"many\" with countable nouns.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، many مع الأسماء المعدودة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u4-l2-q017",
+       "question": "True or false: We say \"much apples\" in correct English.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الصواب many apples لأنها معدودة.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u4-l3-q001",
+       "question": "A: What do I need to buy for the salad? B: ___",
+       "choices": [
+        "A dozen gates.",
+        "Boil the recipe.",
+        "Lettuce, cucumbers, and tomatoes.",
+        "I can't wait yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "مكونات السلطة هي الخس والخيار والطماطم.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q002",
+       "question": "A: How much cheese do we need? B: ___",
+       "choices": [
+        "Three times.",
+        "A dozen eggs.",
+        "Very frequently.",
+        "About half a kilo."
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال كمية الجبن يُجاب بالوزن.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q003",
+       "question": "A: Would you like some more rice? B: ___",
+       "choices": [
+        "Yes, please. Just a little.",
+        "No, I am a recipe.",
+        "Yes, I boil it yesterday.",
+        "It is enough of dozen."
+       ],
+       "correctIndex": 0,
+       "explanation": "قبول المزيد بقدر قليل: Just a little.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q004",
+       "question": "A: Where can I find the yogurt? B: ___",
+       "choices": [
+        "In the seafood recipe.",
+        "In the dairy section, next to the milk.",
+        "Boil it for ten minutes.",
+        "A dozen, please."
+       ],
+       "correctIndex": 1,
+       "explanation": "الزبادي في قسم منتجات الألبان.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q005",
+       "question": "A: Do we have enough flour? B: ___",
+       "choices": [
+        "Yes, we have many flour.",
+        "No, flour is a dozen.",
+        "Yes, we have a lot of flour.",
+        "Yes, boil the flour."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة a lot of صحيحة مع غير المعدود.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q006",
+       "question": "A: How do you make this cake? B: ___",
+       "choices": [
+        "Finally, I bought it yesterday.",
+        "Because it is a cucumber.",
+        "So that I am hungry.",
+        "First, mix the flour and sugar. Then add the eggs."
+       ],
+       "correctIndex": 3,
+       "explanation": "شرح الوصفة يبدأ بـ First ثم Then.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q007",
+       "question": "A: The watermelon is huge! B: ___",
+       "choices": [
+        "Yes, it is enough for the whole family.",
+        "Yes, it is a dairy product.",
+        "No, boil it first.",
+        "It is a teaspoon of melon."
+       ],
+       "correctIndex": 0,
+       "explanation": "البطيخة الضخمة تكفي العائلة كلها.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q008",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" What is the passage mainly about?",
+       "choices": [
+        "How to cook a pizza",
+        "Foods from the Americas that spread around the world",
+        "The life of farmers in Asia",
+        "Ships in the year 1500"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن أطعمة من الأمريكتين انتشرت في العالم.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q009",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" Which food came from the Americas?",
+       "choices": [
+        "Rice",
+        "Wheat",
+        "Tomatoes",
+        "Olives"
+       ],
+       "correctIndex": 2,
+       "explanation": "يذكر النص الطماطم من أطعمة الأمريكتين.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q010",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" Before 1500, people in Europe ___.",
+       "choices": [
+        "ate pizza every day",
+        "grew corn everywhere",
+        "sold potatoes in markets",
+        "had never seen a tomato"
+       ],
+       "correctIndex": 3,
+       "explanation": "قبل عام 1500 لم يرَ الأوروبيون الطماطم.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q011",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" How did these foods reach other countries?",
+       "choices": [
+        "Travelers brought them home on ships",
+        "Birds carried them",
+        "They grew in the sea",
+        "Farmers invented them"
+       ],
+       "correctIndex": 0,
+       "explanation": "نقلها المسافرون على السفن.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q012",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Corn came from the Americas",
+        "Potatoes first grew in Europe",
+        "Farmers began to grow the new foods",
+        "Tomato sauce is used on pizza today"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يقول إن البطاطس من الأمريكتين، لا أوروبا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q013",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" The writer mentions pizza to show that ___.",
+       "choices": [
+        "pizza is the oldest food",
+        "tomatoes are expensive",
+        "these foods are now part of daily meals everywhere",
+        "ships carried pizza"
+       ],
+       "correctIndex": 2,
+       "explanation": "ذُكرت البيتزا مثالًا على انتشار هذه الأطعمة اليوم.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q014",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" In the passage, \"spread\" would be closest in meaning to ___.",
+       "choices": [
+        "disappeared",
+        "became expensive",
+        "was cooked",
+        "became known in many places"
+       ],
+       "correctIndex": 3,
+       "explanation": "انتشار الطعام يعني وصوله إلى أماكن كثيرة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q015",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" The passage is mainly written to ___.",
+       "choices": [
+        "give information about food history",
+        "teach a recipe step by step",
+        "sell vegetables",
+        "describe a supermarket"
+       ],
+       "correctIndex": 0,
+       "explanation": "النص يقدم معلومات عن تاريخ الأطعمة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q016",
+       "question": "Read: \"Foods from the Americas, such as potatoes, tomatoes, and corn, are now eaten all over the world. Before the year 1500, people in Europe and Asia had never seen a tomato. Travelers brought these foods home on ships, and farmers soon began to grow them. Today, a pizza without tomato sauce or a meal without potatoes is hard to imagine in many countries.\" Which title best fits the passage?",
+       "choices": [
+        "My Favorite Recipe",
+        "Foods from the Americas",
+        "At the Supermarket",
+        "A Dozen Eggs"
+       ],
+       "correctIndex": 1,
+       "explanation": "العنوان الأنسب هو أطعمة من الأمريكتين.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l3-q017",
+       "question": "True or false: \"Would you like some more?\" is used to make an offer.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، هذه العبارة لعرض المزيد على الضيف.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u4-l4-q001",
+       "question": "Which sentence is correct? (Key words: need, a, dozen)",
+       "choices": [
+        "we need a dozen eggs for the cake.",
+        "We need a dozen eggs for the cake",
+        "We need a dozen eggs for the cake.",
+        "need a dozen eggs for the cake We."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q002",
+       "question": "Which sentence is correct? (Key words: wash, the, vegetables)",
+       "choices": [
+        "first, wash the vegetables carefully.",
+        "First, wash the vegetables carefully",
+        "wash the vegetables carefully First,.",
+        "First, wash the vegetables carefully."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q003",
+       "question": "Which sentence is correct? (Key words: soup, needs, a)",
+       "choices": [
+        "The soup needs a little salt.",
+        "the soup needs a little salt.",
+        "The soup needs a little salt",
+        "soup needs a little salt The."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q004",
+       "question": "Which sentence is correct? (Key words: mother, taught, me)",
+       "choices": [
+        "my mother taught me this recipe.",
+        "My mother taught me this recipe.",
+        "My mother taught me this recipe",
+        "mother taught me this recipe My."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q005",
+       "question": "Choose the correct word order: cake / the / for / eggs / dozen / a / need / We",
+       "choices": [
+        "cake the for eggs dozen a need We.",
+        "eggs for the cake We need a dozen.",
+        "We need a dozen eggs for the cake.",
+        "cake need a dozen eggs for the We."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q006",
+       "question": "Choose the correct word order: carefully / vegetables / the / wash / First,",
+       "choices": [
+        "carefully vegetables the wash First,.",
+        "the vegetables carefully First, wash.",
+        "carefully wash the vegetables First,.",
+        "First, wash the vegetables carefully."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q007",
+       "question": "Choose the correct word order: salt / little / a / needs / soup / The",
+       "choices": [
+        "The soup needs a little salt.",
+        "salt little a needs soup The.",
+        "a little salt The soup needs.",
+        "salt soup needs a little The."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q008",
+       "question": "Which word does NOT belong with \"appetizer\", \"ingredient\" and \"recipe\"?",
+       "choices": [
+        "appetizer",
+        "complaint",
+        "ingredient",
+        "recipe"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما complaint فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q009",
+       "question": "Which word does NOT belong with \"dairy product\", \"seafood\" and \"cucumber\"?",
+       "choices": [
+        "dairy product",
+        "seafood",
+        "fitness",
+        "cucumber"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما fitness فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q010",
+       "question": "Which is the correct spelling of «مكوّن»?",
+       "choices": [
+        "ingrdeient",
+        "ingreient",
+        "ingreddient",
+        "ingredient"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «مكوّن» هو ingredient.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q011",
+       "question": "Which is the correct spelling of «فراولة»?",
+       "choices": [
+        "strawberry",
+        "strabwerry",
+        "strawerry",
+        "strawbberry"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «فراولة» هو strawberry.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q012",
+       "question": "Which is the correct spelling of «بطيخ»?",
+       "choices": [
+        "watemrelon",
+        "watermelon",
+        "waterelon",
+        "watermmelon"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «بطيخ» هو watermelon.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q013",
+       "question": "Which word best begins the steps of a recipe?",
+       "choices": [
+        "Finally, boil the water first.",
+        "Because boil the water.",
+        "First, boil the water.",
+        "Unless boil the water."
+       ],
+       "correctIndex": 2,
+       "explanation": "خطوات الوصفة تبدأ بـ First.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q014",
+       "question": "Which sentence best ends a recipe?",
+       "choices": [
+        "First, serve the soup at the end.",
+        "Because serve the soup.",
+        "Although serve the soup.",
+        "Finally, serve the soup hot."
+       ],
+       "correctIndex": 3,
+       "explanation": "الخطوة الأخيرة في الوصفة تبدأ بـ Finally.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q015",
+       "question": "True or false: Sequence words like \"first\" and \"then\" organize a recipe.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، كلمات التسلسل تنظّم خطوات الوصفة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u4-l4-q016",
+       "question": "True or false: The sentence \"first, wash the vegetables.\" is written correctly.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، تبدأ الجملة بحرف كبير: First.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Since When? (منذ متى؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u5-l1-q001",
+       "question": "What does \"invention\" mean?",
+       "choices": [
+        "اختراع",
+        "فرن الميكروويف",
+        "مستهلك",
+        "رقمي"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة invention تعني «اختراع».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q002",
+       "question": "What does \"device\" mean?",
+       "choices": [
+        "طابعة",
+        "جهاز",
+        "طراز أو نموذج",
+        "واسع الانتشار"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة device تعني «جهاز».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q003",
+       "question": "What does \"feature\" mean?",
+       "choices": [
+        "دقة الصورة",
+        "قابل للحمل",
+        "ميزة أو خاصية",
+        "ضخم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة feature تعني «ميزة أو خاصية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q004",
+       "question": "What does \"microwave oven\" mean?",
+       "choices": [
+        "مستهلك",
+        "رقمي",
+        "أخرق",
+        "فرن الميكروويف"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة microwave oven تعني «فرن الميكروويف».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q005",
+       "question": "What does \"printer\" mean?",
+       "choices": [
+        "طابعة",
+        "طراز أو نموذج",
+        "واسع الانتشار",
+        "يخترع"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة printer تعني «طابعة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q006",
+       "question": "Which word means «دقة الصورة»?",
+       "choices": [
+        "portable",
+        "resolution",
+        "huge",
+        "capture"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة resolution تعني «دقة الصورة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q007",
+       "question": "Which word means «مستهلك»?",
+       "choices": [
+        "digital",
+        "clumsy",
+        "consumer",
+        "available"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة consumer تعني «مستهلك».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q008",
+       "question": "Which word means «طراز أو نموذج»?",
+       "choices": [
+        "widespread",
+        "invent",
+        "invention",
+        "model"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة model تعني «طراز أو نموذج».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q009",
+       "question": "Choose the correct word: The telephone was a great ___ that changed communication.",
+       "choices": [
+        "invention",
+        "consumer",
+        "feature",
+        "resolution"
+       ],
+       "correctIndex": 0,
+       "explanation": "الهاتف اختراع عظيم غيّر الاتصال.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q010",
+       "question": "Choose the correct word: This camera can ___ clear photos even at night.",
+       "choices": [
+        "invent",
+        "capture",
+        "recharge",
+        "annoy"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكاميرا تلتقط صورًا واضحة: capture.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q011",
+       "question": "Choose the correct word: The new phone is small and ___, so you can carry it anywhere.",
+       "choices": [
+        "huge",
+        "clumsy",
+        "portable",
+        "widespread"
+       ],
+       "correctIndex": 2,
+       "explanation": "الجهاز الصغير القابل للحمل portable.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q012",
+       "question": "Choose the correct word: Smartphones are now ___; almost everyone has one.",
+       "choices": [
+        "clumsy",
+        "huge",
+        "broken",
+        "widespread"
+       ],
+       "correctIndex": 3,
+       "explanation": "الهواتف الذكية واسعة الانتشار widespread.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q013",
+       "question": "A: Long time no see! What have you been up to? B: ___",
+       "choices": [
+        "I've been studying at university.",
+        "I am up to yesterday.",
+        "I see long time tomorrow.",
+        "Yes, since when."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة What have you been up to تسأل عما فعلته مؤخرًا.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q014",
+       "question": "A: I just got a new job! B: ___",
+       "choices": [
+        "I am sorry to hear that.",
+        "Congratulations! That's great news.",
+        "Never mind.",
+        "What a pity!"
+       ],
+       "correctIndex": 1,
+       "explanation": "الحصول على وظيفة جديدة يُهنَّأ عليه.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q015",
+       "question": "A: Have you had this phone for long? B: ___",
+       "choices": [
+        "Yes, I have it yesterday.",
+        "No, since long time ago day.",
+        "Yes, I've had it since 2022.",
+        "I had it tomorrow."
+       ],
+       "correctIndex": 2,
+       "explanation": "امتلاك الهاتف منذ سنة محددة يكون بـ since.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q016",
+       "question": "True or false: \"device\" means «جهاز».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، device تعني جهاز.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u5-l1-q017",
+       "question": "True or false: \"huge\" means «صغير».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، huge تعني ضخم.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u5-l2-q001",
+       "question": "I ___ lived in Riyadh since 2015.",
+       "choices": [
+        "has",
+        "am",
+        "did",
+        "have"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع I في المضارع التام نستخدم have.",
+       "difficulty": "easy",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q002",
+       "question": "She ___ just finished her homework.",
+       "choices": [
+        "has",
+        "have",
+        "is",
+        "did"
+       ],
+       "correctIndex": 0,
+       "explanation": "مع she نستخدم has في المضارع التام.",
+       "difficulty": "easy",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q003",
+       "question": "We visited the museum ___.",
+       "choices": [
+        "since 2020",
+        "yesterday",
+        "for three years",
+        "tomorrow"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة yesterday تدل على الماضي البسيط.",
+       "difficulty": "easy",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q004",
+       "question": "He has worked here ___ five years.",
+       "choices": [
+        "since",
+        "from",
+        "for",
+        "until"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع مدة زمنية نستخدم for.",
+       "difficulty": "easy",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q005",
+       "question": "They have known each other ___ 2018.",
+       "choices": [
+        "for",
+        "from",
+        "until",
+        "since"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع سنة محددة نستخدم since.",
+       "difficulty": "easy",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q006",
+       "question": "How long ___ you had this car?",
+       "choices": [
+        "have",
+        "has",
+        "did",
+        "are"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال How long مع you في المضارع التام: have.",
+       "difficulty": "easy",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q007",
+       "question": "The printing press ___ invented centuries ago.",
+       "choices": [
+        "were",
+        "was",
+        "is",
+        "has"
+       ],
+       "correctIndex": 1,
+       "explanation": "المطبعة اختُرعت في الماضي: was invented.",
+       "difficulty": "medium",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q008",
+       "question": "These phones ___ made in China.",
+       "choices": [
+        "is",
+        "was",
+        "are",
+        "be"
+       ],
+       "correctIndex": 2,
+       "explanation": "الهواتف تُصنع الآن، والفاعل جمع: are made.",
+       "difficulty": "medium",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q009",
+       "question": "I have never ___ a microwave oven.",
+       "choices": [
+        "use",
+        "uses",
+        "using",
+        "used"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد have never يأتي التصريف الثالث: used.",
+       "difficulty": "medium",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q010",
+       "question": "She bought a new printer ___.",
+       "choices": [
+        "last week",
+        "since",
+        "for",
+        "tomorrow"
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة last week تدل على الماضي البسيط.",
+       "difficulty": "medium",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q011",
+       "question": "The new model ___ released last month.",
+       "choices": [
+        "were",
+        "was",
+        "are",
+        "be"
+       ],
+       "correctIndex": 1,
+       "explanation": "الطراز الجديد أُصدر الشهر الماضي: was released.",
+       "difficulty": "medium",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q012",
+       "question": "Which sentence is correct? (Unit 5 grammar)",
+       "choices": [
+        "I have lived here since ten years.",
+        "I lives here for ten years yesterday.",
+        "I have lived here for ten years.",
+        "I have live here for ten years."
+       ],
+       "correctIndex": 2,
+       "explanation": "مع مدة عشر سنوات نستخدم for مع المضارع التام.",
+       "difficulty": "hard",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q013",
+       "question": "He has been a teacher ___ he graduated in 2010.",
+       "choices": [
+        "for",
+        "from",
+        "until",
+        "since"
+       ],
+       "correctIndex": 3,
+       "explanation": "عبارة since + جملة ماضية تدل على نقطة البداية.",
+       "difficulty": "hard",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q014",
+       "question": "Digital cameras ___ used by millions of people today.",
+       "choices": [
+        "are",
+        "is",
+        "was",
+        "be"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكاميرات الرقمية تُستخدم اليوم، والفاعل جمع: are used.",
+       "difficulty": "hard",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q015",
+       "question": "Have you ever ___ a famous invention?",
+       "choices": [
+        "saw",
+        "seen",
+        "see",
+        "seeing"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد Have you ever يأتي التصريف الثالث: seen.",
+       "difficulty": "hard",
+       "skill": "المضارع التام والماضي البسيط والمبني للمجهول"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q016",
+       "question": "True or false: We use \"since\" with a point in time, like 2015.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، since مع نقطة زمنية محددة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u5-l2-q017",
+       "question": "True or false: We say \"I have lived here since ten years.\"",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، مع المدة نستخدم for ten years.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u5-l3-q001",
+       "question": "A: Since when have you had this laptop? B: ___",
+       "choices": [
+        "For last year of.",
+        "Yesterday tomorrow.",
+        "Since last year.",
+        "I have it since long."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال بـ Since when يُجاب بنقطة بداية.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q002",
+       "question": "A: When did you buy your phone? B: ___",
+       "choices": [
+        "I buy it since 2020.",
+        "I have bought it yesterday.",
+        "Since two months.",
+        "I bought it two months ago."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال بـ When عن الماضي يُجاب بـ ago.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q003",
+       "question": "A: Long time no see! B: ___",
+       "choices": [
+        "Yes! What have you been up to?",
+        "I see you yesterday long.",
+        "Since when no see.",
+        "I am up to the gate."
+       ],
+       "correctIndex": 0,
+       "explanation": "الرد الطبيعي على Long time no see هو السؤال عما فعله.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q004",
+       "question": "A: Is the new model available now? B: ___",
+       "choices": [
+        "Yes, it is a consumer.",
+        "Yes, it hit the market last week.",
+        "No, it is clumsy yesterday.",
+        "It is available since tomorrow."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة hit the market تعني طُرح في الأسواق.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q005",
+       "question": "A: This printer is huge! B: ___",
+       "choices": [
+        "Yes, it is a feature.",
+        "No, it captured a photo.",
+        "Yes, but the new portable one is much smaller.",
+        "It is widespread yesterday."
+       ],
+       "correctIndex": 2,
+       "explanation": "المقارنة بين الطابعة الضخمة والقابلة للحمل.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q006",
+       "question": "A: How long have you known Sara? B: ___",
+       "choices": [
+        "Since five years.",
+        "I know her yesterday.",
+        "Five years ago of.",
+        "For about five years."
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال How long يُجاب بمدة مع for.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q007",
+       "question": "A: He invented a device by accident. B: ___",
+       "choices": [
+        "Really? Some great inventions happen that way.",
+        "Yes, he is a consumer.",
+        "No, it is available.",
+        "Since when accident."
+       ],
+       "correctIndex": 0,
+       "explanation": "عبارة by accident تعني بالصدفة، وبعض الاختراعات تحدث هكذا.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q008",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" What is the passage mainly about?",
+       "choices": [
+        "How to buy a computer",
+        "The history of special effects in movies",
+        "Famous movie actors",
+        "Painting backgrounds at home"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص عن تاريخ المؤثرات الخاصة في الأفلام.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q009",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" What did early directors use for effects?",
+       "choices": [
+        "Digital computers",
+        "Smartphones",
+        "Models and painted backgrounds",
+        "Huge explosions only"
+       ],
+       "correctIndex": 2,
+       "explanation": "استخدم المخرجون الأوائل النماذج والخلفيات المرسومة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q010",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" What did computers make possible?",
+       "choices": [
+        "Painting by hand",
+        "Using simple tricks only",
+        "Stopping movies forever",
+        "Creating huge explosions and imaginary creatures"
+       ],
+       "correctIndex": 3,
+       "explanation": "جعلت الحواسيب إنشاء الانفجارات والمخلوقات الخيالية ممكنًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q011",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" Why are today's effects special?",
+       "choices": [
+        "They look very real",
+        "They are always cheap",
+        "They need no computers",
+        "Viewers hate them"
+       ],
+       "correctIndex": 0,
+       "explanation": "مؤثرات اليوم تبدو حقيقية جدًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q012",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Early films used simple tricks",
+        "Effects are more important than stories",
+        "Digital effects look real",
+        "Computers changed movie effects"
+       ],
+       "correctIndex": 1,
+       "explanation": "النص يقول إن القصص الجيدة أهم من المؤثرات.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q013",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" The writer probably believes that ___.",
+       "choices": [
+        "effects should be banned",
+        "old films were better in every way",
+        "a good story matters most in a film",
+        "computers ruined all movies"
+       ],
+       "correctIndex": 2,
+       "explanation": "يعتقد الكاتب أن القصة الجيدة هي الأهم.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q014",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" In the passage, \"imaginary\" means ___.",
+       "choices": [
+        "very expensive",
+        "easy to touch",
+        "made of wood",
+        "not real; existing only in the mind"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة imaginary تعني خيالي غير حقيقي.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q015",
+       "question": "Read: \"Special effects in movies have changed a lot over the years. In early films, directors used simple tricks, such as models and painted backgrounds. Later, computers made it possible to create huge explosions and imaginary creatures. Today, digital effects look so real that viewers often cannot tell what is real and what is not. However, good stories are still more important than effects.\" The passage presents information ___.",
+       "choices": [
+        "in time order, from past to present",
+        "as a list of opinions only",
+        "with no order at all",
+        "from future to past"
+       ],
+       "correctIndex": 0,
+       "explanation": "المعلومات مرتبة زمنيًا من الماضي إلى الحاضر.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l3-q016",
+       "question": "True or false: \"Long time no see!\" is said when meeting after a long time.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، تُقال عند اللقاء بعد غياب طويل.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u5-l4-q001",
+       "question": "Which sentence is correct? (Key words: have, lived, in)",
+       "choices": [
+        "i have lived in Riyadh since 2015.",
+        "I have lived in Riyadh since 2015.",
+        "I have lived in Riyadh since 2015",
+        "have lived in Riyadh since 2015 I."
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q002",
+       "question": "Which sentence is correct? (Key words: telephone, was, invented)",
+       "choices": [
+        "the telephone was invented long ago.",
+        "The telephone was invented long ago",
+        "The telephone was invented long ago.",
+        "telephone was invented long ago The."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q003",
+       "question": "Which sentence is correct? (Key words: has, just, bought)",
+       "choices": [
+        "she has just bought a new device.",
+        "She has just bought a new device",
+        "has just bought a new device She.",
+        "She has just bought a new device."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q004",
+       "question": "Which sentence is correct? (Key words: cameras, are, used)",
+       "choices": [
+        "Digital cameras are used everywhere today.",
+        "digital cameras are used everywhere today.",
+        "Digital cameras are used everywhere today",
+        "cameras are used everywhere today Digital."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q005",
+       "question": "Choose the correct word order: 2015 / since / Riyadh / in / lived / have / I",
+       "choices": [
+        "2015 since Riyadh in lived have I.",
+        "I have lived in Riyadh since 2015.",
+        "in Riyadh since 2015 I have lived.",
+        "2015 have lived in Riyadh since I."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q006",
+       "question": "Choose the correct word order: ago / long / invented / was / telephone / The",
+       "choices": [
+        "ago long invented was telephone The.",
+        "invented long ago The telephone was.",
+        "The telephone was invented long ago.",
+        "ago telephone was invented long The."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q007",
+       "question": "Choose the correct word order: device / new / a / bought / just / has / She",
+       "choices": [
+        "device new a bought just has She.",
+        "bought a new device She has just.",
+        "device has just bought a new She.",
+        "She has just bought a new device."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q008",
+       "question": "Which word does NOT belong with \"invention\", \"device\" and \"feature\"?",
+       "choices": [
+        "benefit",
+        "invention",
+        "device",
+        "feature"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما benefit فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q009",
+       "question": "Which word does NOT belong with \"microwave oven\", \"printer\" and \"resolution\"?",
+       "choices": [
+        "microwave oven",
+        "attitude",
+        "printer",
+        "resolution"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما attitude فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q010",
+       "question": "Which is the correct spelling of «اختراع»?",
+       "choices": [
+        "invnetion",
+        "invetion",
+        "invention",
+        "invenntion"
+       ],
+       "correctIndex": 2,
+       "explanation": "الإملاء الصحيح لكلمة «اختراع» هو invention.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q011",
+       "question": "Which is the correct spelling of «دقة الصورة»?",
+       "choices": [
+        "resoultion",
+        "resoltion",
+        "resoluution",
+        "resolution"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «دقة الصورة» هو resolution.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q012",
+       "question": "Which is the correct spelling of «واسع الانتشار»?",
+       "choices": [
+        "widespread",
+        "widepsread",
+        "widesread",
+        "widesppread"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإملاء الصحيح لكلمة «واسع الانتشار» هو widespread.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q013",
+       "question": "Which sentence best begins a paragraph about your most important possession?",
+       "choices": [
+        "In conclusion, laptops are useful.",
+        "My most important possession is my laptop.",
+        "Yesterday the printer broke.",
+        "Consumers buy many devices."
+       ],
+       "correctIndex": 1,
+       "explanation": "بداية الفقرة تقدّم أهم ممتلكات الكاتب.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q014",
+       "question": "Which sentence shows how long you have had something?",
+       "choices": [
+        "I bought it for three years yesterday.",
+        "I have it since three years of.",
+        "I have had it for three years.",
+        "I had it tomorrow."
+       ],
+       "correctIndex": 2,
+       "explanation": "عبارة have had it for تدل على مدة الامتلاك.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q015",
+       "question": "True or false: A paragraph about a possession can explain how long you have had it.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، يمكن ذكر مدة امتلاك الشيء في الفقرة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u5-l4-q016",
+       "question": "True or false: The sentence \"i have had it for years.\" is written correctly.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الضمير I يُكتب بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Do You Know Where It Is? (هل تعرف أين يقع؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u6-l1-q001",
+       "question": "What does \"bridge\" mean?",
+       "choices": [
+        "ضاحية",
+        "الترفيه",
+        "مساحة خضراء",
+        "جسر"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة bridge تعني «جسر».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q002",
+       "question": "What does \"commuter\" mean?",
+       "choices": [
+        "مسافر يوميًا للعمل",
+        "مركبة",
+        "معدل الجريمة",
+        "مريح ودافئ"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة commuter تعني «مسافر يوميًا للعمل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q003",
+       "question": "What does \"fare\" mean?",
+       "choices": [
+        "الإسكان",
+        "أجرة النقل",
+        "تكلفة المعيشة",
+        "ضيق"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة fare تعني «أجرة النقل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q004",
+       "question": "What does \"suburb\" mean?",
+       "choices": [
+        "الترفيه",
+        "مساحة خضراء",
+        "ضاحية",
+        "ملوث"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة suburb تعني «ضاحية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q005",
+       "question": "What does \"vehicle\" mean?",
+       "choices": [
+        "معدل الجريمة",
+        "مريح ودافئ",
+        "دقيق في المواعيد",
+        "مركبة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة vehicle تعني «مركبة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q006",
+       "question": "Which word means «الإسكان»?",
+       "choices": [
+        "housing",
+        "cost of living",
+        "narrow",
+        "renovate"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة housing تعني «الإسكان».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q007",
+       "question": "Which word means «الترفيه»?",
+       "choices": [
+        "green area",
+        "recreation",
+        "polluted",
+        "approximately"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة recreation تعني «الترفيه».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q008",
+       "question": "Which word means «معدل الجريمة»?",
+       "choices": [
+        "cozy",
+        "punctual",
+        "crime rate",
+        "bridge"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة crime rate تعني «معدل الجريمة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q009",
+       "question": "Choose the correct word: The ___ over the river connects the two parts of the city.",
+       "choices": [
+        "fare",
+        "suburb",
+        "vehicle",
+        "bridge"
+       ],
+       "correctIndex": 3,
+       "explanation": "الجسر bridge يربط جزأي المدينة فوق النهر.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q010",
+       "question": "Choose the correct word: The bus ___ is only two riyals.",
+       "choices": [
+        "fare",
+        "bridge",
+        "housing",
+        "recreation"
+       ],
+       "correctIndex": 0,
+       "explanation": "أجرة الحافلة fare.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q011",
+       "question": "Choose the correct word: Air in the city center is ___, so many people move to the suburbs.",
+       "choices": [
+        "cozy",
+        "polluted",
+        "punctual",
+        "narrow"
+       ],
+       "correctIndex": 1,
+       "explanation": "الهواء الملوث polluted يدفع الناس للضواحي.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q012",
+       "question": "Choose the correct word: They plan to ___ the old house and make it modern.",
+       "choices": [
+        "pollute",
+        "commute",
+        "renovate",
+        "fare"
+       ],
+       "correctIndex": 2,
+       "explanation": "تجديد البيت القديم هو renovate.",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q013",
+       "question": "A: Excuse me, do you know where the station is? B: ___",
+       "choices": [
+        "Yes, I am a commuter.",
+        "No, it is polluted yesterday.",
+        "It is approximately.",
+        "Yes, it's next to the bridge."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال غير المباشر عن المكان يُجاب بوصف الموقع.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q014",
+       "question": "A: How is life in your suburb? B: ___",
+       "choices": [
+        "It's quiet, but the cost of living is high.",
+        "It is a vehicle.",
+        "Yes, definitely yesterday.",
+        "The only thing is bridge."
+       ],
+       "correctIndex": 0,
+       "explanation": "وصف الحياة في الضاحية: هادئة لكن تكلفة المعيشة مرتفعة.",
+       "difficulty": "easy",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q015",
+       "question": "A: Is the city center better than the suburbs? B: ___",
+       "choices": [
+        "Yes, it is a fare.",
+        "Well, you can't have it all; each has advantages.",
+        "Definitely a bridge.",
+        "It is run down yesterday."
+       ],
+       "correctIndex": 1,
+       "explanation": "عبارة you can't have it all تعني لا يمكن الحصول على كل شيء.",
+       "difficulty": "medium",
+       "skill": "وظائف لغوية"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q016",
+       "question": "True or false: \"bridge\" means «جسر».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، bridge تعني جسر.",
+       "difficulty": "easy",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u6-l1-q017",
+       "question": "True or false: \"fare\" means «ضاحية».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، fare تعني أجرة النقل، والضاحية suburb.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u6-l2-q001",
+       "question": "Riyadh is ___ than my small town.",
+       "choices": [
+        "big",
+        "biggest",
+        "bigger",
+        "more big"
+       ],
+       "correctIndex": 2,
+       "explanation": "المقارنة بين مدينتين تكون بـ bigger than.",
+       "difficulty": "easy",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q002",
+       "question": "This is the ___ building in the city.",
+       "choices": [
+        "taller",
+        "tall",
+        "more tall",
+        "tallest"
+       ],
+       "correctIndex": 3,
+       "explanation": "صيغة التفضيل مع the تكون tallest.",
+       "difficulty": "easy",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q003",
+       "question": "The suburb is ___ than the city center.",
+       "choices": [
+        "quieter",
+        "quiet",
+        "quietest",
+        "quietly"
+       ],
+       "correctIndex": 0,
+       "explanation": "المقارنة بـ quieter than.",
+       "difficulty": "easy",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q004",
+       "question": "My house is as ___ as yours.",
+       "choices": [
+        "bigger",
+        "big",
+        "biggest",
+        "more big"
+       ],
+       "correctIndex": 1,
+       "explanation": "تركيب as...as يأخذ الصفة الأساسية big.",
+       "difficulty": "easy",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q005",
+       "question": "Do you know where the station ___?",
+       "choices": [
+        "is it",
+        "does it",
+        "is",
+        "it is"
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال غير المباشر يأخذ ترتيب الجملة الخبرية: where the station is.",
+       "difficulty": "easy",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q006",
+       "question": "Can you tell me how much the fare ___?",
+       "choices": [
+        "is it",
+        "does it cost",
+        "it is",
+        "is"
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال غير المباشر: how much the fare is.",
+       "difficulty": "easy",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q007",
+       "question": "___ Red Sea is famous for its coral reefs.",
+       "choices": [
+        "The",
+        "A",
+        "An",
+        "No word"
+       ],
+       "correctIndex": 0,
+       "explanation": "أسماء البحار تأخذ أداة التعريف the.",
+       "difficulty": "medium",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q008",
+       "question": "Life in the country is ___ stressful than life in the city.",
+       "choices": [
+        "least",
+        "less",
+        "little",
+        "few"
+       ],
+       "correctIndex": 1,
+       "explanation": "المقارنة بـ less + صفة طويلة.",
+       "difficulty": "medium",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q009",
+       "question": "This road is ___ than that one.",
+       "choices": [
+        "narrow",
+        "narrowest",
+        "narrower",
+        "narrowly"
+       ],
+       "correctIndex": 2,
+       "explanation": "المقارنة بـ narrower than.",
+       "difficulty": "medium",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q010",
+       "question": "He is the ___ punctual student in class.",
+       "choices": [
+        "more",
+        "much",
+        "many",
+        "most"
+       ],
+       "correctIndex": 3,
+       "explanation": "التفضيل مع صفة طويلة يكون بـ the most.",
+       "difficulty": "medium",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q011",
+       "question": "The new park is as beautiful ___ the old one.",
+       "choices": [
+        "as",
+        "than",
+        "of",
+        "to"
+       ],
+       "correctIndex": 0,
+       "explanation": "تركيب as beautiful as للمقارنة المتساوية.",
+       "difficulty": "medium",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q012",
+       "question": "Which sentence is correct? (Unit 6 grammar)",
+       "choices": [
+        "Do you know where is the bank?",
+        "Do you know where the bank is?",
+        "Do you know where the bank is it?",
+        "Do you know where does the bank?"
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال غير المباشر بترتيب خبري: where the bank is.",
+       "difficulty": "hard",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q013",
+       "question": "Jeddah is one of the ___ cities in Saudi Arabia.",
+       "choices": [
+        "larger",
+        "large",
+        "largest",
+        "more large"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد one of the تأتي صيغة التفضيل largest.",
+       "difficulty": "hard",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q014",
+       "question": "The air here is ___ than in the city center.",
+       "choices": [
+        "clean",
+        "cleanest",
+        "cleanly",
+        "cleaner"
+       ],
+       "correctIndex": 3,
+       "explanation": "المقارنة بـ cleaner than.",
+       "difficulty": "hard",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q015",
+       "question": "Could you tell me when the bus ___?",
+       "choices": [
+        "leaves",
+        "does it leave",
+        "leaves it",
+        "it leaves"
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال غير المباشر: when the bus leaves.",
+       "difficulty": "hard",
+       "skill": "المقارنة والتفضيل وas...as والأسئلة غير المباشرة وthe"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q016",
+       "question": "True or false: We use \"the\" with superlatives, like \"the biggest\".",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، صيغة التفضيل تأخذ the.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u6-l2-q017",
+       "question": "True or false: We say \"Do you know where is the bank?\" in correct English.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، السؤال غير المباشر: where the bank is.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u6-l3-q001",
+       "question": "A: Excuse me, can you tell me where the museum is? B: ___",
+       "choices": [
+        "Yes, I am a commuter.",
+        "Yes, it's across from the park.",
+        "No, it is a fare.",
+        "It leaves at six yesterday."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن مكان المتحف يُجاب بموقعه.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q002",
+       "question": "A: How long is the commute to work? B: ___",
+       "choices": [
+        "Twice a week.",
+        "Very punctual.",
+        "Approximately forty minutes.",
+        "A dozen riyals."
+       ],
+       "correctIndex": 2,
+       "explanation": "مدة التنقل اليومي تقريبًا أربعون دقيقة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q003",
+       "question": "A: Is housing expensive in your city? B: ___",
+       "choices": [
+        "Yes, it is a bridge.",
+        "No, it is cozy yesterday.",
+        "It is a green area.",
+        "Yes, the cost of living is quite high."
+       ],
+       "correctIndex": 3,
+       "explanation": "غلاء السكن مرتبط بارتفاع تكلفة المعيشة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q004",
+       "question": "A: Which is quieter, the suburb or the center? B: ___",
+       "choices": [
+        "The suburb is much quieter.",
+        "The suburb is quietest than.",
+        "Both is a vehicle.",
+        "It is approximately quiet."
+       ],
+       "correctIndex": 0,
+       "explanation": "المقارنة الصحيحة: much quieter.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q005",
+       "question": "A: Do you know when the train leaves? B: ___",
+       "choices": [
+        "It is next to the bridge.",
+        "It leaves at seven, and it's usually punctual.",
+        "Yes, I am a commuter.",
+        "The fare is a suburb."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن موعد القطار يُجاب بالوقت.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q006",
+       "question": "A: The old building looks run down. B: ___",
+       "choices": [
+        "Yes, it is a green area.",
+        "No, it is punctual.",
+        "Yes, they plan to renovate it soon.",
+        "It is as big as."
+       ],
+       "correctIndex": 2,
+       "explanation": "المبنى المتهالك run down يحتاج إلى تجديد.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q007",
+       "question": "A: What do you like about your neighborhood? B: ___",
+       "choices": [
+        "The crime rate is high.",
+        "The polluted streets.",
+        "The narrow fare.",
+        "The green areas and the clean air."
+       ],
+       "correctIndex": 3,
+       "explanation": "المساحات الخضراء والهواء النظيف من مزايا الحي.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q008",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" What is the passage mainly about?",
+       "choices": [
+        "The city of Jeddah, the Bride of the Red Sea",
+        "How to build a port",
+        "Famous fountains in the world",
+        "Traditional houses only"
+       ],
+       "correctIndex": 0,
+       "explanation": "النص عن مدينة جدة، عروس البحر الأحمر.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q009",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" Where is Jeddah located?",
+       "choices": [
+        "In the middle of the desert",
+        "On the western coast of Saudi Arabia",
+        "On the eastern coast",
+        "Near the Red Sea mountains only"
+       ],
+       "correctIndex": 1,
+       "explanation": "تقع جدة على الساحل الغربي للسعودية.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q010",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" Why did travelers come to Jeddah in the past?",
+       "choices": [
+        "It had the tallest building",
+        "It was the capital city",
+        "It was an important port for ships and trade",
+        "It had a famous fountain"
+       ],
+       "correctIndex": 2,
+       "explanation": "كانت ميناءً مهمًا للسفن والتجارة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q011",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" What can visitors see in the old town?",
+       "choices": [
+        "Modern airports",
+        "Huge farms",
+        "Snowy streets",
+        "Traditional houses"
+       ],
+       "correctIndex": 3,
+       "explanation": "في البلد القديمة بيوت تقليدية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q012",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" Which statement is NOT true according to the passage?",
+       "choices": [
+        "Jeddah is a small village with no port",
+        "Jeddah has a long corniche",
+        "Traders came by ship",
+        "Visitors walk by the sea in the evening"
+       ],
+       "correctIndex": 0,
+       "explanation": "جدة مدينة ميناء كبيرة، لا قرية صغيرة بلا ميناء.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q013",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" The name \"Bride of the Red Sea\" suggests that Jeddah is ___.",
+       "choices": [
+        "very small",
+        "beautiful and special",
+        "always rainy",
+        "far from the sea"
+       ],
+       "correctIndex": 1,
+       "explanation": "اللقب يوحي بأن جدة جميلة ومميزة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q014",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" In the passage, \"port\" means ___.",
+       "choices": [
+        "a kind of house",
+        "a long road",
+        "a place where ships arrive and leave",
+        "a type of fountain"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة port تعني ميناء ترسو فيه السفن.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q015",
+       "question": "Read: \"Jeddah is often called the Bride of the Red Sea. It is a large port city on the western coast of Saudi Arabia. For centuries, travelers and traders came to Jeddah by ship. Today, the city is famous for its long corniche, modern buildings, and old town with traditional houses. Many visitors enjoy walking by the sea in the evening and watching the famous fountain.\" The writer's attitude toward Jeddah is ___.",
+       "choices": [
+        "negative and angry",
+        "bored",
+        "worried",
+        "positive and admiring"
+       ],
+       "correctIndex": 3,
+       "explanation": "موقف الكاتب إيجابي معجب بالمدينة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l3-q016",
+       "question": "True or false: \"Do you know where...?\" is a polite way to ask for information.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، هذا سؤال مهذب لطلب المعلومات.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "g9-eng-s1-u6-l4-q001",
+       "question": "Which sentence is correct? (Key words: is, larger, than)",
+       "choices": [
+        "Jeddah is larger than my town.",
+        "jeddah is larger than my town.",
+        "Jeddah is larger than my town",
+        "is larger than my town Jeddah."
+       ],
+       "correctIndex": 0,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q002",
+       "question": "Which sentence is correct? (Key words: you, know, where)",
+       "choices": [
+        "do you know where the station is?",
+        "Do you know where the station is?",
+        "Do you know where the station is",
+        "you know where the station is Do?"
+       ],
+       "correctIndex": 1,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q003",
+       "question": "Which sentence is correct? (Key words: suburb, is, quieter)",
+       "choices": [
+        "the suburb is quieter than the center.",
+        "The suburb is quieter than the center",
+        "The suburb is quieter than the center.",
+        "suburb is quieter than the center The."
+       ],
+       "correctIndex": 2,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q004",
+       "question": "Which sentence is correct? (Key words: bridge, is, the)",
+       "choices": [
+        "this bridge is the longest in the city.",
+        "This bridge is the longest in the city",
+        "bridge is the longest in the city This.",
+        "This bridge is the longest in the city."
+       ],
+       "correctIndex": 3,
+       "explanation": "تبدأ الجملة بحرف كبير وتنتهي بنقطة، وترتيب كلماتها صحيح.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q005",
+       "question": "Choose the correct word order: town / my / than / larger / is / Jeddah",
+       "choices": [
+        "Jeddah is larger than my town.",
+        "town my than larger is Jeddah.",
+        "than my town Jeddah is larger.",
+        "town is larger than my Jeddah."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q006",
+       "question": "Choose the correct word order: is / station / the / where / know / you / Do",
+       "choices": [
+        "is station the where know you Do.",
+        "Do you know where the station is?",
+        "where the station is Do you know.",
+        "is you know where the station Do."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q007",
+       "question": "Choose the correct word order: center / the / than / quieter / is / suburb / The",
+       "choices": [
+        "center the than quieter is suburb The.",
+        "quieter than the center The suburb is.",
+        "The suburb is quieter than the center.",
+        "center suburb is quieter than the The."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح للكلمات يكوّن جملة سليمة المعنى.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q008",
+       "question": "Which word does NOT belong with \"bridge\", \"commuter\" and \"fare\"?",
+       "choices": [
+        "bridge",
+        "commuter",
+        "fare",
+        "chopsticks"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما chopsticks فليست منها.",
+       "difficulty": "easy",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q009",
+       "question": "Which word does NOT belong with \"suburb\", \"vehicle\" and \"housing\"?",
+       "choices": [
+        "boarding pass",
+        "suburb",
+        "vehicle",
+        "housing"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمات الثلاث من مفردات الوحدة، أما boarding pass فليست منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q010",
+       "question": "Which is the correct spelling of «مسافر يوميًا للعمل»?",
+       "choices": [
+        "comumter",
+        "commuter",
+        "commter",
+        "commuuter"
+       ],
+       "correctIndex": 1,
+       "explanation": "الإملاء الصحيح لكلمة «مسافر يوميًا للعمل» هو commuter.",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q011",
+       "question": "Which is the correct spelling of «الترفيه»?",
+       "choices": [
+        "recraetion",
+        "recretion",
+        "recreation",
+        "recreaation"
+       ],
+       "correctIndex": 2,
+       "explanation": "الإملاء الصحيح لكلمة «الترفيه» هو recreation.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q012",
+       "question": "Which is the correct spelling of «تقريبًا»?",
+       "choices": [
+        "approixmately",
+        "approxmately",
+        "approxiimately",
+        "approximately"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإملاء الصحيح لكلمة «تقريبًا» هو approximately.",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q013",
+       "question": "Which sentence best begins a paragraph about your city?",
+       "choices": [
+        "My city is known for its beautiful parks and clean streets.",
+        "In conclusion, my city is nice.",
+        "Yesterday I crossed a bridge.",
+        "The fare is two riyals."
+       ],
+       "correctIndex": 0,
+       "explanation": "بداية فقرة عن المدينة تقدّم أبرز مزاياها.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q014",
+       "question": "Which sentence makes a comparison correctly?",
+       "choices": [
+        "Life in the suburb is quietest than the center.",
+        "Life in the suburb is quieter than life in the center.",
+        "Life in the suburb is more quieter than the center.",
+        "Life in the suburb is as quieter than the center."
+       ],
+       "correctIndex": 1,
+       "explanation": "المقارنة الصحيحة بـ quieter than.",
+       "difficulty": "medium",
+       "skill": "كتابة"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q015",
+       "question": "True or false: A paragraph about a city can compare it with other places.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، يمكن مقارنة المدينة بأماكن أخرى في الفقرة.",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      },
+      {
+       "id": "g9-eng-s1-u6-l4-q016",
+       "question": "True or false: The sentence \"jeddah is a large city.\" is written correctly.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، أسماء المدن تبدأ بحرف كبير: Jeddah.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

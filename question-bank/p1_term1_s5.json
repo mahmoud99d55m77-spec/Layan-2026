@@ -1,0 +1,3641 @@
+{
+  "metadata": {
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الأول الابتدائي",
+    "semester": 1,
+    "subject": "اللغة الإنجليزية",
+    "sourceBook": "We Can 1",
+    "totalQuestions": 252
+  },
+  "units": [
+    {
+      "title": "Introduction (المقدمة)",
+      "lessons": [
+        {
+          "title": "Classroom Phrases (عبارات الفصل)",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u0-l1-q001",
+              "question": "The teacher says: \"Please take a ___.\" (sit down)",
+              "choices": [
+                "window",
+                "seat",
+                "pencil",
+                "book"
+              ],
+              "correctIndex": 1,
+              "explanation": "عبارة Please take a seat تعني: تفضّل واجلس.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q002",
+              "question": "Take out your ___. (you write with it)",
+              "choices": [
+                "pencils",
+                "seats",
+                "bags",
+                "windows"
+              ],
+              "correctIndex": 0,
+              "explanation": "Take out your pencils تعني: أخرج أقلامك الرصاص.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q003",
+              "question": "Please open the ___. (you look outside through it)",
+              "choices": [
+                "book",
+                "bag",
+                "seat",
+                "window"
+              ],
+              "correctIndex": 3,
+              "explanation": "Please open the window تعني: من فضلك افتح النافذة.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q004",
+              "question": "Someone helps you. You say: \"___\"",
+              "choices": [
+                "Good-bye.",
+                "Thank you.",
+                "Welcome!",
+                "Okay."
+              ],
+              "correctIndex": 1,
+              "explanation": "عندما يساعدك أحد تقول: Thank you أي شكرًا لك.",
+              "difficulty": "easy",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q005",
+              "question": "Your friend says \"Thank you.\" You say: \"___\"",
+              "choices": [
+                "You're welcome.",
+                "Open the window.",
+                "Take a seat.",
+                "Put your bags away."
+              ],
+              "correctIndex": 0,
+              "explanation": "الرد على Thank you هو You're welcome أي عفوًا.",
+              "difficulty": "medium",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q006",
+              "question": "Put your ___ away. (you carry your books in it)",
+              "choices": [
+                "books",
+                "seats",
+                "pencils",
+                "bags"
+              ],
+              "correctIndex": 3,
+              "explanation": "Put your bags away تعني: ضع حقائبك في مكانها.",
+              "difficulty": "medium",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q007",
+              "question": "Which sentence tells you to sit?",
+              "choices": [
+                "Take out your books.",
+                "Put your bags away.",
+                "Please open the window.",
+                "Please take a seat."
+              ],
+              "correctIndex": 3,
+              "explanation": "Please take a seat تعني: تفضّل واجلس.",
+              "difficulty": "hard",
+              "skill": "عبارات الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q008",
+              "question": "True or false: \"Welcome\" means \"أهلًا وسهلًا\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"Welcome\" تعني \"أهلًا وسهلًا\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q009",
+              "question": "\"Welcome\" means ___.",
+              "choices": [
+                "كتاب",
+                "مقعد",
+                "قلم رصاص",
+                "أهلًا وسهلًا"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"Welcome\" تعني \"أهلًا وسهلًا\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q010",
+              "question": "The word \"bag\" ends with the letter ___.",
+              "choices": [
+                "w",
+                "g",
+                "n",
+                "d"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"bag\" (حقيبة) تنتهي بحرف g.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q011",
+              "question": "The word \"pencil\" ends with the letter ___.",
+              "choices": [
+                "y",
+                "p",
+                "l",
+                "f"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"pencil\" (قلم رصاص) تنتهي بحرف l.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u0-l1-q012",
+              "question": "What does \"book\" mean?",
+              "choices": [
+                "أهلًا وسهلًا",
+                "قلم رصاص",
+                "كتاب",
+                "حقيبة"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"book\" تعني \"كتاب\".",
+              "difficulty": "hard",
+              "skill": "معنى كلمة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 1: My Friends (أصدقائي)",
+      "lessons": [
+        {
+          "title": "Talk Time: Hello! What's Your Name?",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u1-l1-q001",
+              "question": "Hello! What's your name?",
+              "choices": [
+                "I'm fine.",
+                "Good-bye.",
+                "Thank you.",
+                "My name's Sara."
+              ],
+              "correctIndex": 3,
+              "explanation": "السؤال عن الاسم يُجاب عنه بـ My name's ثم الاسم.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q002",
+              "question": "Hi! What's your name?",
+              "choices": [
+                "It's a book.",
+                "My name's Omar.",
+                "See you again.",
+                "I'm seven."
+              ],
+              "correctIndex": 1,
+              "explanation": "نرد على السؤال عن الاسم بذكر اسمنا: My name's Omar.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q003",
+              "question": "My name ___ Labeeb.",
+              "choices": [
+                "be",
+                "am",
+                "are",
+                "is"
+              ],
+              "correctIndex": 3,
+              "explanation": "My name's تعني My name is، فنستخدم is.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q004",
+              "question": "A: What's your name?  B: ___ name's Noura.",
+              "choices": [
+                "They",
+                "My",
+                "He",
+                "You"
+              ],
+              "correctIndex": 1,
+              "explanation": "عند الحديث عن اسمي أقول My name's.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q005",
+              "question": "Which question asks about a name?",
+              "choices": [
+                "How old are you?",
+                "What's this?",
+                "What's your name?",
+                "How are you?"
+              ],
+              "correctIndex": 2,
+              "explanation": "سؤال What's your name? يعني: ما اسمك؟",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q006",
+              "question": "You meet a new friend. You say: \"___!\"",
+              "choices": [
+                "Hello",
+                "Good-bye",
+                "Thank you",
+                "Okay"
+              ],
+              "correctIndex": 0,
+              "explanation": "عند مقابلة صديق نقول Hello أي مرحبًا.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q007",
+              "question": "Which sentence is correct?",
+              "choices": [
+                "My name's Labeeba.",
+                "I name's Labeeba.",
+                "My name are Labeeba.",
+                "Me name's Labeeba."
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة الصحيحة: My name's Labeeba.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q008",
+              "question": "A: Hello, I'm Ali.  B: ___",
+              "choices": [
+                "I'm seven years old.",
+                "It's a pencil.",
+                "Hi, I'm Khalid.",
+                "Good-bye now."
+              ],
+              "correctIndex": 2,
+              "explanation": "نرد التحية ونعرّف بأنفسنا: Hi, I'm Khalid.",
+              "difficulty": "hard",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q009",
+              "question": "True or false: \"Hello\" means \"مرحبًا\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"Hello\" تعني \"مرحبًا\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q010",
+              "question": "\"name\" means ___.",
+              "choices": [
+                "صديق",
+                "معلم",
+                "أهلًا",
+                "اسم"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"name\" تعني \"اسم\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q011",
+              "question": "Count the letters in \"friend\". How many?",
+              "choices": [
+                "8",
+                "6",
+                "7",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"friend\" (صديق) فيها 6 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l1-q012",
+              "question": "How many letters are in the word \"teacher\"?",
+              "choices": [
+                "8",
+                "9",
+                "7",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"teacher\" (معلم) فيها 7 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Sounds: Hello Chant / Good-bye Chant",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u1-l2-q001",
+              "question": "How are you?",
+              "choices": [
+                "My name's Sara.",
+                "I'm fine, thank you.",
+                "I'm seven.",
+                "It's red."
+              ],
+              "correctIndex": 1,
+              "explanation": "سؤال How are you? يعني كيف حالك؟ ونرد: I'm fine, thank you.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q002",
+              "question": "Hello! How are you?",
+              "choices": [
+                "Good-bye.",
+                "My name's Omar.",
+                "I'm fine. And you?",
+                "It's a book."
+              ],
+              "correctIndex": 2,
+              "explanation": "نرد: I'm fine. And you? أي أنا بخير، وأنت؟",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q003",
+              "question": "I'm ___ thank you. (I feel good)",
+              "choices": [
+                "hungry",
+                "seven",
+                "fine",
+                "red"
+              ],
+              "correctIndex": 2,
+              "explanation": "I'm fine تعني: أنا بخير.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q004",
+              "question": "You are leaving school. You say: \"___!\"",
+              "choices": [
+                "Good-bye",
+                "Hello",
+                "Welcome",
+                "Hi"
+              ],
+              "correctIndex": 0,
+              "explanation": "عند المغادرة نقول Good-bye أي إلى اللقاء.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q005",
+              "question": "Good-bye! See you ___.",
+              "choices": [
+                "hello",
+                "again",
+                "name",
+                "fine"
+              ],
+              "correctIndex": 1,
+              "explanation": "See you again تعني: أراك مرة أخرى.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q006",
+              "question": "I'm = I ___",
+              "choices": [
+                "is",
+                "be",
+                "are",
+                "am"
+              ],
+              "correctIndex": 3,
+              "explanation": "I'm هي اختصار I am.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q007",
+              "question": "Which word means the opposite of \"hello\"?",
+              "choices": [
+                "welcome",
+                "good-bye",
+                "fine",
+                "hi"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة good-bye تُقال عند الوداع، عكس التحية hello.",
+              "difficulty": "hard",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q008",
+              "question": "True or false: \"fine\" means \"بخير\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"fine\" تعني \"بخير\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q009",
+              "question": "Which letter does \"good-bye\" start with?",
+              "choices": [
+                "G",
+                "Q",
+                "J",
+                "B"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"good-bye\" (إلى اللقاء) تبدأ بحرف G.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q010",
+              "question": "Choose the correct spelling: \"يرى\"",
+              "choices": [
+                "see",
+                "seee",
+                "ese",
+                "se"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة هي \"see\" وتعني \"يرى\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q011",
+              "question": "\"fine\" finishes with the letter ___.",
+              "choices": [
+                "x",
+                "e",
+                "o",
+                "f"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"fine\" (بخير) تنتهي بحرف e.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u1-l2-q012",
+              "question": "The letters e-y-b---d-o-o-g make which word? (إلى اللقاء)",
+              "choices": [
+                "good-bye",
+                "good-byee",
+                "good-bey",
+                "good-be"
+              ],
+              "correctIndex": 0,
+              "explanation": "ترتيب الحروف يعطي كلمة \"good-bye\" وتعني \"إلى اللقاء\".",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            }
+          ]
+        },
+        {
+          "title": "Words: Colors (الألوان)",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u1-l3-q001",
+              "question": "The sky is ___.",
+              "choices": [
+                "black",
+                "red",
+                "green",
+                "blue"
+              ],
+              "correctIndex": 3,
+              "explanation": "السماء لونها أزرق: blue.",
+              "difficulty": "easy",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q002",
+              "question": "A ripe banana is ___.",
+              "choices": [
+                "blue",
+                "yellow",
+                "purple",
+                "pink"
+              ],
+              "correctIndex": 1,
+              "explanation": "الموز الناضج لونه أصفر: yellow.",
+              "difficulty": "easy",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q003",
+              "question": "Grass is ___.",
+              "choices": [
+                "green",
+                "brown",
+                "orange",
+                "white"
+              ],
+              "correctIndex": 0,
+              "explanation": "العشب لونه أخضر: green.",
+              "difficulty": "easy",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q004",
+              "question": "Snow is ___.",
+              "choices": [
+                "red",
+                "blue",
+                "white",
+                "black"
+              ],
+              "correctIndex": 2,
+              "explanation": "الثلج لونه أبيض: white.",
+              "difficulty": "medium",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q005",
+              "question": "What's this color? (the color of a strawberry)",
+              "choices": [
+                "green",
+                "yellow",
+                "purple",
+                "red"
+              ],
+              "correctIndex": 3,
+              "explanation": "الفراولة لونها أحمر: red.",
+              "difficulty": "medium",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q006",
+              "question": "Which two colors make the rainbow chant start? \"Red and ___ and pink and blue\"",
+              "choices": [
+                "yellow",
+                "black",
+                "brown",
+                "white"
+              ],
+              "correctIndex": 0,
+              "explanation": "في نشيد قوس قزح: Red and yellow and pink and blue.",
+              "difficulty": "hard",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q007",
+              "question": "True or false: \"red\" means \"أحمر\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"red\" تعني \"أحمر\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q008",
+              "question": "Which of these is a color?",
+              "choices": [
+                "orange",
+                "two",
+                "four",
+                "three"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"orange\" تعني \"برتقالي\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q009",
+              "question": "Choose the color word.",
+              "choices": [
+                "green",
+                "six",
+                "five",
+                "four"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"green\" تعني \"أخضر\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q010",
+              "question": "Count the letters in \"blue\". How many?",
+              "choices": [
+                "5",
+                "3",
+                "4",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"blue\" (أزرق) فيها 4 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q011",
+              "question": "How many letters are in the word \"purple\"?",
+              "choices": [
+                "6",
+                "7",
+                "8",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"purple\" (بنفسجي) فيها 6 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l3-q012",
+              "question": "Which word starts with the same letter as \"pink\"?",
+              "choices": [
+                "ten",
+                "parrot",
+                "brown",
+                "five"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمتا \"pink\" و\"parrot\" تبدآن بحرف P.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: Alphabet A to Z — Big Letters",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u1-l4-q001",
+              "question": "Which is the big letter B?",
+              "choices": [
+                "p",
+                "d",
+                "B",
+                "b"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف الكبير هو B.",
+              "difficulty": "easy",
+              "skill": "الحروف الكبيرة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q002",
+              "question": "Which is the big letter D?",
+              "choices": [
+                "d",
+                "q",
+                "b",
+                "D"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحرف الكبير هو D.",
+              "difficulty": "easy",
+              "skill": "الحروف الكبيرة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q003",
+              "question": "Which is the big letter M?",
+              "choices": [
+                "n",
+                "M",
+                "w",
+                "m"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الكبير هو M.",
+              "difficulty": "easy",
+              "skill": "الحروف الكبيرة"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q004",
+              "question": "Which letter comes after C?",
+              "choices": [
+                "F",
+                "D",
+                "B",
+                "E"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد حرف C يأتي حرف D في الأبجدية.",
+              "difficulty": "medium",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q005",
+              "question": "Which letter comes after G?",
+              "choices": [
+                "I",
+                "F",
+                "J",
+                "H"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد حرف G يأتي حرف H في الأبجدية.",
+              "difficulty": "medium",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q006",
+              "question": "Which letter comes after P?",
+              "choices": [
+                "Q",
+                "R",
+                "S",
+                "O"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد حرف P يأتي حرف Q في الأبجدية.",
+              "difficulty": "medium",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q007",
+              "question": "Which letter comes after X?",
+              "choices": [
+                "Y",
+                "V",
+                "Z",
+                "W"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد حرف X يأتي حرف Y في الأبجدية.",
+              "difficulty": "medium",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q008",
+              "question": "Which letter comes before F?",
+              "choices": [
+                "H",
+                "E",
+                "G",
+                "D"
+              ],
+              "correctIndex": 1,
+              "explanation": "قبل حرف F يأتي حرف E.",
+              "difficulty": "medium",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q009",
+              "question": "Which letter is between J and L?",
+              "choices": [
+                "M",
+                "I",
+                "K",
+                "N"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف بين J وL هو K.",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q010",
+              "question": "True or false: Z is the last letter of the alphabet.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، حرف Z هو آخر حروف الأبجدية الإنجليزية.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q011",
+              "question": "\"alphabet\" begins with the letter ___.",
+              "choices": [
+                "I",
+                "A",
+                "B",
+                "P"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"alphabet\" (الأبجدية) تبدأ بحرف A.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u1-l4-q012",
+              "question": "Which meaning matches \"letter\"?",
+              "choices": [
+                "حرف",
+                "الأبجدية",
+                "كبير",
+                "بطاقة الاسم"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"letter\" تعني \"حرف\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: My Body (جسمي)",
+      "lessons": [
+        {
+          "title": "Talk Time: Close Your Eyes",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u2-l1-q001",
+              "question": "Close your ___. (you see with them)",
+              "choices": [
+                "ears",
+                "hands",
+                "eyes",
+                "toes"
+              ],
+              "correctIndex": 2,
+              "explanation": "Close your eyes تعني: أغلق عينيك.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q002",
+              "question": "Open your ___. (you see with them)",
+              "choices": [
+                "knees",
+                "mouth",
+                "nose",
+                "eyes"
+              ],
+              "correctIndex": 3,
+              "explanation": "Open your eyes تعني: افتح عينيك.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q003",
+              "question": "Raise your ___. (put them up)",
+              "choices": [
+                "ears",
+                "toes",
+                "eyes",
+                "hands"
+              ],
+              "correctIndex": 3,
+              "explanation": "Raise your hands تعني: ارفع يديك.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q004",
+              "question": "Clap your ___.",
+              "choices": [
+                "mouth",
+                "hands",
+                "nose",
+                "eyes"
+              ],
+              "correctIndex": 1,
+              "explanation": "Clap your hands تعني: صفّق بيديك.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q005",
+              "question": "Which sentence means the opposite of \"Close your eyes\"?",
+              "choices": [
+                "Raise your hands.",
+                "Clap your hands.",
+                "Close your hands.",
+                "Open your eyes."
+              ],
+              "correctIndex": 3,
+              "explanation": "عكس Close (أغلق) هو Open (افتح).",
+              "difficulty": "medium",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q006",
+              "question": "The teacher wants you to put your hands up. She says: \"___\"",
+              "choices": [
+                "Close your eyes.",
+                "Clap your hands.",
+                "Sit down.",
+                "Raise your hands."
+              ],
+              "correctIndex": 3,
+              "explanation": "رفع اليدين يُقال له: Raise your hands.",
+              "difficulty": "hard",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q007",
+              "question": "True or false: \"eyes\" means \"عيون\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"eyes\" تعني \"عيون\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q008",
+              "question": "\"hands\" means ___.",
+              "choices": [
+                "يغلق",
+                "يرفع",
+                "أيدٍ",
+                "يفتح"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"hands\" تعني \"أيدٍ\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q009",
+              "question": "What does \"close\" mean?",
+              "choices": [
+                "يغلق",
+                "يصفق",
+                "عيون",
+                "يرفع"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"close\" تعني \"يغلق\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q010",
+              "question": "\"open\" means ___.",
+              "choices": [
+                "يفتح",
+                "يغلق",
+                "عيون",
+                "أيدٍ"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"open\" تعني \"يفتح\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q011",
+              "question": "What does \"raise\" mean?",
+              "choices": [
+                "يفتح",
+                "يصفق",
+                "يرفع",
+                "يغلق"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"raise\" تعني \"يرفع\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l1-q012",
+              "question": "Put the letters in order: p-a-l-c  (يصفق)",
+              "choices": [
+                "clapp",
+                "clpa",
+                "clp",
+                "clap"
+              ],
+              "correctIndex": 3,
+              "explanation": "ترتيب الحروف يعطي كلمة \"clap\" وتعني \"يصفق\".",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Sounds: Head, Shoulders, Knees, and Toes",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u2-l2-q001",
+              "question": "I see with my ___.",
+              "choices": [
+                "mouth",
+                "eyes",
+                "ears",
+                "nose"
+              ],
+              "correctIndex": 1,
+              "explanation": "نرى بعيوننا: eyes.",
+              "difficulty": "easy",
+              "skill": "أجزاء الجسم"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q002",
+              "question": "I hear with my ___.",
+              "choices": [
+                "eyes",
+                "knees",
+                "toes",
+                "ears"
+              ],
+              "correctIndex": 3,
+              "explanation": "نسمع بآذاننا: ears.",
+              "difficulty": "easy",
+              "skill": "أجزاء الجسم"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q003",
+              "question": "I smell with my ___.",
+              "choices": [
+                "head",
+                "mouth",
+                "finger",
+                "nose"
+              ],
+              "correctIndex": 3,
+              "explanation": "نشم بأنفنا: nose.",
+              "difficulty": "medium",
+              "skill": "أجزاء الجسم"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q004",
+              "question": "I eat with my ___.",
+              "choices": [
+                "eyes",
+                "ears",
+                "shoulders",
+                "mouth"
+              ],
+              "correctIndex": 3,
+              "explanation": "نأكل بفمنا: mouth.",
+              "difficulty": "medium",
+              "skill": "أجزاء الجسم"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q005",
+              "question": "In the chant: \"Head, shoulders, knees, and ___\"",
+              "choices": [
+                "toes",
+                "ears",
+                "hands",
+                "eyes"
+              ],
+              "correctIndex": 0,
+              "explanation": "النشيد: Head, shoulders, knees, and toes.",
+              "difficulty": "hard",
+              "skill": "أجزاء الجسم"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q006",
+              "question": "True or false: \"head\" means \"رأس\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"head\" تعني \"رأس\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q007",
+              "question": "Which letter does \"head\" start with?",
+              "choices": [
+                "Q",
+                "H",
+                "B",
+                "J"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"head\" (رأس) تبدأ بحرف H.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q008",
+              "question": "\"shoulders\" begins with the letter ___.",
+              "choices": [
+                "S",
+                "R",
+                "K",
+                "D"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"shoulders\" (أكتاف) تبدأ بحرف S.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q009",
+              "question": "The word \"knees\" starts with the letter ___.",
+              "choices": [
+                "K",
+                "F",
+                "N",
+                "U"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"knees\" (ركب) تبدأ بحرف K.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q010",
+              "question": "Choose the correct spelling: \"أصابع القدم\"",
+              "choices": [
+                "toes",
+                "tose",
+                "tos",
+                "toess"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة هي \"toes\" وتعني \"أصابع القدم\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q011",
+              "question": "Which is the correct spelling of the word that means \"عيون\"?",
+              "choices": [
+                "eyse",
+                "eyess",
+                "eys",
+                "eyes"
+              ],
+              "correctIndex": 3,
+              "explanation": "التهجئة الصحيحة هي \"eyes\" وتعني \"عيون\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l2-q012",
+              "question": "Which word starts with the same letter as \"ears\"?",
+              "choices": [
+                "brown",
+                "eight",
+                "five",
+                "head"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمتا \"ears\" و\"eight\" تبدآن بحرف E.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            }
+          ]
+        },
+        {
+          "title": "Words: Classroom Commands (أوامر الفصل)",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u2-l3-q001",
+              "question": "Please ___ up. (get on your feet)",
+              "choices": [
+                "close",
+                "stand",
+                "clap",
+                "sit"
+              ],
+              "correctIndex": 1,
+              "explanation": "Stand up تعني: قف.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q002",
+              "question": "Please ___ down. (take your seat)",
+              "choices": [
+                "sit",
+                "stand",
+                "come",
+                "make"
+              ],
+              "correctIndex": 0,
+              "explanation": "Sit down تعني: اجلس.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q003",
+              "question": "Come to the ___. (the teacher is there)",
+              "choices": [
+                "circle",
+                "front",
+                "line",
+                "seat"
+              ],
+              "correctIndex": 1,
+              "explanation": "Come to the front تعني: تعال إلى الأمام.",
+              "difficulty": "medium",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q004",
+              "question": "Make a ___. (stand one behind the other)",
+              "choices": [
+                "circle",
+                "seat",
+                "front",
+                "line"
+              ],
+              "correctIndex": 3,
+              "explanation": "Make a line تعني: اصنع صفًا.",
+              "difficulty": "medium",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q005",
+              "question": "Make a ___. (stand in a round shape)",
+              "choices": [
+                "seat",
+                "line",
+                "circle",
+                "book"
+              ],
+              "correctIndex": 2,
+              "explanation": "Make a circle تعني: اصنع دائرة.",
+              "difficulty": "medium",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q006",
+              "question": "Go back to your ___.",
+              "choices": [
+                "line",
+                "seat",
+                "circle",
+                "front"
+              ],
+              "correctIndex": 1,
+              "explanation": "Go back to your seat تعني: عد إلى مقعدك.",
+              "difficulty": "easy",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q007",
+              "question": "Which sentence means the opposite of \"Stand up\"?",
+              "choices": [
+                "Sit down.",
+                "Go back to your seat.",
+                "Come to the front.",
+                "Make a line."
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس Stand up (قف) هو Sit down (اجلس).",
+              "difficulty": "hard",
+              "skill": "أوامر الفصل"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q008",
+              "question": "True or false: \"stand up\" means \"يقف\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"stand up\" تعني \"يقف\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q009",
+              "question": "\"sit down\" means ___.",
+              "choices": [
+                "دائرة",
+                "يجلس",
+                "صف",
+                "الأمام"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"sit down\" تعني \"يجلس\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q010",
+              "question": "What does \"circle\" mean?",
+              "choices": [
+                "دائرة",
+                "الأمام",
+                "مقعد",
+                "من فضلك"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"circle\" تعني \"دائرة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q011",
+              "question": "\"front\" means ___.",
+              "choices": [
+                "يقف",
+                "الأمام",
+                "يجلس",
+                "من فضلك"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"front\" تعني \"الأمام\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l3-q012",
+              "question": "What does \"seat\" mean?",
+              "choices": [
+                "يجلس",
+                "دائرة",
+                "مقعد",
+                "صف"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"seat\" تعني \"مقعد\".",
+              "difficulty": "hard",
+              "skill": "معنى كلمة"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: Alphabet a to z — Small Letters",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u2-l4-q001",
+              "question": "The small letter \"a\" matches the big letter ___.",
+              "choices": [
+                "E",
+                "B",
+                "A",
+                "D"
+              ],
+              "correctIndex": 2,
+              "explanation": "الحرف الصغير \"a\" يقابله الحرف الكبير A.",
+              "difficulty": "easy",
+              "skill": "الحروف الصغيرة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q002",
+              "question": "The small letter \"e\" matches the big letter ___.",
+              "choices": [
+                "A",
+                "E",
+                "F",
+                "B"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الصغير \"e\" يقابله الحرف الكبير E.",
+              "difficulty": "easy",
+              "skill": "الحروف الصغيرة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q003",
+              "question": "The small letter \"g\" matches the big letter ___.",
+              "choices": [
+                "C",
+                "G",
+                "Q",
+                "O"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحرف الصغير \"g\" يقابله الحرف الكبير G.",
+              "difficulty": "easy",
+              "skill": "الحروف الصغيرة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q004",
+              "question": "Which is a tall letter?",
+              "choices": [
+                "c",
+                "e",
+                "b",
+                "a"
+              ],
+              "correctIndex": 2,
+              "explanation": "حرف b حرف طويل يرتفع فوق السطر.",
+              "difficulty": "medium",
+              "skill": "أنواع الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q005",
+              "question": "Which is a short letter?",
+              "choices": [
+                "l",
+                "k",
+                "h",
+                "o"
+              ],
+              "correctIndex": 3,
+              "explanation": "حرف o حرف قصير يجلس على السطر.",
+              "difficulty": "medium",
+              "skill": "أنواع الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q006",
+              "question": "Which letter has a tail?",
+              "choices": [
+                "c",
+                "a",
+                "g",
+                "b"
+              ],
+              "correctIndex": 2,
+              "explanation": "حرف g له ذيل ينزل تحت السطر.",
+              "difficulty": "medium",
+              "skill": "أنواع الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q007",
+              "question": "Which of these letters has a tail?",
+              "choices": [
+                "y",
+                "v",
+                "u",
+                "w"
+              ],
+              "correctIndex": 0,
+              "explanation": "حرف y له ذيل ينزل تحت السطر.",
+              "difficulty": "hard",
+              "skill": "أنواع الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q008",
+              "question": "True or false: \"d\" is a small letter.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، \"d\" حرف صغير.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q009",
+              "question": "\"small\" begins with the letter ___.",
+              "choices": [
+                "A",
+                "H",
+                "O",
+                "S"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"small\" (صغير) تبدأ بحرف S.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q010",
+              "question": "The word \"short\" starts with the letter ___.",
+              "choices": [
+                "J",
+                "Q",
+                "S",
+                "C"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"short\" (قصير) تبدأ بحرف S.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q011",
+              "question": "Which is the correct spelling of the word that means \"طويل\"?",
+              "choices": [
+                "tal",
+                "tall",
+                "atll",
+                "talll"
+              ],
+              "correctIndex": 1,
+              "explanation": "التهجئة الصحيحة هي \"tall\" وتعني \"طويل\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u2-l4-q012",
+              "question": "Choose the correct spelling: \"ذيل\"",
+              "choices": [
+                "tail",
+                "tali",
+                "tal",
+                "taill"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة هي \"tail\" وتعني \"ذيل\".",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: My Family (عائلتي)",
+      "lessons": [
+        {
+          "title": "Talk Time: This Is My Brother",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u3-l1-q001",
+              "question": "This is my ___. (a boy in my family)",
+              "choices": [
+                "Mom",
+                "Grandma",
+                "brother",
+                "sister"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأخ في العائلة يُقال له brother.",
+              "difficulty": "easy",
+              "skill": "العائلة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q002",
+              "question": "This is my ___. (a girl in my family)",
+              "choices": [
+                "Grandpa",
+                "brother",
+                "sister",
+                "Dad"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأخت في العائلة يُقال لها sister.",
+              "difficulty": "easy",
+              "skill": "العائلة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q003",
+              "question": "A: This is my friend, Jack.  B: ___",
+              "choices": [
+                "I'm seven.",
+                "It's a book.",
+                "Nice to meet you.",
+                "Good-bye."
+              ],
+              "correctIndex": 2,
+              "explanation": "عند التعرف على شخص نقول: Nice to meet you أي سعيد بلقائك.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q004",
+              "question": "A: Nice to meet you.  B: Nice to meet you, ___.",
+              "choices": [
+                "too",
+                "again",
+                "to",
+                "two"
+              ],
+              "correctIndex": 0,
+              "explanation": "نرد: Nice to meet you, too أي وأنا أيضًا سعيد بلقائك.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q005",
+              "question": "This is my brother, ___. (a boy's name)",
+              "choices": [
+                "Sara",
+                "Jack",
+                "Noura",
+                "Maryam"
+              ],
+              "correctIndex": 1,
+              "explanation": "Jack اسم ولد، فنقول: This is my brother, Jack.",
+              "difficulty": "medium",
+              "skill": "العائلة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q006",
+              "question": "Which sentence introduces your sister?",
+              "choices": [
+                "This is my brother.",
+                "I am my sister.",
+                "My sister is a book.",
+                "This is my sister."
+              ],
+              "correctIndex": 3,
+              "explanation": "لتقديم أختي أقول: This is my sister.",
+              "difficulty": "hard",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q007",
+              "question": "True or false: \"Mom\" means \"أمي\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"Mom\" تعني \"أمي\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q008",
+              "question": "\"Mom\" means ___.",
+              "choices": [
+                "جدتي",
+                "أمي",
+                "أخ",
+                "جدي"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"Mom\" تعني \"أمي\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q009",
+              "question": "What does \"Dad\" mean?",
+              "choices": [
+                "أخ",
+                "عائلة",
+                "أبي",
+                "أخت"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"Dad\" تعني \"أبي\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q010",
+              "question": "Complete the word: Gra_dma  (جدتي)",
+              "choices": [
+                "w",
+                "f",
+                "o",
+                "n"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الكاملة هي \"Grandma\" وتعني \"جدتي\"، والحرف الناقص هو n.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q011",
+              "question": "Complete the word: Gra_dpa  (جدي)",
+              "choices": [
+                "q",
+                "y",
+                "h",
+                "n"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الكاملة هي \"Grandpa\" وتعني \"جدي\"، والحرف الناقص هو n.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l1-q012",
+              "question": "Which word starts with the same letter as \"brother\"?",
+              "choices": [
+                "three",
+                "book",
+                "eight",
+                "knees"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمتا \"brother\" و\"book\" تبدآن بحرف B.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Sounds: Five Little Monkeys",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u3-l2-q001",
+              "question": "How many little monkeys are in the chant?",
+              "choices": [
+                "five",
+                "ten",
+                "three",
+                "four"
+              ],
+              "correctIndex": 0,
+              "explanation": "النشيد عن خمسة قرود صغيرة: Five Little Monkeys.",
+              "difficulty": "easy",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q002",
+              "question": "The monkeys are jumping on the ___.",
+              "choices": [
+                "window",
+                "bed",
+                "book",
+                "seat"
+              ],
+              "correctIndex": 1,
+              "explanation": "القرود تقفز على السرير: bed.",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q003",
+              "question": "Mama calls the ___. (he helps sick people)",
+              "choices": [
+                "teacher",
+                "friend",
+                "brother",
+                "doctor"
+              ],
+              "correctIndex": 3,
+              "explanation": "الطبيب يُقال له doctor.",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q004",
+              "question": "One monkey falls down. Now there are ___ monkeys.",
+              "choices": [
+                "four",
+                "three",
+                "five",
+                "six"
+              ],
+              "correctIndex": 0,
+              "explanation": "خمسة ناقص واحد يساوي أربعة: four.",
+              "difficulty": "hard",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q005",
+              "question": "True or false: \"monkey\" means \"قرد\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"monkey\" تعني \"قرد\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q006",
+              "question": "\"monkey\" means ___.",
+              "choices": [
+                "صغير",
+                "يقفز",
+                "طبيب",
+                "قرد"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"monkey\" تعني \"قرد\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q007",
+              "question": "What does \"bed\" mean?",
+              "choices": [
+                "خمسة",
+                "أمي",
+                "صغير",
+                "سرير"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"bed\" تعني \"سرير\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q008",
+              "question": "\"doctor\" means ___.",
+              "choices": [
+                "أبي",
+                "أمي",
+                "طبيب",
+                "قرد"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"doctor\" تعني \"طبيب\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q009",
+              "question": "The word \"jumping\" ends with the letter ___.",
+              "choices": [
+                "a",
+                "g",
+                "i",
+                "r"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"jumping\" (يقفز) تنتهي بحرف g.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q010",
+              "question": "The word \"little\" ends with the letter ___.",
+              "choices": [
+                "t",
+                "c",
+                "k",
+                "e"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"little\" (صغير) تنتهي بحرف e.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q011",
+              "question": "The word \"five\" ends with the letter ___.",
+              "choices": [
+                "f",
+                "e",
+                "m",
+                "v"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"five\" (خمسة) تنتهي بحرف e.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u3-l2-q012",
+              "question": "Which word starts with the same letter as \"Dad\"?",
+              "choices": [
+                "head",
+                "duck",
+                "six",
+                "ears"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمتا \"Dad\" و\"duck\" تبدآن بحرف D.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            }
+          ]
+        },
+        {
+          "title": "Words: My Family Words",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u3-l3-q001",
+              "question": "My mother's mother is my ___.",
+              "choices": [
+                "Mom",
+                "sister",
+                "Grandpa",
+                "Grandma"
+              ],
+              "correctIndex": 3,
+              "explanation": "أم أمي هي جدتي: Grandma.",
+              "difficulty": "medium",
+              "skill": "العائلة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q002",
+              "question": "My father's father is my ___.",
+              "choices": [
+                "Grandma",
+                "Dad",
+                "Grandpa",
+                "brother"
+              ],
+              "correctIndex": 2,
+              "explanation": "أبو أبي هو جدي: Grandpa.",
+              "difficulty": "medium",
+              "skill": "العائلة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q003",
+              "question": "Mom and Dad and my brother and sister are my ___.",
+              "choices": [
+                "school",
+                "friends",
+                "class",
+                "family"
+              ],
+              "correctIndex": 3,
+              "explanation": "الأم والأب والإخوة هم العائلة: family.",
+              "difficulty": "hard",
+              "skill": "العائلة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q004",
+              "question": "Choose the family word word.",
+              "choices": [
+                "purple",
+                "blue",
+                "green",
+                "Dad"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"Dad\" تعني \"أبي\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q005",
+              "question": "\"Grandma\" means ___.",
+              "choices": [
+                "صديق",
+                "أمي",
+                "جدتي",
+                "عائلة"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"Grandma\" تعني \"جدتي\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q006",
+              "question": "What does \"Grandpa\" mean?",
+              "choices": [
+                "جدتي",
+                "أمي",
+                "أبي",
+                "جدي"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"Grandpa\" تعني \"جدي\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q007",
+              "question": "\"brother\" means ___.",
+              "choices": [
+                "جدتي",
+                "أخ",
+                "جدي",
+                "أخت"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"brother\" تعني \"أخ\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q008",
+              "question": "What does \"sister\" mean?",
+              "choices": [
+                "أخ",
+                "عائلة",
+                "صديق",
+                "أخت"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"sister\" تعني \"أخت\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q009",
+              "question": "\"family\" means ___.",
+              "choices": [
+                "صديق",
+                "أمي",
+                "أبي",
+                "عائلة"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"family\" تعني \"عائلة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q010",
+              "question": "Complete the word: fri_nd  (صديق)",
+              "choices": [
+                "h",
+                "e",
+                "y",
+                "q"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الكاملة هي \"friend\" وتعني \"صديق\"، والحرف الناقص هو e.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q011",
+              "question": "Complete the word: M_m  (أمي)",
+              "choices": [
+                "a",
+                "i",
+                "o",
+                "s"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الكاملة هي \"Mom\" وتعني \"أمي\"، والحرف الناقص هو o.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l3-q012",
+              "question": "Choose the correct spelling: \"أبي\"",
+              "choices": [
+                "dd",
+                "Dad",
+                "dda",
+                "dadd"
+              ],
+              "correctIndex": 1,
+              "explanation": "التهجئة الصحيحة هي \"Dad\" وتعني \"أبي\".",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: Sounds A, B, C, D, E",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u3-l4-q001",
+              "question": "Which word starts with the letter A?",
+              "choices": [
+                "bear",
+                "apple",
+                "cow",
+                "duck"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"apple\" (تفاحة) تبدأ بحرف A.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q002",
+              "question": "Which word starts with the letter B?",
+              "choices": [
+                "cow",
+                "apple",
+                "bear",
+                "duck"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"bear\" (دب) تبدأ بحرف B.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q003",
+              "question": "Which word starts with the letter C?",
+              "choices": [
+                "bear",
+                "cow",
+                "duck",
+                "apple"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"cow\" (بقرة) تبدأ بحرف C.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q004",
+              "question": "Which word starts with the letter D?",
+              "choices": [
+                "apple",
+                "cow",
+                "bear",
+                "duck"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"duck\" (بطة) تبدأ بحرف D.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q005",
+              "question": "Which word starts with the letter E?",
+              "choices": [
+                "egg",
+                "apple",
+                "bear",
+                "cow"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"egg\" (بيضة) تبدأ بحرف E.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q006",
+              "question": "Complete the word: _pple  (تفاحة)",
+              "choices": [
+                "A",
+                "C",
+                "D",
+                "B"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة هي \"apple\" وتبدأ بحرف A.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q007",
+              "question": "Complete the word: _ear  (دب)",
+              "choices": [
+                "C",
+                "A",
+                "B",
+                "D"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة هي \"bear\" وتبدأ بحرف B.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q008",
+              "question": "True or false: \"apple\" means \"تفاحة\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"apple\" تعني \"تفاحة\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q009",
+              "question": "The word \"apple\" ends with the letter ___.",
+              "choices": [
+                "e",
+                "u",
+                "l",
+                "b"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"apple\" (تفاحة) تنتهي بحرف e.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q010",
+              "question": "The word \"bear\" ends with the letter ___.",
+              "choices": [
+                "d",
+                "m",
+                "w",
+                "r"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"bear\" (دب) تنتهي بحرف r.",
+              "difficulty": "medium",
+              "skill": "الحرف الأخير"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q011",
+              "question": "Put the letters in order: w-o-c  (بقرة)",
+              "choices": [
+                "coww",
+                "cw",
+                "cow",
+                "cwo"
+              ],
+              "correctIndex": 2,
+              "explanation": "ترتيب الحروف يعطي كلمة \"cow\" وتعني \"بقرة\".",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u3-l4-q012",
+              "question": "The letters k-c-u-d make which word? (بطة)",
+              "choices": [
+                "duckk",
+                "duk",
+                "dukc",
+                "duck"
+              ],
+              "correctIndex": 3,
+              "explanation": "ترتيب الحروف يعطي كلمة \"duck\" وتعني \"بطة\".",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: How Old Are You? (كم عمرك؟)",
+      "lessons": [
+        {
+          "title": "Talk Time: How Old Are You?",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u4-l1-q001",
+              "question": "How old are you?",
+              "choices": [
+                "It's a book.",
+                "My name's Sara.",
+                "I'm fine.",
+                "I'm seven years old."
+              ],
+              "correctIndex": 3,
+              "explanation": "سؤال How old are you? يعني كم عمرك؟ ونرد بذكر العمر.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q002",
+              "question": "How old are you? (you are 6)",
+              "choices": [
+                "I'm six name.",
+                "I six years.",
+                "I'm six years old.",
+                "My six years old."
+              ],
+              "correctIndex": 2,
+              "explanation": "نقول: I'm six years old أي عمري ست سنوات.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q003",
+              "question": "I'm nine ___ old.",
+              "choices": [
+                "years",
+                "year",
+                "name",
+                "fine"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقول years old بعد رقم العمر.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q004",
+              "question": "Which question asks about age?",
+              "choices": [
+                "What's this?",
+                "How old are you?",
+                "What's your name?",
+                "How are you?"
+              ],
+              "correctIndex": 1,
+              "explanation": "سؤال العمر هو: How old are you?",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q005",
+              "question": "Sara is 8. She says: \"___\"",
+              "choices": [
+                "I'm eight name.",
+                "I am eight book.",
+                "My age eight.",
+                "I'm eight years old."
+              ],
+              "correctIndex": 3,
+              "explanation": "سارة عمرها ثماني سنوات: I'm eight years old.",
+              "difficulty": "hard",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q006",
+              "question": "True or false: \"one\" means \"واحد\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"one\" تعني \"واحد\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q007",
+              "question": "Which of these is a number?",
+              "choices": [
+                "green",
+                "one",
+                "orange",
+                "yellow"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"one\" تعني \"واحد\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q008",
+              "question": "Choose the number word.",
+              "choices": [
+                "purple",
+                "blue",
+                "green",
+                "two"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"two\" تعني \"اثنان\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q009",
+              "question": "Which word does not belong with the others?",
+              "choices": [
+                "seven",
+                "six",
+                "pink",
+                "eight"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمات \"six\" و\"seven\" و\"eight\" من مجموعة واحدة، أما \"pink\" فليست منها.",
+              "difficulty": "medium",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q010",
+              "question": "Choose the correct spelling: \"خمسة\"",
+              "choices": [
+                "fivee",
+                "fie",
+                "fiev",
+                "five"
+              ],
+              "correctIndex": 3,
+              "explanation": "التهجئة الصحيحة هي \"five\" وتعني \"خمسة\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q011",
+              "question": "Find the odd word out.",
+              "choices": [
+                "toes",
+                "three",
+                "four",
+                "five"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمات \"three\" و\"four\" و\"five\" من مجموعة واحدة، أما \"toes\" فليست منها.",
+              "difficulty": "medium",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l1-q012",
+              "question": "What does \"seven\" mean?",
+              "choices": [
+                "سبعة",
+                "تسعة",
+                "ثمانية",
+                "عشرة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"seven\" تعني \"سبعة\".",
+              "difficulty": "hard",
+              "skill": "معنى كلمة"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Sounds: Ten Little Camels — Numbers 1 to 10",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u4-l2-q001",
+              "question": "★ ★ ★  How many stars?",
+              "choices": [
+                "five",
+                "three",
+                "two",
+                "four"
+              ],
+              "correctIndex": 1,
+              "explanation": "عدد النجوم ثلاثة: three.",
+              "difficulty": "easy",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q002",
+              "question": "★ ★ ★ ★ ★ ★  How many stars?",
+              "choices": [
+                "four",
+                "six",
+                "five",
+                "seven"
+              ],
+              "correctIndex": 1,
+              "explanation": "عدد النجوم ستة: six.",
+              "difficulty": "easy",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q003",
+              "question": "What number comes after seven?",
+              "choices": [
+                "six",
+                "eight",
+                "nine",
+                "ten"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد seven (سبعة) يأتي eight (ثمانية).",
+              "difficulty": "medium",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q004",
+              "question": "What number comes before ten?",
+              "choices": [
+                "one",
+                "nine",
+                "seven",
+                "eight"
+              ],
+              "correctIndex": 1,
+              "explanation": "قبل ten (عشرة) يأتي nine (تسعة).",
+              "difficulty": "medium",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q005",
+              "question": "How many little camels are in the chant?",
+              "choices": [
+                "seven",
+                "nine",
+                "ten",
+                "five"
+              ],
+              "correctIndex": 2,
+              "explanation": "النشيد عن عشرة جمال صغيرة: Ten Little Camels.",
+              "difficulty": "easy",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q006",
+              "question": "Two and three make ___.",
+              "choices": [
+                "seven",
+                "six",
+                "five",
+                "four"
+              ],
+              "correctIndex": 2,
+              "explanation": "اثنان وثلاثة يساوي خمسة: five.",
+              "difficulty": "hard",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q007",
+              "question": "Which number is bigger: eight or five?",
+              "choices": [
+                "eight",
+                "they are the same",
+                "one",
+                "five"
+              ],
+              "correctIndex": 0,
+              "explanation": "ثمانية أكبر من خمسة.",
+              "difficulty": "hard",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q008",
+              "question": "What does \"three\" mean?",
+              "choices": [
+                "ثلاثة",
+                "ستة",
+                "خمسة",
+                "سبعة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"three\" تعني \"ثلاثة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q009",
+              "question": "Which word is a number?",
+              "choices": [
+                "white",
+                "pink",
+                "purple",
+                "five"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"five\" تعني \"خمسة\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q010",
+              "question": "\"eight\" means ___.",
+              "choices": [
+                "ثلاثة",
+                "ثمانية",
+                "واحد",
+                "اثنان"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"eight\" تعني \"ثمانية\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q011",
+              "question": "Count the letters in \"nine\". How many?",
+              "choices": [
+                "4",
+                "6",
+                "5",
+                "3"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"nine\" (تسعة) فيها 4 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u4-l2-q012",
+              "question": "How many letters are in the word \"ten\"?",
+              "choices": [
+                "4",
+                "3",
+                "5",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"ten\" (عشرة) فيها 3 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            }
+          ]
+        },
+        {
+          "title": "Words: Shapes (الأشكال)",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u4-l3-q001",
+              "question": "A triangle has ___ sides.",
+              "choices": [
+                "five",
+                "four",
+                "two",
+                "three"
+              ],
+              "correctIndex": 3,
+              "explanation": "المثلث له ثلاثة أضلاع.",
+              "difficulty": "medium",
+              "skill": "أشكال"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q002",
+              "question": "A square has ___ sides.",
+              "choices": [
+                "four",
+                "six",
+                "five",
+                "three"
+              ],
+              "correctIndex": 0,
+              "explanation": "المربع له أربعة أضلاع.",
+              "difficulty": "medium",
+              "skill": "أشكال"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q003",
+              "question": "Which shape is round like a ball?",
+              "choices": [
+                "star",
+                "triangle",
+                "square",
+                "circle"
+              ],
+              "correctIndex": 3,
+              "explanation": "الدائرة شكل مستدير مثل الكرة: circle.",
+              "difficulty": "easy",
+              "skill": "أشكال"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q004",
+              "question": "What's this shape? (it shines in the sky at night)",
+              "choices": [
+                "star",
+                "circle",
+                "diamond",
+                "rectangle"
+              ],
+              "correctIndex": 0,
+              "explanation": "النجمة تلمع في السماء ليلًا: star.",
+              "difficulty": "easy",
+              "skill": "أشكال"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q005",
+              "question": "A rectangle has two long sides and two ___ sides.",
+              "choices": [
+                "big stars",
+                "three",
+                "short",
+                "round"
+              ],
+              "correctIndex": 2,
+              "explanation": "المستطيل له ضلعان طويلان وضلعان قصيران.",
+              "difficulty": "hard",
+              "skill": "أشكال"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q006",
+              "question": "True or false: \"square\" means \"مربع\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"square\" تعني \"مربع\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q007",
+              "question": "Which of these is a shape?",
+              "choices": [
+                "green",
+                "yellow",
+                "orange",
+                "square"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"square\" تعني \"مربع\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q008",
+              "question": "Choose the shape word.",
+              "choices": [
+                "triangle",
+                "purple",
+                "green",
+                "blue"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"triangle\" تعني \"مثلث\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q009",
+              "question": "Which word is a shape?",
+              "choices": [
+                "rectangle",
+                "purple",
+                "pink",
+                "white"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"rectangle\" تعني \"مستطيل\" وهي من كلمات هذا الدرس.",
+              "difficulty": "easy",
+              "skill": "تصنيف كلمات"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q010",
+              "question": "Which word is different from the others?",
+              "choices": [
+                "circle",
+                "black",
+                "rectangle",
+                "triangle"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمات \"triangle\" و\"rectangle\" و\"circle\" من مجموعة واحدة، أما \"black\" فليست منها.",
+              "difficulty": "medium",
+              "skill": "الكلمة المختلفة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q011",
+              "question": "Choose the correct spelling: \"نجمة\"",
+              "choices": [
+                "star",
+                "str",
+                "stra",
+                "starr"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة هي \"star\" وتعني \"نجمة\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l3-q012",
+              "question": "The letters e-r-a-u-q-s make which word? (مربع)",
+              "choices": [
+                "squaree",
+                "square",
+                "squae",
+                "squaer"
+              ],
+              "correctIndex": 1,
+              "explanation": "ترتيب الحروف يعطي كلمة \"square\" وتعني \"مربع\".",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: Sounds F, G, H, I, J",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u4-l4-q001",
+              "question": "Which word starts with the letter F?",
+              "choices": [
+                "hat",
+                "ink",
+                "goat",
+                "fish"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"fish\" (سمكة) تبدأ بحرف F.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q002",
+              "question": "Which word starts with the letter G?",
+              "choices": [
+                "fish",
+                "goat",
+                "ink",
+                "hat"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"goat\" (ماعز) تبدأ بحرف G.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q003",
+              "question": "Which word starts with the letter H?",
+              "choices": [
+                "fish",
+                "hat",
+                "ink",
+                "goat"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"hat\" (قبعة) تبدأ بحرف H.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q004",
+              "question": "Which word starts with the letter I?",
+              "choices": [
+                "hat",
+                "ink",
+                "goat",
+                "fish"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"ink\" (حبر) تبدأ بحرف I.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q005",
+              "question": "Which word starts with the letter J?",
+              "choices": [
+                "jet",
+                "fish",
+                "hat",
+                "goat"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"jet\" (طائرة نفاثة) تبدأ بحرف J.",
+              "difficulty": "easy",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q006",
+              "question": "Complete the word: _ish  (سمكة)",
+              "choices": [
+                "G",
+                "I",
+                "H",
+                "F"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة هي \"fish\" وتبدأ بحرف F.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q007",
+              "question": "Complete the word: _oat  (ماعز)",
+              "choices": [
+                "F",
+                "H",
+                "I",
+                "G"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة هي \"goat\" وتبدأ بحرف G.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q008",
+              "question": "True or false: \"fish\" means \"سمكة\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"fish\" تعني \"سمكة\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q009",
+              "question": "Count the letters in \"fish\". How many?",
+              "choices": [
+                "3",
+                "6",
+                "5",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"fish\" (سمكة) فيها 4 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q010",
+              "question": "How many letters are in the word \"goat\"?",
+              "choices": [
+                "4",
+                "6",
+                "3",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"goat\" (ماعز) فيها 4 حروف.",
+              "difficulty": "medium",
+              "skill": "عدد الحروف"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q011",
+              "question": "Which word starts with the same letter as \"hat\"?",
+              "choices": [
+                "four",
+                "hands",
+                "black",
+                "green"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمتا \"hat\" و\"hands\" تبدآن بحرف H.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u4-l4-q012",
+              "question": "Put the letters in order: t-e-j  (طائرة نفاثة)",
+              "choices": [
+                "jt",
+                "jet",
+                "jte",
+                "jett"
+              ],
+              "correctIndex": 1,
+              "explanation": "ترتيب الحروف يعطي كلمة \"jet\" وتعني \"طائرة نفاثة\".",
+              "difficulty": "hard",
+              "skill": "ترتيب الحروف"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: What's This? What's That? (ما هذا؟ ما ذاك؟)",
+      "lessons": [
+        {
+          "title": "Talk Time: What's This? What's That?",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u5-l1-q001",
+              "question": "What's this? (near you, you write with it)",
+              "choices": [
+                "It's a notebook.",
+                "My name's Sara.",
+                "I'm seven.",
+                "It's a pencil."
+              ],
+              "correctIndex": 3,
+              "explanation": "القلم الرصاص يُقال له pencil.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q002",
+              "question": "What's that? (far from you, you write in it)",
+              "choices": [
+                "It's a notebook.",
+                "I'm fine.",
+                "It's a pencil.",
+                "Good-bye."
+              ],
+              "correctIndex": 0,
+              "explanation": "الدفتر يُقال له notebook، ونستخدم that للبعيد.",
+              "difficulty": "easy",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q003",
+              "question": "This is ___ apple.",
+              "choices": [
+                "a",
+                "am",
+                "is",
+                "an"
+              ],
+              "correctIndex": 3,
+              "explanation": "قبل كلمة تبدأ بصوت متحرك مثل apple نستخدم an.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q004",
+              "question": "That's ___ book.",
+              "choices": [
+                "an",
+                "is",
+                "a",
+                "am"
+              ],
+              "correctIndex": 2,
+              "explanation": "قبل كلمة book نستخدم a.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q005",
+              "question": "Which word do we use for something near us?",
+              "choices": [
+                "that",
+                "this",
+                "he",
+                "they"
+              ],
+              "correctIndex": 1,
+              "explanation": "للشيء القريب نستخدم this.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q006",
+              "question": "True or false: \"pencil\" means \"قلم رصاص\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"pencil\" تعني \"قلم رصاص\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q007",
+              "question": "Which letter does \"pencil\" start with?",
+              "choices": [
+                "B",
+                "P",
+                "I",
+                "Q"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"pencil\" (قلم رصاص) تبدأ بحرف P.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q008",
+              "question": "\"notebook\" begins with the letter ___.",
+              "choices": [
+                "N",
+                "S",
+                "D",
+                "K"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"notebook\" (دفتر) تبدأ بحرف N.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q009",
+              "question": "The word \"book\" starts with the letter ___.",
+              "choices": [
+                "G",
+                "N",
+                "B",
+                "U"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"book\" (كتاب) تبدأ بحرف B.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q010",
+              "question": "Choose the correct spelling: \"قلم حبر\"",
+              "choices": [
+                "pne",
+                "pn",
+                "penn",
+                "pen"
+              ],
+              "correctIndex": 3,
+              "explanation": "التهجئة الصحيحة هي \"pen\" وتعني \"قلم حبر\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q011",
+              "question": "Which is the correct spelling of the word that means \"ممحاة\"?",
+              "choices": [
+                "erasr",
+                "eraser",
+                "eraserr",
+                "erasre"
+              ],
+              "correctIndex": 1,
+              "explanation": "التهجئة الصحيحة هي \"eraser\" وتعني \"ممحاة\".",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l1-q012",
+              "question": "Choose the correct spelling: \"حقيبة\"",
+              "choices": [
+                "bag",
+                "bagg",
+                "bga",
+                "bg"
+              ],
+              "correctIndex": 0,
+              "explanation": "التهجئة الصحيحة هي \"bag\" وتعني \"حقيبة\".",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Sounds: How Old Are They?",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u5-l2-q001",
+              "question": "I ___ seven years old.",
+              "choices": [
+                "am",
+                "are",
+                "is",
+                "be"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع I نستخدم am.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q002",
+              "question": "He ___ ten years old.",
+              "choices": [
+                "are",
+                "is",
+                "am",
+                "be"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع He نستخدم is.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q003",
+              "question": "She ___ nine years old.",
+              "choices": [
+                "are",
+                "am",
+                "is",
+                "be"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع She نستخدم is.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q004",
+              "question": "They ___ ten years old.",
+              "choices": [
+                "is",
+                "are",
+                "am",
+                "be"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع They نستخدم are.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q005",
+              "question": "We ___ friends.",
+              "choices": [
+                "is",
+                "am",
+                "are",
+                "be"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع We نستخدم are.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q006",
+              "question": "You ___ my friend.",
+              "choices": [
+                "am",
+                "are",
+                "is",
+                "be"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع You نستخدم are.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q007",
+              "question": "How old are they? (they are 10)",
+              "choices": [
+                "They ten are.",
+                "They is ten.",
+                "They am ten.",
+                "They are ten."
+              ],
+              "correctIndex": 3,
+              "explanation": "نقول: They are ten.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q008",
+              "question": "True or false: \"I am\" means \"أنا\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، كلمة \"I am\" تعني \"أنا\".",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q009",
+              "question": "\"you are\" means ___.",
+              "choices": [
+                "هو",
+                "أنت",
+                "نحن",
+                "هي"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"you are\" تعني \"أنت\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q010",
+              "question": "What does \"she is\" mean?",
+              "choices": [
+                "هم",
+                "أنا",
+                "نحن",
+                "هي"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"she is\" تعني \"هي\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q011",
+              "question": "\"we are\" means ___.",
+              "choices": [
+                "أنت",
+                "أنا",
+                "نحن",
+                "هو"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"we are\" تعني \"نحن\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l2-q012",
+              "question": "What does \"you are\" mean?",
+              "choices": [
+                "أنت",
+                "نحن",
+                "هي",
+                "هم"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"you are\" تعني \"أنت\".",
+              "difficulty": "hard",
+              "skill": "معنى كلمة"
+            }
+          ]
+        },
+        {
+          "title": "Words: Colors Review — What Color Is It?",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u5-l3-q001",
+              "question": "What color is it? (the color of the sun)",
+              "choices": [
+                "yellow",
+                "blue",
+                "black",
+                "purple"
+              ],
+              "correctIndex": 0,
+              "explanation": "الشمس لونها أصفر: yellow.",
+              "difficulty": "easy",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q002",
+              "question": "Is it purple? (it is purple)",
+              "choices": [
+                "Yes, it is.",
+                "I'm fine.",
+                "No, it isn't.",
+                "Yes, they are."
+              ],
+              "correctIndex": 0,
+              "explanation": "إذا كان اللون بنفسجيًا نرد: Yes, it is.",
+              "difficulty": "medium",
+              "skill": "محادثة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q003",
+              "question": "Are they green? (they are green)",
+              "choices": [
+                "Yes, they are.",
+                "It's green book.",
+                "Yes, it is.",
+                "No, they aren't."
+              ],
+              "correctIndex": 0,
+              "explanation": "مع they نرد: Yes, they are.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q004",
+              "question": "What color are they? (the leaves)",
+              "choices": [
+                "They are green.",
+                "Green they book.",
+                "It is green.",
+                "They is green."
+              ],
+              "correctIndex": 0,
+              "explanation": "أوراق الشجر خضراء: They are green.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q005",
+              "question": "Which color is the opposite of white?",
+              "choices": [
+                "black",
+                "pink",
+                "red",
+                "orange"
+              ],
+              "correctIndex": 0,
+              "explanation": "عكس الأبيض هو الأسود: black.",
+              "difficulty": "medium",
+              "skill": "ألوان"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q006",
+              "question": "Which letter does \"red\" start with?",
+              "choices": [
+                "I",
+                "R",
+                "B",
+                "P"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"red\" (أحمر) تبدأ بحرف R.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q007",
+              "question": "\"orange\" begins with the letter ___.",
+              "choices": [
+                "K",
+                "D",
+                "S",
+                "O"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"orange\" (برتقالي) تبدأ بحرف O.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q008",
+              "question": "The word \"yellow\" starts with the letter ___.",
+              "choices": [
+                "T",
+                "Y",
+                "M",
+                "F"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"yellow\" (أصفر) تبدأ بحرف Y.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q009",
+              "question": "Which letter does \"green\" start with?",
+              "choices": [
+                "P",
+                "I",
+                "G",
+                "W"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"green\" (أخضر) تبدأ بحرف G.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q010",
+              "question": "\"blue\" begins with the letter ___.",
+              "choices": [
+                "R",
+                "B",
+                "Y",
+                "K"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"blue\" (أزرق) تبدأ بحرف B.",
+              "difficulty": "easy",
+              "skill": "الحرف الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q011",
+              "question": "Choose the correct spelling: \"بنفسجي\"",
+              "choices": [
+                "purpe",
+                "purplee",
+                "purple",
+                "purpel"
+              ],
+              "correctIndex": 2,
+              "explanation": "التهجئة الصحيحة هي \"purple\" وتعني \"بنفسجي\".",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l3-q012",
+              "question": "\"pink\" and which word begin with the same letter?",
+              "choices": [
+                "ten",
+                "five",
+                "purple",
+                "eyes"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمتا \"pink\" و\"purple\" تبدآن بحرف P.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: Revision A to J",
+          "questions": [
+            {
+              "id": "g1-eng-s1-u5-l4-q001",
+              "question": "Which two words start with letters that come one after the other: C and D?",
+              "choices": [
+                "fish and hat",
+                "apple and cow",
+                "egg and goat",
+                "cow and duck"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة cow تبدأ بـ C وكلمة duck تبدأ بـ D، وهما متتاليان.",
+              "difficulty": "hard",
+              "skill": "الصوت الأول"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q002",
+              "question": "\"bear\" means ___.",
+              "choices": [
+                "بيضة",
+                "بقرة",
+                "بطة",
+                "دب"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"bear\" تعني \"دب\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q003",
+              "question": "What does \"duck\" mean?",
+              "choices": [
+                "بيضة",
+                "سمكة",
+                "بطة",
+                "ماعز"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"duck\" تعني \"بطة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q004",
+              "question": "\"fish\" means ___.",
+              "choices": [
+                "سمكة",
+                "قبعة",
+                "حبر",
+                "ماعز"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"fish\" تعني \"سمكة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q005",
+              "question": "What does \"hat\" mean?",
+              "choices": [
+                "تفاحة",
+                "قبعة",
+                "طائرة نفاثة",
+                "حبر"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"hat\" تعني \"قبعة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q006",
+              "question": "\"jet\" means ___.",
+              "choices": [
+                "دب",
+                "بقرة",
+                "طائرة نفاثة",
+                "تفاحة"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة \"jet\" تعني \"طائرة نفاثة\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q007",
+              "question": "What does \"bear\" mean?",
+              "choices": [
+                "بطة",
+                "دب",
+                "سمكة",
+                "بيضة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة \"bear\" تعني \"دب\".",
+              "difficulty": "easy",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q008",
+              "question": "\"cow\" means ___.",
+              "choices": [
+                "ماعز",
+                "قبعة",
+                "سمكة",
+                "بقرة"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة \"cow\" تعني \"بقرة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q009",
+              "question": "Complete the word: e_g  (بيضة)",
+              "choices": [
+                "s",
+                "a",
+                "j",
+                "g"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الكاملة هي \"egg\" وتعني \"بيضة\"، والحرف الناقص هو g.",
+              "difficulty": "medium",
+              "skill": "إكمال كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q010",
+              "question": "What does \"fish\" mean?",
+              "choices": [
+                "سمكة",
+                "بقرة",
+                "بطة",
+                "دب"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"fish\" تعني \"سمكة\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q011",
+              "question": "\"goat\" means ___.",
+              "choices": [
+                "ماعز",
+                "سمكة",
+                "بيضة",
+                "بطة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة \"goat\" تعني \"ماعز\".",
+              "difficulty": "medium",
+              "skill": "معنى كلمة"
+            },
+            {
+              "id": "g1-eng-s1-u5-l4-q012",
+              "question": "Which is the correct spelling of the word that means \"تفاحة\"?",
+              "choices": [
+                "applee",
+                "appel",
+                "appe",
+                "apple"
+              ],
+              "correctIndex": 3,
+              "explanation": "التهجئة الصحيحة هي \"apple\" وتعني \"تفاحة\".",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

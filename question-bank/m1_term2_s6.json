@@ -1,0 +1,5748 @@
+{
+ "metadata": {
+  "stage": "المرحلة المتوسطة",
+  "grade": "الصف الأول المتوسط",
+  "semester": 2,
+  "subject": "اللغة الإنجليزية",
+  "sourceBook": "Super Goal 1",
+  "totalQuestions": 400
+ },
+ "units": [
+  {
+   "title": "Unit 9: What Do You Do? (ما مهنتك؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u9-l1-q001",
+       "question": "What does \"doctor\" mean?",
+       "choices": [
+        "طبيب",
+        "مضيف طيران",
+        "ممرض",
+        "لاعب تنس"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة doctor تعني «طبيب».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q002",
+       "question": "What does \"teacher\" mean?",
+       "choices": [
+        "سائق حافلة",
+        "معلم",
+        "محامٍ",
+        "عيادة"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة teacher تعني «معلم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q003",
+       "question": "What does \"chef\" mean?",
+       "choices": [
+        "بائع",
+        "نجار",
+        "طاهٍ محترف",
+        "وظيفة الأحلام"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة chef تعني «طاهٍ محترف».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q004",
+       "question": "What does \"architect\" mean?",
+       "choices": [
+        "مراسل صحفي",
+        "مصمم",
+        "طبيب",
+        "مهندس معماري"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة architect تعني «مهندس معماري».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q005",
+       "question": "What does \"mechanic\" mean?",
+       "choices": [
+        "ميكانيكي",
+        "ممرض",
+        "لاعب تنس",
+        "معلم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة mechanic تعني «ميكانيكي».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q006",
+       "question": "Which word means «مضيف طيران»?",
+       "choices": [
+        "lawyer",
+        "flight attendant",
+        "clinic",
+        "chef"
+       ],
+       "correctIndex": 1,
+       "explanation": "«مضيف طيران» بالإنجليزية هي flight attendant.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q007",
+       "question": "Which word means «سائق حافلة»?",
+       "choices": [
+        "carpenter",
+        "dream job",
+        "bus driver",
+        "architect"
+       ],
+       "correctIndex": 2,
+       "explanation": "«سائق حافلة» بالإنجليزية هي bus driver.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q008",
+       "question": "Which word means «بائع»?",
+       "choices": [
+        "designer",
+        "doctor",
+        "mechanic",
+        "salesperson"
+       ],
+       "correctIndex": 3,
+       "explanation": "«بائع» بالإنجليزية هي salesperson.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q009",
+       "question": "Which word means «مراسل صحفي»?",
+       "choices": [
+        "reporter",
+        "tennis player",
+        "teacher",
+        "flight attendant"
+       ],
+       "correctIndex": 0,
+       "explanation": "«مراسل صحفي» بالإنجليزية هي reporter.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q010",
+       "question": "Choose the correct word: A ___ helps the doctor and the patients.",
+       "choices": [
+        "tennis player",
+        "nurse",
+        "teacher",
+        "flight attendant"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي nurse وتعني «ممرض».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q011",
+       "question": "Choose the correct word: A ___ studies law and helps people in court.",
+       "choices": [
+        "clinic",
+        "chef",
+        "lawyer",
+        "bus driver"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة الصحيحة هي lawyer وتعني «محامٍ».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q012",
+       "question": "Choose the correct word: A ___ builds things with wood.",
+       "choices": [
+        "dream job",
+        "architect",
+        "salesperson",
+        "carpenter"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي carpenter وتعني «نجار».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u9-l1-q013",
+       "question": "True or false: \"designer\" means «مصمم».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، designer تعني «مصمم».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u9-l2-q001",
+       "question": "He ___ in a clinic.",
+       "choices": [
+        "work",
+        "works",
+        "working",
+        "workes"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع he في المضارع البسيط نضيف s للفعل.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q002",
+       "question": "They ___ football every Friday.",
+       "choices": [
+        "plays",
+        "playing",
+        "play",
+        "plaies"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع they يبقى الفعل بلا s.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q003",
+       "question": "What ___ she do? — She's a nurse.",
+       "choices": [
+        "do",
+        "is do",
+        "does do",
+        "does"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال المضارع البسيط مع she يبدأ بـ What does.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q004",
+       "question": "What do you want to be? — I want to be ___.",
+       "choices": [
+        "a teacher",
+        "teacher",
+        "teach",
+        "teaching job"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد be نذكر المهنة مع a/an.",
+       "difficulty": "easy",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q005",
+       "question": "She ___ shoes in a store.",
+       "choices": [
+        "sell",
+        "sells",
+        "selling",
+        "selles"
+       ],
+       "correctIndex": 1,
+       "explanation": "مع she نضيف s للفعل sell.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q006",
+       "question": "He ___ for a newspaper.",
+       "choices": [
+        "write",
+        "writing",
+        "writes",
+        "writies"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع he نضيف s للفعل write.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q007",
+       "question": "Why do you want to be a doctor? — ___ I want to help sick people.",
+       "choices": [
+        "So",
+        "But",
+        "Or",
+        "Because"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإجابة عن Why تبدأ بـ Because.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q008",
+       "question": "He likes cars, ___ he wants to be a mechanic.",
+       "choices": [
+        "so",
+        "because",
+        "but",
+        "or"
+       ],
+       "correctIndex": 0,
+       "explanation": "النتيجة تُربط بـ so.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q009",
+       "question": "She is studying law ___ she wants to be a lawyer.",
+       "choices": [
+        "so",
+        "because",
+        "but",
+        "or"
+       ],
+       "correctIndex": 1,
+       "explanation": "السبب يُربط بـ because.",
+       "difficulty": "medium",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q010",
+       "question": "My uncle ___ a bus every day.",
+       "choices": [
+        "drive",
+        "driving",
+        "drives",
+        "drivies"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع المفرد الغائب نضيف s للفعل drive.",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q011",
+       "question": "What does \"What do you do?\" mean?",
+       "choices": [
+        "What are you doing now?",
+        "Where do you live?",
+        "How old are you?",
+        "What's your job?"
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال يعني: ما مهنتك؟",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q012",
+       "question": "Which sentence is correct? (Unit 9)",
+       "choices": [
+        "She works for an airline.",
+        "She work for an airline.",
+        "She working for an airline.",
+        "She works for airline an."
+       ],
+       "correctIndex": 0,
+       "explanation": "مع she نضيف s: She works.",
+       "difficulty": "hard",
+       "skill": "المضارع البسيط وwhy/because"
+      },
+      {
+       "id": "m1-eng-s2-u9-l2-q013",
+       "question": "True or false: With \"he\" in the simple present, we add -s to the verb.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، مع he/she/it نضيف s للفعل في المضارع البسيط.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u9-l3-q001",
+       "question": "A: What do you do? B: ___",
+       "choices": [
+        "I'm fine.",
+        "I do homework now.",
+        "I'm a reporter.",
+        "Yes, I do."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن المهنة يُجاب عنه بذكرها.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q002",
+       "question": "A: What does your father do? B: ___",
+       "choices": [
+        "He's fine.",
+        "He does doctor.",
+        "Yes, he does.",
+        "He's a doctor."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن مهنة الأب يُجاب عنه بذكرها.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q003",
+       "question": "A: Why do you want to be a chef? B: ___",
+       "choices": [
+        "Because I like to cook.",
+        "So I cook because.",
+        "Yes, I want chef.",
+        "Because chef I am."
+       ],
+       "correctIndex": 0,
+       "explanation": "الإجابة عن Why تبدأ بـ Because.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q004",
+       "question": "A: Where does she work? B: ___",
+       "choices": [
+        "She is work hospital.",
+        "She works in a hospital.",
+        "Yes, she works.",
+        "She work in hospital she."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن مكان العمل يُجاب عنه بالمكان.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q005",
+       "question": "A: Do you like your job? B: ___",
+       "choices": [
+        "Yes, I am job.",
+        "No, I doesn't.",
+        "Yes, I love it.",
+        "It's a job like yes."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن الإعجاب بالوظيفة يُجاب عنه بـ Yes/No مع do.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q006",
+       "question": "A: What do you want to be in the future? B: ___",
+       "choices": [
+        "I am architect future.",
+        "Yes, I want.",
+        "I want be architect me.",
+        "I want to be an architect."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن مهنة المستقبل يُجاب عنه بـ I want to be...",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q007",
+       "question": "Read: \"Adnan and Majid are fourteen years old. Adnan is interested in technology and gadgets, so he wants to become a high-tech designer. Majid loves sports and tennis. He wants to become a famous tennis player. Both boys study hard because they want to follow their dreams.\" How old are Adnan and Majid?",
+       "choices": [
+        "Fourteen",
+        "Thirteen",
+        "Fifteen",
+        "Sixteen"
+       ],
+       "correctIndex": 0,
+       "explanation": "عمر عدنان وماجد أربع عشرة سنة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q008",
+       "question": "Read: \"Adnan and Majid are fourteen years old. Adnan is interested in technology and gadgets, so he wants to become a high-tech designer. Majid loves sports and tennis. He wants to become a famous tennis player. Both boys study hard because they want to follow their dreams.\" What is Adnan interested in?",
+       "choices": [
+        "Tennis",
+        "Technology and gadgets",
+        "Cooking",
+        "Cars"
+       ],
+       "correctIndex": 1,
+       "explanation": "عدنان مهتم بالتقنية والأجهزة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q009",
+       "question": "Read: \"Adnan and Majid are fourteen years old. Adnan is interested in technology and gadgets, so he wants to become a high-tech designer. Majid loves sports and tennis. He wants to become a famous tennis player. Both boys study hard because they want to follow their dreams.\" What does Majid want to become?",
+       "choices": [
+        "A designer",
+        "A doctor",
+        "A famous tennis player",
+        "A teacher"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماجد يريد أن يصبح لاعب تنس مشهورًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q010",
+       "question": "Read: \"Adnan and Majid are fourteen years old. Adnan is interested in technology and gadgets, so he wants to become a high-tech designer. Majid loves sports and tennis. He wants to become a famous tennis player. Both boys study hard because they want to follow their dreams.\" Why do the boys study hard?",
+       "choices": [
+        "Because they are tired",
+        "Because school is closed",
+        "Because they like gadgets",
+        "Because they want to follow their dreams"
+       ],
+       "correctIndex": 3,
+       "explanation": "الولدان يدرسان بجد لتحقيق أحلامهما.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q011",
+       "question": "Read: \"Adnan and Majid are fourteen years old. Adnan is interested in technology and gadgets, so he wants to become a high-tech designer. Majid loves sports and tennis. He wants to become a famous tennis player. Both boys study hard because they want to follow their dreams.\" What does Adnan want to design?",
+       "choices": [
+        "High-tech gadgets",
+        "Houses",
+        "Clothes",
+        "Cars"
+       ],
+       "correctIndex": 0,
+       "explanation": "عدنان يريد تصميم أجهزة تقنية حديثة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l3-q012",
+       "question": "True or false: \"What do you do?\" — \"I'm a reporter.\" is a correct reply.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الرد المناسب هو: I'm a reporter.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u9-l4-q001",
+       "question": "Which sentence is correct? (Key words: adnan, majid, fourteen)",
+       "choices": [
+        "adnan and Majid are fourteen years old.",
+        "Adnan and Majid are fourteen years old",
+        "Adnan and Majid are fourteen years old.",
+        "and Adnan Majid are fourteen years old."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q002",
+       "question": "Which sentence is correct? (Key words: adnan, interested, technology)",
+       "choices": [
+        "adnan is interested in technology and gadgets, so he wants to become a high-tech designer.",
+        "Adnan is interested in technology and gadgets, so he wants to become a high-tech designer",
+        "is Adnan interested in technology and gadgets, so he wants to become a high-tech designer.",
+        "Adnan is interested in technology and gadgets, so he wants to become a high-tech designer."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q003",
+       "question": "Which sentence is correct? (Key words: majid, loves, sports)",
+       "choices": [
+        "Majid loves sports and tennis.",
+        "majid loves sports and tennis.",
+        "Majid loves sports and tennis",
+        "loves Majid sports and tennis."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q004",
+       "question": "Which sentence is correct? (Key words: wants, become, famous)",
+       "choices": [
+        "he wants to become a famous tennis player.",
+        "He wants to become a famous tennis player.",
+        "He wants to become a famous tennis player",
+        "wants He to become a famous tennis player."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q005",
+       "question": "Choose the correct word order: designer / high-tech / a / become / to / wants / he / so / gadgets, / and / technology / in / interested / is / Adnan",
+       "choices": [
+        "designer high-tech a become to wants he so gadgets, and technology in interested is Adnan.",
+        "is interested in technology and gadgets, so he wants to become a high-tech designer Adnan.",
+        "Adnan is interested in technology and gadgets, so he wants to become a high-tech designer.",
+        "so he wants to become a high-tech designer Adnan is interested in technology and gadgets,."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q006",
+       "question": "Choose the correct word order: tennis / and / sports / loves / Majid",
+       "choices": [
+        "tennis and sports loves Majid.",
+        "loves sports and tennis Majid.",
+        "sports and tennis Majid loves.",
+        "Majid loves sports and tennis."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q007",
+       "question": "Choose the correct word order: player / tennis / famous / a / become / to / wants / He",
+       "choices": [
+        "He wants to become a famous tennis player.",
+        "player tennis famous a become to wants He.",
+        "wants to become a famous tennis player He.",
+        "a famous tennis player He wants to become."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q008",
+       "question": "Which word does NOT belong with \"doctor\", \"teacher\" and \"chef\"?",
+       "choices": [
+        "doctor",
+        "gym",
+        "teacher",
+        "chef"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة gym ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q009",
+       "question": "Which word does NOT belong with \"architect\", \"mechanic\" and \"flight attendant\"?",
+       "choices": [
+        "architect",
+        "mechanic",
+        "balcony",
+        "flight attendant"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة balcony ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q010",
+       "question": "Which is the correct spelling of «طبيب»?",
+       "choices": [
+        "dotcor",
+        "dctor",
+        "docctor",
+        "doctor"
+       ],
+       "correctIndex": 3,
+       "explanation": "التهجئة الصحيحة هي doctor وتعني «طبيب».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q011",
+       "question": "Which is the correct spelling of «معلم»?",
+       "choices": [
+        "teacher",
+        "tecaher",
+        "tacher",
+        "teaacher"
+       ],
+       "correctIndex": 0,
+       "explanation": "التهجئة الصحيحة هي teacher وتعني «معلم».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u9-l4-q012",
+       "question": "True or false: The sentence \"Adnan and Majid are fourteen years old.\" begins with a capital letter.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الجملة تبدأ بحرف كبير كما يجب في الكتابة.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 10: What's School Like? (كيف هي المدرسة؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u10-l1-q001",
+       "question": "What does \"math\" mean?",
+       "choices": [
+        "التربية البدنية",
+        "مثير للاهتمام",
+        "الرياضيات",
+        "طويل القامة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة math تعني «الرياضيات».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q002",
+       "question": "What does \"science\" mean?",
+       "choices": [
+        "علم الحاسب",
+        "ممل",
+        "ودود",
+        "العلوم"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة science تعني «العلوم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q003",
+       "question": "What does \"history\" mean?",
+       "choices": [
+        "التاريخ",
+        "الصحة",
+        "صعب",
+        "صارم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة history تعني «التاريخ».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q004",
+       "question": "What does \"geography\" mean?",
+       "choices": [
+        "مادة دراسية",
+        "الجغرافيا",
+        "سهل",
+        "الرياضيات"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة geography تعني «الجغرافيا».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q005",
+       "question": "What does \"art\" mean?",
+       "choices": [
+        "مثير للاهتمام",
+        "طويل القامة",
+        "الفن / الرسم",
+        "العلوم"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة art تعني «الفن / الرسم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q006",
+       "question": "Which word means «التربية البدنية»?",
+       "choices": [
+        "boring",
+        "friendly",
+        "history",
+        "physical education"
+       ],
+       "correctIndex": 3,
+       "explanation": "«التربية البدنية» بالإنجليزية هي physical education.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q007",
+       "question": "Which word means «علم الحاسب»?",
+       "choices": [
+        "computer science",
+        "difficult",
+        "strict",
+        "geography"
+       ],
+       "correctIndex": 0,
+       "explanation": "«علم الحاسب» بالإنجليزية هي computer science.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q008",
+       "question": "Which word means «الصحة»?",
+       "choices": [
+        "easy",
+        "health",
+        "math",
+        "art"
+       ],
+       "correctIndex": 1,
+       "explanation": "«الصحة» بالإنجليزية هي health.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q009",
+       "question": "Which word means «مادة دراسية»?",
+       "choices": [
+        "tall",
+        "science",
+        "subject",
+        "physical education"
+       ],
+       "correctIndex": 2,
+       "explanation": "«مادة دراسية» بالإنجليزية هي subject.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q010",
+       "question": "Choose the correct word: History is ___; I like stories about the past.",
+       "choices": [
+        "tall",
+        "science",
+        "physical education",
+        "interesting"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي interesting وتعني «مثير للاهتمام».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q011",
+       "question": "Choose the correct word: The long lesson is ___; students feel sleepy.",
+       "choices": [
+        "boring",
+        "friendly",
+        "history",
+        "computer science"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة الصحيحة هي boring وتعني «ممل».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q012",
+       "question": "Choose the correct word: This math problem is ___; I need help.",
+       "choices": [
+        "strict",
+        "difficult",
+        "geography",
+        "health"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي difficult وتعني «صعب».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u10-l1-q013",
+       "question": "True or false: \"easy\" means «ودود».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، easy تعني «سهل» وليس «ودود».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u10-l2-q001",
+       "question": "English is an ___ subject.",
+       "choices": [
+        "interest",
+        "interested subject",
+        "interestingly",
+        "interesting"
+       ],
+       "correctIndex": 3,
+       "explanation": "الصفة قبل الاسم: interesting subject.",
+       "difficulty": "easy",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q002",
+       "question": "She is a ___ student. (tall)",
+       "choices": [
+        "tall",
+        "tally",
+        "tallness",
+        "talled"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصفة تصف الاسم ولا تتغير صيغتها.",
+       "difficulty": "easy",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q003",
+       "question": "Ali is ___ tall. (very)",
+       "choices": [
+        "very much tall",
+        "very",
+        "many",
+        "more tall very"
+       ],
+       "correctIndex": 1,
+       "explanation": "المكثف very يأتي قبل الصفة.",
+       "difficulty": "easy",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q004",
+       "question": "Science is ___ interesting. (really)",
+       "choices": [
+        "real",
+        "really much",
+        "really",
+        "more really"
+       ],
+       "correctIndex": 2,
+       "explanation": "المكثف really يأتي قبل الصفة.",
+       "difficulty": "easy",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q005",
+       "question": "Faisal is ___ a smart student. (quite)",
+       "choices": [
+        "quite much",
+        "many quite",
+        "quiter",
+        "quite"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع quite والاسم المفرد تأتي قبل a: quite a smart student.",
+       "difficulty": "medium",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q006",
+       "question": "We are ___ about the football game. (excited)",
+       "choices": [
+        "excited",
+        "exciting",
+        "excite",
+        "excites"
+       ],
+       "correctIndex": 0,
+       "explanation": "صفة -ed تصف شعور الأشخاص.",
+       "difficulty": "medium",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q007",
+       "question": "The game is very ___. (exciting)",
+       "choices": [
+        "excited",
+        "exciting",
+        "excite",
+        "excites"
+       ],
+       "correctIndex": 1,
+       "explanation": "صفة -ing تصف الشيء المسبب للشعور.",
+       "difficulty": "medium",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q008",
+       "question": "I feel ___ in the long lesson. (bored)",
+       "choices": [
+        "boring",
+        "bore",
+        "bored",
+        "bores"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشعور الشخصي يُعبَّر عنه بصفة -ed.",
+       "difficulty": "medium",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q009",
+       "question": "History isn't boring. It's ___. (fascinating)",
+       "choices": [
+        "fascinated",
+        "fascinate",
+        "fascinates",
+        "fascinating"
+       ],
+       "correctIndex": 3,
+       "explanation": "وصف المادة المسببة للانبهار يكون بـ -ing.",
+       "difficulty": "medium",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q010",
+       "question": "What does Ben look like? — He's ___ and slim.",
+       "choices": [
+        "tall",
+        "tallness",
+        "tally",
+        "more tall"
+       ],
+       "correctIndex": 0,
+       "explanation": "وصف المظهر يكون بصفة مثل tall.",
+       "difficulty": "hard",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q011",
+       "question": "She is ___ in science. (interested)",
+       "choices": [
+        "interesting",
+        "interested",
+        "interest",
+        "interests"
+       ],
+       "correctIndex": 1,
+       "explanation": "التعبير interested in يعني مهتمًا بـ.",
+       "difficulty": "hard",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q012",
+       "question": "Which sentence is correct? (Unit 10)",
+       "choices": [
+        "Math is a quite difficult subject.",
+        "Math is difficult quite a subject.",
+        "Math is quite a difficult subject.",
+        "Math is quite difficult a subject."
+       ],
+       "correctIndex": 2,
+       "explanation": "quite تأتي قبل a مع الاسم المفرد.",
+       "difficulty": "hard",
+       "skill": "الصفات والمكثفات و-ed/-ing"
+      },
+      {
+       "id": "m1-eng-s2-u10-l2-q013",
+       "question": "True or false: \"-ed\" adjectives describe how a person feels.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، صفات -ed تصف شعور الشخص.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u10-l3-q001",
+       "question": "A: What's your favorite subject? B: ___",
+       "choices": [
+        "I like science best.",
+        "It's Monday.",
+        "Yes, I do subject.",
+        "My subject is fine."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن المادة المفضلة يُجاب عنه باسم المادة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q002",
+       "question": "A: Do you like history? B: ___",
+       "choices": [
+        "Yes, I am history.",
+        "Yes, it's interesting.",
+        "No, it doesn't.",
+        "History likes me yes."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن الإعجاب بمادة يُجاب عنه مع السبب.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q003",
+       "question": "A: What does your friend look like? B: ___",
+       "choices": [
+        "He likes football.",
+        "He's fine, thanks.",
+        "He's tall and has black hair.",
+        "He's a student look."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن المظهر يُجاب عنه بوصف الشكل.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q004",
+       "question": "A: What's your new teacher like? B: ___",
+       "choices": [
+        "She likes teaching.",
+        "She's in the classroom.",
+        "Yes, she is like.",
+        "She's friendly but strict."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن الشخصية يُجاب عنه بصفاتها.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q005",
+       "question": "A: Is math difficult for you? B: ___",
+       "choices": [
+        "No, it's quite easy.",
+        "No, it doesn't difficult.",
+        "Yes, I am math.",
+        "Math is difficult me yes."
+       ],
+       "correctIndex": 0,
+       "explanation": "الإجابة تصف المادة بصفة مناسبة.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q006",
+       "question": "A: Who are your friends in school? B: ___",
+       "choices": [
+        "They are friendly look.",
+        "There's Ben and Omar.",
+        "Yes, friends school.",
+        "Ben is tall friend yes."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن الأصدقاء يُجاب عنه بأسمائهم.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q007",
+       "question": "Read: \"Carl's favorite subject is history because it is interesting. His friend likes math and art more. There are too many names and dates in history, he says. Their friend Ben is tall and slim. Ben is good at PE, and he is a very friendly student.\" What is Carl's favorite subject?",
+       "choices": [
+        "Math",
+        "Art",
+        "History",
+        "Science"
+       ],
+       "correctIndex": 2,
+       "explanation": "مادة كارل المفضلة هي التاريخ.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q008",
+       "question": "Read: \"Carl's favorite subject is history because it is interesting. His friend likes math and art more. There are too many names and dates in history, he says. Their friend Ben is tall and slim. Ben is good at PE, and he is a very friendly student.\" Why does Carl like history?",
+       "choices": [
+        "Because it is easy",
+        "Because there are no dates",
+        "Because Ben likes it",
+        "Because it is interesting"
+       ],
+       "correctIndex": 3,
+       "explanation": "كارل يحب التاريخ لأنه مثير للاهتمام.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q009",
+       "question": "Read: \"Carl's favorite subject is history because it is interesting. His friend likes math and art more. There are too many names and dates in history, he says. Their friend Ben is tall and slim. Ben is good at PE, and he is a very friendly student.\" What subjects does Carl's friend like?",
+       "choices": [
+        "Math and art",
+        "History and science",
+        "PE and health",
+        "English and geography"
+       ],
+       "correctIndex": 0,
+       "explanation": "صديق كارل يحب الرياضيات والفن.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q010",
+       "question": "Read: \"Carl's favorite subject is history because it is interesting. His friend likes math and art more. There are too many names and dates in history, he says. Their friend Ben is tall and slim. Ben is good at PE, and he is a very friendly student.\" What does Ben look like?",
+       "choices": [
+        "Short and heavy",
+        "Tall and slim",
+        "Old and tired",
+        "Young and small"
+       ],
+       "correctIndex": 1,
+       "explanation": "بن طويل ونحيف.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q011",
+       "question": "Read: \"Carl's favorite subject is history because it is interesting. His friend likes math and art more. There are too many names and dates in history, he says. Their friend Ben is tall and slim. Ben is good at PE, and he is a very friendly student.\" What is Ben good at?",
+       "choices": [
+        "History",
+        "Math",
+        "PE",
+        "Art"
+       ],
+       "correctIndex": 2,
+       "explanation": "بن جيد في التربية البدنية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l3-q012",
+       "question": "True or false: \"What's your favorite subject?\" — \"It's Monday.\" is a correct reply.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الرد المناسب هو: I like science best.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u10-l4-q001",
+       "question": "Which sentence is correct? (Key words: carl's, favorite, subject)",
+       "choices": [
+        "Carl's favorite subject is history because it is interesting.",
+        "carl's favorite subject is history because it is interesting.",
+        "Carl's favorite subject is history because it is interesting",
+        "favorite Carl's subject is history because it is interesting."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q002",
+       "question": "Which sentence is correct? (Key words: friend, likes, math)",
+       "choices": [
+        "his friend likes math and art more.",
+        "His friend likes math and art more.",
+        "His friend likes math and art more",
+        "friend His likes math and art more."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q003",
+       "question": "Which sentence is correct? (Key words: there, many, names)",
+       "choices": [
+        "there are too many names and dates in history, he says.",
+        "There are too many names and dates in history, he says",
+        "There are too many names and dates in history, he says.",
+        "are There too many names and dates in history, he says."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q004",
+       "question": "Which sentence is correct? (Key words: their, friend, tall)",
+       "choices": [
+        "their friend Ben is tall and slim.",
+        "Their friend Ben is tall and slim",
+        "friend Their Ben is tall and slim.",
+        "Their friend Ben is tall and slim."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q005",
+       "question": "Choose the correct word order: more / art / and / math / likes / friend / His",
+       "choices": [
+        "His friend likes math and art more.",
+        "more art and math likes friend His.",
+        "friend likes math and art more His.",
+        "math and art more His friend likes."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q006",
+       "question": "Choose the correct word order: says / he / history, / in / dates / and / names / many / too / are / There",
+       "choices": [
+        "says he history, in dates and names many too are There.",
+        "There are too many names and dates in history, he says.",
+        "are too many names and dates in history, he says There.",
+        "and dates in history, he says There are too many names."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q007",
+       "question": "Choose the correct word order: slim / and / tall / is / Ben / friend / Their",
+       "choices": [
+        "slim and tall is Ben friend Their.",
+        "friend Ben is tall and slim Their.",
+        "Their friend Ben is tall and slim.",
+        "is tall and slim Their friend Ben."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q008",
+       "question": "Which word does NOT belong with \"math\", \"science\" and \"history\"?",
+       "choices": [
+        "math",
+        "science",
+        "history",
+        "shomagh"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة shomagh ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q009",
+       "question": "Which word does NOT belong with \"geography\", \"art\" and \"physical education\"?",
+       "choices": [
+        "exhibition",
+        "geography",
+        "art",
+        "physical education"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة exhibition ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q010",
+       "question": "Which is the correct spelling of «العلوم»?",
+       "choices": [
+        "sceince",
+        "science",
+        "scence",
+        "sciience"
+       ],
+       "correctIndex": 1,
+       "explanation": "التهجئة الصحيحة هي science وتعني «العلوم».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q011",
+       "question": "Which is the correct spelling of «التاريخ»?",
+       "choices": [
+        "hitsory",
+        "hstory",
+        "history",
+        "hisstory"
+       ],
+       "correctIndex": 2,
+       "explanation": "التهجئة الصحيحة هي history وتعني «التاريخ».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u10-l4-q012",
+       "question": "True or false: The sentence \"carl's favorite subject is history because it is interesting.\" begins with a capital letter.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الجملة تبدأ بحرف صغير، والصواب أن تبدأ بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 11: What Time Do You Get Up? (متى تستيقظ؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u11-l1-q001",
+       "question": "What does \"get up\" mean?",
+       "choices": [
+        "يستيقظ / ينهض",
+        "يتناول العشاء",
+        "كل يوم",
+        "أبدًا"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة get up تعني «يستيقظ / ينهض».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q002",
+       "question": "What does \"wake up\" mean?",
+       "choices": [
+        "يذهب إلى النوم",
+        "يستيقظ من النوم",
+        "دائمًا",
+        "مبكرًا"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة wake up تعني «يستيقظ من النوم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q003",
+       "question": "What does \"have breakfast\" mean?",
+       "choices": [
+        "ينظف أسنانك بالفرشاة",
+        "عادةً",
+        "يتناول الفطور",
+        "متأخرًا"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة have breakfast تعني «يتناول الفطور».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q004",
+       "question": "What does \"go to school\" mean?",
+       "choices": [
+        "يستحم",
+        "أحيانًا",
+        "يستيقظ / ينهض",
+        "يذهب إلى المدرسة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة go to school تعني «يذهب إلى المدرسة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q005",
+       "question": "What does \"do homework\" mean?",
+       "choices": [
+        "يؤدي الواجب",
+        "كل يوم",
+        "أبدًا",
+        "يستيقظ من النوم"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة do homework تعني «يؤدي الواجب».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q006",
+       "question": "Which word means «يتناول العشاء»?",
+       "choices": [
+        "always",
+        "have dinner",
+        "early",
+        "have breakfast"
+       ],
+       "correctIndex": 1,
+       "explanation": "«يتناول العشاء» بالإنجليزية هي have dinner.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q007",
+       "question": "Which word means «يذهب إلى النوم»?",
+       "choices": [
+        "usually",
+        "late",
+        "go to bed",
+        "go to school"
+       ],
+       "correctIndex": 2,
+       "explanation": "«يذهب إلى النوم» بالإنجليزية هي go to bed.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q008",
+       "question": "Which word means «ينظف أسنانك بالفرشاة»?",
+       "choices": [
+        "sometimes",
+        "get up",
+        "do homework",
+        "brush your teeth"
+       ],
+       "correctIndex": 3,
+       "explanation": "«ينظف أسنانك بالفرشاة» بالإنجليزية هي brush your teeth.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q009",
+       "question": "Which word means «يستحم»?",
+       "choices": [
+        "take a shower",
+        "never",
+        "wake up",
+        "have dinner"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يستحم» بالإنجليزية هي take a shower.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q010",
+       "question": "Choose the correct word: She studies English ___.",
+       "choices": [
+        "never",
+        "every day",
+        "wake up",
+        "have dinner"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي every day وتعني «كل يوم».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q011",
+       "question": "Choose the correct word: He ___ checks his email after lunch.",
+       "choices": [
+        "early",
+        "have breakfast",
+        "always",
+        "go to bed"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة الصحيحة هي always وتعني «دائمًا».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q012",
+       "question": "Choose the correct word: We ___ go to school by bus.",
+       "choices": [
+        "late",
+        "go to school",
+        "brush your teeth",
+        "usually"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي usually وتعني «عادةً».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u11-l1-q013",
+       "question": "True or false: \"sometimes\" means «أحيانًا».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، sometimes تعني «أحيانًا».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u11-l2-q001",
+       "question": "I ___ get up at six. (every day, no exception)",
+       "choices": [
+        "never",
+        "always",
+        "sometimes of",
+        "usually of"
+       ],
+       "correctIndex": 1,
+       "explanation": "always تعني دائمًا دون استثناء.",
+       "difficulty": "easy",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q002",
+       "question": "She ___ brushes her teeth after dinner. (most times)",
+       "choices": [
+        "never",
+        "always of",
+        "usually",
+        "sometimes of"
+       ],
+       "correctIndex": 2,
+       "explanation": "usually تعني عادةً في أغلب الأحيان.",
+       "difficulty": "easy",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q003",
+       "question": "They ___ drive to work. (not at any time)",
+       "choices": [
+        "always",
+        "usually",
+        "sometimes",
+        "never"
+       ],
+       "correctIndex": 3,
+       "explanation": "never تعني أبدًا.",
+       "difficulty": "easy",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q004",
+       "question": "What time do you get up? — ___ 5:30.",
+       "choices": [
+        "At",
+        "In",
+        "On",
+        "From"
+       ],
+       "correctIndex": 0,
+       "explanation": "قبل الساعة نستخدم at.",
+       "difficulty": "easy",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q005",
+       "question": "We have English ___ Monday.",
+       "choices": [
+        "at",
+        "on",
+        "in",
+        "from"
+       ],
+       "correctIndex": 1,
+       "explanation": "قبل أيام الأسبوع نستخدم on.",
+       "difficulty": "medium",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q006",
+       "question": "He studies ___ the evening.",
+       "choices": [
+        "at",
+        "on",
+        "in",
+        "from"
+       ],
+       "correctIndex": 2,
+       "explanation": "نقول in the evening.",
+       "difficulty": "medium",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q007",
+       "question": "Nawal ___ her homework at the moment.",
+       "choices": [
+        "does",
+        "do",
+        "doing",
+        "is doing"
+       ],
+       "correctIndex": 3,
+       "explanation": "حدث يقع الآن يأخذ المضارع المستمر.",
+       "difficulty": "medium",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q008",
+       "question": "The students usually ___ tests every month.",
+       "choices": [
+        "write",
+        "are writing",
+        "writes",
+        "writing"
+       ],
+       "correctIndex": 0,
+       "explanation": "العادة المتكررة تأخذ المضارع البسيط.",
+       "difficulty": "medium",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q009",
+       "question": "Look! The children ___ in the lake.",
+       "choices": [
+        "swim",
+        "are swimming",
+        "swims",
+        "swimming"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث يقع الآن أمامنا يأخذ المضارع المستمر.",
+       "difficulty": "medium",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q010",
+       "question": "I ___ this exercise. Can you explain it?",
+       "choices": [
+        "am not understanding",
+        "not understand",
+        "don't understand",
+        "doesn't understand"
+       ],
+       "correctIndex": 2,
+       "explanation": "أفعال مثل understand لا تأتي في صيغة المستمر عادةً.",
+       "difficulty": "hard",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q011",
+       "question": "Majid usually ___ at the gym three times a week.",
+       "choices": [
+        "is working out",
+        "work out",
+        "working out",
+        "works out"
+       ],
+       "correctIndex": 3,
+       "explanation": "الروتين المتكرر يأخذ المضارع البسيط مع s للمفرد.",
+       "difficulty": "hard",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q012",
+       "question": "Which sentence is correct? (Unit 11)",
+       "choices": [
+        "She always checks her email after lunch.",
+        "She checks always her email after lunch.",
+        "She always check her email after lunch.",
+        "Always she checks her email after lunch she."
+       ],
+       "correctIndex": 0,
+       "explanation": "ظرف التكرار يأتي قبل الفعل الأساسي.",
+       "difficulty": "hard",
+       "skill": "ظروف التكرار والوقت والمضارعان"
+      },
+      {
+       "id": "m1-eng-s2-u11-l2-q013",
+       "question": "True or false: \"Always\" means 100% of the time.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، always تعني دائمًا بنسبة كاملة.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u11-l3-q001",
+       "question": "A: What time do you get up? B: ___",
+       "choices": [
+        "I get up early yesterday.",
+        "Yes, I get up.",
+        "I get up at six o'clock.",
+        "At six I am get up."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن الوقت يُجاب عنه بالساعة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q002",
+       "question": "A: How often do you play football? B: ___",
+       "choices": [
+        "I play at six.",
+        "Yes, I play often football.",
+        "Twice I am play.",
+        "I play twice a week."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن التكرار يُجاب عنه بعدد المرات.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q003",
+       "question": "A: What do you usually do after school? B: ___",
+       "choices": [
+        "I usually do my homework.",
+        "I am usually homework.",
+        "Yes, I do after.",
+        "Usually I am do homework me."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن الروتين يُجاب عنه بالمضارع البسيط.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q004",
+       "question": "A: Are you studying now? B: ___",
+       "choices": [
+        "Yes, I study now yesterday.",
+        "Yes, I'm studying English.",
+        "No, I doesn't.",
+        "Yes, I am study English now me."
+       ],
+       "correctIndex": 1,
+       "explanation": "الإجابة بالمضارع المستمر للحدث الحالي.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q005",
+       "question": "A: When do you have lunch? B: ___",
+       "choices": [
+        "I have lunch yesterday.",
+        "Yes, lunch at one I am.",
+        "I have lunch at one o'clock.",
+        "Lunch I have yes."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن موعد الغداء يُجاب عنه بالوقت.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q006",
+       "question": "A: Does he take the bus to school? B: ___",
+       "choices": [
+        "No, he doesn't walks.",
+        "Yes, he take bus.",
+        "He does bus to school no.",
+        "No, he walks to school."
+       ],
+       "correctIndex": 3,
+       "explanation": "الإجابة المنفية مع he: No, he doesn't ثم توضيح البديل.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q007",
+       "question": "Read: \"Amal lives in Jeddah. She usually gets up early, at 5:30 in the morning. She has breakfast with her family and goes to school by bus. After school, she does her homework before dinner. She always brushes her teeth and goes to bed at ten o'clock.\" Where does Amal live?",
+       "choices": [
+        "In Jeddah",
+        "In Riyadh",
+        "In Cairo",
+        "In London"
+       ],
+       "correctIndex": 0,
+       "explanation": "أمل تعيش في جدة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q008",
+       "question": "Read: \"Amal lives in Jeddah. She usually gets up early, at 5:30 in the morning. She has breakfast with her family and goes to school by bus. After school, she does her homework before dinner. She always brushes her teeth and goes to bed at ten o'clock.\" What time does Amal get up?",
+       "choices": [
+        "At 6:30",
+        "At 5:30",
+        "At 7:30",
+        "At 4:30"
+       ],
+       "correctIndex": 1,
+       "explanation": "أمل تستيقظ في الخامسة والنصف.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q009",
+       "question": "Read: \"Amal lives in Jeddah. She usually gets up early, at 5:30 in the morning. She has breakfast with her family and goes to school by bus. After school, she does her homework before dinner. She always brushes her teeth and goes to bed at ten o'clock.\" How does Amal go to school?",
+       "choices": [
+        "By car",
+        "On foot",
+        "By bus",
+        "By bike"
+       ],
+       "correctIndex": 2,
+       "explanation": "أمل تذهب إلى المدرسة بالحافلة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q010",
+       "question": "Read: \"Amal lives in Jeddah. She usually gets up early, at 5:30 in the morning. She has breakfast with her family and goes to school by bus. After school, she does her homework before dinner. She always brushes her teeth and goes to bed at ten o'clock.\" When does Amal do her homework?",
+       "choices": [
+        "After dinner",
+        "In the morning",
+        "At midnight",
+        "Before dinner"
+       ],
+       "correctIndex": 3,
+       "explanation": "أمل تؤدي واجبها قبل العشاء.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q011",
+       "question": "Read: \"Amal lives in Jeddah. She usually gets up early, at 5:30 in the morning. She has breakfast with her family and goes to school by bus. After school, she does her homework before dinner. She always brushes her teeth and goes to bed at ten o'clock.\" What time does Amal go to bed?",
+       "choices": [
+        "At ten o'clock",
+        "At nine o'clock",
+        "At eleven o'clock",
+        "At eight o'clock"
+       ],
+       "correctIndex": 0,
+       "explanation": "أمل تنام في العاشرة مساءً.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l3-q012",
+       "question": "True or false: \"What time do you get up?\" — \"I get up at six o'clock.\" is a correct reply.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الرد المناسب هو: I get up at six o'clock.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u11-l4-q001",
+       "question": "Which sentence is correct? (Key words: usually, gets, early)",
+       "choices": [
+        "she usually gets up early, at 5:30 in the morning.",
+        "She usually gets up early, at 5:30 in the morning",
+        "She usually gets up early, at 5:30 in the morning.",
+        "usually She gets up early, at 5:30 in the morning."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q002",
+       "question": "Which sentence is correct? (Key words: breakfast, with, family)",
+       "choices": [
+        "she has breakfast with her family and goes to school by bus.",
+        "She has breakfast with her family and goes to school by bus",
+        "has She breakfast with her family and goes to school by bus.",
+        "She has breakfast with her family and goes to school by bus."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q003",
+       "question": "Which sentence is correct? (Key words: after, school, does)",
+       "choices": [
+        "After school, she does her homework before dinner.",
+        "after school, she does her homework before dinner.",
+        "After school, she does her homework before dinner",
+        "school, After she does her homework before dinner."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q004",
+       "question": "Which sentence is correct? (Key words: always, brushes, teeth)",
+       "choices": [
+        "she always brushes her teeth and goes to bed at ten o'clock.",
+        "She always brushes her teeth and goes to bed at ten o'clock.",
+        "She always brushes her teeth and goes to bed at ten o'clock",
+        "always She brushes her teeth and goes to bed at ten o'clock."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q005",
+       "question": "Choose the correct word order: bus / by / school / to / goes / and / family / her / with / breakfast / has / She",
+       "choices": [
+        "bus by school to goes and family her with breakfast has She.",
+        "has breakfast with her family and goes to school by bus She.",
+        "She has breakfast with her family and goes to school by bus.",
+        "and goes to school by bus She has breakfast with her family."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q006",
+       "question": "Choose the correct word order: dinner / before / homework / her / does / she / school, / After",
+       "choices": [
+        "dinner before homework her does she school, After.",
+        "school, she does her homework before dinner After.",
+        "her homework before dinner After school, she does.",
+        "After school, she does her homework before dinner."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q007",
+       "question": "Choose the correct word order: o'clock / ten / at / bed / to / goes / and / teeth / her / brushes / always / She",
+       "choices": [
+        "She always brushes her teeth and goes to bed at ten o'clock.",
+        "o'clock ten at bed to goes and teeth her brushes always She.",
+        "always brushes her teeth and goes to bed at ten o'clock She.",
+        "goes to bed at ten o'clock She always brushes her teeth and."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q008",
+       "question": "Which word does NOT belong with \"get up\", \"wake up\" and \"have breakfast\"?",
+       "choices": [
+        "get up",
+        "guest",
+        "wake up",
+        "have breakfast"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة guest ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q009",
+       "question": "Which word does NOT belong with \"go to school\", \"do homework\" and \"have dinner\"?",
+       "choices": [
+        "go to school",
+        "do homework",
+        "carpenter",
+        "have dinner"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة carpenter ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q010",
+       "question": "Which is the correct spelling of «دائمًا»?",
+       "choices": [
+        "alawys",
+        "lways",
+        "alwways",
+        "always"
+       ],
+       "correctIndex": 3,
+       "explanation": "التهجئة الصحيحة هي always وتعني «دائمًا».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q011",
+       "question": "Which is the correct spelling of «عادةً»?",
+       "choices": [
+        "usually",
+        "usaully",
+        "sually",
+        "usuually"
+       ],
+       "correctIndex": 0,
+       "explanation": "التهجئة الصحيحة هي usually وتعني «عادةً».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u11-l4-q012",
+       "question": "True or false: The sentence \"She usually gets up early, at 5:30 in the morning.\" begins with a capital letter.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الجملة تبدأ بحرف كبير كما يجب في الكتابة.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 12: What Can You Do There? (ماذا يمكنك أن تفعل هناك؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u12-l1-q001",
+       "question": "What does \"mall\" mean?",
+       "choices": [
+        "شاطئ",
+        "إجازة",
+        "مركز تسوق",
+        "يسترخي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة mall تعني «مركز تسوق».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q002",
+       "question": "What does \"hotel\" mean?",
+       "choices": [
+        "مسبح",
+        "يسبح",
+        "يستمتع",
+        "فندق"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة hotel تعني «فندق».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q003",
+       "question": "What does \"gym\" mean?",
+       "choices": [
+        "صالة رياضية",
+        "البحر",
+        "يصطاد السمك",
+        "يفضل"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة gym تعني «صالة رياضية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q004",
+       "question": "What does \"airport\" mean?",
+       "choices": [
+        "منتجع",
+        "مطار",
+        "يتنزه مشيًا",
+        "مركز تسوق"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة airport تعني «مطار».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q005",
+       "question": "What does \"bus station\" mean?",
+       "choices": [
+        "إجازة",
+        "يسترخي",
+        "محطة حافلات",
+        "فندق"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة bus station تعني «محطة حافلات».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q006",
+       "question": "Which word means «شاطئ»?",
+       "choices": [
+        "swim",
+        "enjoy",
+        "gym",
+        "beach"
+       ],
+       "correctIndex": 3,
+       "explanation": "«شاطئ» بالإنجليزية هي beach.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q007",
+       "question": "Which word means «مسبح»?",
+       "choices": [
+        "pool",
+        "fish",
+        "prefer",
+        "airport"
+       ],
+       "correctIndex": 0,
+       "explanation": "«مسبح» بالإنجليزية هي pool.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q008",
+       "question": "Which word means «البحر»?",
+       "choices": [
+        "hike",
+        "sea",
+        "mall",
+        "bus station"
+       ],
+       "correctIndex": 1,
+       "explanation": "«البحر» بالإنجليزية هي sea.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q009",
+       "question": "Which word means «منتجع»?",
+       "choices": [
+        "relax",
+        "hotel",
+        "resort",
+        "beach"
+       ],
+       "correctIndex": 2,
+       "explanation": "«منتجع» بالإنجليزية هي resort.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q010",
+       "question": "Choose the correct word: We travel to Abha on our summer ___.",
+       "choices": [
+        "relax",
+        "hotel",
+        "beach",
+        "vacation"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي vacation وتعني «إجازة».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q011",
+       "question": "Choose the correct word: Children ___ in the pool at the resort.",
+       "choices": [
+        "swim",
+        "enjoy",
+        "gym",
+        "pool"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة الصحيحة هي swim وتعني «يسبح».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q012",
+       "question": "Choose the correct word: They ___ in the sea and catch fish for dinner.",
+       "choices": [
+        "prefer",
+        "fish",
+        "airport",
+        "sea"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي fish وتعني «يصطاد السمك».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u12-l1-q013",
+       "question": "True or false: \"hike\" means «يستمتع».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، hike تعني «يتنزه مشيًا» وليس «يستمتع».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u12-l2-q001",
+       "question": "I ___ swim very well.",
+       "choices": [
+        "can to",
+        "cans",
+        "am can",
+        "can"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد can يأتي الفعل الأساسي دون to.",
+       "difficulty": "easy",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q002",
+       "question": "She ___ speak French.",
+       "choices": [
+        "can't",
+        "cannot to",
+        "isn't can",
+        "don't can"
+       ],
+       "correctIndex": 0,
+       "explanation": "النفي من can هو can't ثم الفعل الأساسي.",
+       "difficulty": "easy",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q003",
+       "question": "___ you play the piano? — Yes, I can.",
+       "choices": [
+        "Are can",
+        "Can",
+        "Do can",
+        "Is can"
+       ],
+       "correctIndex": 1,
+       "explanation": "سؤال القدرة يبدأ بـ Can.",
+       "difficulty": "easy",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q004",
+       "question": "He wants ___ a doctor.",
+       "choices": [
+        "be",
+        "being",
+        "to be",
+        "is"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد want نستخدم to + فعل.",
+       "difficulty": "easy",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q005",
+       "question": "They enjoy ___ basketball.",
+       "choices": [
+        "to play",
+        "play",
+        "plays",
+        "playing"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد enjoy نستخدم الفعل مضافًا إليه ing.",
+       "difficulty": "medium",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q006",
+       "question": "I like ___ TV, but I prefer to play games.",
+       "choices": [
+        "to watch",
+        "watch",
+        "watches",
+        "watched"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد like يمكن استخدام to + فعل.",
+       "difficulty": "medium",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q007",
+       "question": "She can't stand ___ in long lines.",
+       "choices": [
+        "to wait",
+        "waiting",
+        "wait",
+        "waits"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد can't stand نستخدم الفعل-ing.",
+       "difficulty": "medium",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q008",
+       "question": "We spend our free time ___ in the park.",
+       "choices": [
+        "to walk",
+        "walk",
+        "walking",
+        "walks"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد spend time نستخدم الفعل-ing.",
+       "difficulty": "medium",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q009",
+       "question": "Would you like ___ with us?",
+       "choices": [
+        "come",
+        "coming",
+        "comes",
+        "to come"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد would like نستخدم to + فعل.",
+       "difficulty": "medium",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q010",
+       "question": "He feels like ___ a good book tonight.",
+       "choices": [
+        "reading",
+        "to read",
+        "read",
+        "reads"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد feel like نستخدم الفعل-ing.",
+       "difficulty": "hard",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q011",
+       "question": "What can you do at a bank? — You can ___ an account.",
+       "choices": [
+        "opens",
+        "open",
+        "opening",
+        "to open account"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد can يأتي الفعل الأساسي open.",
+       "difficulty": "hard",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q012",
+       "question": "Which sentence is correct? (Unit 12)",
+       "choices": [
+        "I enjoy to swim in the sea.",
+        "I enjoy swim in the sea.",
+        "I enjoy swimming in the sea.",
+        "I enjoying swimming in the sea."
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد enjoy يأتي الفعل-ing.",
+       "difficulty": "hard",
+       "skill": "can والمصدر و-ing بعد الأفعال"
+      },
+      {
+       "id": "m1-eng-s2-u12-l2-q013",
+       "question": "True or false: After \"enjoy\" we use the -ing form of the verb.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، بعد enjoy نستخدم الفعل مضافًا إليه ing.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u12-l3-q001",
+       "question": "A: What can you do at the mall? B: ___",
+       "choices": [
+        "You can go shopping there.",
+        "You can mall shopping.",
+        "Yes, I can mall.",
+        "At the mall is shopping yes."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن الأنشطة في مكان يُجاب عنه بـ You can...",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q002",
+       "question": "A: Can you swim? B: ___",
+       "choices": [
+        "Yes, I can to swim.",
+        "Yes, I can swim very well.",
+        "Yes, I am swim.",
+        "Yes, swim I can well me."
+       ],
+       "correctIndex": 1,
+       "explanation": "الإجابة عن سؤال القدرة: Yes, I can.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q003",
+       "question": "A: Do you like fishing? B: ___",
+       "choices": [
+        "Yes, I am fishing like.",
+        "No, I doesn't fish.",
+        "Yes, I love it.",
+        "Fishing like I yes."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن الإعجاب بنشاط يُجاب عنه بالتعبير عن الحب أو الكره.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q004",
+       "question": "A: Where can visitors sleep? B: ___",
+       "choices": [
+        "Visitors sleep hotel can.",
+        "Yes, they can sleep.",
+        "At a hotel visitors can sleep yes they.",
+        "They can sleep at a hotel."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن مكان النوم للزوار يُجاب عنه بالفندق.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q005",
+       "question": "A: What do you like to do on vacation? B: ___",
+       "choices": [
+        "I like to swim and relax.",
+        "I like vacation do.",
+        "Yes, I like to vacation.",
+        "On vacation I am like swim yes."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن أنشطة الإجازة يُجاب عنه بـ I like to...",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q006",
+       "question": "A: Can we take a bus from here? B: ___",
+       "choices": [
+        "Yes, we can to take.",
+        "Yes, the bus station is near.",
+        "No, bus from here can.",
+        "Bus station near is yes we."
+       ],
+       "correctIndex": 1,
+       "explanation": "الإجابة توضح إمكانية ركوب الحافلة ومكان المحطة.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q007",
+       "question": "Read: \"Beachside Resort is a comfortable place for a vacation. Families can swim, fish, and do water sports there. In the evening, visitors hike along the trails and eat fresh fish and seafood. There is also a mall and a gym near the resort. Everyone enjoys relaxing by the sea.\" What kind of place is Beachside Resort?",
+       "choices": [
+        "A school",
+        "A hospital",
+        "A vacation resort",
+        "A museum"
+       ],
+       "correctIndex": 2,
+       "explanation": "المنتجع مكان لقضاء الإجازة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q008",
+       "question": "Read: \"Beachside Resort is a comfortable place for a vacation. Families can swim, fish, and do water sports there. In the evening, visitors hike along the trails and eat fresh fish and seafood. There is also a mall and a gym near the resort. Everyone enjoys relaxing by the sea.\" What can families do there?",
+       "choices": [
+        "Study math",
+        "Work in offices",
+        "Drive buses",
+        "Swim and fish"
+       ],
+       "correctIndex": 3,
+       "explanation": "يمكن للعائلات السباحة وصيد السمك.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q009",
+       "question": "Read: \"Beachside Resort is a comfortable place for a vacation. Families can swim, fish, and do water sports there. In the evening, visitors hike along the trails and eat fresh fish and seafood. There is also a mall and a gym near the resort. Everyone enjoys relaxing by the sea.\" When do visitors hike?",
+       "choices": [
+        "In the evening",
+        "In the morning",
+        "At midnight",
+        "Before breakfast"
+       ],
+       "correctIndex": 0,
+       "explanation": "الزوار يتنزهون مشيًا في المساء.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q010",
+       "question": "Read: \"Beachside Resort is a comfortable place for a vacation. Families can swim, fish, and do water sports there. In the evening, visitors hike along the trails and eat fresh fish and seafood. There is also a mall and a gym near the resort. Everyone enjoys relaxing by the sea.\" What do visitors eat?",
+       "choices": [
+        "Pizza and burgers",
+        "Fresh fish and seafood",
+        "Sandwiches only",
+        "Rice and chicken"
+       ],
+       "correctIndex": 1,
+       "explanation": "الزوار يأكلون السمك الطازج والمأكولات البحرية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q011",
+       "question": "Read: \"Beachside Resort is a comfortable place for a vacation. Families can swim, fish, and do water sports there. In the evening, visitors hike along the trails and eat fresh fish and seafood. There is also a mall and a gym near the resort. Everyone enjoys relaxing by the sea.\" What is near the resort?",
+       "choices": [
+        "A bank and a school",
+        "An airport",
+        "A mall and a gym",
+        "A subway station"
+       ],
+       "correctIndex": 2,
+       "explanation": "قرب المنتجع مركز تسوق وصالة رياضية.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l3-q012",
+       "question": "True or false: \"What can you do at the mall?\" — \"You can mall shopping.\" is a correct reply.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الرد المناسب هو: You can go shopping there.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u12-l4-q001",
+       "question": "Which sentence is correct? (Key words: beachside, resort, comfortable)",
+       "choices": [
+        "Beachside Resort is a comfortable place for a vacation.",
+        "beachside Resort is a comfortable place for a vacation.",
+        "Beachside Resort is a comfortable place for a vacation",
+        "Resort Beachside is a comfortable place for a vacation."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q002",
+       "question": "Which sentence is correct? (Key words: families, swim, fish)",
+       "choices": [
+        "families can swim, fish, and do water sports there.",
+        "Families can swim, fish, and do water sports there.",
+        "Families can swim, fish, and do water sports there",
+        "can Families swim, fish, and do water sports there."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q003",
+       "question": "Which sentence is correct? (Key words: evening, visitors, hike)",
+       "choices": [
+        "in the evening, visitors hike along the trails and eat fresh fish and seafood.",
+        "In the evening, visitors hike along the trails and eat fresh fish and seafood",
+        "In the evening, visitors hike along the trails and eat fresh fish and seafood.",
+        "the In evening, visitors hike along the trails and eat fresh fish and seafood."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q004",
+       "question": "Which sentence is correct? (Key words: there, also, mall)",
+       "choices": [
+        "there is also a mall and a gym near the resort.",
+        "There is also a mall and a gym near the resort",
+        "is There also a mall and a gym near the resort.",
+        "There is also a mall and a gym near the resort."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q005",
+       "question": "Choose the correct word order: there / sports / water / do / and / fish, / swim, / can / Families",
+       "choices": [
+        "Families can swim, fish, and do water sports there.",
+        "there sports water do and fish, swim, can Families.",
+        "can swim, fish, and do water sports there Families.",
+        "and do water sports there Families can swim, fish,."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q006",
+       "question": "Choose the correct word order: seafood / and / fish / fresh / eat / and / trails / the / along / hike / visitors / evening, / the / In",
+       "choices": [
+        "seafood and fish fresh eat and trails the along hike visitors evening, the In.",
+        "In the evening, visitors hike along the trails and eat fresh fish and seafood.",
+        "the evening, visitors hike along the trails and eat fresh fish and seafood In.",
+        "trails and eat fresh fish and seafood In the evening, visitors hike along the."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q007",
+       "question": "Choose the correct word order: resort / the / near / gym / a / and / mall / a / also / is / There",
+       "choices": [
+        "resort the near gym a and mall a also is There.",
+        "is also a mall and a gym near the resort There.",
+        "There is also a mall and a gym near the resort.",
+        "and a gym near the resort There is also a mall."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q008",
+       "question": "Which word does NOT belong with \"mall\", \"hotel\" and \"gym\"?",
+       "choices": [
+        "mall",
+        "hotel",
+        "gym",
+        "narrow"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة narrow ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q009",
+       "question": "Which word does NOT belong with \"airport\", \"bus station\" and \"beach\"?",
+       "choices": [
+        "tall",
+        "airport",
+        "bus station",
+        "beach"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة tall ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q010",
+       "question": "Which is the correct spelling of «فندق»?",
+       "choices": [
+        "htoel",
+        "hotel",
+        "htel",
+        "hootel"
+       ],
+       "correctIndex": 1,
+       "explanation": "التهجئة الصحيحة هي hotel وتعني «فندق».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q011",
+       "question": "Which is the correct spelling of «مطار»?",
+       "choices": [
+        "aiprort",
+        "irport",
+        "airport",
+        "airrport"
+       ],
+       "correctIndex": 2,
+       "explanation": "التهجئة الصحيحة هي airport وتعني «مطار».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u12-l4-q012",
+       "question": "True or false: The sentence \"beachside Resort is a comfortable place for a vacation.\" begins with a capital letter.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الجملة تبدأ بحرف صغير، والصواب أن تبدأ بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 13: What Are You Going to Wear There? (ماذا سترتدي هناك؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u13-l1-q001",
+       "question": "What does \"tie\" mean?",
+       "choices": [
+        "ربطة عنق",
+        "سترة",
+        "بلوزة",
+        "أحذية"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة tie تعني «ربطة عنق».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q002",
+       "question": "What does \"suit\" mean?",
+       "choices": [
+        "بنطال",
+        "بدلة",
+        "فستان",
+        "عباية"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة suit تعني «بدلة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q003",
+       "question": "What does \"shirt\" mean?",
+       "choices": [
+        "سروال قصير",
+        "معطف",
+        "قميص",
+        "حفل تخرج"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة shirt تعني «قميص».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q004",
+       "question": "What does \"thobe\" mean?",
+       "choices": [
+        "حذاء برقبة طويلة",
+        "تنورة",
+        "ربطة عنق",
+        "ثوب"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة thobe تعني «ثوب».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q005",
+       "question": "What does \"shomagh\" mean?",
+       "choices": [
+        "شماغ",
+        "بلوزة",
+        "أحذية",
+        "بدلة"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة shomagh تعني «شماغ».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q006",
+       "question": "Which word means «سترة»?",
+       "choices": [
+        "dress",
+        "jacket",
+        "abaya",
+        "shirt"
+       ],
+       "correctIndex": 1,
+       "explanation": "«سترة» بالإنجليزية هي jacket.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q007",
+       "question": "Which word means «بنطال»?",
+       "choices": [
+        "coat",
+        "graduation",
+        "pants",
+        "thobe"
+       ],
+       "correctIndex": 2,
+       "explanation": "«بنطال» بالإنجليزية هي pants.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q008",
+       "question": "Which word means «سروال قصير»?",
+       "choices": [
+        "skirt",
+        "tie",
+        "shomagh",
+        "shorts"
+       ],
+       "correctIndex": 3,
+       "explanation": "«سروال قصير» بالإنجليزية هي shorts.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q009",
+       "question": "Which word means «حذاء برقبة طويلة»?",
+       "choices": [
+        "boots",
+        "shoes",
+        "suit",
+        "jacket"
+       ],
+       "correctIndex": 0,
+       "explanation": "«حذاء برقبة طويلة» بالإنجليزية هي boots.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q010",
+       "question": "Choose the correct word: She is wearing a striped ___.",
+       "choices": [
+        "shoes",
+        "blouse",
+        "suit",
+        "jacket"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي blouse وتعني «بلوزة».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q011",
+       "question": "Choose the correct word: Her red ___ is beautiful.",
+       "choices": [
+        "abaya",
+        "shirt",
+        "dress",
+        "pants"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة الصحيحة هي dress وتعني «فستان».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q012",
+       "question": "Choose the correct word: Put on your ___; it's windy.",
+       "choices": [
+        "graduation",
+        "thobe",
+        "shorts",
+        "coat"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي coat وتعني «معطف».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u13-l1-q013",
+       "question": "True or false: \"skirt\" means «تنورة».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، skirt تعني «تنورة».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u13-l2-q001",
+       "question": "I ___ wear a suit tomorrow.",
+       "choices": [
+        "is going to",
+        "am going to",
+        "going to",
+        "go to wear"
+       ],
+       "correctIndex": 1,
+       "explanation": "المستقبل مع I: am going to + فعل.",
+       "difficulty": "easy",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q002",
+       "question": "She ___ buy a new dress next week.",
+       "choices": [
+        "are going to",
+        "going to",
+        "is going to",
+        "goes to buy"
+       ],
+       "correctIndex": 2,
+       "explanation": "المستقبل مع she: is going to + فعل.",
+       "difficulty": "easy",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q003",
+       "question": "They ___ travel on Friday.",
+       "choices": [
+        "is going to",
+        "going to",
+        "goes to travel",
+        "are going to"
+       ],
+       "correctIndex": 3,
+       "explanation": "المستقبل مع they: are going to + فعل.",
+       "difficulty": "easy",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q004",
+       "question": "What ___ you going to wear there?",
+       "choices": [
+        "are",
+        "is",
+        "am",
+        "do be"
+       ],
+       "correctIndex": 0,
+       "explanation": "سؤال المستقبل مع you: What are you going to...?",
+       "difficulty": "easy",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q005",
+       "question": "He is meeting his brother ___. (future arrangement)",
+       "choices": [
+        "yesterday",
+        "tomorrow",
+        "last week",
+        "ago"
+       ],
+       "correctIndex": 1,
+       "explanation": "المضارع المستمر للترتيب المستقبلي يحتاج تعبيرًا مستقبليًا مثل tomorrow.",
+       "difficulty": "medium",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q006",
+       "question": "We are going to visit Abha ___ week.",
+       "choices": [
+        "last",
+        "yesterday",
+        "next",
+        "ago"
+       ],
+       "correctIndex": 2,
+       "explanation": "تعبير المستقبل: next week.",
+       "difficulty": "medium",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q007",
+       "question": "___ you going to wear a tie? — Yes, I am.",
+       "choices": [
+        "Is",
+        "Am",
+        "Do be",
+        "Are"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال نعم/لا عن المستقبل مع you يبدأ بـ Are.",
+       "difficulty": "medium",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q008",
+       "question": "She ___ going to wear shorts; it's cold.",
+       "choices": [
+        "isn't",
+        "aren't",
+        "doesn't",
+        "not is"
+       ],
+       "correctIndex": 0,
+       "explanation": "النفي مع she: isn't going to.",
+       "difficulty": "medium",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q009",
+       "question": "Let's buy shoes ___ Thursday afternoon.",
+       "choices": [
+        "in",
+        "on",
+        "at",
+        "from"
+       ],
+       "correctIndex": 1,
+       "explanation": "قبل أيام الأسبوع مع الفترة نستخدم on.",
+       "difficulty": "medium",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q010",
+       "question": "The party is ___ tonight.",
+       "choices": [
+        "in",
+        "on",
+        "— (no preposition)",
+        "at"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع tonight لا نستخدم حرف جر.",
+       "difficulty": "hard",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q011",
+       "question": "What color is your shirt? — It's ___.",
+       "choices": [
+        "a shirt blue",
+        "blues",
+        "shirt",
+        "blue"
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن اللون يُجاب عنه باسم اللون.",
+       "difficulty": "hard",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q012",
+       "question": "Which sentence is correct? (Unit 13)",
+       "choices": [
+        "He is going to wear a thobe tomorrow.",
+        "He going to wear a thobe tomorrow.",
+        "He is go to wear a thobe tomorrow.",
+        "He is going wear a thobe tomorrow."
+       ],
+       "correctIndex": 0,
+       "explanation": "صيغة المستقبل: is going to + فعل أساسي.",
+       "difficulty": "hard",
+       "skill": "المستقبل بـ be going to"
+      },
+      {
+       "id": "m1-eng-s2-u13-l2-q013",
+       "question": "True or false: \"Be going to\" is used for future plans.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، be going to تُستخدم لخطط المستقبل.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u13-l3-q001",
+       "question": "A: What are you going to wear to the party? B: ___",
+       "choices": [
+        "I wear suit yesterday.",
+        "Yes, I am going wear.",
+        "I'm going to wear a suit.",
+        "A suit I am wear going."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن ملابس المستقبل يُجاب عنه بـ I'm going to wear...",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q002",
+       "question": "A: Are you going to buy new shoes? B: ___",
+       "choices": [
+        "Yes, I am buy shoes.",
+        "No, I doesn't.",
+        "Shoes buy I am going yes.",
+        "Yes, I'm going to buy them tomorrow."
+       ],
+       "correctIndex": 3,
+       "explanation": "الإجابة عن خطة مستقبلية تكون بـ going to.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q003",
+       "question": "A: What color do you like? B: ___",
+       "choices": [
+        "I like green.",
+        "I like green shirt yesterday.",
+        "Yes, color green I am.",
+        "Green is like me."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن اللون المفضل يُجاب عنه باسم اللون.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q004",
+       "question": "A: When is the graduation ceremony? B: ___",
+       "choices": [
+        "It's graduation Thursday yes.",
+        "It's on Thursday at two o'clock.",
+        "Yes, it is ceremony.",
+        "On Thursday ceremony it is yes."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن موعد الحفل يُجاب عنه باليوم والوقت.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q005",
+       "question": "A: Is he going to wear a tie? B: ___",
+       "choices": [
+        "No, he doesn't tie.",
+        "Yes, he is wear tie.",
+        "No, he's going to wear a thobe.",
+        "Tie wear he going no."
+       ],
+       "correctIndex": 2,
+       "explanation": "الإجابة المنفية توضح البديل بصيغة المستقبل.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q006",
+       "question": "A: Let's go shopping this evening. B: ___",
+       "choices": [
+        "Yes, shopping evening I am.",
+        "No, let's yesterday.",
+        "Shopping go let's yes.",
+        "Good idea!"
+       ],
+       "correctIndex": 3,
+       "explanation": "الاقتراح بـ Let's يُجاب عنه بالموافقة مثل Good idea.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q007",
+       "question": "Read: \"Qassim's graduation is on Thursday. He is planning a party after the ceremony. On Sunday evening, he is calling his friends to invite them. On Monday, he is taking his suit to the dry cleaner. On Wednesday, he is washing his car. The guests are going to arrive at the restaurant at six o'clock.\" When is Qassim's graduation?",
+       "choices": [
+        "On Thursday",
+        "On Sunday",
+        "On Monday",
+        "On Wednesday"
+       ],
+       "correctIndex": 0,
+       "explanation": "تخرج قاسم يوم الخميس.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q008",
+       "question": "Read: \"Qassim's graduation is on Thursday. He is planning a party after the ceremony. On Sunday evening, he is calling his friends to invite them. On Monday, he is taking his suit to the dry cleaner. On Wednesday, he is washing his car. The guests are going to arrive at the restaurant at six o'clock.\" What is Qassim planning after the ceremony?",
+       "choices": [
+        "A trip",
+        "A party",
+        "A test",
+        "A meeting"
+       ],
+       "correctIndex": 1,
+       "explanation": "قاسم يخطط لحفلة بعد الحفل.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q009",
+       "question": "Read: \"Qassim's graduation is on Thursday. He is planning a party after the ceremony. On Sunday evening, he is calling his friends to invite them. On Monday, he is taking his suit to the dry cleaner. On Wednesday, he is washing his car. The guests are going to arrive at the restaurant at six o'clock.\" What is he doing on Sunday evening?",
+       "choices": [
+        "Washing his car",
+        "Buying shoes",
+        "Calling his friends",
+        "Writing a speech"
+       ],
+       "correctIndex": 2,
+       "explanation": "مساء الأحد سيتصل بأصدقائه لدعوتهم.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q010",
+       "question": "Read: \"Qassim's graduation is on Thursday. He is planning a party after the ceremony. On Sunday evening, he is calling his friends to invite them. On Monday, he is taking his suit to the dry cleaner. On Wednesday, he is washing his car. The guests are going to arrive at the restaurant at six o'clock.\" What is he taking to the dry cleaner?",
+       "choices": [
+        "His thobe",
+        "His coat",
+        "His shoes",
+        "His suit"
+       ],
+       "correctIndex": 3,
+       "explanation": "سيأخذ بدلته إلى المغسلة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q011",
+       "question": "Read: \"Qassim's graduation is on Thursday. He is planning a party after the ceremony. On Sunday evening, he is calling his friends to invite them. On Monday, he is taking his suit to the dry cleaner. On Wednesday, he is washing his car. The guests are going to arrive at the restaurant at six o'clock.\" What time are the guests going to arrive?",
+       "choices": [
+        "At six o'clock",
+        "At two o'clock",
+        "At eight o'clock",
+        "At four o'clock"
+       ],
+       "correctIndex": 0,
+       "explanation": "الضيوف سيصلون في السادسة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l3-q012",
+       "question": "True or false: \"What are you going to wear to the party?\" — \"I'm going to wear a suit.\" is a correct reply.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الرد المناسب هو: I'm going to wear a suit.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u13-l4-q001",
+       "question": "Which sentence is correct? (Key words: qassim's, graduation, thursday)",
+       "choices": [
+        "qassim's graduation is on Thursday.",
+        "Qassim's graduation is on Thursday",
+        "Qassim's graduation is on Thursday.",
+        "graduation Qassim's is on Thursday."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q002",
+       "question": "Which sentence is correct? (Key words: planning, party, after)",
+       "choices": [
+        "he is planning a party after the ceremony.",
+        "He is planning a party after the ceremony",
+        "is He planning a party after the ceremony.",
+        "He is planning a party after the ceremony."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q003",
+       "question": "Which sentence is correct? (Key words: sunday, evening, calling)",
+       "choices": [
+        "On Sunday evening, he is calling his friends to invite them.",
+        "on Sunday evening, he is calling his friends to invite them.",
+        "On Sunday evening, he is calling his friends to invite them",
+        "Sunday On evening, he is calling his friends to invite them."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q004",
+       "question": "Which sentence is correct? (Key words: monday, taking, suit)",
+       "choices": [
+        "on Monday, he is taking his suit to the dry cleaner.",
+        "On Monday, he is taking his suit to the dry cleaner.",
+        "On Monday, he is taking his suit to the dry cleaner",
+        "Monday, On he is taking his suit to the dry cleaner."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q005",
+       "question": "Choose the correct word order: ceremony / the / after / party / a / planning / is / He",
+       "choices": [
+        "ceremony the after party a planning is He.",
+        "is planning a party after the ceremony He.",
+        "He is planning a party after the ceremony.",
+        "party after the ceremony He is planning a."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q006",
+       "question": "Choose the correct word order: them / invite / to / friends / his / calling / is / he / evening, / Sunday / On",
+       "choices": [
+        "them invite to friends his calling is he evening, Sunday On.",
+        "Sunday evening, he is calling his friends to invite them On.",
+        "calling his friends to invite them On Sunday evening, he is.",
+        "On Sunday evening, he is calling his friends to invite them."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q007",
+       "question": "Choose the correct word order: cleaner / dry / the / to / suit / his / taking / is / he / Monday, / On",
+       "choices": [
+        "On Monday, he is taking his suit to the dry cleaner.",
+        "cleaner dry the to suit his taking is he Monday, On.",
+        "Monday, he is taking his suit to the dry cleaner On.",
+        "his suit to the dry cleaner On Monday, he is taking."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q008",
+       "question": "Which word does NOT belong with \"tie\", \"suit\" and \"shirt\"?",
+       "choices": [
+        "tie",
+        "laundry",
+        "suit",
+        "shirt"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة laundry ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q009",
+       "question": "Which word does NOT belong with \"thobe\", \"shomagh\" and \"jacket\"?",
+       "choices": [
+        "thobe",
+        "shomagh",
+        "late",
+        "jacket"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة late ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q010",
+       "question": "Which is the correct spelling of «قميص»?",
+       "choices": [
+        "sihrt",
+        "shrt",
+        "shhirt",
+        "shirt"
+       ],
+       "correctIndex": 3,
+       "explanation": "التهجئة الصحيحة هي shirt وتعني «قميص».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q011",
+       "question": "Which is the correct spelling of «ثوب»?",
+       "choices": [
+        "thobe",
+        "tohbe",
+        "thbe",
+        "thhobe"
+       ],
+       "correctIndex": 0,
+       "explanation": "التهجئة الصحيحة هي thobe وتعني «ثوب».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u13-l4-q012",
+       "question": "True or false: The sentence \"Qassim's graduation is on Thursday.\" begins with a capital letter.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الجملة تبدأ بحرف كبير كما يجب في الكتابة.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 14: Let's Celebrate (هيا نحتفل)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u14-l1-q001",
+       "question": "What does \"celebrate\" mean?",
+       "choices": [
+        "دعوة",
+        "بالون",
+        "يحتفل",
+        "وجبة"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة celebrate تعني «يحتفل».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q002",
+       "question": "What does \"holiday\" mean?",
+       "choices": [
+        "ضيف",
+        "يزيّن",
+        "يتبرع",
+        "عطلة / يوم وطني"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة holiday تعني «عطلة / يوم وطني».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q003",
+       "question": "What does \"flag\" mean?",
+       "choices": [
+        "علم",
+        "هدية",
+        "ميدان",
+        "الفقراء"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة flag تعني «علم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q004",
+       "question": "What does \"fireworks\" mean?",
+       "choices": [
+        "كعكة",
+        "ألعاب نارية",
+        "أضواء",
+        "يحتفل"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة fireworks تعني «ألعاب نارية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q005",
+       "question": "What does \"parade\" mean?",
+       "choices": [
+        "بالون",
+        "وجبة",
+        "عرض / مسيرة احتفالية",
+        "عطلة / يوم وطني"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة parade تعني «عرض / مسيرة احتفالية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q006",
+       "question": "Which word means «دعوة»?",
+       "choices": [
+        "decorate",
+        "donate",
+        "flag",
+        "invitation"
+       ],
+       "correctIndex": 3,
+       "explanation": "«دعوة» بالإنجليزية هي invitation.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q007",
+       "question": "Which word means «ضيف»?",
+       "choices": [
+        "guest",
+        "square",
+        "poor",
+        "fireworks"
+       ],
+       "correctIndex": 0,
+       "explanation": "«ضيف» بالإنجليزية هي guest.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q008",
+       "question": "Which word means «هدية»?",
+       "choices": [
+        "lights",
+        "gift",
+        "celebrate",
+        "parade"
+       ],
+       "correctIndex": 1,
+       "explanation": "«هدية» بالإنجليزية هي gift.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q009",
+       "question": "Which word means «كعكة»?",
+       "choices": [
+        "meal",
+        "holiday",
+        "cake",
+        "invitation"
+       ],
+       "correctIndex": 2,
+       "explanation": "«كعكة» بالإنجليزية هي cake.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q010",
+       "question": "Choose the correct word: Decorate the room with a red ___.",
+       "choices": [
+        "meal",
+        "holiday",
+        "invitation",
+        "balloon"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي balloon وتعني «بالون».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q011",
+       "question": "Choose the correct word: They ___ the streets with lights.",
+       "choices": [
+        "decorate",
+        "donate",
+        "flag",
+        "guest"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة الصحيحة هي decorate وتعني «يزيّن».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q012",
+       "question": "Choose the correct word: People gather in the city ___ to celebrate.",
+       "choices": [
+        "poor",
+        "square",
+        "fireworks",
+        "gift"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي square وتعني «ميدان».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u14-l1-q013",
+       "question": "True or false: \"lights\" means «يتبرع».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، lights تعني «أضواء» وليس «يتبرع».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u14-l2-q001",
+       "question": "I know Sara. I see ___ every day.",
+       "choices": [
+        "she",
+        "hers",
+        "herself of",
+        "her"
+       ],
+       "correctIndex": 3,
+       "explanation": "ضمير المفعول للمؤنث هو her.",
+       "difficulty": "easy",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q002",
+       "question": "He is my friend. I help ___ with homework.",
+       "choices": [
+        "him",
+        "he",
+        "his",
+        "himself of"
+       ],
+       "correctIndex": 0,
+       "explanation": "ضمير المفعول للمذكر هو him.",
+       "difficulty": "easy",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q003",
+       "question": "They are guests. Please welcome ___.",
+       "choices": [
+        "they",
+        "them",
+        "their",
+        "theirs"
+       ],
+       "correctIndex": 1,
+       "explanation": "ضمير المفعول للجمع هو them.",
+       "difficulty": "easy",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q004",
+       "question": "We must ___ the rules.",
+       "choices": [
+        "follows",
+        "following",
+        "follow",
+        "to follow"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد must يأتي الفعل الأساسي دون to.",
+       "difficulty": "easy",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q005",
+       "question": "You ___ talk during the test.",
+       "choices": [
+        "must not to",
+        "don't must",
+        "mustn't to",
+        "mustn't"
+       ],
+       "correctIndex": 3,
+       "explanation": "المنع القوي يكون بـ mustn't ثم الفعل الأساسي.",
+       "difficulty": "medium",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q006",
+       "question": "He has a toothache. He ___ see a dentist.",
+       "choices": [
+        "should",
+        "must to",
+        "shoulds",
+        "should to"
+       ],
+       "correctIndex": 0,
+       "explanation": "النصيحة تكون بـ should ثم الفعل الأساسي.",
+       "difficulty": "medium",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q007",
+       "question": "They ___ eat too much junk food.",
+       "choices": [
+        "shouldn't to",
+        "shouldn't",
+        "don't should",
+        "not should"
+       ],
+       "correctIndex": 1,
+       "explanation": "النصيحة المنفية: shouldn't ثم الفعل الأساسي.",
+       "difficulty": "medium",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q008",
+       "question": "Let's ___ a cake for the party.",
+       "choices": [
+        "brings",
+        "bringing",
+        "bring",
+        "to bring"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد Let's يأتي الفعل الأساسي.",
+       "difficulty": "medium",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q009",
+       "question": "She wants ___ a new dress.",
+       "choices": [
+        "buy",
+        "buying",
+        "buys",
+        "to buy"
+       ],
+       "correctIndex": 3,
+       "explanation": "بعد want نستخدم to + فعل.",
+       "difficulty": "medium",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q010",
+       "question": "I need ___ some invitations today.",
+       "choices": [
+        "to send",
+        "send",
+        "sending",
+        "sends"
+       ],
+       "correctIndex": 0,
+       "explanation": "بعد need نستخدم to + فعل.",
+       "difficulty": "hard",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q011",
+       "question": "Who should I invite? — Invite ___. (your cousins)",
+       "choices": [
+        "they",
+        "them",
+        "their",
+        "theirs"
+       ],
+       "correctIndex": 1,
+       "explanation": "بعد الفعل نستخدم ضمير المفعول them.",
+       "difficulty": "hard",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q012",
+       "question": "Which sentence is correct? (Unit 14)",
+       "choices": [
+        "Drivers mustn't to use phones while driving.",
+        "Drivers don't must use phones while driving.",
+        "Drivers mustn't use phones while driving.",
+        "Drivers mustn't uses phones while driving."
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد mustn't يأتي الفعل الأساسي دون to.",
+       "difficulty": "hard",
+       "skill": "ضمائر المفعول وmust/should"
+      },
+      {
+       "id": "m1-eng-s2-u14-l2-q013",
+       "question": "True or false: \"Must\" is stronger than \"should\".",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، must أقوى من should وتفيد الإلزام.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u14-l3-q001",
+       "question": "A: When is Saudi National Day? B: ___",
+       "choices": [
+        "It's on September 23rd.",
+        "It's National Day yes.",
+        "Yes, it is September.",
+        "September 23rd is it yes."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن تاريخ اليوم الوطني يُجاب عنه بالتاريخ.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q002",
+       "question": "A: How do people celebrate? B: ___",
+       "choices": [
+        "People celebrate yes.",
+        "They fly flags and celebrate in the streets.",
+        "Yes, they celebrate flags.",
+        "In the streets celebrate people yes."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن طريقة الاحتفال يُجاب عنه بوصفها.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q003",
+       "question": "A: Let's decorate the classroom. B: ___",
+       "choices": [
+        "Yes, decorate classroom I am.",
+        "No, let's yesterday.",
+        "Good idea! Let's do it.",
+        "Decorate let's yes do."
+       ],
+       "correctIndex": 2,
+       "explanation": "الاقتراح بـ Let's يُجاب عنه بالموافقة.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q004",
+       "question": "A: What should I bring to the party? B: ___",
+       "choices": [
+        "You should to bring cake.",
+        "Bring cake you should yes.",
+        "Yes, bring party cake.",
+        "You should bring a cake."
+       ],
+       "correctIndex": 3,
+       "explanation": "طلب النصيحة يُجاب عنه بـ You should...",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q005",
+       "question": "A: Can I invite my cousins? B: ___",
+       "choices": [
+        "Of course. Invite them.",
+        "Yes, invite they.",
+        "No, cousins invite yes.",
+        "Invite them you can yes of course them."
+       ],
+       "correctIndex": 0,
+       "explanation": "الموافقة على الدعوة مع ضمير المفعول them.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q006",
+       "question": "A: Thanks for inviting me. B: ___",
+       "choices": [
+        "Thanks for welcome.",
+        "You're welcome.",
+        "Yes, invite me thanks.",
+        "Welcome you are thanks."
+       ],
+       "correctIndex": 1,
+       "explanation": "الرد على الشكر: You're welcome.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q007",
+       "question": "Read: \"Saudi National Day is on September 23rd. Cities and towns are covered in green. People fly flags and celebrate in the streets. In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks. Families and friends get together to share meals.\" When is Saudi National Day?",
+       "choices": [
+        "On November 18th",
+        "On December 2nd",
+        "On September 23rd",
+        "On February 25th"
+       ],
+       "correctIndex": 2,
+       "explanation": "اليوم الوطني السعودي في 23 سبتمبر.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q008",
+       "question": "Read: \"Saudi National Day is on September 23rd. Cities and towns are covered in green. People fly flags and celebrate in the streets. In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks. Families and friends get together to share meals.\" What color covers Saudi cities on National Day?",
+       "choices": [
+        "Red",
+        "Blue",
+        "White",
+        "Green"
+       ],
+       "correctIndex": 3,
+       "explanation": "المدن السعودية تتغطى باللون الأخضر.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q009",
+       "question": "Read: \"Saudi National Day is on September 23rd. Cities and towns are covered in green. People fly flags and celebrate in the streets. In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks. Families and friends get together to share meals.\" Where do people celebrate in Saudi Arabia?",
+       "choices": [
+        "In the streets",
+        "In offices",
+        "At school",
+        "In hospitals"
+       ],
+       "correctIndex": 0,
+       "explanation": "الناس يحتفلون في الشوارع.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q010",
+       "question": "Read: \"Saudi National Day is on September 23rd. Cities and towns are covered in green. People fly flags and celebrate in the streets. In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks. Families and friends get together to share meals.\" When does Kuwait celebrate its National Day?",
+       "choices": [
+        "On September 23rd",
+        "On February 25th",
+        "On December 2nd",
+        "On November 18th"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكويت تحتفل بيومها الوطني في 25 فبراير.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q011",
+       "question": "Read: \"Saudi National Day is on September 23rd. Cities and towns are covered in green. People fly flags and celebrate in the streets. In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks. Families and friends get together to share meals.\" What do families do in Kuwait?",
+       "choices": [
+        "Fly to other countries",
+        "Work in offices",
+        "Get together and share meals",
+        "Study at school"
+       ],
+       "correctIndex": 2,
+       "explanation": "العائلات تجتمع وتتشارك الوجبات.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l3-q012",
+       "question": "True or false: \"When is Saudi National Day?\" — \"It's National Day yes.\" is a correct reply.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الرد المناسب هو: It's on September 23rd.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u14-l4-q001",
+       "question": "Which sentence is correct? (Key words: saudi, national, september)",
+       "choices": [
+        "Saudi National Day is on September 23rd.",
+        "saudi National Day is on September 23rd.",
+        "Saudi National Day is on September 23rd",
+        "National Saudi Day is on September 23rd."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q002",
+       "question": "Which sentence is correct? (Key words: cities, towns, covered)",
+       "choices": [
+        "cities and towns are covered in green.",
+        "Cities and towns are covered in green.",
+        "Cities and towns are covered in green",
+        "and Cities towns are covered in green."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q003",
+       "question": "Which sentence is correct? (Key words: people, flags, celebrate)",
+       "choices": [
+        "people fly flags and celebrate in the streets.",
+        "People fly flags and celebrate in the streets",
+        "People fly flags and celebrate in the streets.",
+        "fly People flags and celebrate in the streets."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q004",
+       "question": "Which sentence is correct? (Key words: kuwait, people, celebrate)",
+       "choices": [
+        "in Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks.",
+        "In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks",
+        "Kuwait, In people celebrate National and Liberation Days on February 25th and 26th with fireworks.",
+        "In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q005",
+       "question": "Choose the correct word order: green / in / covered / are / towns / and / Cities",
+       "choices": [
+        "Cities and towns are covered in green.",
+        "green in covered are towns and Cities.",
+        "and towns are covered in green Cities.",
+        "are covered in green Cities and towns."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q006",
+       "question": "Choose the correct word order: streets / the / in / celebrate / and / flags / fly / People",
+       "choices": [
+        "streets the in celebrate and flags fly People.",
+        "People fly flags and celebrate in the streets.",
+        "fly flags and celebrate in the streets People.",
+        "celebrate in the streets People fly flags and."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q007",
+       "question": "Choose the correct word order: fireworks / with / 26th / and / 25th / February / on / Days / Liberation / and / National / celebrate / people / Kuwait, / In",
+       "choices": [
+        "fireworks with 26th and 25th February on Days Liberation and National celebrate people Kuwait, In.",
+        "Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks In.",
+        "In Kuwait, people celebrate National and Liberation Days on February 25th and 26th with fireworks.",
+        "Days on February 25th and 26th with fireworks In Kuwait, people celebrate National and Liberation."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q008",
+       "question": "Which word does NOT belong with \"celebrate\", \"holiday\" and \"flag\"?",
+       "choices": [
+        "celebrate",
+        "holiday",
+        "flag",
+        "designer"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة designer ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q009",
+       "question": "Which word does NOT belong with \"fireworks\", \"parade\" and \"invitation\"?",
+       "choices": [
+        "hotel",
+        "fireworks",
+        "parade",
+        "invitation"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة hotel ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q010",
+       "question": "Which is the correct spelling of «يحتفل»?",
+       "choices": [
+        "celberate",
+        "celebrate",
+        "clebrate",
+        "celeebrate"
+       ],
+       "correctIndex": 1,
+       "explanation": "التهجئة الصحيحة هي celebrate وتعني «يحتفل».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q011",
+       "question": "Which is the correct spelling of «عطلة / يوم وطني»?",
+       "choices": [
+        "hoilday",
+        "hliday",
+        "holiday",
+        "holliday"
+       ],
+       "correctIndex": 2,
+       "explanation": "التهجئة الصحيحة هي holiday وتعني «عطلة / يوم وطني».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u14-l4-q012",
+       "question": "True or false: The sentence \"saudi National Day is on September 23rd.\" begins with a capital letter.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الجملة تبدأ بحرف صغير، والصواب أن تبدأ بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 15: Then and Now (آنذاك والآن)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u15-l1-q001",
+       "question": "What does \"old\" mean?",
+       "choices": [
+        "قديم",
+        "واحة",
+        "مشاة",
+        "ناطحة سحاب"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة old تعني «قديم».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q002",
+       "question": "What does \"modern\" mean?",
+       "choices": [
+        "معلم سياحي",
+        "حديث / عصري",
+        "خشبي",
+        "سيرة ذاتية"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة modern تعني «حديث / عصري».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q003",
+       "question": "What does \"ruins\" mean?",
+       "choices": [
+        "شرفة",
+        "سوق تقليدي",
+        "أطلال / أنقاض",
+        "عملاق"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة ruins تعني «أطلال / أنقاض».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q004",
+       "question": "What does \"fort\" mean?",
+       "choices": [
+        "ضيق",
+        "ميناء",
+        "قديم",
+        "حصن / قلعة"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة fort تعني «حصن / قلعة».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q005",
+       "question": "What does \"walls\" mean?",
+       "choices": [
+        "أسوار / جدران",
+        "مشاة",
+        "ناطحة سحاب",
+        "حديث / عصري"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة walls تعني «أسوار / جدران».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q006",
+       "question": "Which word means «واحة»?",
+       "choices": [
+        "wooden",
+        "oasis",
+        "biography",
+        "ruins"
+       ],
+       "correctIndex": 1,
+       "explanation": "«واحة» بالإنجليزية هي oasis.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q007",
+       "question": "Which word means «معلم سياحي»?",
+       "choices": [
+        "souq",
+        "giant",
+        "attraction",
+        "fort"
+       ],
+       "correctIndex": 2,
+       "explanation": "«معلم سياحي» بالإنجليزية هي attraction.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q008",
+       "question": "Which word means «شرفة»?",
+       "choices": [
+        "port",
+        "old",
+        "walls",
+        "balcony"
+       ],
+       "correctIndex": 3,
+       "explanation": "«شرفة» بالإنجليزية هي balcony.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q009",
+       "question": "Which word means «ضيق»?",
+       "choices": [
+        "narrow",
+        "skyscraper",
+        "modern",
+        "oasis"
+       ],
+       "correctIndex": 0,
+       "explanation": "«ضيق» بالإنجليزية هي narrow.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q010",
+       "question": "Choose the correct word: Narrow roads protected ___ from the sun.",
+       "choices": [
+        "skyscraper",
+        "pedestrian",
+        "modern",
+        "oasis"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي pedestrian وتعني «مشاة».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q011",
+       "question": "Choose the correct word: The ___ balconies were beautifully carved.",
+       "choices": [
+        "biography",
+        "ruins",
+        "wooden",
+        "attraction"
+       ],
+       "correctIndex": 2,
+       "explanation": "الكلمة الصحيحة هي wooden وتعني «خشبي».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q012",
+       "question": "Choose the correct word: People bought goods in the old ___.",
+       "choices": [
+        "giant",
+        "fort",
+        "balcony",
+        "souq"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي souq وتعني «سوق تقليدي».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u15-l1-q013",
+       "question": "True or false: \"port\" means «ميناء».",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح، port تعني «ميناء».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u15-l2-q001",
+       "question": "I ___ at home yesterday.",
+       "choices": [
+        "were",
+        "was",
+        "am",
+        "is"
+       ],
+       "correctIndex": 1,
+       "explanation": "ماضي be مع I هو was.",
+       "difficulty": "easy",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q002",
+       "question": "They ___ at school last week.",
+       "choices": [
+        "was",
+        "are",
+        "were",
+        "is"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضي be مع they هو were.",
+       "difficulty": "easy",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q003",
+       "question": "She ___ a student ten years ago.",
+       "choices": [
+        "were",
+        "is",
+        "are",
+        "was"
+       ],
+       "correctIndex": 3,
+       "explanation": "ماضي be مع she هو was.",
+       "difficulty": "easy",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q004",
+       "question": "___ there a restaurant in the old town? — Yes, there was.",
+       "choices": [
+        "Was",
+        "Were",
+        "Is",
+        "Are"
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن مفرد في الماضي يبدأ بـ Was there.",
+       "difficulty": "easy",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q005",
+       "question": "___ there many houses? — Yes, there were.",
+       "choices": [
+        "Was",
+        "Were",
+        "Is",
+        "Are"
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن جمع في الماضي يبدأ بـ Were there.",
+       "difficulty": "medium",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q006",
+       "question": "There ___ an old castle in the town.",
+       "choices": [
+        "were",
+        "are",
+        "was",
+        "is"
+       ],
+       "correctIndex": 2,
+       "explanation": "مع المفرد في الماضي: There was.",
+       "difficulty": "medium",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q007",
+       "question": "There ___ many traditional houses.",
+       "choices": [
+        "was",
+        "is",
+        "are",
+        "were"
+       ],
+       "correctIndex": 3,
+       "explanation": "مع الجمع في الماضي: There were.",
+       "difficulty": "medium",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q008",
+       "question": "There ___ a shopping mall in the old town. (negative)",
+       "choices": [
+        "wasn't",
+        "weren't",
+        "isn't",
+        "aren't"
+       ],
+       "correctIndex": 0,
+       "explanation": "النفي للمفرد في الماضي: wasn't.",
+       "difficulty": "medium",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q009",
+       "question": "There ___ any modern skyscrapers then. (negative)",
+       "choices": [
+        "wasn't",
+        "weren't",
+        "isn't",
+        "aren't"
+       ],
+       "correctIndex": 1,
+       "explanation": "النفي للجمع في الماضي: weren't.",
+       "difficulty": "medium",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q010",
+       "question": "He ___ born in Jeddah in 2012.",
+       "choices": [
+        "were",
+        "is born yesterday",
+        "was",
+        "are"
+       ],
+       "correctIndex": 2,
+       "explanation": "التعبير was born يعني وُلد.",
+       "difficulty": "hard",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q011",
+       "question": "Were you at the museum yesterday? — No, I ___.",
+       "choices": [
+        "weren't",
+        "isn't",
+        "don't",
+        "wasn't"
+       ],
+       "correctIndex": 3,
+       "explanation": "الإجابة المنفية مع I في الماضي: No, I wasn't.",
+       "difficulty": "hard",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q012",
+       "question": "Which sentence is correct? (Unit 15)",
+       "choices": [
+        "There were many mosques in the old town.",
+        "There was many mosques in the old town.",
+        "There were much mosques in the old town.",
+        "There is many mosques in the old town yesterday."
+       ],
+       "correctIndex": 0,
+       "explanation": "مع الجمع في الماضي: There were.",
+       "difficulty": "hard",
+       "skill": "الماضي من be وthere was/were"
+      },
+      {
+       "id": "m1-eng-s2-u15-l2-q013",
+       "question": "True or false: \"Wasn't\" means \"was not\".",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، wasn't اختصار was not.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u15-l3-q001",
+       "question": "A: What was Riyadh like in the past? B: ___",
+       "choices": [
+        "It is a big city now yes.",
+        "Yes, it was Riyadh.",
+        "It was a small oasis town.",
+        "In the past Riyadh is small yes."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن الماضي يُجاب عنه بـ was.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q002",
+       "question": "A: Was there a mall in the old town? B: ___",
+       "choices": [
+        "No, there weren't mall.",
+        "Yes, there is.",
+        "No, it wasn't mall there.",
+        "No, there wasn't."
+       ],
+       "correctIndex": 3,
+       "explanation": "الإجابة المنفية للمفرد: No, there wasn't.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q003",
+       "question": "A: Were there many people? B: ___",
+       "choices": [
+        "Yes, there were about 14,000 people.",
+        "Yes, there was people.",
+        "No, people were yes.",
+        "Many people there is yes."
+       ],
+       "correctIndex": 0,
+       "explanation": "الإجابة عن الجمع في الماضي: Yes, there were.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q004",
+       "question": "A: Where were you born? B: ___",
+       "choices": [
+        "I am born Dammam.",
+        "I was born in Dammam.",
+        "Yes, I was born.",
+        "Born I was in Dammam yes me."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن مكان الولادة يُجاب عنه بـ I was born in...",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q005",
+       "question": "A: Is Jeddah a modern city now? B: ___",
+       "choices": [
+        "Yes, it was modern yesterday.",
+        "No, there wasn't.",
+        "Yes, it has tall buildings and hotels.",
+        "Modern city Jeddah yes it was."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن الحاضر يُجاب عنه بوصف المدينة الآن.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q006",
+       "question": "A: What was Lee's apartment like then? B: ___",
+       "choices": [
+        "It is big now yes.",
+        "Yes, apartment then.",
+        "Small apartment was it yes then.",
+        "It was small with only one room."
+       ],
+       "correctIndex": 3,
+       "explanation": "وصف الشقة في الماضي يكون بـ was.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q007",
+       "question": "Read: \"The old town of Riyadh was small, with a population of about 14,000 people. There were mud-brick houses, mosques, and walls around the town. Today, Riyadh is a modern city with more than seven million people. The Kingdom Center and Al-Faisaliya Center are famous attractions now.\" How many people lived in old Riyadh?",
+       "choices": [
+        "About 14,000",
+        "About seven million",
+        "About 1,500",
+        "About 100,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "سكان الرياض القديمة نحو 14 ألف نسمة.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q008",
+       "question": "Read: \"The old town of Riyadh was small, with a population of about 14,000 people. There were mud-brick houses, mosques, and walls around the town. Today, Riyadh is a modern city with more than seven million people. The Kingdom Center and Al-Faisaliya Center are famous attractions now.\" What were the old houses made of?",
+       "choices": [
+        "Glass",
+        "Mud bricks",
+        "Steel",
+        "Plastic"
+       ],
+       "correctIndex": 1,
+       "explanation": "البيوت القديمة كانت من الطوب الطيني.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q009",
+       "question": "Read: \"The old town of Riyadh was small, with a population of about 14,000 people. There were mud-brick houses, mosques, and walls around the town. Today, Riyadh is a modern city with more than seven million people. The Kingdom Center and Al-Faisaliya Center are famous attractions now.\" What was around the old town?",
+       "choices": [
+        "Skyscrapers",
+        "Malls",
+        "Walls",
+        "Airports"
+       ],
+       "correctIndex": 2,
+       "explanation": "كانت الأسوار تحيط بالبلدة القديمة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q010",
+       "question": "Read: \"The old town of Riyadh was small, with a population of about 14,000 people. There were mud-brick houses, mosques, and walls around the town. Today, Riyadh is a modern city with more than seven million people. The Kingdom Center and Al-Faisaliya Center are famous attractions now.\" How many people live in Riyadh today?",
+       "choices": [
+        "About 14,000",
+        "About one million",
+        "About 1,500",
+        "More than seven million"
+       ],
+       "correctIndex": 3,
+       "explanation": "سكان الرياض اليوم أكثر من سبعة ملايين.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q011",
+       "question": "Read: \"The old town of Riyadh was small, with a population of about 14,000 people. There were mud-brick houses, mosques, and walls around the town. Today, Riyadh is a modern city with more than seven million people. The Kingdom Center and Al-Faisaliya Center are famous attractions now.\" Which places are famous attractions now?",
+       "choices": [
+        "The Kingdom Center and Al-Faisaliya Center",
+        "The old souqs",
+        "The mud houses",
+        "The narrow roads"
+       ],
+       "correctIndex": 0,
+       "explanation": "مركز المملكة والفيصلية من معالم الرياض الحديثة.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l3-q012",
+       "question": "True or false: \"What was Riyadh like in the past?\" — \"It was a small oasis town.\" is a correct reply.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الرد المناسب هو: It was a small oasis town.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u15-l4-q001",
+       "question": "Which sentence is correct? (Key words: town, riyadh, small)",
+       "choices": [
+        "the old town of Riyadh was small, with a population of about 14,000 people.",
+        "The old town of Riyadh was small, with a population of about 14,000 people",
+        "The old town of Riyadh was small, with a population of about 14,000 people.",
+        "old The town of Riyadh was small, with a population of about 14,000 people."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q002",
+       "question": "Which sentence is correct? (Key words: there, were, mud-brick)",
+       "choices": [
+        "there were mud-brick houses, mosques, and walls around the town.",
+        "There were mud-brick houses, mosques, and walls around the town",
+        "were There mud-brick houses, mosques, and walls around the town.",
+        "There were mud-brick houses, mosques, and walls around the town."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q003",
+       "question": "Which sentence is correct? (Key words: today, riyadh, modern)",
+       "choices": [
+        "Today, Riyadh is a modern city with more than seven million people.",
+        "today, Riyadh is a modern city with more than seven million people.",
+        "Today, Riyadh is a modern city with more than seven million people",
+        "Riyadh Today, is a modern city with more than seven million people."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q004",
+       "question": "Which sentence is correct? (Key words: kingdom, center, al-faisaliya)",
+       "choices": [
+        "the Kingdom Center and Al-Faisaliya Center are famous attractions now.",
+        "The Kingdom Center and Al-Faisaliya Center are famous attractions now.",
+        "The Kingdom Center and Al-Faisaliya Center are famous attractions now",
+        "Kingdom The Center and Al-Faisaliya Center are famous attractions now."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q005",
+       "question": "Choose the correct word order: town / the / around / walls / and / mosques, / houses, / mud-brick / were / There",
+       "choices": [
+        "town the around walls and mosques, houses, mud-brick were There.",
+        "were mud-brick houses, mosques, and walls around the town There.",
+        "There were mud-brick houses, mosques, and walls around the town.",
+        "and walls around the town There were mud-brick houses, mosques,."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q006",
+       "question": "Choose the correct word order: people / million / seven / than / more / with / city / modern / a / is / Riyadh / Today,",
+       "choices": [
+        "people million seven than more with city modern a is Riyadh Today,.",
+        "Riyadh is a modern city with more than seven million people Today,.",
+        "with more than seven million people Today, Riyadh is a modern city.",
+        "Today, Riyadh is a modern city with more than seven million people."
+       ],
+       "correctIndex": 3,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q007",
+       "question": "Choose the correct word order: now / attractions / famous / are / Center / Al-Faisaliya / and / Center / Kingdom / The",
+       "choices": [
+        "The Kingdom Center and Al-Faisaliya Center are famous attractions now.",
+        "now attractions famous are Center Al-Faisaliya and Center Kingdom The.",
+        "Kingdom Center and Al-Faisaliya Center are famous attractions now The.",
+        "Center are famous attractions now The Kingdom Center and Al-Faisaliya."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q008",
+       "question": "Which word does NOT belong with \"old\", \"modern\" and \"ruins\"?",
+       "choices": [
+        "old",
+        "friendly",
+        "modern",
+        "ruins"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة friendly ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q009",
+       "question": "Which word does NOT belong with \"fort\", \"walls\" and \"oasis\"?",
+       "choices": [
+        "fort",
+        "walls",
+        "thobe",
+        "oasis"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة thobe ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q010",
+       "question": "Which is the correct spelling of «حديث / عصري»?",
+       "choices": [
+        "moedrn",
+        "mdern",
+        "moddern",
+        "modern"
+       ],
+       "correctIndex": 3,
+       "explanation": "التهجئة الصحيحة هي modern وتعني «حديث / عصري».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q011",
+       "question": "Which is the correct spelling of «أطلال / أنقاض»?",
+       "choices": [
+        "ruins",
+        "riuns",
+        "rins",
+        "ruuins"
+       ],
+       "correctIndex": 0,
+       "explanation": "التهجئة الصحيحة هي ruins وتعني «أطلال / أنقاض».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u15-l4-q012",
+       "question": "True or false: The sentence \"The old town of Riyadh was small, with a population of about 14,000 people.\" begins with a capital letter.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، الجملة تبدأ بحرف كبير كما يجب في الكتابة.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 16: What Did You Do Last Week? (ماذا فعلت الأسبوع الماضي؟)",
+   "lessons": [
+    {
+     "title": "Vocabulary and Functions (المفردات والوظائف اللغوية)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u16-l1-q001",
+       "question": "What does \"yesterday\" mean?",
+       "choices": [
+        "مشروع",
+        "معرض",
+        "أمس",
+        "وصفة طعام"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة yesterday تعني «أمس».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q002",
+       "question": "What does \"last week\" mean?",
+       "choices": [
+        "هاتف ذكي",
+        "غسيل الملابس",
+        "طبق طعام",
+        "الأسبوع الماضي"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة last week تعني «الأسبوع الماضي».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q003",
+       "question": "What does \"last night\" mean?",
+       "choices": [
+        "الليلة الماضية",
+        "جهاز ألعاب",
+        "نزهة مشيًا",
+        "عطلة نهاية الأسبوع"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة last night تعني «الليلة الماضية».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q004",
+       "question": "What does \"race\" mean?",
+       "choices": [
+        "واجب / مهمة",
+        "سباق",
+        "وجبة خفيفة",
+        "أمس"
+       ],
+       "correctIndex": 1,
+       "explanation": "كلمة race تعني «سباق».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q005",
+       "question": "What does \"zoo\" mean?",
+       "choices": [
+        "معرض",
+        "وصفة طعام",
+        "حديقة الحيوان",
+        "الأسبوع الماضي"
+       ],
+       "correctIndex": 2,
+       "explanation": "كلمة zoo تعني «حديقة الحيوان».",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q006",
+       "question": "Which word means «مشروع»?",
+       "choices": [
+        "laundry",
+        "dish",
+        "last night",
+        "project"
+       ],
+       "correctIndex": 3,
+       "explanation": "«مشروع» بالإنجليزية هي project.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q007",
+       "question": "Which word means «هاتف ذكي»?",
+       "choices": [
+        "smartphone",
+        "walk",
+        "weekend",
+        "race"
+       ],
+       "correctIndex": 0,
+       "explanation": "«هاتف ذكي» بالإنجليزية هي smartphone.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q008",
+       "question": "Which word means «جهاز ألعاب»?",
+       "choices": [
+        "snack",
+        "console",
+        "yesterday",
+        "zoo"
+       ],
+       "correctIndex": 1,
+       "explanation": "«جهاز ألعاب» بالإنجليزية هي console.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q009",
+       "question": "Which word means «واجب / مهمة»?",
+       "choices": [
+        "recipe",
+        "last week",
+        "assignment",
+        "project"
+       ],
+       "correctIndex": 2,
+       "explanation": "«واجب / مهمة» بالإنجليزية هي assignment.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q010",
+       "question": "Choose the correct word: We visited a science ___ last week.",
+       "choices": [
+        "recipe",
+        "last week",
+        "project",
+        "exhibition"
+       ],
+       "correctIndex": 3,
+       "explanation": "الكلمة الصحيحة هي exhibition وتعني «معرض».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q011",
+       "question": "Choose the correct word: He did the ___ on the weekend.",
+       "choices": [
+        "laundry",
+        "dish",
+        "last night",
+        "smartphone"
+       ],
+       "correctIndex": 0,
+       "explanation": "الكلمة الصحيحة هي laundry وتعني «غسيل الملابس».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q012",
+       "question": "Choose the correct word: We took a ___ in the park yesterday.",
+       "choices": [
+        "weekend",
+        "walk",
+        "race",
+        "console"
+       ],
+       "correctIndex": 1,
+       "explanation": "الكلمة الصحيحة هي walk وتعني «نزهة مشيًا».",
+       "difficulty": "medium",
+       "skill": "مفردات في سياق"
+      },
+      {
+       "id": "m1-eng-s2-u16-l1-q013",
+       "question": "True or false: \"snack\" means «طبق طعام».",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 0,
+       "explanation": "خطأ، snack تعني «وجبة خفيفة» وليس «طبق طعام».",
+       "difficulty": "medium",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Grammar (القواعد)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u16-l2-q001",
+       "question": "We ___ football yesterday.",
+       "choices": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+       ],
+       "correctIndex": 3,
+       "explanation": "الماضي المنتظم ينتهي بـ ed.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q002",
+       "question": "She ___ her homework last night.",
+       "choices": [
+        "did",
+        "do",
+        "does",
+        "doing"
+       ],
+       "correctIndex": 0,
+       "explanation": "ماضي do الشاذ هو did.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q003",
+       "question": "They ___ to the zoo on Saturday.",
+       "choices": [
+        "go",
+        "went",
+        "goes",
+        "going"
+       ],
+       "correctIndex": 1,
+       "explanation": "ماضي go الشاذ هو went.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q004",
+       "question": "He ___ a new smartphone last week.",
+       "choices": [
+        "buy",
+        "buys",
+        "bought",
+        "buying"
+       ],
+       "correctIndex": 2,
+       "explanation": "ماضي buy الشاذ هو bought.",
+       "difficulty": "easy",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q005",
+       "question": "What ___ you do last night?",
+       "choices": [
+        "do",
+        "does",
+        "were do",
+        "did"
+       ],
+       "correctIndex": 3,
+       "explanation": "سؤال الماضي البسيط يبدأ بـ What did.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q006",
+       "question": "Did you watch the race? — Yes, I ___.",
+       "choices": [
+        "did",
+        "do",
+        "does",
+        "watched did"
+       ],
+       "correctIndex": 0,
+       "explanation": "الإجابة القصيرة المثبتة: Yes, I did.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q007",
+       "question": "He ___ go swimming yesterday. (negative)",
+       "choices": [
+        "doesn't",
+        "didn't",
+        "not",
+        "wasn't go"
+       ],
+       "correctIndex": 1,
+       "explanation": "النفي في الماضي: didn't + فعل أساسي.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q008",
+       "question": "She ___ for the test last week. (study)",
+       "choices": [
+        "studyed",
+        "studies",
+        "studied",
+        "studying"
+       ],
+       "correctIndex": 2,
+       "explanation": "الفعل المنتهي بساكن+y يتحول إلى ied في الماضي.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q009",
+       "question": "We ___ a great time on Saturday. (have)",
+       "choices": [
+        "have",
+        "has",
+        "having",
+        "had"
+       ],
+       "correctIndex": 3,
+       "explanation": "ماضي have الشاذ هو had.",
+       "difficulty": "medium",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q010",
+       "question": "He ___ his family every Friday. (present habit)",
+       "choices": [
+        "phones",
+        "phoned yesterday",
+        "phone",
+        "phoning"
+       ],
+       "correctIndex": 0,
+       "explanation": "العادة المتكررة تأخذ المضارع البسيط.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q011",
+       "question": "Ali ___ his family last Friday. (past)",
+       "choices": [
+        "phones",
+        "phoned",
+        "phone",
+        "phoning"
+       ],
+       "correctIndex": 1,
+       "explanation": "حدث ماضٍ محدد يأخذ الماضي البسيط.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q012",
+       "question": "Which sentence is correct? (Unit 16)",
+       "choices": [
+        "Did she ate breakfast this morning?",
+        "Does she ate breakfast this morning?",
+        "Did she eat breakfast this morning?",
+        "She did ate breakfast this morning?"
+       ],
+       "correctIndex": 2,
+       "explanation": "بعد Did يأتي الفعل الأساسي دون تصريف.",
+       "difficulty": "hard",
+       "skill": "الماضي البسيط"
+      },
+      {
+       "id": "m1-eng-s2-u16-l2-q013",
+       "question": "True or false: After \"didn't\" we use the base form of the verb.",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "correctIndex": 1,
+       "explanation": "صحيح، بعد didn't يأتي الفعل الأساسي دون تصريف.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Conversation and Reading (المحادثة والقراءة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u16-l3-q001",
+       "question": "A: What did you do last weekend? B: ___",
+       "choices": [
+        "I went to the zoo with my family.",
+        "I go to the zoo yesterday.",
+        "Yes, I did weekend.",
+        "Weekend I did zoo go."
+       ],
+       "correctIndex": 0,
+       "explanation": "السؤال عن الماضي يُجاب عنه بفعل ماضٍ.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q002",
+       "question": "A: Did you play football yesterday? B: ___",
+       "choices": [
+        "Yes, I play football.",
+        "Yes, I played with my friends.",
+        "No, I doesn't.",
+        "Football played I yes yesterday me."
+       ],
+       "correctIndex": 1,
+       "explanation": "الإجابة عن سؤال Did تكون بفعل ماضٍ.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q003",
+       "question": "A: When did you buy your phone? B: ___",
+       "choices": [
+        "I buy it last month.",
+        "Yes, I bought phone.",
+        "I bought it last month.",
+        "Last month buy I phone yes."
+       ],
+       "correctIndex": 2,
+       "explanation": "السؤال عن وقت الشراء يُجاب عنه بوقت ماضٍ.",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q004",
+       "question": "A: How was your week? B: ___",
+       "choices": [
+        "It is great yesterday.",
+        "Yes, week was.",
+        "Great week it is yes.",
+        "It was great, thanks."
+       ],
+       "correctIndex": 3,
+       "explanation": "السؤال عن الأسبوع الماضي يُجاب عنه بـ It was...",
+       "difficulty": "easy",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q005",
+       "question": "A: Did Ahmed present his project? B: ___",
+       "choices": [
+        "Yes, everyone liked it.",
+        "Yes, he present project.",
+        "No, he doesn't present.",
+        "Project presented Ahmed yes he does."
+       ],
+       "correctIndex": 0,
+       "explanation": "الإجابة المثبتة عن حدث ماضٍ تكون بالماضي.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q006",
+       "question": "A: What do you usually do on Fridays? B: ___",
+       "choices": [
+        "I visited them yesterday usually.",
+        "I usually visit my grandparents.",
+        "Yes, I do Fridays.",
+        "Fridays usually I am visit."
+       ],
+       "correctIndex": 1,
+       "explanation": "السؤال عن العادة يُجاب عنه بالمضارع البسيط.",
+       "difficulty": "medium",
+       "skill": "محادثة"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q007",
+       "question": "Read: \"Omar had a great time on Saturday. He went to a friend's house and played video games. Then they watched a car race and went to the zoo. Ahmed presented his project in class, and everyone liked it. On Thursday, Ahmed played football with friends and bought a new smartphone.\" Where did Omar go on Saturday?",
+       "choices": [
+        "To school",
+        "To the museum",
+        "To a friend's house",
+        "To the mall"
+       ],
+       "correctIndex": 2,
+       "explanation": "عمر ذهب إلى بيت صديقه يوم السبت.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q008",
+       "question": "Read: \"Omar had a great time on Saturday. He went to a friend's house and played video games. Then they watched a car race and went to the zoo. Ahmed presented his project in class, and everyone liked it. On Thursday, Ahmed played football with friends and bought a new smartphone.\" What did Omar and his friend watch?",
+       "choices": [
+        "A football match",
+        "A movie",
+        "The news",
+        "A car race"
+       ],
+       "correctIndex": 3,
+       "explanation": "شاهدا سباق سيارات.",
+       "difficulty": "medium",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q009",
+       "question": "Read: \"Omar had a great time on Saturday. He went to a friend's house and played video games. Then they watched a car race and went to the zoo. Ahmed presented his project in class, and everyone liked it. On Thursday, Ahmed played football with friends and bought a new smartphone.\" What did Ahmed present in class?",
+       "choices": [
+        "His project",
+        "His phone",
+        "A recipe",
+        "A photograph"
+       ],
+       "correctIndex": 0,
+       "explanation": "أحمد قدّم مشروعه في الفصل.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q010",
+       "question": "Read: \"Omar had a great time on Saturday. He went to a friend's house and played video games. Then they watched a car race and went to the zoo. Ahmed presented his project in class, and everyone liked it. On Thursday, Ahmed played football with friends and bought a new smartphone.\" What did Ahmed buy on Thursday?",
+       "choices": [
+        "A new car",
+        "A new smartphone",
+        "A book",
+        "A console"
+       ],
+       "correctIndex": 1,
+       "explanation": "أحمد اشترى هاتفًا ذكيًا جديدًا.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q011",
+       "question": "Read: \"Omar had a great time on Saturday. He went to a friend's house and played video games. Then they watched a car race and went to the zoo. Ahmed presented his project in class, and everyone liked it. On Thursday, Ahmed played football with friends and bought a new smartphone.\" Who played football with friends?",
+       "choices": [
+        "Omar",
+        "Saeed",
+        "Ahmed",
+        "Imad"
+       ],
+       "correctIndex": 2,
+       "explanation": "أحمد لعب كرة القدم مع أصدقائه.",
+       "difficulty": "hard",
+       "skill": "فهم المقروء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l3-q012",
+       "question": "True or false: \"What did you do last weekend?\" — \"I go to the zoo yesterday.\" is a correct reply.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الرد المناسب هو: I went to the zoo with my family.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    },
+    {
+     "title": "Writing and Review (الكتابة والمراجعة)",
+     "questions": [
+      {
+       "id": "m1-eng-s2-u16-l4-q001",
+       "question": "Which sentence is correct? (Key words: omar, great, time)",
+       "choices": [
+        "Omar had a great time on Saturday.",
+        "omar had a great time on Saturday.",
+        "Omar had a great time on Saturday",
+        "had Omar a great time on Saturday."
+       ],
+       "correctIndex": 0,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q002",
+       "question": "Which sentence is correct? (Key words: went, friend's, house)",
+       "choices": [
+        "he went to a friend's house and played video games.",
+        "He went to a friend's house and played video games.",
+        "He went to a friend's house and played video games",
+        "went He to a friend's house and played video games."
+       ],
+       "correctIndex": 1,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q003",
+       "question": "Which sentence is correct? (Key words: then, they, watched)",
+       "choices": [
+        "then they watched a car race and went to the zoo.",
+        "Then they watched a car race and went to the zoo",
+        "Then they watched a car race and went to the zoo.",
+        "they Then watched a car race and went to the zoo."
+       ],
+       "correctIndex": 2,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q004",
+       "question": "Which sentence is correct? (Key words: ahmed, presented, project)",
+       "choices": [
+        "ahmed presented his project in class, and everyone liked it.",
+        "Ahmed presented his project in class, and everyone liked it",
+        "presented Ahmed his project in class, and everyone liked it.",
+        "Ahmed presented his project in class, and everyone liked it."
+       ],
+       "correctIndex": 3,
+       "explanation": "الجملة الصحيحة تبدأ بحرف كبير وتنتهي بنقطة وترتيب كلماتها سليم.",
+       "difficulty": "easy",
+       "skill": "كتابة: علامات الترقيم"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q005",
+       "question": "Choose the correct word order: games / video / played / and / house / friend's / a / to / went / He",
+       "choices": [
+        "He went to a friend's house and played video games.",
+        "games video played and house friend's a to went He.",
+        "went to a friend's house and played video games He.",
+        "house and played video games He went to a friend's."
+       ],
+       "correctIndex": 0,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "easy",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q006",
+       "question": "Choose the correct word order: zoo / the / to / went / and / race / car / a / watched / they / Then",
+       "choices": [
+        "zoo the to went and race car a watched they Then.",
+        "Then they watched a car race and went to the zoo.",
+        "they watched a car race and went to the zoo Then.",
+        "race and went to the zoo Then they watched a car."
+       ],
+       "correctIndex": 1,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q007",
+       "question": "Choose the correct word order: it / liked / everyone / and / class, / in / project / his / presented / Ahmed",
+       "choices": [
+        "it liked everyone and class, in project his presented Ahmed.",
+        "presented his project in class, and everyone liked it Ahmed.",
+        "Ahmed presented his project in class, and everyone liked it.",
+        "class, and everyone liked it Ahmed presented his project in."
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب الصحيح يبدأ بالفاعل ثم الفعل ثم بقية الجملة.",
+       "difficulty": "medium",
+       "skill": "كتابة: ترتيب الكلمات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q008",
+       "question": "Which word does NOT belong with \"yesterday\", \"last week\" and \"last night\"?",
+       "choices": [
+        "yesterday",
+        "last week",
+        "last night",
+        "get up"
+       ],
+       "correctIndex": 3,
+       "explanation": "كلمة get up ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q009",
+       "question": "Which word does NOT belong with \"race\", \"zoo\" and \"project\"?",
+       "choices": [
+        "invitation",
+        "race",
+        "zoo",
+        "project"
+       ],
+       "correctIndex": 0,
+       "explanation": "كلمة invitation ليست من مفردات موضوع هذه الوحدة، وبقية الكلمات منها.",
+       "difficulty": "medium",
+       "skill": "مراجعة المفردات"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q010",
+       "question": "Which is the correct spelling of «أمس»?",
+       "choices": [
+        "yesetrday",
+        "yesterday",
+        "ysterday",
+        "yestterday"
+       ],
+       "correctIndex": 1,
+       "explanation": "التهجئة الصحيحة هي yesterday وتعني «أمس».",
+       "difficulty": "medium",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q011",
+       "question": "Which is the correct spelling of «مشروع»?",
+       "choices": [
+        "prjoect",
+        "prject",
+        "project",
+        "prooject"
+       ],
+       "correctIndex": 2,
+       "explanation": "التهجئة الصحيحة هي project وتعني «مشروع».",
+       "difficulty": "hard",
+       "skill": "إملاء"
+      },
+      {
+       "id": "m1-eng-s2-u16-l4-q012",
+       "question": "True or false: The sentence \"omar had a great time on Saturday.\" begins with a capital letter.",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ، الجملة تبدأ بحرف صغير، والصواب أن تبدأ بحرف كبير.",
+       "difficulty": "hard",
+       "skill": "صح أو خطأ"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4390 @@
+{
+  "metadata": {
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الأول الابتدائي",
+    "semester": 2,
+    "subject": "الرياضيات",
+    "sourceBook": "الرياضيات - الصف الأول الابتدائي - الجزء الثاني من المقرر (وزارة التعليم، طبعة 1448هـ - 2026م)",
+    "totalQuestions": 301
+  },
+  "units": [
+    {
+      "title": "الفصل 7: الطرح",
+      "lessons": [
+        {
+          "title": "قصص الطرح",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l1-q001",
+              "question": "كان مع سارة 5 تفاحات، أعطى صديقه 2. كم تفاحة بقي معه؟",
+              "choices": [
+                "3",
+                "13",
+                "0",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "نطرح: 5 - 2 = 3.",
+              "difficulty": "easy",
+              "skill": "قصص الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l1-q002",
+              "question": "كان مع أحمد 6 أقلام، أعطى صديقه 3. كم قلمًا بقي معه؟",
+              "choices": [
+                "3",
+                "6",
+                "4",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "نطرح: 6 - 3 = 3.",
+              "difficulty": "easy",
+              "skill": "قصص الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l1-q003",
+              "question": "كان مع نورة 4 كرات، أعطى صديقه 1. كم كرة بقي معه؟",
+              "choices": [
+                "1",
+                "2",
+                "4",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "نطرح: 4 - 1 = 3.",
+              "difficulty": "easy",
+              "skill": "قصص الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l1-q004",
+              "question": "كان مع خالد 7 كتب، أعطى صديقه 4. كم كتابًا بقي معه؟",
+              "choices": [
+                "3",
+                "13",
+                "0",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "نطرح: 7 - 4 = 3.",
+              "difficulty": "easy",
+              "skill": "قصص الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l1-q005",
+              "question": "كان مع ليلى 8 نجوم، أعطى صديقه 3. كم نجمة بقي معه؟",
+              "choices": [
+                "5",
+                "15",
+                "3",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "نطرح: 8 - 3 = 5.",
+              "difficulty": "medium",
+              "skill": "قصص الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l1-q006",
+              "question": "أي قصة تمثل الطرح؟",
+              "choices": [
+                "مع أحمد 6 كرات واشترى كرتين",
+                "مع أحمد 6 كرات لم يتغير عددها",
+                "مع أحمد 6 كرات فقد منها كرتين",
+                "مع أحمد 4 كرات ومع أخيه كرتان"
+              ],
+              "correctIndex": 2,
+              "explanation": "في الطرح نأخذ جزءًا من الكمية فيقل العدد.",
+              "difficulty": "medium",
+              "skill": "قصص الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l1-q007",
+              "question": "صح أم خطأ؟ عندما نفقد بعض ما معنا يقل العدد.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الطرح يعني الأخذ، فيصغر الباقي.",
+              "difficulty": "hard",
+              "skill": "قصص الطرح"
+            }
+          ]
+        },
+        {
+          "title": "تمثيل الطرح",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l2-q001",
+              "question": "اشطب 2 من المجموعة، كم يبقى؟ ● ● ● ● ● ●",
+              "choices": [
+                "4",
+                "1",
+                "6",
+                "3"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 - 2 = 4.",
+              "difficulty": "easy",
+              "skill": "تمثيل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l2-q002",
+              "question": "اشطب 3 من المجموعة، كم يبقى؟ ★ ★ ★ ★ ★",
+              "choices": [
+                "3",
+                "0",
+                "2",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 - 3 = 2.",
+              "difficulty": "easy",
+              "skill": "تمثيل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l2-q003",
+              "question": "اشطب 4 من المجموعة، كم يبقى؟ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥",
+              "choices": [
+                "4",
+                "9",
+                "7",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 - 4 = 4.",
+              "difficulty": "easy",
+              "skill": "تمثيل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l2-q004",
+              "question": "اشطب 1 من المجموعة، كم يبقى؟ ▲ ▲ ▲ ▲ ▲ ▲ ▲",
+              "choices": [
+                "11",
+                "3",
+                "7",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "7 - 1 = 6.",
+              "difficulty": "medium",
+              "skill": "تمثيل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l2-q005",
+              "question": "أي تمثيل يوضح 5 - 2؟",
+              "choices": [
+                "رسم دائرتين فقط",
+                "رسم 5 دوائر وإضافة دائرتين",
+                "رسم 5 دوائر وشطب دائرتين",
+                "رسم 7 دوائر"
+              ],
+              "correctIndex": 2,
+              "explanation": "نمثل الخمسة ونشطب ما نطرحه وهو 2.",
+              "difficulty": "medium",
+              "skill": "تمثيل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l2-q006",
+              "question": "استعمل المكعبات: 9 مكعبات أخذنا منها 4. كم مكعبًا بقي؟",
+              "choices": [
+                "3",
+                "7",
+                "4",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "9 - 4 = 5.",
+              "difficulty": "medium",
+              "skill": "تمثيل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l2-q007",
+              "question": "صح أم خطأ؟ شطب العناصر المطروحة يساعد على إيجاد الباقي.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نعدّ العناصر غير المشطوبة.",
+              "difficulty": "hard",
+              "skill": "تمثيل الطرح"
+            }
+          ]
+        },
+        {
+          "title": "جمل الطرح",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l3-q001",
+              "question": "ما ناتج 7 - 3؟",
+              "choices": [
+                "4",
+                "3",
+                "1",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 - 3 = 4.",
+              "difficulty": "easy",
+              "skill": "جمل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l3-q002",
+              "question": "ما ناتج 9 - 5؟",
+              "choices": [
+                "9",
+                "4",
+                "1",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 - 5 = 4.",
+              "difficulty": "easy",
+              "skill": "جمل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l3-q003",
+              "question": "ما ناتج 8 - 2؟",
+              "choices": [
+                "6",
+                "7",
+                "8",
+                "11"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 - 2 = 6.",
+              "difficulty": "easy",
+              "skill": "جمل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l3-q004",
+              "question": "ما ناتج 6 - 6؟",
+              "choices": [
+                "5",
+                "2",
+                "0",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 - 6 = 0.",
+              "difficulty": "easy",
+              "skill": "جمل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l3-q005",
+              "question": "ما ناتج 10 - 4؟",
+              "choices": [
+                "4",
+                "6",
+                "8",
+                "7"
+              ],
+              "correctIndex": 1,
+              "explanation": "10 - 4 = 6.",
+              "difficulty": "medium",
+              "skill": "جمل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l3-q006",
+              "question": "أي جملة طرح صحيحة؟",
+              "choices": [
+                "8 - 3 = 11",
+                "8 - 3 = 6",
+                "8 - 3 = 4",
+                "8 - 3 = 5"
+              ],
+              "correctIndex": 3,
+              "explanation": "8 - 3 يساوي 5.",
+              "difficulty": "medium",
+              "skill": "جمل الطرح"
+            },
+            {
+              "id": "g1-math-s2-u1-l3-q007",
+              "question": "صح أم خطأ؟ ناتج 9 - 4 يساوي 6.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 - 4 = 5 وليس 6.",
+              "difficulty": "hard",
+              "skill": "جمل الطرح"
+            }
+          ]
+        },
+        {
+          "title": "طرح الصفر والكل",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l4-q001",
+              "question": "ما ناتج 6 - 0؟",
+              "choices": [
+                "3",
+                "11",
+                "7",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "طرح الصفر لا يغيّر العدد، فيبقى 6.",
+              "difficulty": "easy",
+              "skill": "طرح الصفر والكل"
+            },
+            {
+              "id": "g1-math-s2-u1-l4-q002",
+              "question": "ما ناتج 9 - 0؟",
+              "choices": [
+                "8",
+                "19",
+                "6",
+                "9"
+              ],
+              "correctIndex": 3,
+              "explanation": "طرح الصفر لا يغيّر العدد، فيبقى 9.",
+              "difficulty": "easy",
+              "skill": "طرح الصفر والكل"
+            },
+            {
+              "id": "g1-math-s2-u1-l4-q003",
+              "question": "ما ناتج 5 - 0؟",
+              "choices": [
+                "8",
+                "6",
+                "5",
+                "2"
+              ],
+              "correctIndex": 2,
+              "explanation": "طرح الصفر لا يغيّر العدد، فيبقى 5.",
+              "difficulty": "easy",
+              "skill": "طرح الصفر والكل"
+            },
+            {
+              "id": "g1-math-s2-u1-l4-q004",
+              "question": "ما ناتج 7 - 7؟",
+              "choices": [
+                "3",
+                "0",
+                "2",
+                "1"
+              ],
+              "correctIndex": 1,
+              "explanation": "طرح العدد كله يترك صفرًا: 7 - 7 = 0.",
+              "difficulty": "medium",
+              "skill": "طرح الصفر والكل"
+            },
+            {
+              "id": "g1-math-s2-u1-l4-q005",
+              "question": "ما ناتج 4 - 4؟",
+              "choices": [
+                "0",
+                "5",
+                "10",
+                "2"
+              ],
+              "correctIndex": 0,
+              "explanation": "طرح العدد كله يترك صفرًا: 4 - 4 = 0.",
+              "difficulty": "medium",
+              "skill": "طرح الصفر والكل"
+            },
+            {
+              "id": "g1-math-s2-u1-l4-q006",
+              "question": "مع ريم 8 ملصقات لم تعطِ منها أحدًا. كم ملصقًا معها؟",
+              "choices": [
+                "7 ملصقات",
+                "9 ملصقات",
+                "8 ملصقات",
+                "0 ملصق"
+              ],
+              "correctIndex": 2,
+              "explanation": "لم يتغير العدد، فيبقى 8.",
+              "difficulty": "medium",
+              "skill": "طرح الصفر والكل"
+            },
+            {
+              "id": "g1-math-s2-u1-l4-q007",
+              "question": "صح أم خطأ؟ ناتج 5 - 5 يساوي 5.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "إذا طرحنا الكل لم يبق شيء، فالناتج صفر.",
+              "difficulty": "hard",
+              "skill": "طرح الصفر والكل"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أرسم صورة",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l5-q001",
+              "question": "كان مع نورة 9 كرات، أعطى صديقه 4. كم كرة بقي معه؟",
+              "choices": [
+                "5",
+                "6",
+                "15",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "نطرح: 9 - 4 = 5.",
+              "difficulty": "easy",
+              "skill": "حل المسألة برسم صورة"
+            },
+            {
+              "id": "g1-math-s2-u1-l5-q002",
+              "question": "كان مع خالد 8 كتب، أعطى صديقه 5. كم كتابًا بقي معه؟",
+              "choices": [
+                "5",
+                "6",
+                "3",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح: 8 - 5 = 3.",
+              "difficulty": "easy",
+              "skill": "حل المسألة برسم صورة"
+            },
+            {
+              "id": "g1-math-s2-u1-l5-q003",
+              "question": "كان مع ليلى 10 نجوم، أعطى صديقه 3. كم نجمة بقي معه؟",
+              "choices": [
+                "12",
+                "17",
+                "6",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "نطرح: 10 - 3 = 7.",
+              "difficulty": "easy",
+              "skill": "حل المسألة برسم صورة"
+            },
+            {
+              "id": "g1-math-s2-u1-l5-q004",
+              "question": "كان مع عمر 7 وردات، أعطى صديقه 2. كم وردة بقي معه؟",
+              "choices": [
+                "2",
+                "7",
+                "5",
+                "10"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح: 7 - 2 = 5.",
+              "difficulty": "easy",
+              "skill": "حل المسألة برسم صورة"
+            },
+            {
+              "id": "g1-math-s2-u1-l5-q005",
+              "question": "على الغصن 6 عصافير، طار منها 4. كم عصفورًا بقي على الغصن؟",
+              "choices": [
+                "2",
+                "3",
+                "4",
+                "0"
+              ],
+              "correctIndex": 0,
+              "explanation": "نرسم 6 عصافير ونشطب 4 فيبقى 2.",
+              "difficulty": "medium",
+              "skill": "حل المسألة برسم صورة"
+            },
+            {
+              "id": "g1-math-s2-u1-l5-q006",
+              "question": "أي رسم يساعد على حل: مع ليلى 8 وردات أهدت منها 3؟",
+              "choices": [
+                "رسم 3 وردات فقط",
+                "رسم 8 وردات وإضافة 3",
+                "رسم 11 وردة",
+                "رسم 8 وردات وشطب 3 منها"
+              ],
+              "correctIndex": 3,
+              "explanation": "نمثل الوردات الثماني ونشطب ما أهدته.",
+              "difficulty": "medium",
+              "skill": "حل المسألة برسم صورة"
+            },
+            {
+              "id": "g1-math-s2-u1-l5-q007",
+              "question": "صح أم خطأ؟ رسم صورة للمسألة يساعد على حلها.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الرسم يوضح الكمية وما أُخذ منها.",
+              "difficulty": "hard",
+              "skill": "حل المسألة برسم صورة"
+            }
+          ]
+        },
+        {
+          "title": "الطرح من الأعداد: 4، 5، 6",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l6-q001",
+              "question": "ما ناتج 4 - 1؟",
+              "choices": [
+                "3",
+                "1",
+                "6",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 - 1 = 3.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            },
+            {
+              "id": "g1-math-s2-u1-l6-q002",
+              "question": "ما ناتج 4 - 3؟",
+              "choices": [
+                "11",
+                "1",
+                "3",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 - 3 = 1.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            },
+            {
+              "id": "g1-math-s2-u1-l6-q003",
+              "question": "ما ناتج 5 - 1؟",
+              "choices": [
+                "6",
+                "1",
+                "9",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 - 1 = 4.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            },
+            {
+              "id": "g1-math-s2-u1-l6-q004",
+              "question": "ما ناتج 5 - 4؟",
+              "choices": [
+                "4",
+                "6",
+                "1",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 - 4 = 1.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            },
+            {
+              "id": "g1-math-s2-u1-l6-q005",
+              "question": "ما ناتج 6 - 1؟",
+              "choices": [
+                "15",
+                "8",
+                "5",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 - 1 = 5.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            },
+            {
+              "id": "g1-math-s2-u1-l6-q006",
+              "question": "أكمل: 6 - ؟ = 1",
+              "choices": [
+                "3",
+                "5",
+                "4",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "6 - 5 = 1.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            },
+            {
+              "id": "g1-math-s2-u1-l6-q007",
+              "question": "صح أم خطأ؟ ناتج 4 - 1 يساوي 3.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 - 1 = 3.",
+              "difficulty": "hard",
+              "skill": "الطرح من الأعداد 4 و5 و6"
+            }
+          ]
+        },
+        {
+          "title": "الطرح من الأعداد: 7، 8، 9",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l7-q001",
+              "question": "ما ناتج 7 - 1؟",
+              "choices": [
+                "6",
+                "7",
+                "8",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 - 1 = 6.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            },
+            {
+              "id": "g1-math-s2-u1-l7-q002",
+              "question": "ما ناتج 7 - 6؟",
+              "choices": [
+                "4",
+                "2",
+                "1",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 - 6 = 1.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            },
+            {
+              "id": "g1-math-s2-u1-l7-q003",
+              "question": "ما ناتج 8 - 1؟",
+              "choices": [
+                "12",
+                "7",
+                "5",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 - 1 = 7.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            },
+            {
+              "id": "g1-math-s2-u1-l7-q004",
+              "question": "ما ناتج 8 - 7؟",
+              "choices": [
+                "1",
+                "6",
+                "4",
+                "3"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 - 7 = 1.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            },
+            {
+              "id": "g1-math-s2-u1-l7-q005",
+              "question": "ما ناتج 9 - 1؟",
+              "choices": [
+                "8",
+                "5",
+                "18",
+                "11"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 - 1 = 8.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            },
+            {
+              "id": "g1-math-s2-u1-l7-q006",
+              "question": "أكمل: 9 - ؟ = 1",
+              "choices": [
+                "5",
+                "8",
+                "6",
+                "10"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 - 8 = 1.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            },
+            {
+              "id": "g1-math-s2-u1-l7-q007",
+              "question": "صح أم خطأ؟ ناتج 7 - 1 يساوي 6.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 - 1 = 6.",
+              "difficulty": "hard",
+              "skill": "الطرح من الأعداد 7 و8 و9"
+            }
+          ]
+        },
+        {
+          "title": "الطرح من الأعداد: 10، 11، 12",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l8-q001",
+              "question": "ما ناتج 10 - 1؟",
+              "choices": [
+                "8",
+                "14",
+                "9",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "10 - 1 = 9.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            },
+            {
+              "id": "g1-math-s2-u1-l8-q002",
+              "question": "ما ناتج 10 - 9؟",
+              "choices": [
+                "4",
+                "6",
+                "1",
+                "2"
+              ],
+              "correctIndex": 2,
+              "explanation": "10 - 9 = 1.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            },
+            {
+              "id": "g1-math-s2-u1-l8-q003",
+              "question": "ما ناتج 11 - 1؟",
+              "choices": [
+                "11",
+                "12",
+                "10",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "11 - 1 = 10.",
+              "difficulty": "easy",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            },
+            {
+              "id": "g1-math-s2-u1-l8-q004",
+              "question": "ما ناتج 11 - 10؟",
+              "choices": [
+                "11",
+                "2",
+                "1",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "11 - 10 = 1.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            },
+            {
+              "id": "g1-math-s2-u1-l8-q005",
+              "question": "ما ناتج 12 - 1؟",
+              "choices": [
+                "11",
+                "12",
+                "8",
+                "14"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 - 1 = 11.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            },
+            {
+              "id": "g1-math-s2-u1-l8-q006",
+              "question": "أكمل: 12 - ؟ = 1",
+              "choices": [
+                "13",
+                "21",
+                "10",
+                "11"
+              ],
+              "correctIndex": 3,
+              "explanation": "12 - 11 = 1.",
+              "difficulty": "medium",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            },
+            {
+              "id": "g1-math-s2-u1-l8-q007",
+              "question": "صح أم خطأ؟ ناتج 10 - 1 يساوي 9.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 - 1 = 9.",
+              "difficulty": "hard",
+              "skill": "الطرح من الأعداد 10 و11 و12"
+            }
+          ]
+        },
+        {
+          "title": "الطرح الرأسي",
+          "questions": [
+            {
+              "id": "g1-math-s2-u1-l9-q001",
+              "question": "اطرح رأسيًا:\n  8\n- 3\nـــ",
+              "choices": [
+                "10",
+                "7",
+                "4",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "نطرح: 8 - 3 = 5.",
+              "difficulty": "easy",
+              "skill": "الطرح الرأسي"
+            },
+            {
+              "id": "g1-math-s2-u1-l9-q002",
+              "question": "اطرح رأسيًا:\n  9\n- 4\nـــ",
+              "choices": [
+                "8",
+                "6",
+                "3",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "نطرح: 9 - 4 = 5.",
+              "difficulty": "easy",
+              "skill": "الطرح الرأسي"
+            },
+            {
+              "id": "g1-math-s2-u1-l9-q003",
+              "question": "اطرح رأسيًا:\n  7\n- 7\nـــ",
+              "choices": [
+                "5",
+                "3",
+                "0",
+                "10"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح: 7 - 7 = 0.",
+              "difficulty": "easy",
+              "skill": "الطرح الرأسي"
+            },
+            {
+              "id": "g1-math-s2-u1-l9-q004",
+              "question": "اطرح رأسيًا:\n  10\n- 6\nـــ",
+              "choices": [
+                "1",
+                "5",
+                "9",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "نطرح: 10 - 6 = 4.",
+              "difficulty": "easy",
+              "skill": "الطرح الرأسي"
+            },
+            {
+              "id": "g1-math-s2-u1-l9-q005",
+              "question": "اطرح رأسيًا:\n  6\n- 1\nـــ",
+              "choices": [
+                "15",
+                "6",
+                "5",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح: 6 - 1 = 5.",
+              "difficulty": "medium",
+              "skill": "الطرح الرأسي"
+            },
+            {
+              "id": "g1-math-s2-u1-l9-q006",
+              "question": "في الطرح الرأسي أين نكتب الناتج؟",
+              "choices": [
+                "فوق العدد الأول",
+                "أسفل الخط",
+                "لا نكتبه",
+                "بجانب علامة الطرح"
+              ],
+              "correctIndex": 1,
+              "explanation": "نكتب الناتج أسفل خط الطرح.",
+              "difficulty": "medium",
+              "skill": "الطرح الرأسي"
+            },
+            {
+              "id": "g1-math-s2-u1-l9-q007",
+              "question": "صح أم خطأ؟ ناتج الطرح الرأسي 9 - 2 يساوي 8.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 - 2 = 7 وليس 8.",
+              "difficulty": "hard",
+              "skill": "الطرح الرأسي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الفصل 8: طرائق الجمع والطرح",
+      "lessons": [
+        {
+          "title": "الجمع بالعد التصاعدي",
+          "questions": [
+            {
+              "id": "g1-math-s2-u2-l1-q001",
+              "question": "استعمل العد التصاعدي لإيجاد 6 + 2: نبدأ من 6 ونعدّ 2 خطوات (7، 8). ما الناتج؟",
+              "choices": [
+                "7",
+                "8",
+                "10",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "نعدّ تصاعديًا من 6: 7، 8، فالناتج 8.",
+              "difficulty": "easy",
+              "skill": "الجمع بالعد التصاعدي"
+            },
+            {
+              "id": "g1-math-s2-u2-l1-q002",
+              "question": "استعمل العد التصاعدي لإيجاد 8 + 3: نبدأ من 8 ونعدّ 3 خطوات (9، 10، 11). ما الناتج؟",
+              "choices": [
+                "8",
+                "11",
+                "10",
+                "14"
+              ],
+              "correctIndex": 1,
+              "explanation": "نعدّ تصاعديًا من 8: 9، 10، 11، فالناتج 11.",
+              "difficulty": "easy",
+              "skill": "الجمع بالعد التصاعدي"
+            },
+            {
+              "id": "g1-math-s2-u2-l1-q003",
+              "question": "استعمل العد التصاعدي لإيجاد 9 + 1: نبدأ من 9 ونعدّ 1 خطوات (10). ما الناتج؟",
+              "choices": [
+                "20",
+                "9",
+                "10",
+                "15"
+              ],
+              "correctIndex": 2,
+              "explanation": "نعدّ تصاعديًا من 9: 10، فالناتج 10.",
+              "difficulty": "easy",
+              "skill": "الجمع بالعد التصاعدي"
+            },
+            {
+              "id": "g1-math-s2-u2-l1-q004",
+              "question": "استعمل العد التصاعدي لإيجاد 7 + 3: نبدأ من 7 ونعدّ 3 خطوات (8، 9، 10). ما الناتج؟",
+              "choices": [
+                "7",
+                "12",
+                "10",
+                "20"
+              ],
+              "correctIndex": 2,
+              "explanation": "نعدّ تصاعديًا من 7: 8، 9، 10، فالناتج 10.",
+              "difficulty": "medium",
+              "skill": "الجمع بالعد التصاعدي"
+            },
+            {
+              "id": "g1-math-s2-u2-l1-q005",
+              "question": "نبدأ من 5 ونعدّ تصاعديًا 3 خطوات. إلى أي عدد نصل؟",
+              "choices": [
+                "13",
+                "5",
+                "9",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "6، 7، 8 فنصل إلى 8.",
+              "difficulty": "medium",
+              "skill": "الجمع بالعد التصاعدي"
+            },
+            {
+              "id": "g1-math-s2-u2-l1-q006",
+              "question": "عند الجمع بالعد التصاعدي من أين نبدأ العد؟",
+              "choices": [
+                "من العدد الأكبر",
+                "من الصفر دائمًا",
+                "من العدد 10",
+                "من العدد الأصغر"
+              ],
+              "correctIndex": 0,
+              "explanation": "نبدأ من العدد الأكبر ونعدّ بقدر العدد الأصغر.",
+              "difficulty": "medium",
+              "skill": "الجمع بالعد التصاعدي"
+            },
+            {
+              "id": "g1-math-s2-u2-l1-q007",
+              "question": "صح أم خطأ؟ لإيجاد 9 + 2 نعدّ تصاعديًا: 10، 11.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 + 2 = 11.",
+              "difficulty": "hard",
+              "skill": "الجمع بالعد التصاعدي"
+            }
+          ]
+        },
+        {
+          "title": "الجمع باستعمال خط الأعداد",
+          "questions": [
+            {
+              "id": "g1-math-s2-u2-l2-q001",
+              "question": "على خط الأعداد بدأنا من 4 وتحركنا 3 خطوات إلى اليمين. عند أي عدد وقفنا؟",
+              "choices": [
+                "10",
+                "4",
+                "17",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 + 3 = 7.",
+              "difficulty": "easy",
+              "skill": "الجمع باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l2-q002",
+              "question": "على خط الأعداد بدأنا من 6 وتحركنا 4 خطوات إلى اليمين. عند أي عدد وقفنا؟",
+              "choices": [
+                "13",
+                "10",
+                "9",
+                "20"
+              ],
+              "correctIndex": 1,
+              "explanation": "6 + 4 = 10.",
+              "difficulty": "easy",
+              "skill": "الجمع باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l2-q003",
+              "question": "على خط الأعداد بدأنا من 8 وتحركنا 2 خطوات إلى اليمين. عند أي عدد وقفنا؟",
+              "choices": [
+                "12",
+                "7",
+                "15",
+                "10"
+              ],
+              "correctIndex": 3,
+              "explanation": "8 + 2 = 10.",
+              "difficulty": "easy",
+              "skill": "الجمع باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l2-q004",
+              "question": "على خط الأعداد بدأنا من 5 وتحركنا 5 خطوات إلى اليمين. عند أي عدد وقفنا؟",
+              "choices": [
+                "8",
+                "15",
+                "10",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 + 5 = 10.",
+              "difficulty": "easy",
+              "skill": "الجمع باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l2-q005",
+              "question": "عند الجمع على خط الأعداد في أي اتجاه نتحرك؟",
+              "choices": [
+                "لا نتحرك",
+                "إلى اليمين",
+                "إلى الأعلى",
+                "إلى اليسار"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجمع يزيد العدد، فنتحرك يمينًا نحو الأعداد الأكبر.",
+              "difficulty": "medium",
+              "skill": "الجمع باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l2-q006",
+              "question": "بدأت سارة من 7 على خط الأعداد وقفزت 3 قفزات يمينًا. أين وصلت؟",
+              "choices": [
+                "12",
+                "10",
+                "8",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "7 + 3 = 10.",
+              "difficulty": "medium",
+              "skill": "الجمع باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l2-q007",
+              "question": "صح أم خطأ؟ عند الجمع على خط الأعداد نتحرك إلى اليسار.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "نبدأ من عدد ونتحرك يمينًا بقدر العدد المضاف.",
+              "difficulty": "hard",
+              "skill": "الجمع باستعمال خط الأعداد"
+            }
+          ]
+        },
+        {
+          "title": "الطرح بالعد التنازلي",
+          "questions": [
+            {
+              "id": "g1-math-s2-u2-l3-q001",
+              "question": "استعمل العد التنازلي لإيجاد 9 - 2: نبدأ من 9 ونعدّ للخلف 2 خطوات (8، 7). ما الناتج؟",
+              "choices": [
+                "9",
+                "8",
+                "6",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "نعدّ تنازليًا من 9: 8، 7، فالناتج 7.",
+              "difficulty": "easy",
+              "skill": "الطرح بالعد التنازلي"
+            },
+            {
+              "id": "g1-math-s2-u2-l3-q002",
+              "question": "استعمل العد التنازلي لإيجاد 8 - 3: نبدأ من 8 ونعدّ للخلف 3 خطوات (7، 6، 5). ما الناتج؟",
+              "choices": [
+                "8",
+                "6",
+                "5",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "نعدّ تنازليًا من 8: 7، 6، 5، فالناتج 5.",
+              "difficulty": "easy",
+              "skill": "الطرح بالعد التنازلي"
+            },
+            {
+              "id": "g1-math-s2-u2-l3-q003",
+              "question": "استعمل العد التنازلي لإيجاد 10 - 4: نبدأ من 10 ونعدّ للخلف 4 خطوات (9، 8، 7، 6). ما الناتج؟",
+              "choices": [
+                "6",
+                "5",
+                "7",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "نعدّ تنازليًا من 10: 9، 8، 7، 6، فالناتج 6.",
+              "difficulty": "easy",
+              "skill": "الطرح بالعد التنازلي"
+            },
+            {
+              "id": "g1-math-s2-u2-l3-q004",
+              "question": "استعمل العد التنازلي لإيجاد 7 - 2: نبدأ من 7 ونعدّ للخلف 2 خطوات (6، 5). ما الناتج؟",
+              "choices": [
+                "6",
+                "10",
+                "3",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "نعدّ تنازليًا من 7: 6، 5، فالناتج 5.",
+              "difficulty": "medium",
+              "skill": "الطرح بالعد التنازلي"
+            },
+            {
+              "id": "g1-math-s2-u2-l3-q005",
+              "question": "نبدأ من 11 ونعدّ تنازليًا خطوتين. إلى أي عدد نصل؟",
+              "choices": [
+                "8",
+                "6",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "explanation": "10، 9 فنصل إلى 9.",
+              "difficulty": "medium",
+              "skill": "الطرح بالعد التنازلي"
+            },
+            {
+              "id": "g1-math-s2-u2-l3-q006",
+              "question": "عند الطرح بالعد التنازلي كيف نعدّ؟",
+              "choices": [
+                "لا نعدّ",
+                "بالعشرات",
+                "إلى الخلف",
+                "إلى الأمام"
+              ],
+              "correctIndex": 2,
+              "explanation": "الطرح ينقص العدد، فنعدّ إلى الخلف.",
+              "difficulty": "medium",
+              "skill": "الطرح بالعد التنازلي"
+            },
+            {
+              "id": "g1-math-s2-u2-l3-q007",
+              "question": "صح أم خطأ؟ لإيجاد 10 - 3 نعدّ تنازليًا: 9، 8، 7.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 - 3 = 7.",
+              "difficulty": "hard",
+              "skill": "الطرح بالعد التنازلي"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أكتب جملة عددية",
+          "questions": [
+            {
+              "id": "g1-math-s2-u2-l4-q001",
+              "question": "مع أحمد 5 كرات واشترى 4 كرات. أي جملة عددية تمثل المسألة؟",
+              "choices": [
+                "5 + 4 = 9",
+                "4 - 5 = 9",
+                "5 - 4 = 1",
+                "5 + 4 = 8"
+              ],
+              "correctIndex": 0,
+              "explanation": "نجمع ما كان معه وما اشتراه: 5 + 4 = 9.",
+              "difficulty": "easy",
+              "skill": "كتابة جملة عددية"
+            },
+            {
+              "id": "g1-math-s2-u2-l4-q002",
+              "question": "كان مع نورة 9 أقلام أعطت صديقتها 3. أي جملة عددية تمثل المسألة؟",
+              "choices": [
+                "9 - 3 = 7",
+                "3 - 9 = 6",
+                "9 - 3 = 6",
+                "9 + 3 = 12"
+              ],
+              "correctIndex": 2,
+              "explanation": "نطرح ما أعطته: 9 - 3 = 6.",
+              "difficulty": "easy",
+              "skill": "كتابة جملة عددية"
+            },
+            {
+              "id": "g1-math-s2-u2-l4-q003",
+              "question": "في الصف 8 طالبات انضمت إليهن طالبتان. كم طالبة صار في الصف؟ اكتب الجملة ثم أوجد الناتج.",
+              "choices": [
+                "9",
+                "20",
+                "10",
+                "8"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة: 8 + 2 = 10.",
+              "difficulty": "easy",
+              "skill": "كتابة جملة عددية"
+            },
+            {
+              "id": "g1-math-s2-u2-l4-q004",
+              "question": "على الطاولة 10 كتب أخذ المعلم 4 منها. كم كتابًا بقي؟",
+              "choices": [
+                "6",
+                "11",
+                "16",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة: 10 - 4 = 6.",
+              "difficulty": "easy",
+              "skill": "كتابة جملة عددية"
+            },
+            {
+              "id": "g1-math-s2-u2-l4-q005",
+              "question": "أي مسألة تمثلها الجملة 7 - 2 = 5؟",
+              "choices": [
+                "مع خالد تفاحتان واشترى 7 تفاحات",
+                "مع خالد 5 تفاحات واشترى تفاحتين",
+                "مع خالد 7 تفاحات أكل منها تفاحتين",
+                "مع خالد 7 تفاحات واشترى تفاحتين"
+              ],
+              "correctIndex": 2,
+              "explanation": "بدأ بـ7 وأخذنا 2 فبقي 5.",
+              "difficulty": "medium",
+              "skill": "كتابة جملة عددية"
+            },
+            {
+              "id": "g1-math-s2-u2-l4-q006",
+              "question": "أي مسألة تمثلها الجملة 6 + 3 = 9؟",
+              "choices": [
+                "مع ريم 3 خرزات فقدت 6",
+                "مع ريم 6 خرزات فقدت 3",
+                "مع ريم 6 خرزات ووجدت 3 خرزات",
+                "مع ريم 9 خرزات أعطت 3"
+              ],
+              "correctIndex": 2,
+              "explanation": "ضممنا 6 و3 فصار المجموع 9.",
+              "difficulty": "medium",
+              "skill": "كتابة جملة عددية"
+            },
+            {
+              "id": "g1-math-s2-u2-l4-q007",
+              "question": "صح أم خطأ؟ الجملة العددية تساعدنا على حل المسألة.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نكتب العملية بالأعداد والرموز ثم نحلها.",
+              "difficulty": "hard",
+              "skill": "كتابة جملة عددية"
+            }
+          ]
+        },
+        {
+          "title": "الطرح باستعمال خط الأعداد",
+          "questions": [
+            {
+              "id": "g1-math-s2-u2-l5-q001",
+              "question": "على خط الأعداد بدأنا من 9 وتحركنا 3 خطوات إلى اليسار. عند أي عدد وقفنا؟",
+              "choices": [
+                "16",
+                "3",
+                "6",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 - 3 = 6.",
+              "difficulty": "easy",
+              "skill": "الطرح باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l5-q002",
+              "question": "على خط الأعداد بدأنا من 11 وتحركنا 4 خطوات إلى اليسار. عند أي عدد وقفنا؟",
+              "choices": [
+                "10",
+                "5",
+                "6",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "11 - 4 = 7.",
+              "difficulty": "easy",
+              "skill": "الطرح باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l5-q003",
+              "question": "على خط الأعداد بدأنا من 8 وتحركنا 5 خطوات إلى اليسار. عند أي عدد وقفنا؟",
+              "choices": [
+                "4",
+                "3",
+                "13",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 - 5 = 3.",
+              "difficulty": "easy",
+              "skill": "الطرح باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l5-q004",
+              "question": "على خط الأعداد بدأنا من 12 وتحركنا 2 خطوات إلى اليسار. عند أي عدد وقفنا؟",
+              "choices": [
+                "13",
+                "7",
+                "10",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "12 - 2 = 10.",
+              "difficulty": "medium",
+              "skill": "الطرح باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l5-q005",
+              "question": "عند الطرح على خط الأعداد في أي اتجاه نتحرك؟",
+              "choices": [
+                "إلى اليمين",
+                "إلى الأسفل",
+                "إلى اليسار",
+                "لا نتحرك"
+              ],
+              "correctIndex": 2,
+              "explanation": "الطرح ينقص العدد، فنتحرك يسارًا نحو الأعداد الأصغر.",
+              "difficulty": "medium",
+              "skill": "الطرح باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l5-q006",
+              "question": "بدأ عمر من 10 على خط الأعداد وقفز 6 قفزات يسارًا. أين وصل؟",
+              "choices": [
+                "4",
+                "2",
+                "3",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 - 6 = 4.",
+              "difficulty": "medium",
+              "skill": "الطرح باستعمال خط الأعداد"
+            },
+            {
+              "id": "g1-math-s2-u2-l5-q007",
+              "question": "صح أم خطأ؟ خط الأعداد يساعدنا على طرح الأعداد.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نبدأ من عدد ونتحرك يسارًا بقدر العدد المطروح.",
+              "difficulty": "hard",
+              "skill": "الطرح باستعمال خط الأعداد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الفصل 9: القيمة المنزلية",
+      "lessons": [
+        {
+          "title": "الآحاد والعشرات",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l1-q001",
+              "question": "عدد فيه 3 عشرات و4 آحاد. ما العدد؟",
+              "choices": [
+                "33",
+                "32",
+                "34",
+                "39"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 عشرات تساوي 30، ومع 4 آحاد يصبح العدد 34.",
+              "difficulty": "easy",
+              "skill": "الآحاد والعشرات"
+            },
+            {
+              "id": "g1-math-s2-u3-l1-q002",
+              "question": "عدد فيه 5 عشرات و2 آحاد. ما العدد؟",
+              "choices": [
+                "62",
+                "50",
+                "52",
+                "51"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 عشرات تساوي 50، ومع 2 آحاد يصبح العدد 52.",
+              "difficulty": "easy",
+              "skill": "الآحاد والعشرات"
+            },
+            {
+              "id": "g1-math-s2-u3-l1-q003",
+              "question": "عدد فيه 7 عشرات و6 آحاد. ما العدد؟",
+              "choices": [
+                "74",
+                "76",
+                "66",
+                "86"
+              ],
+              "correctIndex": 1,
+              "explanation": "7 عشرات تساوي 70، ومع 6 آحاد يصبح العدد 76.",
+              "difficulty": "easy",
+              "skill": "الآحاد والعشرات"
+            },
+            {
+              "id": "g1-math-s2-u3-l1-q004",
+              "question": "عدد فيه 9 عشرات و1 آحاد. ما العدد؟",
+              "choices": [
+                "94",
+                "91",
+                "90",
+                "101"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 عشرات تساوي 90، ومع 1 آحاد يصبح العدد 91.",
+              "difficulty": "easy",
+              "skill": "الآحاد والعشرات"
+            },
+            {
+              "id": "g1-math-s2-u3-l1-q005",
+              "question": "كم آحادًا في العدد 47؟",
+              "choices": [
+                "4",
+                "7",
+                "17",
+                "6"
+              ],
+              "correctIndex": 1,
+              "explanation": "رقم الآحاد في 47 هو 7.",
+              "difficulty": "medium",
+              "skill": "الآحاد والعشرات"
+            },
+            {
+              "id": "g1-math-s2-u3-l1-q006",
+              "question": "كم عشرة في العدد 63؟",
+              "choices": [
+                "6",
+                "5",
+                "4",
+                "11"
+              ],
+              "correctIndex": 0,
+              "explanation": "رقم العشرات في 63 هو 6.",
+              "difficulty": "medium",
+              "skill": "الآحاد والعشرات"
+            },
+            {
+              "id": "g1-math-s2-u3-l1-q007",
+              "question": "صح أم خطأ؟ العدد 25 فيه 5 عشرات و2 آحاد.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 في منزلة العشرات و5 في منزلة الآحاد.",
+              "difficulty": "hard",
+              "skill": "الآحاد والعشرات"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أخمن ثم أتحقق",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l2-q001",
+              "question": "أخمن ثم أتحقق: عدد آحاده 5 وعشراته 3. ما العدد؟",
+              "choices": [
+                "35",
+                "33",
+                "32",
+                "45"
+              ],
+              "correctIndex": 0,
+              "explanation": "العشرات 3 والآحاد 5، فالعدد 35.",
+              "difficulty": "easy",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u3-l2-q002",
+              "question": "عدد أكبر من 40 وأصغر من 42. ما العدد؟",
+              "choices": [
+                "41",
+                "42",
+                "40",
+                "46"
+              ],
+              "correctIndex": 0,
+              "explanation": "العدد بين 40 و42 هو 41.",
+              "difficulty": "easy",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u3-l2-q003",
+              "question": "عدد آحاده 0 وعشراته 6. ما العدد؟",
+              "choices": [
+                "65",
+                "63",
+                "60",
+                "70"
+              ],
+              "correctIndex": 2,
+              "explanation": "6 عشرات و0 آحاد يعني 60.",
+              "difficulty": "easy",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u3-l2-q004",
+              "question": "عدد بين 28 و30، وآحاده 9. ما العدد؟",
+              "choices": [
+                "29",
+                "34",
+                "32",
+                "28"
+              ],
+              "correctIndex": 0,
+              "explanation": "العدد بينهما هو 29 وآحاده 9.",
+              "difficulty": "medium",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u3-l2-q005",
+              "question": "خمّن: أنا عدد عشراتي 4 وآحادي أكبر من عشراتي بواحد. من أنا؟",
+              "choices": [
+                "46",
+                "45",
+                "44",
+                "54"
+              ],
+              "correctIndex": 1,
+              "explanation": "العشرات 4 والآحاد 5، فالعدد 45.",
+              "difficulty": "medium",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u3-l2-q006",
+              "question": "عدد أصغر من 50 وأكبر من 48. ما العدد؟",
+              "choices": [
+                "46",
+                "48",
+                "49",
+                "47"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد بين 48 و50 هو 49.",
+              "difficulty": "medium",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u3-l2-q007",
+              "question": "صح أم خطأ؟ عند التخمين نتحقق من الحل للتأكد من صحته.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نخمّن ثم نتحقق أن الحل يناسب الشروط كلها.",
+              "difficulty": "hard",
+              "skill": "أخمن ثم أتحقق"
+            }
+          ]
+        },
+        {
+          "title": "الأعداد حتى 50",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l3-q001",
+              "question": "ما العدد الذي يأتي بعد 29 مباشرة؟",
+              "choices": [
+                "30",
+                "20",
+                "32",
+                "27"
+              ],
+              "correctIndex": 0,
+              "explanation": "العد: 29 ثم 30.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 50"
+            },
+            {
+              "id": "g1-math-s2-u3-l3-q002",
+              "question": "ما العدد الذي يأتي قبل 41 مباشرة؟",
+              "choices": [
+                "37",
+                "40",
+                "41",
+                "50"
+              ],
+              "correctIndex": 1,
+              "explanation": "العد: 39، 40، 41.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 50"
+            },
+            {
+              "id": "g1-math-s2-u3-l3-q003",
+              "question": "ما العدد الناقص؟ 34، 35، ؟، 37",
+              "choices": [
+                "34",
+                "39",
+                "26",
+                "36"
+              ],
+              "correctIndex": 3,
+              "explanation": "العد بالترتيب: 34، 35، 36، 37.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 50"
+            },
+            {
+              "id": "g1-math-s2-u3-l3-q004",
+              "question": "كم عشرة في العدد 50؟",
+              "choices": [
+                "2",
+                "5",
+                "8",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "50 فيها 5 عشرات و0 آحاد.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 50"
+            },
+            {
+              "id": "g1-math-s2-u3-l3-q005",
+              "question": "أي عدد أكبر: 38 أم 43؟",
+              "choices": [
+                "38",
+                "العددان متساويان",
+                "43",
+                "لا يمكن المقارنة"
+              ],
+              "correctIndex": 2,
+              "explanation": "عشرات 43 هي 4 وهي أكبر من عشرات 38 وهي 3.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 50"
+            },
+            {
+              "id": "g1-math-s2-u3-l3-q006",
+              "question": "عدّ بالعشرات: 10، 20، 30، ؟ ما العدد التالي؟",
+              "choices": [
+                "50",
+                "40",
+                "37",
+                "42"
+              ],
+              "correctIndex": 1,
+              "explanation": "نضيف 10 كل مرة: 30 + 10 = 40.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 50"
+            },
+            {
+              "id": "g1-math-s2-u3-l3-q007",
+              "question": "صح أم خطأ؟ العدد 45 أصغر من العدد 50.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "45 يأتي قبل 50 عند العد.",
+              "difficulty": "hard",
+              "skill": "الأعداد حتى 50"
+            }
+          ]
+        },
+        {
+          "title": "الأعداد حتى 100",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l4-q001",
+              "question": "ما العدد الذي يأتي بعد 79 مباشرة؟",
+              "choices": [
+                "82",
+                "85",
+                "80",
+                "81"
+              ],
+              "correctIndex": 2,
+              "explanation": "العد: 79 ثم 80.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l4-q002",
+              "question": "ما العدد الذي يأتي قبل 100 مباشرة؟",
+              "choices": [
+                "104",
+                "102",
+                "89",
+                "99"
+              ],
+              "correctIndex": 3,
+              "explanation": "العد: 98، 99، 100.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l4-q003",
+              "question": "ما العدد الناقص؟ 67، 68، ؟، 70",
+              "choices": [
+                "69",
+                "59",
+                "66",
+                "74"
+              ],
+              "correctIndex": 0,
+              "explanation": "العد بالترتيب: 67، 68، 69، 70.",
+              "difficulty": "easy",
+              "skill": "الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l4-q004",
+              "question": "كم عشرة في العدد 100؟",
+              "choices": [
+                "20",
+                "10",
+                "9",
+                "12"
+              ],
+              "correctIndex": 1,
+              "explanation": "100 فيها 10 عشرات.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l4-q005",
+              "question": "أي عدد أصغر: 85 أم 58؟",
+              "choices": [
+                "لا يمكن المقارنة",
+                "58",
+                "العددان متساويان",
+                "85"
+              ],
+              "correctIndex": 1,
+              "explanation": "عشرات 58 هي 5 وهي أصغر من عشرات 85 وهي 8.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l4-q006",
+              "question": "عدّ بالعشرات: 60، 70، 80، ؟ ما العدد التالي؟",
+              "choices": [
+                "95",
+                "100",
+                "90",
+                "91"
+              ],
+              "correctIndex": 2,
+              "explanation": "نضيف 10 كل مرة: 80 + 10 = 90.",
+              "difficulty": "medium",
+              "skill": "الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l4-q007",
+              "question": "صح أم خطأ؟ العدد 99 أكبر من العدد 100.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "100 يأتي بعد 99 عند العد، فهو الأكبر.",
+              "difficulty": "hard",
+              "skill": "الأعداد حتى 100"
+            }
+          ]
+        },
+        {
+          "title": "التقدير",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l5-q001",
+              "question": "قدّر عدد الكرات في الصندوق: الصندوق ممتلئ تقريبًا وفيه نحو 48 كرة. أي تقدير أقرب؟",
+              "choices": [
+                "100 كرة تقريبًا",
+                "5 كرات تقريبًا",
+                "10 كرات تقريبًا",
+                "50 كرة تقريبًا"
+              ],
+              "correctIndex": 3,
+              "explanation": "48 قريبة من 50.",
+              "difficulty": "easy",
+              "skill": "التقدير"
+            },
+            {
+              "id": "g1-math-s2-u3-l5-q002",
+              "question": "مع سارة نحو 19 قلمًا. أي عدد أقرب إلى عدد أقلامها؟",
+              "choices": [
+                "10",
+                "20",
+                "30",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "19 قريبة جدًا من 20.",
+              "difficulty": "easy",
+              "skill": "التقدير"
+            },
+            {
+              "id": "g1-math-s2-u3-l5-q003",
+              "question": "في الحديقة نحو 31 وردة. أي تقدير مناسب؟",
+              "choices": [
+                "100 وردة تقريبًا",
+                "60 وردة تقريبًا",
+                "10 وردات تقريبًا",
+                "30 وردة تقريبًا"
+              ],
+              "correctIndex": 3,
+              "explanation": "31 قريبة من 30.",
+              "difficulty": "easy",
+              "skill": "التقدير"
+            },
+            {
+              "id": "g1-math-s2-u3-l5-q004",
+              "question": "ما معنى التقدير؟",
+              "choices": [
+                "ترتيب الأعداد",
+                "إعطاء عدد قريب من العدد الحقيقي",
+                "كتابة العدد بالكلمات",
+                "عدّ الأشياء واحدًا واحدًا بدقة"
+              ],
+              "correctIndex": 1,
+              "explanation": "التقدير هو تخمين قريب من العدد الصحيح دون عدّ دقيق.",
+              "difficulty": "easy",
+              "skill": "التقدير"
+            },
+            {
+              "id": "g1-math-s2-u3-l5-q005",
+              "question": "عدد الطلاب في الفصل نحو 28 طالبًا. أي عدد أقرب إليه؟",
+              "choices": [
+                "30",
+                "40",
+                "10",
+                "20"
+              ],
+              "correctIndex": 0,
+              "explanation": "28 أقرب إلى 30 منها إلى 20.",
+              "difficulty": "medium",
+              "skill": "التقدير"
+            },
+            {
+              "id": "g1-math-s2-u3-l5-q006",
+              "question": "في العلبة نحو 9 أزرار. أي تقدير أقرب؟",
+              "choices": [
+                "20 زرًا تقريبًا",
+                "10 أزرار تقريبًا",
+                "50 زرًا تقريبًا",
+                "100 زر تقريبًا"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 قريبة من 10.",
+              "difficulty": "medium",
+              "skill": "التقدير"
+            },
+            {
+              "id": "g1-math-s2-u3-l5-q007",
+              "question": "صح أم خطأ؟ التقدير يعطينا عددًا قريبًا وليس العدد الدقيق دائمًا.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نعم، التقدير تقريبي.",
+              "difficulty": "hard",
+              "skill": "التقدير"
+            }
+          ]
+        },
+        {
+          "title": "مقارنة الأعداد حتى 100",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l6-q001",
+              "question": "أي عدد أكبر: 56 أم 65؟",
+              "choices": [
+                "63",
+                "55",
+                "67",
+                "65"
+              ],
+              "correctIndex": 3,
+              "explanation": "نقارن العشرات أولًا ثم الآحاد.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l6-q002",
+              "question": "أي عدد أصغر: 72 أم 27؟",
+              "choices": [
+                "24",
+                "26",
+                "28",
+                "27"
+              ],
+              "correctIndex": 3,
+              "explanation": "نقارن العشرات أولًا ثم الآحاد.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l6-q003",
+              "question": "أي عدد أكبر: 90 أم 89؟",
+              "choices": [
+                "100",
+                "90",
+                "88",
+                "92"
+              ],
+              "correctIndex": 1,
+              "explanation": "نقارن العشرات أولًا ثم الآحاد.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l6-q004",
+              "question": "أي عبارة صحيحة عن 44 و44؟",
+              "choices": [
+                "44 أصغر من 44",
+                "44 يساوي 44",
+                "لا يمكن المقارنة",
+                "44 أكبر من 44"
+              ],
+              "correctIndex": 1,
+              "explanation": "العددان متساويان.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l6-q005",
+              "question": "أي عدد أكبر من 70 وأصغر من 80 وآحاده 5؟",
+              "choices": [
+                "75",
+                "85",
+                "70",
+                "65"
+              ],
+              "correctIndex": 0,
+              "explanation": "75 بين 70 و80 وآحاده 5.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l6-q006",
+              "question": "في مدرستنا 86 طالبًا في الصف الأول و79 طالبًا في الصف الثاني. كم طالبًا في الصف الأكثر؟",
+              "choices": [
+                "87",
+                "84",
+                "88",
+                "86"
+              ],
+              "correctIndex": 3,
+              "explanation": "86 أكبر من 79.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l6-q007",
+              "question": "صح أم خطأ؟ العدد 63 أكبر من العدد 36.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "عشرات 63 هي 6 أكبر من عشرات 36 وهي 3.",
+              "difficulty": "hard",
+              "skill": "مقارنة الأعداد حتى 100"
+            }
+          ]
+        },
+        {
+          "title": "ترتيب الأعداد حتى 100",
+          "questions": [
+            {
+              "id": "g1-math-s2-u3-l7-q001",
+              "question": "رتب من الأصغر إلى الأكبر: 54، 45، 64",
+              "choices": [
+                "45، 64، 54",
+                "64، 54، 45",
+                "54، 45، 64",
+                "45، 54، 64"
+              ],
+              "correctIndex": 3,
+              "explanation": "نقارن العشرات: 4 ثم 5 ثم 6.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l7-q002",
+              "question": "رتب من الأكبر إلى الأصغر: 31، 73، 57",
+              "choices": [
+                "31، 57، 73",
+                "73، 57، 31",
+                "57، 73، 31",
+                "73، 31، 57"
+              ],
+              "correctIndex": 1,
+              "explanation": "نبدأ بالأكبر 73 ثم 57 ثم 31.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l7-q003",
+              "question": "ما العدد الناقص؟ 88، 89، ؟، 91",
+              "choices": [
+                "93",
+                "90",
+                "80",
+                "92"
+              ],
+              "correctIndex": 1,
+              "explanation": "العد بالترتيب: 88، 89، 90، 91.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l7-q004",
+              "question": "ما أصغر عدد في: 66، 60، 69، 61؟",
+              "choices": [
+                "60",
+                "58",
+                "59",
+                "61"
+              ],
+              "correctIndex": 0,
+              "explanation": "60 عشراته 6 وآحاده 0 فهو الأصغر.",
+              "difficulty": "easy",
+              "skill": "ترتيب الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l7-q005",
+              "question": "أي ترتيب صحيح من الأصغر؟",
+              "choices": [
+                "81، 58، 42، 25",
+                "25، 58، 42، 81",
+                "25، 42، 58، 81",
+                "42، 25، 58، 81"
+              ],
+              "correctIndex": 2,
+              "explanation": "كل عدد أكبر من الذي قبله.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l7-q006",
+              "question": "ما أكبر عدد في: 47، 74، 70، 49؟",
+              "choices": [
+                "74",
+                "77",
+                "72",
+                "75"
+              ],
+              "correctIndex": 0,
+              "explanation": "74 عشراته 7 وآحاده 4 فهو الأكبر.",
+              "difficulty": "medium",
+              "skill": "ترتيب الأعداد حتى 100"
+            },
+            {
+              "id": "g1-math-s2-u3-l7-q007",
+              "question": "صح أم خطأ؟ الترتيب 80، 70، 60، 50 من الأصغر إلى الأكبر صحيح.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "هذا الترتيب من الأكبر إلى الأصغر، أما من الأصغر فهو 50، 60، 70، 80.",
+              "difficulty": "hard",
+              "skill": "ترتيب الأعداد حتى 100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الفصل 10: القياس",
+      "lessons": [
+        {
+          "title": "مقارنة الأطوال وترتيبها",
+          "questions": [
+            {
+              "id": "g1-math-s2-u4-l1-q001",
+              "question": "قلم طوله 6 مشابك ومسطرة طولها 9 مشابك. أيهما أطول؟",
+              "choices": [
+                "الطولان متساويان",
+                "لا يمكن المقارنة",
+                "القلم",
+                "المسطرة"
+              ],
+              "correctIndex": 3,
+              "explanation": "9 مشابك أطول من 6 مشابك.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأطوال وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l1-q002",
+              "question": "حبل أحمر طوله 8 وحدات وحبل أزرق طوله 5 وحدات. أيهما أقصر؟",
+              "choices": [
+                "الحبل الأزرق",
+                "الطولان متساويان",
+                "الحبل الأحمر",
+                "لا يمكن المقارنة"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 وحدات أقصر من 8 وحدات.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأطوال وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l1-q003",
+              "question": "رتب الأطوال من الأقصر: شريط 7 وحدات، شريط 4 وحدات، شريط 10 وحدات",
+              "choices": [
+                "4 وحدات، 10 وحدات، 7 وحدات",
+                "7 وحدات، 4 وحدات، 10 وحدات",
+                "4 وحدات، 7 وحدات، 10 وحدات",
+                "10 وحدات، 7 وحدات، 4 وحدات"
+              ],
+              "correctIndex": 2,
+              "explanation": "نبدأ بالأقصر 4 ثم 7 ثم 10.",
+              "difficulty": "easy",
+              "skill": "مقارنة الأطوال وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l1-q004",
+              "question": "أي مما يأتي أطول عادة؟",
+              "choices": [
+                "القلم",
+                "الممحاة",
+                "الدراجة",
+                "الحافلة"
+              ],
+              "correctIndex": 3,
+              "explanation": "الحافلة أطول من الدراجة والقلم والممحاة.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأطوال وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l1-q005",
+              "question": "طول الكتاب 7 مشابك وطول الدفتر 7 مشابك. كم مشبكًا طول الكتاب؟",
+              "choices": [
+                "7",
+                "17",
+                "6",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "طولاهما متساويان وكل منهما 7 مشابك.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأطوال وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l1-q006",
+              "question": "عند مقارنة طولين نضعهما بحيث يبدأان من النقطة نفسها. لماذا؟",
+              "choices": [
+                "لا فائدة من ذلك",
+                "لنجعلهما أطول",
+                "لنقارن بينهما بعدل",
+                "لنغير لونهما"
+              ],
+              "correctIndex": 2,
+              "explanation": "البدء من النقطة نفسها يجعل المقارنة صحيحة.",
+              "difficulty": "medium",
+              "skill": "مقارنة الأطوال وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l1-q007",
+              "question": "صح أم خطأ؟ الشجرة أطول من الوردة عادة.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الشجرة أعلى وأطول من الوردة.",
+              "difficulty": "hard",
+              "skill": "مقارنة الأطوال وترتيبها"
+            }
+          ]
+        },
+        {
+          "title": "وحدات الطول غير القياسية",
+          "questions": [
+            {
+              "id": "g1-math-s2-u4-l2-q001",
+              "question": "قاس أحمد طول مكتبه بالمشابك فوجدها 8 مشابك. كم مشبكًا طول المكتب؟",
+              "choices": [
+                "13",
+                "11",
+                "6",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "القياس بالمشابك أعطى 8 مشابك.",
+              "difficulty": "easy",
+              "skill": "وحدات الطول غير القياسية"
+            },
+            {
+              "id": "g1-math-s2-u4-l2-q002",
+              "question": "أي مما يأتي يمكن استعماله وحدة غير قياسية لقياس الطول؟",
+              "choices": [
+                "المشابك",
+                "اللون",
+                "الماء",
+                "الصوت"
+              ],
+              "correctIndex": 0,
+              "explanation": "المشابك أشياء صغيرة متساوية نصفّها لقياس الطول.",
+              "difficulty": "easy",
+              "skill": "وحدات الطول غير القياسية"
+            },
+            {
+              "id": "g1-math-s2-u4-l2-q003",
+              "question": "طول الشريط 5 أقلام، وطول شريط آخر 3 أقلام. كم قلمًا طول الشريط الأطول؟",
+              "choices": [
+                "6",
+                "5",
+                "4",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 أقلام أطول من 3 أقلام.",
+              "difficulty": "easy",
+              "skill": "وحدات الطول غير القياسية"
+            },
+            {
+              "id": "g1-math-s2-u4-l2-q004",
+              "question": "عند القياس بالمكعبات يجب أن تكون المكعبات:",
+              "choices": [
+                "مختلفة الأحجام",
+                "متلاصقة دون فراغات",
+                "ملونة كلها بالأحمر",
+                "متباعدة بفراغات كبيرة"
+              ],
+              "correctIndex": 1,
+              "explanation": "نصفّ وحدات متساوية متلاصقة دون فراغات أو تراكب.",
+              "difficulty": "easy",
+              "skill": "وحدات الطول غير القياسية"
+            },
+            {
+              "id": "g1-math-s2-u4-l2-q005",
+              "question": "قاست سارة طول حقيبتها بالأزرار فكانت 6 أزرار، وقاستها نورة بالمشابك فكانت 9 مشابك. كم زرًا طول الحقيبة بقياس سارة؟",
+              "choices": [
+                "16",
+                "5",
+                "6",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "قياس سارة بالأزرار أعطى 6 أزرار.",
+              "difficulty": "medium",
+              "skill": "وحدات الطول غير القياسية"
+            },
+            {
+              "id": "g1-math-s2-u4-l2-q006",
+              "question": "لماذا يختلف عدد الوحدات عند قياس الطول نفسه بوحدات مختلفة؟",
+              "choices": [
+                "لأن القياس خطأ دائمًا",
+                "لأن الطول يتغير",
+                "لأن أحجام الوحدات مختلفة",
+                "لا يختلف أبدًا"
+              ],
+              "correctIndex": 2,
+              "explanation": "الوحدة الأصغر نحتاج منها عددًا أكبر لقياس الطول نفسه.",
+              "difficulty": "medium",
+              "skill": "وحدات الطول غير القياسية"
+            },
+            {
+              "id": "g1-math-s2-u4-l2-q007",
+              "question": "صح أم خطأ؟ لا يمكن قياس الطول إلا بالمسطرة فقط.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "يمكن قياس الطول بوحدات غير قياسية مثل الأقلام والمشابك.",
+              "difficulty": "hard",
+              "skill": "وحدات الطول غير القياسية"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أخمن ثم أتحقق",
+          "questions": [
+            {
+              "id": "g1-math-s2-u4-l3-q001",
+              "question": "أخمن ثم أتحقق: طول القلم نحو 5 مشابك أم 50 مشبكًا؟ أي تخمين أقرب؟",
+              "choices": [
+                "مشبك واحد",
+                "50 مشبكًا",
+                "5 مشابك",
+                "500 مشبك"
+              ],
+              "correctIndex": 2,
+              "explanation": "القلم قصير، فطوله نحو 5 مشابك.",
+              "difficulty": "easy",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u4-l3-q002",
+              "question": "خمّن طول الباب بالمشابك: نحو 10 مشابك أم نحو 100 مشبك؟",
+              "choices": [
+                "نحو 5 مشابك",
+                "نحو 10 مشابك",
+                "نحو 100 مشبك",
+                "مشبكان"
+              ],
+              "correctIndex": 2,
+              "explanation": "الباب طويل جدًا مقارنة بالمشبك الصغير.",
+              "difficulty": "easy",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u4-l3-q003",
+              "question": "خمنّا أن طول الشريط 7 وحدات، وعند القياس وجدناه 8 وحدات. كم وحدة طوله الحقيقي؟",
+              "choices": [
+                "5",
+                "8",
+                "10",
+                "11"
+              ],
+              "correctIndex": 1,
+              "explanation": "القياس الحقيقي أعطى 8 وحدات.",
+              "difficulty": "easy",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u4-l3-q004",
+              "question": "أي تخمين أقرب لطول المسطرة بالمشابك؟",
+              "choices": [
+                "مشبك واحد",
+                "نحو 8 مشابك",
+                "نحو 800 مشبك",
+                "نحو 80 مشبكًا"
+              ],
+              "correctIndex": 1,
+              "explanation": "المسطرة أطول من القلم قليلًا.",
+              "difficulty": "medium",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u4-l3-q005",
+              "question": "ماذا نفعل بعد أن نخمن الطول؟",
+              "choices": [
+                "ننسى التخمين",
+                "لا نفعل شيئًا",
+                "نتحقق بالقياس",
+                "نغير الطول"
+              ],
+              "correctIndex": 2,
+              "explanation": "نقيس لنتأكد من قرب تخميننا.",
+              "difficulty": "medium",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u4-l3-q006",
+              "question": "خمّن: أيهما أطول، طول الفصل أم طول الطاولة؟",
+              "choices": [
+                "لا يمكن التخمين",
+                "طول الفصل",
+                "طول الطاولة",
+                "متساويان"
+              ],
+              "correctIndex": 1,
+              "explanation": "الفصل أوسع وأطول من الطاولة.",
+              "difficulty": "medium",
+              "skill": "أخمن ثم أتحقق"
+            },
+            {
+              "id": "g1-math-s2-u4-l3-q007",
+              "question": "صح أم خطأ؟ التخمين قبل القياس يساعدنا على تقدير الطول.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نخمّن ثم نتحقق بالقياس الحقيقي.",
+              "difficulty": "hard",
+              "skill": "أخمن ثم أتحقق"
+            }
+          ]
+        },
+        {
+          "title": "مقارنة الكتل وترتيبها",
+          "questions": [
+            {
+              "id": "g1-math-s2-u4-l4-q001",
+              "question": "كتاب كتلته 5 مكعبات وقلم كتلته مكعبان. أيهما أثقل؟",
+              "choices": [
+                "الكتاب",
+                "الكتلتان متساويتان",
+                "لا يمكن المقارنة",
+                "القلم"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 مكعبات أثقل من مكعبين.",
+              "difficulty": "easy",
+              "skill": "مقارنة الكتل وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l4-q002",
+              "question": "في الميزان: تفاحة في كفة و3 حبات عنب في الكفة الأخرى، فمالت كفة التفاحة إلى الأسفل. أيهما أثقل؟",
+              "choices": [
+                "لا يمكن المعرفة",
+                "الكتلتان متساويتان",
+                "حبات العنب",
+                "التفاحة"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكفة التي تنزل إلى الأسفل تحمل الأثقل.",
+              "difficulty": "easy",
+              "skill": "مقارنة الكتل وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l4-q003",
+              "question": "أي مما يأتي أثقل عادة؟",
+              "choices": [
+                "الريشة",
+                "الحجر الكبير",
+                "البالون",
+                "الورقة"
+              ],
+              "correctIndex": 1,
+              "explanation": "الحجر الكبير أثقل من الريشة والورقة والبالون.",
+              "difficulty": "easy",
+              "skill": "مقارنة الكتل وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l4-q004",
+              "question": "رتب من الأخف: حقيبة 9 مكعبات، علبة 4 مكعبات، كرة 6 مكعبات",
+              "choices": [
+                "العلبة، الكرة، الحقيبة",
+                "الكرة، العلبة، الحقيبة",
+                "الحقيبة، الكرة، العلبة",
+                "العلبة، الحقيبة، الكرة"
+              ],
+              "correctIndex": 0,
+              "explanation": "الأخف 4 مكعبات ثم 6 ثم 9.",
+              "difficulty": "easy",
+              "skill": "مقارنة الكتل وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l4-q005",
+              "question": "إذا توازنت كفتا الميزان فهذا يعني أن الكتلتين:",
+              "choices": [
+                "مختلفتان",
+                "متساويتان",
+                "لا توجد كتلة",
+                "إحداهما أثقل"
+              ],
+              "correctIndex": 1,
+              "explanation": "توازن الميزان يعني تساوي الكتلتين.",
+              "difficulty": "medium",
+              "skill": "مقارنة الكتل وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l4-q006",
+              "question": "كتلة العلبة 8 مكعبات وكتلة الكيس 3 مكعبات. كم مكعبًا كتلة الأخف؟",
+              "choices": [
+                "5",
+                "8",
+                "3",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكيس أخف وكتلته 3 مكعبات.",
+              "difficulty": "medium",
+              "skill": "مقارنة الكتل وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l4-q007",
+              "question": "صح أم خطأ؟ القطة أثقل من الفيل.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "الفيل أكبر وأثقل بكثير من القطة.",
+              "difficulty": "hard",
+              "skill": "مقارنة الكتل وترتيبها"
+            }
+          ]
+        },
+        {
+          "title": "مقارنة السعات وترتيبها",
+          "questions": [
+            {
+              "id": "g1-math-s2-u4-l5-q001",
+              "question": "إبريق يملأ 6 أكواب وقارورة تملأ كوبين. أيهما سعته أكبر؟",
+              "choices": [
+                "القارورة",
+                "لا يمكن المقارنة",
+                "السعتان متساويتان",
+                "الإبريق"
+              ],
+              "correctIndex": 3,
+              "explanation": "الإبريق يحمل ماء أكثر: 6 أكواب.",
+              "difficulty": "easy",
+              "skill": "مقارنة السعات وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l5-q002",
+              "question": "أي وعاء يحمل ماء أكثر عادة؟",
+              "choices": [
+                "الدلو الكبير",
+                "الملعقة",
+                "الكوب الصغير",
+                "الفنجان"
+              ],
+              "correctIndex": 0,
+              "explanation": "الدلو الكبير سعته أكبر.",
+              "difficulty": "easy",
+              "skill": "مقارنة السعات وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l5-q003",
+              "question": "رتب من الأصغر سعة: قارورة 4 أكواب، كوب واحد، إبريق 8 أكواب",
+              "choices": [
+                "الكوب، الإبريق، القارورة",
+                "القارورة، الكوب، الإبريق",
+                "الإبريق، القارورة، الكوب",
+                "الكوب، القارورة، الإبريق"
+              ],
+              "correctIndex": 3,
+              "explanation": "الأصغر كوب واحد ثم 4 أكواب ثم 8 أكواب.",
+              "difficulty": "easy",
+              "skill": "مقارنة السعات وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l5-q004",
+              "question": "علبة عصير تملأ 3 أكواب. كم كوبًا تملأ علبتان مثلها؟",
+              "choices": [
+                "5",
+                "11",
+                "8",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "3 + 3 = 6 أكواب.",
+              "difficulty": "medium",
+              "skill": "مقارنة السعات وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l5-q005",
+              "question": "ماذا تعني سعة الوعاء؟",
+              "choices": [
+                "كمية السائل التي يحملها الوعاء",
+                "عدد أغطية الوعاء",
+                "لون الوعاء",
+                "طول الوعاء"
+              ],
+              "correctIndex": 0,
+              "explanation": "السعة هي مقدار ما يحمله الوعاء من سائل.",
+              "difficulty": "medium",
+              "skill": "مقارنة السعات وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l5-q006",
+              "question": "إبريق سعته 10 أكواب وقارورة سعتها 5 أكواب. كم كوبًا سعة الوعاء الأصغر؟",
+              "choices": [
+                "8",
+                "5",
+                "3",
+                "6"
+              ],
+              "correctIndex": 1,
+              "explanation": "القارورة أصغر وسعتها 5 أكواب.",
+              "difficulty": "medium",
+              "skill": "مقارنة السعات وترتيبها"
+            },
+            {
+              "id": "g1-math-s2-u4-l5-q007",
+              "question": "صح أم خطأ؟ الملعقة سعتها أصغر من سعة الكوب.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الملعقة تحمل سائلًا أقل من الكوب.",
+              "difficulty": "hard",
+              "skill": "مقارنة السعات وترتيبها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الفصل 11: أنماط الأعداد",
+      "lessons": [
+        {
+          "title": "العد بالعشرات",
+          "questions": [
+            {
+              "id": "g1-math-s2-u5-l1-q001",
+              "question": "عدّ بالعشرات: 10، 20، 30، 40، ؟ ما العدد التالي؟",
+              "choices": [
+                "47",
+                "50",
+                "52",
+                "60"
+              ],
+              "correctIndex": 1,
+              "explanation": "نضيف 10 كل مرة: 40 + 10 = 50.",
+              "difficulty": "easy",
+              "skill": "العد بالعشرات"
+            },
+            {
+              "id": "g1-math-s2-u5-l1-q002",
+              "question": "كم عشرة في 70؟",
+              "choices": [
+                "7",
+                "9",
+                "6",
+                "8"
+              ],
+              "correctIndex": 0,
+              "explanation": "70 فيها 7 عشرات.",
+              "difficulty": "easy",
+              "skill": "العد بالعشرات"
+            },
+            {
+              "id": "g1-math-s2-u5-l1-q003",
+              "question": "عندنا 4 حزم، في كل حزمة 10 أقلام. كم قلمًا عندنا؟",
+              "choices": [
+                "41",
+                "43",
+                "40",
+                "37"
+              ],
+              "correctIndex": 2,
+              "explanation": "نعدّ بالعشرات: 10، 20، 30، 40.",
+              "difficulty": "easy",
+              "skill": "العد بالعشرات"
+            },
+            {
+              "id": "g1-math-s2-u5-l1-q004",
+              "question": "ما العدد الناقص؟ 50، 60، ؟، 80",
+              "choices": [
+                "69",
+                "71",
+                "70",
+                "60"
+              ],
+              "correctIndex": 2,
+              "explanation": "نعدّ بالعشرات: 50، 60، 70، 80.",
+              "difficulty": "easy",
+              "skill": "العد بالعشرات"
+            },
+            {
+              "id": "g1-math-s2-u5-l1-q005",
+              "question": "أي عدّ بالعشرات صحيح؟",
+              "choices": [
+                "20، 30، 40، 50",
+                "20، 30، 35، 40",
+                "10، 20، 25، 30",
+                "20، 25، 30، 35"
+              ],
+              "correctIndex": 0,
+              "explanation": "نضيف 10 في كل خطوة.",
+              "difficulty": "medium",
+              "skill": "العد بالعشرات"
+            },
+            {
+              "id": "g1-math-s2-u5-l1-q006",
+              "question": "عدّ بالعشرات بدءًا من 30: 30، 40، 50، ؟ ما العدد التالي؟",
+              "choices": [
+                "58",
+                "62",
+                "60",
+                "61"
+              ],
+              "correctIndex": 2,
+              "explanation": "50 + 10 = 60.",
+              "difficulty": "medium",
+              "skill": "العد بالعشرات"
+            },
+            {
+              "id": "g1-math-s2-u5-l1-q007",
+              "question": "صح أم خطأ؟ العد بالعشرات: 10، 20، 25، 40 صحيح.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "نضيف عشرة كل مرة: 10، 20، 30، 40.",
+              "difficulty": "hard",
+              "skill": "العد بالعشرات"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أبحث عن نمط",
+          "questions": [
+            {
+              "id": "g1-math-s2-u5-l2-q001",
+              "question": "نمط الأعداد: 20، 30، 20، 30، 20، ؟ ما العدد التالي؟",
+              "choices": [
+                "31",
+                "35",
+                "30",
+                "32"
+              ],
+              "correctIndex": 2,
+              "explanation": "يتناوب العددان 20 و30.",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u5-l2-q002",
+              "question": "نمط: 15، 25، 35، 45، ؟ ما العدد التالي؟",
+              "choices": [
+                "60",
+                "52",
+                "58",
+                "55"
+              ],
+              "correctIndex": 3,
+              "explanation": "نضيف 10 كل مرة: 45 + 10 = 55.",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u5-l2-q003",
+              "question": "نمط: 12، 22، 32، ؟ ما العدد التالي؟",
+              "choices": [
+                "39",
+                "42",
+                "45",
+                "40"
+              ],
+              "correctIndex": 1,
+              "explanation": "نضيف 10 كل مرة: 32 + 10 = 42.",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u5-l2-q004",
+              "question": "ما وحدة النمط في: 5، 10، 5، 10، 5، 10؟",
+              "choices": [
+                "15",
+                "10 فقط",
+                "5 فقط",
+                "5، 10"
+              ],
+              "correctIndex": 3,
+              "explanation": "يتكرر العددان 5 ثم 10.",
+              "difficulty": "medium",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u5-l2-q005",
+              "question": "نمط: 40، 40، 50، 40، 40، 50، ؟ ما العدد التالي؟",
+              "choices": [
+                "45",
+                "50",
+                "40",
+                "30"
+              ],
+              "correctIndex": 2,
+              "explanation": "تتكرر الوحدة 40، 40، 50.",
+              "difficulty": "medium",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u5-l2-q006",
+              "question": "ما العدد الناقص؟ 60، 70، ؟، 90",
+              "choices": [
+                "85",
+                "78",
+                "80",
+                "70"
+              ],
+              "correctIndex": 2,
+              "explanation": "نضيف 10 كل مرة: 70 + 10 = 80.",
+              "difficulty": "medium",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u5-l2-q007",
+              "question": "صح أم خطأ؟ في النمط 10، 20، 30 نضيف 10 كل مرة.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "كل عدد يزيد عن سابقه بعشرة.",
+              "difficulty": "hard",
+              "skill": "البحث عن نمط"
+            }
+          ]
+        },
+        {
+          "title": "لوحة المئة",
+          "questions": [
+            {
+              "id": "g1-math-s2-u5-l3-q001",
+              "question": "في لوحة المئة، ما العدد الذي أسفل العدد 23 مباشرة؟",
+              "choices": [
+                "23",
+                "36",
+                "33",
+                "35"
+              ],
+              "correctIndex": 2,
+              "explanation": "العدد أسفل 23 يزيد عنه بعشرة: 23 + 10 = 33.",
+              "difficulty": "easy",
+              "skill": "لوحة المئة"
+            },
+            {
+              "id": "g1-math-s2-u5-l3-q002",
+              "question": "في لوحة المئة، ما العدد الذي يأتي بعد 49 مباشرة؟",
+              "choices": [
+                "48",
+                "52",
+                "40",
+                "50"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد 49 يأتي 50.",
+              "difficulty": "easy",
+              "skill": "لوحة المئة"
+            },
+            {
+              "id": "g1-math-s2-u5-l3-q003",
+              "question": "في لوحة المئة، ما العدد الذي فوق العدد 57 مباشرة؟",
+              "choices": [
+                "47",
+                "37",
+                "52",
+                "50"
+              ],
+              "correctIndex": 0,
+              "explanation": "العدد فوق 57 ينقص عنه بعشرة: 57 - 10 = 47.",
+              "difficulty": "easy",
+              "skill": "لوحة المئة"
+            },
+            {
+              "id": "g1-math-s2-u5-l3-q004",
+              "question": "في لوحة المئة، ما العدد الذي قبل 81 مباشرة؟",
+              "choices": [
+                "79",
+                "77",
+                "70",
+                "80"
+              ],
+              "correctIndex": 3,
+              "explanation": "قبل 81 يأتي 80.",
+              "difficulty": "easy",
+              "skill": "لوحة المئة"
+            },
+            {
+              "id": "g1-math-s2-u5-l3-q005",
+              "question": "في لوحة المئة، الأعداد في العمود الواحد:",
+              "choices": [
+                "تزيد بمقدار 1 كلما نزلنا",
+                "تنقص بمقدار 10 كلما نزلنا",
+                "تبقى كما هي",
+                "تزيد بمقدار 10 كلما نزلنا"
+              ],
+              "correctIndex": 3,
+              "explanation": "كل عدد أسفل الذي فوقه يزيد عنه بعشرة.",
+              "difficulty": "medium",
+              "skill": "لوحة المئة"
+            },
+            {
+              "id": "g1-math-s2-u5-l3-q006",
+              "question": "في لوحة المئة، ما العدد الذي أسفل العدد 90 مباشرة؟",
+              "choices": [
+                "110",
+                "100",
+                "99",
+                "102"
+              ],
+              "correctIndex": 1,
+              "explanation": "90 + 10 = 100.",
+              "difficulty": "medium",
+              "skill": "لوحة المئة"
+            },
+            {
+              "id": "g1-math-s2-u5-l3-q007",
+              "question": "صح أم خطأ؟ لوحة المئة فيها الأعداد من 1 إلى 50 فقط.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "تضم لوحة المئة الأعداد من 1 إلى 100.",
+              "difficulty": "hard",
+              "skill": "لوحة المئة"
+            }
+          ]
+        },
+        {
+          "title": "العد القفزي: اثنينات، خمسات، عشرات",
+          "questions": [
+            {
+              "id": "g1-math-s2-u5-l4-q001",
+              "question": "عدّ قفزيًا بالاثنينات: 2، 4، 6، 8، ؟ ما العدد التالي؟",
+              "choices": [
+                "13",
+                "7",
+                "20",
+                "10"
+              ],
+              "correctIndex": 3,
+              "explanation": "نضيف 2 كل مرة: 8 + 2 = 10.",
+              "difficulty": "easy",
+              "skill": "العد القفزي"
+            },
+            {
+              "id": "g1-math-s2-u5-l4-q002",
+              "question": "عدّ قفزيًا بالخمسات: 5، 10، 15، 20، ؟ ما العدد التالي؟",
+              "choices": [
+                "25",
+                "22",
+                "24",
+                "23"
+              ],
+              "correctIndex": 0,
+              "explanation": "نضيف 5 كل مرة: 20 + 5 = 25.",
+              "difficulty": "easy",
+              "skill": "العد القفزي"
+            },
+            {
+              "id": "g1-math-s2-u5-l4-q003",
+              "question": "عدّ قفزيًا بالعشرات: 10، 20، 30، ؟ ما العدد التالي؟",
+              "choices": [
+                "40",
+                "41",
+                "39",
+                "43"
+              ],
+              "correctIndex": 0,
+              "explanation": "نضيف 10 كل مرة: 30 + 10 = 40.",
+              "difficulty": "easy",
+              "skill": "العد القفزي"
+            },
+            {
+              "id": "g1-math-s2-u5-l4-q004",
+              "question": "عندنا 3 أكياس في كل كيس 5 حبات. كم حبة عندنا؟ عدّ بالخمسات.",
+              "choices": [
+                "15",
+                "25",
+                "12",
+                "20"
+              ],
+              "correctIndex": 0,
+              "explanation": "5، 10، 15 فالمجموع 15 حبة.",
+              "difficulty": "medium",
+              "skill": "العد القفزي"
+            },
+            {
+              "id": "g1-math-s2-u5-l4-q005",
+              "question": "أي عدّ قفزي بالاثنينات صحيح؟",
+              "choices": [
+                "2، 4، 7، 8",
+                "4، 5، 6، 7",
+                "4، 6، 8، 10",
+                "4، 6، 9، 10"
+              ],
+              "correctIndex": 2,
+              "explanation": "نضيف 2 في كل خطوة.",
+              "difficulty": "medium",
+              "skill": "العد القفزي"
+            },
+            {
+              "id": "g1-math-s2-u5-l4-q006",
+              "question": "عدّ بالخمسات بدءًا من 30: 30، 35، 40، ؟ ما العدد التالي؟",
+              "choices": [
+                "55",
+                "45",
+                "48",
+                "43"
+              ],
+              "correctIndex": 1,
+              "explanation": "40 + 5 = 45.",
+              "difficulty": "medium",
+              "skill": "العد القفزي"
+            },
+            {
+              "id": "g1-math-s2-u5-l4-q007",
+              "question": "صح أم خطأ؟ العد القفزي بالعشرات أسرع من العد واحدًا واحدًا.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقفز عشرات بدل عدّ كل عدد.",
+              "difficulty": "hard",
+              "skill": "العد القفزي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الفصل 12: الأشكال الهندسية والكسور",
+      "lessons": [
+        {
+          "title": "المجسمات",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l1-q001",
+              "question": "أي مما يأتي مجسّم؟",
+              "choices": [
+                "المكعب",
+                "الدائرة",
+                "المثلث",
+                "المربع"
+              ],
+              "correctIndex": 0,
+              "explanation": "المكعب مجسّم له طول وعرض وارتفاع، وبقية الاختيارات أشكال مستوية.",
+              "difficulty": "easy",
+              "skill": "المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l1-q002",
+              "question": "ما اسم المجسّم الذي يشبه علبة العصير الأسطوانية؟",
+              "choices": [
+                "الهرم",
+                "الكرة",
+                "الأسطوانة",
+                "المكعب"
+              ],
+              "correctIndex": 2,
+              "explanation": "علبة العصير على شكل أسطوانة.",
+              "difficulty": "easy",
+              "skill": "المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l1-q003",
+              "question": "أي مجسّم يشبه كرة القدم؟",
+              "choices": [
+                "الكرة",
+                "الأسطوانة",
+                "المخروط",
+                "المكعب"
+              ],
+              "correctIndex": 0,
+              "explanation": "كرة القدم على شكل كرة.",
+              "difficulty": "easy",
+              "skill": "المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l1-q004",
+              "question": "ما اسم المجسّم الذي يشبه قبعة عيد الميلاد المدببة؟",
+              "choices": [
+                "الأسطوانة",
+                "الكرة",
+                "المخروط",
+                "المكعب"
+              ],
+              "correctIndex": 2,
+              "explanation": "القبعة المدببة على شكل مخروط.",
+              "difficulty": "easy",
+              "skill": "المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l1-q005",
+              "question": "أي مجسّم له أوجه مربعة متساوية؟",
+              "choices": [
+                "المخروط",
+                "المكعب",
+                "الكرة",
+                "الأسطوانة"
+              ],
+              "correctIndex": 1,
+              "explanation": "أوجه المكعب مربعات متساوية.",
+              "difficulty": "medium",
+              "skill": "المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l1-q006",
+              "question": "علبة المناديل تشبه أي مجسّم؟",
+              "choices": [
+                "متوازي المستطيلات",
+                "الهرم",
+                "الكرة",
+                "المخروط"
+              ],
+              "correctIndex": 0,
+              "explanation": "علبة المناديل على شكل متوازي مستطيلات.",
+              "difficulty": "medium",
+              "skill": "المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l1-q007",
+              "question": "صح أم خطأ؟ الكرة شكل مستوٍ وليست مجسّمًا.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكرة مجسّم لها حجم وتشغل مكانًا في الفراغ.",
+              "difficulty": "hard",
+              "skill": "المجسمات"
+            }
+          ]
+        },
+        {
+          "title": "تصنيف المجسمات: يتدحرج، يتراص، ينزلق",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l2-q001",
+              "question": "أي مجسّم يتدحرج بسهولة؟",
+              "choices": [
+                "متوازي المستطيلات",
+                "الكرة",
+                "المكعب",
+                "الهرم"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكرة سطحها منحني فتتدحرج.",
+              "difficulty": "easy",
+              "skill": "تصنيف المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l2-q002",
+              "question": "أي مجسّم يتراص فوق غيره بثبات؟",
+              "choices": [
+                "البيضة",
+                "المخروط على رأسه",
+                "الكرة",
+                "المكعب"
+              ],
+              "correctIndex": 3,
+              "explanation": "للمكعب أوجه مستوية فيتراص بثبات.",
+              "difficulty": "easy",
+              "skill": "تصنيف المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l2-q003",
+              "question": "أي مجسّم ينزلق على سطح مستوٍ؟",
+              "choices": [
+                "الكرة",
+                "البرتقالة",
+                "الأسطوانة على جانبها",
+                "المكعب"
+              ],
+              "correctIndex": 3,
+              "explanation": "المكعب ينزلق على وجهه المستوي ولا يتدحرج.",
+              "difficulty": "easy",
+              "skill": "تصنيف المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l2-q004",
+              "question": "لماذا لا يتدحرج المكعب؟",
+              "choices": [
+                "لأن أوجهه مستوية",
+                "لأنه ثقيل دائمًا",
+                "لأنه صغير",
+                "لأنه ملون"
+              ],
+              "correctIndex": 0,
+              "explanation": "الأوجه المستوية تمنع التدحرج.",
+              "difficulty": "medium",
+              "skill": "تصنيف المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l2-q005",
+              "question": "أي مجموعة فيها مجسمات تتدحرج؟",
+              "choices": [
+                "مكعب ومتوازي مستطيلات",
+                "مكعب وهرم",
+                "هرم ومتوازي مستطيلات",
+                "كرة وأسطوانة على جانبها"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكرة والأسطوانة على جانبها سطحاهما منحنيان فيتدحرجان.",
+              "difficulty": "medium",
+              "skill": "تصنيف المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l2-q006",
+              "question": "نريد بناء برج ثابت من المجسمات. أي مجسّم نختار؟",
+              "choices": [
+                "الكرات",
+                "البالونات",
+                "المكعبات",
+                "البرتقال"
+              ],
+              "correctIndex": 2,
+              "explanation": "المكعبات تتراص بثبات لبناء البرج.",
+              "difficulty": "medium",
+              "skill": "تصنيف المجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l2-q007",
+              "question": "صح أم خطأ؟ الكرة تتدحرج ولا تتراص بثبات فوق غيرها.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "سطح الكرة منحني فتتدحرج.",
+              "difficulty": "hard",
+              "skill": "تصنيف المجسمات"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أبحث عن نمط",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l3-q001",
+              "question": "ما العنصر التالي في النمط؟ مكعب ، كرة ، مكعب ، كرة ، مكعب ، ؟",
+              "choices": [
+                "كرة",
+                "مخروط",
+                "مكعب",
+                "أسطوانة"
+              ],
+              "correctIndex": 0,
+              "explanation": "النمط يتكرر بنفس الترتيب، فيأتي «كرة».",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u6-l3-q002",
+              "question": "ما العنصر التالي في النمط؟ ▲ ، ● ، ■ ، ▲ ، ● ، ؟",
+              "choices": [
+                "▲",
+                "●",
+                "■",
+                "★"
+              ],
+              "correctIndex": 2,
+              "explanation": "النمط يتكرر بنفس الترتيب، فيأتي «■».",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u6-l3-q003",
+              "question": "رتبت دانة مجسماتها: أسطوانة، أسطوانة، مكعب، أسطوانة، أسطوانة، مكعب. ما المجسّم التالي؟",
+              "choices": [
+                "مكعب",
+                "أسطوانة",
+                "مخروط",
+                "كرة"
+              ],
+              "correctIndex": 1,
+              "explanation": "تتكرر الوحدة: أسطوانة، أسطوانة، مكعب.",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u6-l3-q004",
+              "question": "نمط: 10، 20، 10، 20، 10، ؟ ما العدد التالي؟",
+              "choices": [
+                "22",
+                "10",
+                "20",
+                "18"
+              ],
+              "correctIndex": 2,
+              "explanation": "يتناوب العددان 10 و20.",
+              "difficulty": "easy",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u6-l3-q005",
+              "question": "ما العنصر الناقص؟ دائرة، مربع، مثلث، دائرة، ؟، مثلث",
+              "choices": [
+                "مثلث",
+                "نجمة",
+                "دائرة",
+                "مربع"
+              ],
+              "correctIndex": 3,
+              "explanation": "تتكرر الوحدة: دائرة، مربع، مثلث.",
+              "difficulty": "medium",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u6-l3-q006",
+              "question": "ما العنصر التالي في النمط؟ أحمر ، أحمر ، أزرق ، أحمر ، أحمر ، ؟",
+              "choices": [
+                "أصفر",
+                "أحمر",
+                "أخضر",
+                "أزرق"
+              ],
+              "correctIndex": 3,
+              "explanation": "النمط يتكرر بنفس الترتيب، فيأتي «أزرق».",
+              "difficulty": "medium",
+              "skill": "البحث عن نمط"
+            },
+            {
+              "id": "g1-math-s2-u6-l3-q007",
+              "question": "صح أم خطأ؟ يمكن عمل نمط بالمجسمات والأشكال.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نرتبها بوحدة متكررة.",
+              "difficulty": "hard",
+              "skill": "البحث عن نمط"
+            }
+          ]
+        },
+        {
+          "title": "الأشكال المستوية والمجسمات",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l4-q001",
+              "question": "أي مما يأتي شكل مستوٍ؟",
+              "choices": [
+                "المثلث",
+                "الكرة",
+                "الأسطوانة",
+                "المكعب"
+              ],
+              "correctIndex": 0,
+              "explanation": "المثلث شكل مستوٍ، وبقية الاختيارات مجسمات.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية والمجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l4-q002",
+              "question": "وجه المكعب على شكل:",
+              "choices": [
+                "مثلث",
+                "مربع",
+                "دائرة",
+                "مستطيل"
+              ],
+              "correctIndex": 1,
+              "explanation": "كل وجه من أوجه المكعب مربع.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية والمجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l4-q003",
+              "question": "قاعدة الأسطوانة على شكل:",
+              "choices": [
+                "مثلث",
+                "دائرة",
+                "مربع",
+                "مستطيل"
+              ],
+              "correctIndex": 1,
+              "explanation": "قاعدة الأسطوانة دائرية.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية والمجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l4-q004",
+              "question": "أي زوج يضم شكلًا مستويًا ومجسّمًا؟",
+              "choices": [
+                "مربع ومكعب",
+                "مربع ومثلث",
+                "مكعب وكرة",
+                "دائرة ومستطيل"
+              ],
+              "correctIndex": 0,
+              "explanation": "المربع مستوٍ والمكعب مجسّم.",
+              "difficulty": "medium",
+              "skill": "الأشكال المستوية والمجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l4-q005",
+              "question": "إذا رسمنا حول قاعدة علبة أسطوانية على الورق حصلنا على:",
+              "choices": [
+                "مستطيل",
+                "دائرة",
+                "مثلث",
+                "مربع"
+              ],
+              "correctIndex": 1,
+              "explanation": "قاعدة الأسطوانة دائرة.",
+              "difficulty": "medium",
+              "skill": "الأشكال المستوية والمجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l4-q006",
+              "question": "أي مما يأتي مجسّم وليس شكلًا مستويًا؟",
+              "choices": [
+                "الهرم",
+                "المستطيل",
+                "المربع",
+                "الدائرة"
+              ],
+              "correctIndex": 0,
+              "explanation": "الهرم مجسّم له حجم.",
+              "difficulty": "medium",
+              "skill": "الأشكال المستوية والمجسمات"
+            },
+            {
+              "id": "g1-math-s2-u6-l4-q007",
+              "question": "صح أم خطأ؟ المربع شكل مستوٍ والمكعب مجسّم.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "المربع مسطح والمكعب له حجم.",
+              "difficulty": "hard",
+              "skill": "الأشكال المستوية والمجسمات"
+            }
+          ]
+        },
+        {
+          "title": "الأشكال المستوية",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l5-q001",
+              "question": "كم ضلعًا للمثلث؟",
+              "choices": [
+                "6",
+                "3",
+                "2",
+                "0"
+              ],
+              "correctIndex": 1,
+              "explanation": "المثلث له 3 أضلاع و3 رؤوس.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية"
+            },
+            {
+              "id": "g1-math-s2-u6-l5-q002",
+              "question": "كم ضلعًا للمربع؟",
+              "choices": [
+                "1",
+                "2",
+                "4",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "المربع له 4 أضلاع متساوية.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية"
+            },
+            {
+              "id": "g1-math-s2-u6-l5-q003",
+              "question": "أي شكل له 4 أضلاع متساوية و4 رؤوس؟",
+              "choices": [
+                "المستطيل",
+                "الدائرة",
+                "المربع",
+                "المثلث"
+              ],
+              "correctIndex": 2,
+              "explanation": "أضلاع المربع الأربعة متساوية.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية"
+            },
+            {
+              "id": "g1-math-s2-u6-l5-q004",
+              "question": "أي شكل ليس له أضلاع ولا رؤوس؟",
+              "choices": [
+                "المثلث",
+                "المستطيل",
+                "المربع",
+                "الدائرة"
+              ],
+              "correctIndex": 3,
+              "explanation": "الدائرة منحنية بلا أضلاع أو رؤوس.",
+              "difficulty": "easy",
+              "skill": "الأشكال المستوية"
+            },
+            {
+              "id": "g1-math-s2-u6-l5-q005",
+              "question": "كم رأسًا للمستطيل؟",
+              "choices": [
+                "9",
+                "2",
+                "3",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "المستطيل له 4 رؤوس و4 أضلاع.",
+              "difficulty": "medium",
+              "skill": "الأشكال المستوية"
+            },
+            {
+              "id": "g1-math-s2-u6-l5-q006",
+              "question": "ما الفرق بين المربع والمستطيل؟",
+              "choices": [
+                "المربع له 3 أضلاع",
+                "لا فرق بينهما",
+                "أضلاع المربع كلها متساوية",
+                "المستطيل بلا رؤوس"
+              ],
+              "correctIndex": 2,
+              "explanation": "في المربع تتساوى الأضلاع الأربعة، وفي المستطيل يتساوى كل ضلعين متقابلين.",
+              "difficulty": "medium",
+              "skill": "الأشكال المستوية"
+            },
+            {
+              "id": "g1-math-s2-u6-l5-q007",
+              "question": "صح أم خطأ؟ المثلث له أربعة أضلاع.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "للمثلث 3 أضلاع و3 رؤوس.",
+              "difficulty": "hard",
+              "skill": "الأشكال المستوية"
+            }
+          ]
+        },
+        {
+          "title": "الأجزاء المتطابقة",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l6-q001",
+              "question": "قسمنا مربعًا إلى جزأين متطابقين تمامًا. ماذا يعني متطابقين؟",
+              "choices": [
+                "أحدهما أكبر من الآخر",
+                "الجزآن مختلفان",
+                "الجزآن متساويان في الشكل والحجم",
+                "الجزآن ملونان"
+              ],
+              "correctIndex": 2,
+              "explanation": "الأجزاء المتطابقة متساوية تمامًا.",
+              "difficulty": "easy",
+              "skill": "الأجزاء المتطابقة"
+            },
+            {
+              "id": "g1-math-s2-u6-l6-q002",
+              "question": "أي تقسيم يعطي أجزاء متطابقة؟",
+              "choices": [
+                "تقسيم الدائرة إلى نصفين متساويين",
+                "قص الورقة عشوائيًا",
+                "تقسيم الدائرة إلى جزء كبير وجزء صغير",
+                "تقسيم المربع إلى أجزاء مختلفة الأحجام"
+              ],
+              "correctIndex": 0,
+              "explanation": "النصفان المتساويان متطابقان.",
+              "difficulty": "easy",
+              "skill": "الأجزاء المتطابقة"
+            },
+            {
+              "id": "g1-math-s2-u6-l6-q003",
+              "question": "قسمنا مستطيلًا إلى 4 أجزاء متطابقة. كم جزءًا عندنا؟",
+              "choices": [
+                "6",
+                "1",
+                "9",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "الأجزاء الأربعة متساوية وعددها 4.",
+              "difficulty": "easy",
+              "skill": "الأجزاء المتطابقة"
+            },
+            {
+              "id": "g1-math-s2-u6-l6-q004",
+              "question": "إذا طوينا ورقة مربعة من المنتصف تمامًا حصلنا على:",
+              "choices": [
+                "ثلاثة أجزاء",
+                "جزأين مختلفين",
+                "أربعة أجزاء مختلفة",
+                "جزأين متطابقين"
+              ],
+              "correctIndex": 3,
+              "explanation": "الطي من المنتصف يعطي نصفين متطابقين.",
+              "difficulty": "medium",
+              "skill": "الأجزاء المتطابقة"
+            },
+            {
+              "id": "g1-math-s2-u6-l6-q005",
+              "question": "أي شكل قُسّم إلى أجزاء غير متطابقة؟",
+              "choices": [
+                "دائرة قُسمت إلى 3 أجزاء متساوية",
+                "مربع قُسم إلى نصفين متساويين",
+                "دائرة قُسمت إلى جزء كبير وجزء صغير",
+                "مستطيل قُسم إلى 4 أجزاء متساوية"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجزء الكبير والصغير غير متطابقين.",
+              "difficulty": "medium",
+              "skill": "الأجزاء المتطابقة"
+            },
+            {
+              "id": "g1-math-s2-u6-l6-q006",
+              "question": "قسمنا كعكة إلى 3 أجزاء متطابقة. كم جزءًا متساويًا عندنا؟",
+              "choices": [
+                "1",
+                "8",
+                "2",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "ثلاثة أجزاء متطابقة.",
+              "difficulty": "medium",
+              "skill": "الأجزاء المتطابقة"
+            },
+            {
+              "id": "g1-math-s2-u6-l6-q007",
+              "question": "صح أم خطأ؟ الأجزاء المتطابقة متساوية في الحجم والشكل.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "هذا معنى التطابق.",
+              "difficulty": "hard",
+              "skill": "الأجزاء المتطابقة"
+            }
+          ]
+        },
+        {
+          "title": "النصف",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l7-q001",
+              "question": "قسمنا تفاحة إلى جزأين متساويين. ماذا نسمي كل جزء؟",
+              "choices": [
+                "الكل",
+                "الثلث",
+                "النصف",
+                "الربع"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجزء من جزأين متساويين هو النصف.",
+              "difficulty": "easy",
+              "skill": "النصف"
+            },
+            {
+              "id": "g1-math-s2-u6-l7-q002",
+              "question": "نصف العدد 8 يساوي كم؟",
+              "choices": [
+                "3",
+                "2",
+                "4",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "نقسم 8 إلى مجموعتين متساويتين: 4 و4.",
+              "difficulty": "easy",
+              "skill": "النصف"
+            },
+            {
+              "id": "g1-math-s2-u6-l7-q003",
+              "question": "مع سارة 6 حبات عنب أعطت أخاها نصفها. كم حبة أعطته؟",
+              "choices": [
+                "3",
+                "5",
+                "2",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "نصف 6 هو 3.",
+              "difficulty": "easy",
+              "skill": "النصف"
+            },
+            {
+              "id": "g1-math-s2-u6-l7-q004",
+              "question": "أي شكل يمثل النصف مظللًا؟",
+              "choices": [
+                "مستطيل ظُلّل كله",
+                "مستطيل قُسم إلى جزأين غير متساويين وظُلّل الأصغر",
+                "مستطيل قُسم إلى 3 أجزاء متساوية وظُلّل جزء واحد",
+                "مستطيل قُسم إلى جزأين متساويين وظُلّل جزء واحد"
+              ],
+              "correctIndex": 3,
+              "explanation": "النصف جزء واحد من جزأين متساويين.",
+              "difficulty": "easy",
+              "skill": "النصف"
+            },
+            {
+              "id": "g1-math-s2-u6-l7-q005",
+              "question": "نصف العدد 10 يساوي كم؟",
+              "choices": [
+                "6",
+                "5",
+                "4",
+                "2"
+              ],
+              "correctIndex": 1,
+              "explanation": "نقسم 10 إلى 5 و5.",
+              "difficulty": "medium",
+              "skill": "النصف"
+            },
+            {
+              "id": "g1-math-s2-u6-l7-q006",
+              "question": "إذا قسمنا بيتزا إلى نصفين متساويين وأكلنا نصفًا، كم بقي؟",
+              "choices": [
+                "ربع البيتزا",
+                "لا شيء",
+                "البيتزا كلها",
+                "النصف الآخر"
+              ],
+              "correctIndex": 3,
+              "explanation": "يبقى النصف الثاني.",
+              "difficulty": "medium",
+              "skill": "النصف"
+            },
+            {
+              "id": "g1-math-s2-u6-l7-q007",
+              "question": "صح أم خطأ؟ النصف هو جزء واحد من ثلاثة أجزاء متساوية.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "النصف جزء من جزأين متساويين، أما الجزء من ثلاثة فهو الثلث.",
+              "difficulty": "hard",
+              "skill": "النصف"
+            }
+          ]
+        },
+        {
+          "title": "الثلث والربع",
+          "questions": [
+            {
+              "id": "g1-math-s2-u6-l8-q001",
+              "question": "قسمنا كعكة إلى 3 أجزاء متساوية. ماذا نسمي كل جزء؟",
+              "choices": [
+                "الخمس",
+                "الربع",
+                "الثلث",
+                "النصف"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجزء من 3 أجزاء متساوية هو الثلث.",
+              "difficulty": "easy",
+              "skill": "الثلث والربع"
+            },
+            {
+              "id": "g1-math-s2-u6-l8-q002",
+              "question": "قسمنا ورقة إلى 4 أجزاء متساوية. ماذا نسمي كل جزء؟",
+              "choices": [
+                "الربع",
+                "النصف",
+                "الثلث",
+                "الكل"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجزء من 4 أجزاء متساوية هو الربع.",
+              "difficulty": "easy",
+              "skill": "الثلث والربع"
+            },
+            {
+              "id": "g1-math-s2-u6-l8-q003",
+              "question": "ثلث العدد 9 يساوي كم؟",
+              "choices": [
+                "3",
+                "1",
+                "0",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقسم 9 إلى 3 مجموعات متساوية: 3 في كل مجموعة.",
+              "difficulty": "easy",
+              "skill": "الثلث والربع"
+            },
+            {
+              "id": "g1-math-s2-u6-l8-q004",
+              "question": "ربع العدد 8 يساوي كم؟",
+              "choices": [
+                "7",
+                "12",
+                "0",
+                "2"
+              ],
+              "correctIndex": 3,
+              "explanation": "نقسم 8 إلى 4 مجموعات متساوية: 2 في كل مجموعة.",
+              "difficulty": "medium",
+              "skill": "الثلث والربع"
+            },
+            {
+              "id": "g1-math-s2-u6-l8-q005",
+              "question": "أيهما أكبر: النصف أم الربع من الكعكة نفسها؟",
+              "choices": [
+                "النصف",
+                "متساويان",
+                "الربع",
+                "لا يمكن المقارنة"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلما قلّ عدد الأجزاء كبر الجزء، فالنصف أكبر من الربع.",
+              "difficulty": "medium",
+              "skill": "الثلث والربع"
+            },
+            {
+              "id": "g1-math-s2-u6-l8-q006",
+              "question": "مع أحمد 12 قلمًا أعطى أصدقاءه ثلثها. كم قلمًا أعطاهم؟",
+              "choices": [
+                "6",
+                "1",
+                "3",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "ثلث 12 هو 4 لأن 4 + 4 + 4 = 12.",
+              "difficulty": "medium",
+              "skill": "الثلث والربع"
+            },
+            {
+              "id": "g1-math-s2-u6-l8-q007",
+              "question": "صح أم خطأ؟ الربع هو جزء واحد من أربعة أجزاء متساوية.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "هذا تعريف الربع.",
+              "difficulty": "hard",
+              "skill": "الثلث والربع"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الفصل 13: النقود",
+      "lessons": [
+        {
+          "title": "النقود: (ريال واحد، ريالان، 5 ريالات، 10 ريالات)",
+          "questions": [
+            {
+              "id": "g1-math-s2-u7-l1-q001",
+              "question": "أي مما يأتي من فئات النقود التي درسناها؟",
+              "choices": [
+                "7 ريالات",
+                "5 ريالات",
+                "20 ريالًا",
+                "3 ريالات"
+              ],
+              "correctIndex": 1,
+              "explanation": "الفئات المدروسة: ريال، ريالان، 5 ريالات، 10 ريالات.",
+              "difficulty": "easy",
+              "skill": "النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l1-q002",
+              "question": "كم ريالًا في ورقة الخمسة ريالات؟",
+              "choices": [
+                "15",
+                "2",
+                "7",
+                "5"
+              ],
+              "correctIndex": 3,
+              "explanation": "قيمتها 5 ريالات.",
+              "difficulty": "easy",
+              "skill": "النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l1-q003",
+              "question": "أي فئة قيمتها أكبر؟",
+              "choices": [
+                "ريال واحد",
+                "ريالان",
+                "5 ريالات",
+                "10 ريالات"
+              ],
+              "correctIndex": 3,
+              "explanation": "10 ريالات أكبر قيمة من بقية الفئات.",
+              "difficulty": "easy",
+              "skill": "النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l1-q004",
+              "question": "مع خالد ورقة ريالين. كم ريالًا معه؟",
+              "choices": [
+                "2",
+                "0",
+                "12",
+                "5"
+              ],
+              "correctIndex": 0,
+              "explanation": "قيمة الورقة ريالان.",
+              "difficulty": "easy",
+              "skill": "النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l1-q005",
+              "question": "أي فئة قيمتها أصغر؟",
+              "choices": [
+                "ريالان",
+                "ريال واحد",
+                "10 ريالات",
+                "5 ريالات"
+              ],
+              "correctIndex": 1,
+              "explanation": "الريال الواحد أصغر الفئات المدروسة.",
+              "difficulty": "medium",
+              "skill": "النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l1-q006",
+              "question": "كم ورقة من فئة الريال الواحد تساوي 5 ريالات؟",
+              "choices": [
+                "6",
+                "3",
+                "5",
+                "4"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 أوراق × ريال واحد = 5 ريالات.",
+              "difficulty": "medium",
+              "skill": "النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l1-q007",
+              "question": "صح أم خطأ؟ ورقة الخمسة ريالات قيمتها أكبر من ورقة العشرة ريالات.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "10 أكبر من 5، فورقة العشرة قيمتها أكبر.",
+              "difficulty": "hard",
+              "skill": "النقود"
+            }
+          ]
+        },
+        {
+          "title": "عد النقود",
+          "questions": [
+            {
+              "id": "g1-math-s2-u7-l2-q001",
+              "question": "مع سارة ورقة 5 ريالات وورقة ريالين. كم ريالًا معها؟",
+              "choices": [
+                "8",
+                "5",
+                "9",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "5 + 2 = 7 ريالات.",
+              "difficulty": "easy",
+              "skill": "عد النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l2-q002",
+              "question": "مع أحمد ورقتان من فئة 10 ريالات. كم ريالًا معه؟",
+              "choices": [
+                "18",
+                "21",
+                "20",
+                "23"
+              ],
+              "correctIndex": 2,
+              "explanation": "10 + 10 = 20 ريالًا.",
+              "difficulty": "easy",
+              "skill": "عد النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l2-q003",
+              "question": "مع نورة 3 أوراق من فئة الريال الواحد وورقة 5 ريالات. كم ريالًا معها؟",
+              "choices": [
+                "5",
+                "10",
+                "8",
+                "11"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 + 5 = 8 ريالات.",
+              "difficulty": "easy",
+              "skill": "عد النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l2-q004",
+              "question": "عدّ النقود: 10 ريالات، 5 ريالات، ريالان. كم المجموع؟",
+              "choices": [
+                "17",
+                "19",
+                "16",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 + 5 + 2 = 17 ريالًا.",
+              "difficulty": "medium",
+              "skill": "عد النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l2-q005",
+              "question": "مع عمر ورقة 5 ريالات وورقتان من فئة ريالين. كم ريالًا معه؟",
+              "choices": [
+                "19",
+                "12",
+                "9",
+                "11"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 + 2 + 2 = 9 ريالات.",
+              "difficulty": "medium",
+              "skill": "عد النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l2-q006",
+              "question": "عند عدّ النقود من الأفضل أن نبدأ بـ:",
+              "choices": [
+                "أي ورقة عشوائيًا دون ترتيب",
+                "الفئة الأكبر",
+                "الفئة الأصغر دائمًا",
+                "لا نعدّها"
+              ],
+              "correctIndex": 1,
+              "explanation": "البدء بالفئة الأكبر يسهّل العد.",
+              "difficulty": "medium",
+              "skill": "عد النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l2-q007",
+              "question": "صح أم خطأ؟ ورقة 10 ريالات وورقة 5 ريالات مجموعهما 15 ريالًا.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "10 + 5 = 15.",
+              "difficulty": "hard",
+              "skill": "عد النقود"
+            }
+          ]
+        },
+        {
+          "title": "أحل المسألة: أمثلها",
+          "questions": [
+            {
+              "id": "g1-math-s2-u7-l3-q001",
+              "question": "مثّل المسألة: مع ليلى 10 ريالات اشترت لعبة بـ6 ريالات. كم ريالًا بقي معها؟",
+              "choices": [
+                "1",
+                "4",
+                "6",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "10 - 6 = 4 ريالات.",
+              "difficulty": "easy",
+              "skill": "تمثيل مسائل النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l3-q002",
+              "question": "مع فهد 5 ريالات وأعطاه والده 5 ريالات أخرى. كم ريالًا صار معه؟",
+              "choices": [
+                "13",
+                "15",
+                "10",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 + 5 = 10 ريالات.",
+              "difficulty": "easy",
+              "skill": "تمثيل مسائل النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l3-q003",
+              "question": "أي تمثيل يساعد على حل: مع ريم 7 ريالات اشترت قلمًا بـ3 ريالات؟",
+              "choices": [
+                "رسم 7 ريالات وشطب 3 منها",
+                "رسم 10 ريالات",
+                "رسم 7 ريالات وإضافة 3",
+                "رسم 3 ريالات فقط"
+              ],
+              "correctIndex": 0,
+              "explanation": "نمثل ما معها ونشطب ما دفعته.",
+              "difficulty": "easy",
+              "skill": "تمثيل مسائل النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l3-q004",
+              "question": "ثمن الكتاب 9 ريالات، مع هند 10 ريالات. كم ريالًا سيبقى معها بعد الشراء؟",
+              "choices": [
+                "11",
+                "1",
+                "3",
+                "0"
+              ],
+              "correctIndex": 1,
+              "explanation": "10 - 9 = ريال واحد.",
+              "difficulty": "easy",
+              "skill": "تمثيل مسائل النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l3-q005",
+              "question": "ادخر يوسف ريالين كل يوم لمدة 3 أيام. كم ريالًا ادخر؟",
+              "choices": [
+                "3",
+                "9",
+                "6",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "2 + 2 + 2 = 6 ريالات.",
+              "difficulty": "medium",
+              "skill": "تمثيل مسائل النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l3-q006",
+              "question": "مع دانة ورقة 10 ريالات وورقة 5 ريالات، اشترت حقيبة بـ12 ريالًا. كم ريالًا بقي معها؟",
+              "choices": [
+                "5",
+                "3",
+                "0",
+                "1"
+              ],
+              "correctIndex": 1,
+              "explanation": "معها 15 ريالًا، و15 - 12 = 3 ريالات.",
+              "difficulty": "medium",
+              "skill": "تمثيل مسائل النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l3-q007",
+              "question": "صح أم خطأ؟ تمثيل مسألة النقود بالرسم يساعد على حلها.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "الرسم يوضح المبلغ وما دُفع منه.",
+              "difficulty": "hard",
+              "skill": "تمثيل مسائل النقود"
+            }
+          ]
+        },
+        {
+          "title": "المبالغ المتساوية",
+          "questions": [
+            {
+              "id": "g1-math-s2-u7-l4-q001",
+              "question": "أي مبلغ يساوي 10 ريالات؟",
+              "choices": [
+                "ورقة 5 ريالات وورقة ريالين",
+                "ورقتان من فئة 5 ريالات",
+                "ورقة 5 ريالات وورقة ريال واحد",
+                "3 أوراق من فئة ريالين"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 + 5 = 10 ريالات.",
+              "difficulty": "easy",
+              "skill": "المبالغ المتساوية"
+            },
+            {
+              "id": "g1-math-s2-u7-l4-q002",
+              "question": "أي مبلغ يساوي 5 ريالات؟",
+              "choices": [
+                "ورقتان ريالان فقط",
+                "ورقة ريالين وورقة ريال واحد",
+                "4 أوراق ريال واحد",
+                "ورقتان ريالان وورقة ريال واحد"
+              ],
+              "correctIndex": 3,
+              "explanation": "2 + 2 + 1 = 5 ريالات.",
+              "difficulty": "easy",
+              "skill": "المبالغ المتساوية"
+            },
+            {
+              "id": "g1-math-s2-u7-l4-q003",
+              "question": "كم ورقة من فئة ريالين تساوي 10 ريالات؟",
+              "choices": [
+                "5",
+                "7",
+                "4",
+                "2"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 + 2 + 2 + 2 + 2 = 10، أي 5 أوراق.",
+              "difficulty": "easy",
+              "skill": "المبالغ المتساوية"
+            },
+            {
+              "id": "g1-math-s2-u7-l4-q004",
+              "question": "مع أحمد 10 ريالات ومع خالد ورقتان 5 ريالات. ماذا نقول عن مبلغيهما؟",
+              "choices": [
+                "مبلغ خالد أكبر",
+                "مبلغ أحمد أكبر",
+                "متساويان",
+                "لا يمكن المقارنة"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 + 5 = 10 فالمبلغان متساويان.",
+              "difficulty": "medium",
+              "skill": "المبالغ المتساوية"
+            },
+            {
+              "id": "g1-math-s2-u7-l4-q005",
+              "question": "أي مبلغ لا يساوي 7 ريالات؟",
+              "choices": [
+                "ورقة 5 ريالات وورقة ريالين",
+                "3 أوراق ريالين وورقة ريال واحد",
+                "ورقة 5 ريالات وورقة ريال واحد",
+                "7 أوراق ريال واحد"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 + 1 = 6 ريالات وليس 7.",
+              "difficulty": "medium",
+              "skill": "المبالغ المتساوية"
+            },
+            {
+              "id": "g1-math-s2-u7-l4-q006",
+              "question": "كم ورقة من فئة 5 ريالات تساوي 20 ريالًا؟",
+              "choices": [
+                "4",
+                "5",
+                "2",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 + 5 + 5 + 5 = 20، أي 4 أوراق.",
+              "difficulty": "medium",
+              "skill": "المبالغ المتساوية"
+            },
+            {
+              "id": "g1-math-s2-u7-l4-q007",
+              "question": "صح أم خطأ؟ ورقة 10 ريالات تساوي ورقة واحدة من فئة 5 ريالات.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 + 5 = 10، فهي تساوي ورقتين من فئة 5 ريالات.",
+              "difficulty": "hard",
+              "skill": "المبالغ المتساوية"
+            }
+          ]
+        },
+        {
+          "title": "استعمال النقود",
+          "questions": [
+            {
+              "id": "g1-math-s2-u7-l5-q001",
+              "question": "اشترى سلمان لعبة بـ8 ريالات ودفع ورقة 10 ريالات. كم ريالًا يردّ له البائع؟",
+              "choices": [
+                "7",
+                "2",
+                "4",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "10 - 8 = ريالان.",
+              "difficulty": "easy",
+              "skill": "استعمال النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l5-q002",
+              "question": "مع مريم 6 ريالات. أي شيء تستطيع شراءه؟",
+              "choices": [
+                "كتاب ثمنه 9 ريالات",
+                "قلم ثمنه 5 ريالات",
+                "حقيبة ثمنها 15 ريالًا",
+                "لعبة ثمنها 10 ريالات"
+              ],
+              "correctIndex": 1,
+              "explanation": "5 ريالات أقل مما معها وهو 6 ريالات.",
+              "difficulty": "easy",
+              "skill": "استعمال النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l5-q003",
+              "question": "ثمن العصير 3 ريالات وثمن الكعكة 4 ريالات. كم ريالًا ندفع لهما معًا؟",
+              "choices": [
+                "7",
+                "8",
+                "12",
+                "9"
+              ],
+              "correctIndex": 0,
+              "explanation": "3 + 4 = 7 ريالات.",
+              "difficulty": "easy",
+              "skill": "استعمال النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l5-q004",
+              "question": "مع عمر 15 ريالًا اشترى كتابًا بـ10 ريالات. كم ريالًا بقي معه؟",
+              "choices": [
+                "3",
+                "8",
+                "5",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "15 - 10 = 5 ريالات.",
+              "difficulty": "easy",
+              "skill": "استعمال النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l5-q005",
+              "question": "يريد خالد شراء لعبة بـ12 ريالًا ومعه 10 ريالات. ماذا يحتاج؟",
+              "choices": [
+                "10 ريالات إضافية",
+                "5 ريالات إضافية",
+                "ريالين إضافيين",
+                "لا يحتاج شيئًا"
+              ],
+              "correctIndex": 2,
+              "explanation": "12 - 10 = ريالان ينقصانه.",
+              "difficulty": "medium",
+              "skill": "استعمال النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l5-q006",
+              "question": "اشترت ريم دفترًا بـ4 ريالات وممحاة بريالين، ودفعت ورقة 10 ريالات. كم ريالًا يردّ لها البائع؟",
+              "choices": [
+                "3",
+                "14",
+                "7",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "المجموع 6 ريالات، و10 - 6 = 4 ريالات.",
+              "difficulty": "medium",
+              "skill": "استعمال النقود"
+            },
+            {
+              "id": "g1-math-s2-u7-l5-q007",
+              "question": "صح أم خطأ؟ إذا كان ثمن الشيء أكبر مما معنا لا نستطيع شراءه.",
+              "choices": [
+                "صح",
+                "خطأ"
+              ],
+              "correctIndex": 0,
+              "explanation": "نحتاج مبلغًا يساوي الثمن أو يزيد عنه.",
+              "difficulty": "hard",
+              "skill": "استعمال النقود"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

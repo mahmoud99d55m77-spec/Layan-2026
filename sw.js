@@ -1,4 +1,4 @@
-const CACHE_NAME = "layan-edu-v30";
+const CACHE_NAME = "layan-edu-v33";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -48,6 +48,6 @@ self.addEventListener("fetch", (event) => {
         }
         return res;
       })
-      .catch(() => caches.match(event.request).then((cached) => cached || caches.match("./index.html")))
+      .catch(() => caches.match(event.request).then((cached) => cached || (event.request.mode === "navigate" ? caches.match("./index.html") : Response.error())))
   );
 });

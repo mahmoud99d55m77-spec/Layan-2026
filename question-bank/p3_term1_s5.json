@@ -1,0 +1,4482 @@
+{
+  "metadata": {
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الثالث الابتدائي",
+    "semester": 1,
+    "subject": "اللغة الإنجليزية",
+    "sourceBook": "We Can 3",
+    "totalQuestions": 312
+  },
+  "units": [
+    {
+      "title": "Unit 1: It's Nice to Meet You! (سعيد بلقائك!)",
+      "lessons": [
+        {
+          "title": "Finding Out Time: What's Your Name? (ما اسمك؟)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u1-l1-q001",
+              "question": "\"Hi! I'm Jack. What's your ___?\"",
+              "choices": [
+                "school",
+                "name",
+                "city",
+                "age"
+              ],
+              "correctIndex": 1,
+              "explanation": "نسأل عن الاسم بـ What's your name? أي: ما اسمك؟",
+              "difficulty": "easy",
+              "skill": "التعريف بالنفس"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q002",
+              "question": "\"How old are you?\" — \"I'm eleven years ___.\"",
+              "choices": [
+                "big",
+                "tall",
+                "young",
+                "old"
+              ],
+              "correctIndex": 3,
+              "explanation": "نقول I'm eleven years old أي: عمري إحدى عشرة سنة.",
+              "difficulty": "easy",
+              "skill": "العمر"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q003",
+              "question": "\"Where do you ___?\" — \"I live in Jeddah.\"",
+              "choices": [
+                "like",
+                "listen",
+                "live",
+                "look"
+              ],
+              "correctIndex": 2,
+              "explanation": "نسأل عن مكان السكن بـ Where do you live?",
+              "difficulty": "easy",
+              "skill": "مكان السكن"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q004",
+              "question": "Which word means \"مدينة\"?",
+              "choices": [
+                "city",
+                "age",
+                "friend",
+                "name"
+              ],
+              "correctIndex": 0,
+              "explanation": "city تعني مدينة، مثل Jeddah وRiyadh.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q005",
+              "question": "\"Nice to ___ you.\" — \"Nice to meet you, too.\"",
+              "choices": [
+                "meet",
+                "see",
+                "know",
+                "help"
+              ],
+              "correctIndex": 0,
+              "explanation": "عبارة التحية عند التعارف: Nice to meet you أي سعيد بلقائك.",
+              "difficulty": "easy",
+              "skill": "التحية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q006",
+              "question": "Which number is \"eleven\"?",
+              "choices": [
+                "11",
+                "12",
+                "21",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "eleven تعني أحد عشر، وتكتب رقمًا 11.",
+              "difficulty": "easy",
+              "skill": "الأعداد"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q007",
+              "question": "\"My name's Hashim. I ___ in Jeddah.\"",
+              "choices": [
+                "living",
+                "lived",
+                "lives",
+                "live"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع الضمير I نستخدم الفعل live دون إضافة s.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q008",
+              "question": "Choose the correct question for the answer: \"I'm ten years old.\"",
+              "choices": [
+                "Where do you live?",
+                "What's your name?",
+                "How old are you?",
+                "How are you?"
+              ],
+              "correctIndex": 2,
+              "explanation": "السؤال عن العمر هو How old are you?",
+              "difficulty": "medium",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q009",
+              "question": "\"___ is she?\" — \"She is Noura.\"",
+              "choices": [
+                "What",
+                "How old",
+                "Where",
+                "Who"
+              ],
+              "correctIndex": 3,
+              "explanation": "نسأل عن الشخص بـ Who أي: من؟",
+              "difficulty": "medium",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q010",
+              "question": "\"They ___ my friends.\"",
+              "choices": [
+                "be",
+                "are",
+                "is",
+                "am"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع They نستخدم are.",
+              "difficulty": "medium",
+              "skill": "فعل be"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q011",
+              "question": "Which sentence is correct (about age)?",
+              "choices": [
+                "He is eleven years old.",
+                "He is eleven year old.",
+                "He eleven years old is.",
+                "He are eleven years old."
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة الصحيحة: He is eleven years old.",
+              "difficulty": "hard",
+              "skill": "تركيب الجملة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q012",
+              "question": "\"Is she ten?\" — \"No, she ___ . She is nine.\"",
+              "choices": [
+                "isn't",
+                "don't",
+                "am not",
+                "aren't"
+              ],
+              "correctIndex": 0,
+              "explanation": "نفي is هو isn't مع she.",
+              "difficulty": "hard",
+              "skill": "فعل be"
+            },
+            {
+              "id": "g3-eng-s1-u1-l1-q013",
+              "question": "True or false: \"I live in Riyadh\" means \"أعيش في الرياض\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، I live in Riyadh تعني أعيش في الرياض.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar in Action: My, Your, His, Her (ضمائر الملكية)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u1-l2-q001",
+              "question": "\"This is my mother. ___ name is Jasmine.\"",
+              "choices": [
+                "Her",
+                "Your",
+                "Their",
+                "His"
+              ],
+              "correctIndex": 0,
+              "explanation": "للأم (she) نستخدم Her أي: اسمها.",
+              "difficulty": "easy",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q002",
+              "question": "\"This is our little brother. ___ name is Pete.\"",
+              "choices": [
+                "Their",
+                "His",
+                "Her",
+                "My"
+              ],
+              "correctIndex": 1,
+              "explanation": "للأخ (he) نستخدم His أي: اسمه.",
+              "difficulty": "easy",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q003",
+              "question": "\"These are my sisters. ___ names are Judy and Rose.\"",
+              "choices": [
+                "Our",
+                "Your",
+                "Their",
+                "Her"
+              ],
+              "correctIndex": 2,
+              "explanation": "للجمع (sisters) نستخدم Their أي: أسماؤهن.",
+              "difficulty": "easy",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q004",
+              "question": "\"___ name is Kim.\" (I)",
+              "choices": [
+                "His",
+                "My",
+                "Your",
+                "Her"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع I نستخدم My أي: اسمي.",
+              "difficulty": "easy",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q005",
+              "question": "Which word means \"أختي\"?",
+              "choices": [
+                "my sister",
+                "my brother",
+                "my mother",
+                "my friend"
+              ],
+              "correctIndex": 0,
+              "explanation": "my sister تعني أختي.",
+              "difficulty": "easy",
+              "skill": "مفردات العائلة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q006",
+              "question": "\"Whose shoes are these?\" — \"They're ___.\" (Steve)",
+              "choices": [
+                "Steve's",
+                "Steves",
+                "of Steve",
+                "Steve"
+              ],
+              "correctIndex": 0,
+              "explanation": "للملكية نضيف 's بعد الاسم: Steve's أي حذاء ستيف.",
+              "difficulty": "easy",
+              "skill": "الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q007",
+              "question": "\"Whose clothes are these?\" — \"They're ___.\" (I)",
+              "choices": [
+                "I",
+                "my",
+                "mine",
+                "me"
+              ],
+              "correctIndex": 2,
+              "explanation": "mine تعني لي/خاصتي، وتأتي وحدها دون اسم بعدها.",
+              "difficulty": "medium",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q008",
+              "question": "\"This book is ___.\" (you)",
+              "choices": [
+                "your's",
+                "you",
+                "your",
+                "yours"
+              ],
+              "correctIndex": 3,
+              "explanation": "yours تعني لك/خاصتك.",
+              "difficulty": "medium",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q009",
+              "question": "\"___ cap is this?\" — \"It's his.\"",
+              "choices": [
+                "Who",
+                "Whose",
+                "How",
+                "Where"
+              ],
+              "correctIndex": 1,
+              "explanation": "نسأل عن الملكية بـ Whose أي: لمن؟",
+              "difficulty": "medium",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q010",
+              "question": "\"Our names ___ Sara and Lama.\"",
+              "choices": [
+                "am",
+                "be",
+                "are",
+                "is"
+              ],
+              "correctIndex": 2,
+              "explanation": "names جمع، فنستخدم are.",
+              "difficulty": "medium",
+              "skill": "فعل be"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q011",
+              "question": "Which sentence is correct (about her name)?",
+              "choices": [
+                "Hers name is Rose.",
+                "She name is Rose.",
+                "Her name is Rose.",
+                "Her is name Rose."
+              ],
+              "correctIndex": 2,
+              "explanation": "قبل الاسم نستخدم Her وليس Hers.",
+              "difficulty": "hard",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q012",
+              "question": "\"The dress is ___.\" (she)",
+              "choices": [
+                "her",
+                "hers",
+                "her's",
+                "she"
+              ],
+              "correctIndex": 1,
+              "explanation": "hers تعني لها/خاصتها وتأتي وحدها.",
+              "difficulty": "hard",
+              "skill": "ضمائر الملكية"
+            },
+            {
+              "id": "g3-eng-s1-u1-l2-q013",
+              "question": "True or false: \"Whose hat is this?\" asks about the color of the hat.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، Whose تسأل عن صاحب الشيء/المالك لا عن اللون.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Reading: I Have a B (نشيد الحروف)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u1-l3-q001",
+              "question": "\"I have a b, you have an i, he ___ a c.\"",
+              "choices": [
+                "having",
+                "have",
+                "is",
+                "has"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع he نستخدم has.",
+              "difficulty": "easy",
+              "skill": "have / has"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q002",
+              "question": "\"She ___ a y.\"",
+              "choices": [
+                "have",
+                "is",
+                "has",
+                "are"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع she نستخدم has.",
+              "difficulty": "easy",
+              "skill": "have / has"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q003",
+              "question": "\"We ___ all the letters to write bicycle.\"",
+              "choices": [
+                "is",
+                "has",
+                "are",
+                "have"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع we نستخدم have.",
+              "difficulty": "easy",
+              "skill": "have / has"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q004",
+              "question": "Which word means \"دراجة\"?",
+              "choices": [
+                "computer",
+                "bicycle",
+                "dress",
+                "letter"
+              ],
+              "correctIndex": 1,
+              "explanation": "bicycle تعني دراجة.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q005",
+              "question": "Which word means \"حاسوب\"?",
+              "choices": [
+                "bicycle",
+                "cap",
+                "shoes",
+                "computer"
+              ],
+              "correctIndex": 3,
+              "explanation": "computer تعني حاسوب.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q006",
+              "question": "\"I have a c, you have ___ o.\"",
+              "choices": [
+                "a",
+                "one",
+                "the",
+                "an"
+              ],
+              "correctIndex": 3,
+              "explanation": "قبل حرف متحرك مثل o نستخدم an.",
+              "difficulty": "easy",
+              "skill": "a / an"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q007",
+              "question": "\"Can we write hat?\" — \"No, we ___.\"",
+              "choices": [
+                "can",
+                "can't",
+                "don't",
+                "isn't"
+              ],
+              "correctIndex": 1,
+              "explanation": "نفي can هو can't أي لا نستطيع.",
+              "difficulty": "medium",
+              "skill": "can / can't"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q008",
+              "question": "\"___ you write dress?\" — \"Yes, I can.\"",
+              "choices": [
+                "Can",
+                "Are",
+                "Is",
+                "Do"
+              ],
+              "correctIndex": 0,
+              "explanation": "نسأل عن القدرة بـ Can you...?",
+              "difficulty": "medium",
+              "skill": "can / can't"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q009",
+              "question": "How many letters are in the word \"bicycle\"?",
+              "choices": [
+                "8",
+                "5",
+                "6",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة bicycle فيها سبعة حروف: b-i-c-y-c-l-e.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q010",
+              "question": "Which letter comes after \"d\" in \"dress\"?",
+              "choices": [
+                "e",
+                "s",
+                "a",
+                "r"
+              ],
+              "correctIndex": 3,
+              "explanation": "حروف dress: d-r-e-s-s، فبعد d يأتي r.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q011",
+              "question": "Which sentence is correct (about having a computer)?",
+              "choices": [
+                "He have a computer.",
+                "He has an computer.",
+                "He has a computer.",
+                "He have an computer."
+              ],
+              "correctIndex": 2,
+              "explanation": "مع he نستخدم has، وقبل computer نستخدم a.",
+              "difficulty": "hard",
+              "skill": "تركيب الجملة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q012",
+              "question": "\"They ___ two brothers and one sister.\"",
+              "choices": [
+                "are",
+                "have",
+                "is",
+                "has"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع they نستخدم have.",
+              "difficulty": "hard",
+              "skill": "have / has"
+            },
+            {
+              "id": "g3-eng-s1-u1-l3-q013",
+              "question": "True or false: \"She has a bicycle\" means \"عندها سيارة\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، bicycle تعني دراجة، فالمعنى: عندها دراجة.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: ee, ea, ie, ai, ay (الأصوات الطويلة)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u1-l4-q001",
+              "question": "Which word has the \"ee\" sound?",
+              "choices": [
+                "tie",
+                "rain",
+                "rice",
+                "cheese"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة cheese فيها الصوت ee.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q002",
+              "question": "\"m___t\" (لحمة) — choose the missing letters.",
+              "choices": [
+                "ee",
+                "ea",
+                "ie",
+                "ai"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة meat تكتب بـ ea.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q003",
+              "question": "\"sl___p\" (ينام) — choose the missing letters.",
+              "choices": [
+                "ie",
+                "ea",
+                "ee",
+                "ay"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة sleep تكتب بـ ee.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q004",
+              "question": "Which word means \"مطر\"?",
+              "choices": [
+                "play",
+                "day",
+                "train",
+                "rain"
+              ],
+              "correctIndex": 3,
+              "explanation": "rain تعني مطر.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q005",
+              "question": "Which word means \"قطار\"?",
+              "choices": [
+                "rice",
+                "tie",
+                "rain",
+                "train"
+              ],
+              "correctIndex": 3,
+              "explanation": "train تعني قطار.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q006",
+              "question": "\"p___ch\" (خوخة) — choose the missing letters.",
+              "choices": [
+                "ai",
+                "ie",
+                "ee",
+                "ea"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة peach تكتب بـ ea.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q007",
+              "question": "Which word is spelled correctly?",
+              "choices": [
+                "shepe",
+                "sheap",
+                "sheepp",
+                "sheep"
+              ],
+              "correctIndex": 3,
+              "explanation": "التهجئة الصحيحة: sheep أي خروف.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q008",
+              "question": "\"t___\" (ربطة عنق) — choose the missing letters.",
+              "choices": [
+                "ee",
+                "ay",
+                "ea",
+                "ie"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة tie تكتب بـ ie في آخرها.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q009",
+              "question": "Which word rhymes with \"day\"?",
+              "choices": [
+                "rice",
+                "play",
+                "meat",
+                "pie"
+              ],
+              "correctIndex": 1,
+              "explanation": "day وplay لهما نفس النهاية الصوتية ay.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q010",
+              "question": "Which word rhymes with \"rice\"?",
+              "choices": [
+                "pine",
+                "rain",
+                "day",
+                "cheese"
+              ],
+              "correctIndex": 0,
+              "explanation": "rice وpine فيهما صوت i الطويل (i_e).",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q011",
+              "question": "Which word is spelled with \"ea\", not \"ee\"?",
+              "choices": [
+                "meat",
+                "meet",
+                "sleep",
+                "cheese"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة meat تكتب بـ ea، وبقية الكلمات تكتب بـ ee.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q012",
+              "question": "Choose the correct spelling: \"I ___ my friend at school.\" (أقابل)",
+              "choices": [
+                "meat",
+                "meet",
+                "maet",
+                "mete"
+              ],
+              "correctIndex": 1,
+              "explanation": "meet تعني يقابل، وmeat تعني لحمة.",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u1-l4-q013",
+              "question": "True or false: \"rain\" and \"train\" have the same \"ai\" sound.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الكلمتان فيهما صوت ai.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Sea Animals (حيوانات البحر)",
+      "lessons": [
+        {
+          "title": "Finding Out Time: What's That? (ما هذا؟)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u2-l1-q001",
+              "question": "\"What's that?\" — \"It's a ___.\" (حوت)",
+              "choices": [
+                "whale",
+                "shark",
+                "crab",
+                "seal"
+              ],
+              "correctIndex": 0,
+              "explanation": "whale تعني حوت.",
+              "difficulty": "easy",
+              "skill": "حيوانات البحر"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q002",
+              "question": "Which word means \"قرش\"?",
+              "choices": [
+                "shark",
+                "whale",
+                "seal",
+                "eel"
+              ],
+              "correctIndex": 0,
+              "explanation": "shark تعني قرش.",
+              "difficulty": "easy",
+              "skill": "حيوانات البحر"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q003",
+              "question": "Which word means \"دولفين\"?",
+              "choices": [
+                "seahorse",
+                "dolphin",
+                "walrus",
+                "jellyfish"
+              ],
+              "correctIndex": 1,
+              "explanation": "dolphin تعني دولفين.",
+              "difficulty": "easy",
+              "skill": "حيوانات البحر"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q004",
+              "question": "\"What are those?\" — \"They're ___.\" (فقمات)",
+              "choices": [
+                "seals",
+                "seal",
+                "a seal",
+                "sealing"
+              ],
+              "correctIndex": 0,
+              "explanation": "للجمع نقول seals.",
+              "difficulty": "easy",
+              "skill": "حيوانات البحر"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q005",
+              "question": "\"I think a seahorse is ___.\" (بطيء)",
+              "choices": [
+                "slow",
+                "fast",
+                "big",
+                "scary"
+              ],
+              "correctIndex": 0,
+              "explanation": "slow تعني بطيء، وحصان البحر بطيء.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q006",
+              "question": "\"I think sharks are ___.\" (مخيفة)",
+              "choices": [
+                "cute",
+                "small",
+                "slow",
+                "scary"
+              ],
+              "correctIndex": 3,
+              "explanation": "scary تعني مخيفة.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q007",
+              "question": "\"What do you think about it?\" — \"I think it's ___.\" (لطيف)",
+              "choices": [
+                "cute",
+                "fat",
+                "scary",
+                "noisy"
+              ],
+              "correctIndex": 0,
+              "explanation": "cute تعني لطيف/ظريف.",
+              "difficulty": "medium",
+              "skill": "إبداء الرأي"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q008",
+              "question": "\"I don't think whales are ___.\" (سريعة)",
+              "choices": [
+                "cute",
+                "big",
+                "slow",
+                "fast"
+              ],
+              "correctIndex": 3,
+              "explanation": "fast تعني سريعة.",
+              "difficulty": "medium",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q009",
+              "question": "Which animal is \"fat\"?",
+              "choices": [
+                "a walrus",
+                "a crab",
+                "a jellyfish",
+                "a seahorse"
+              ],
+              "correctIndex": 0,
+              "explanation": "في الدرس: a walrus / fat أي الفظ سمين.",
+              "difficulty": "medium",
+              "skill": "حيوانات البحر"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q010",
+              "question": "\"___ that?\" — \"It's a seahorse.\"",
+              "choices": [
+                "Who's",
+                "What's",
+                "Where's",
+                "What are"
+              ],
+              "correctIndex": 1,
+              "explanation": "للسؤال عن شيء مفرد: What's that?",
+              "difficulty": "medium",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q011",
+              "question": "Which sentence is correct (about dolphins)?",
+              "choices": [
+                "I thinks dolphins are fast.",
+                "I think dolphins are fast.",
+                "I think dolphins is fast.",
+                "I think dolphin are fast."
+              ],
+              "correctIndex": 1,
+              "explanation": "dolphins جمع فنستخدم are.",
+              "difficulty": "hard",
+              "skill": "تركيب الجملة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q012",
+              "question": "\"They're seals. I don't think ___ are scary.\"",
+              "choices": [
+                "they",
+                "she",
+                "he",
+                "it"
+              ],
+              "correctIndex": 0,
+              "explanation": "للجمع نستخدم الضمير they.",
+              "difficulty": "hard",
+              "skill": "ضمائر"
+            },
+            {
+              "id": "g3-eng-s1-u2-l1-q013",
+              "question": "True or false: A whale is a land animal.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الحوت من حيوانات البحر لا البر.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar in Action: Cuter, the Cutest (المقارنة والتفضيل)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u2-l2-q001",
+              "question": "\"A dolphin is cute. A seahorse is ___ than a dolphin.\"",
+              "choices": [
+                "cuter",
+                "cute",
+                "more cute",
+                "cutest"
+              ],
+              "correctIndex": 0,
+              "explanation": "للمقارنة بين اثنين نضيف er: cuter.",
+              "difficulty": "easy",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q002",
+              "question": "\"A baby seal is the ___.\"",
+              "choices": [
+                "cute",
+                "cuter",
+                "cutest",
+                "more cute"
+              ],
+              "correctIndex": 2,
+              "explanation": "للتفضيل نستخدم the + est: the cutest.",
+              "difficulty": "easy",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q003",
+              "question": "\"Sharks are scarier ___ whales.\"",
+              "choices": [
+                "than",
+                "then",
+                "that",
+                "the"
+              ],
+              "correctIndex": 0,
+              "explanation": "بعد صيغة المقارنة نستخدم than.",
+              "difficulty": "easy",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q004",
+              "question": "\"Dolphins are the ___.\" (الأسرع)",
+              "choices": [
+                "more fast",
+                "fast",
+                "fastest",
+                "faster"
+              ],
+              "correctIndex": 2,
+              "explanation": "the fastest تعني الأسرع.",
+              "difficulty": "easy",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q005",
+              "question": "\"A whale is ___ than a seal.\" (أكبر)",
+              "choices": [
+                "big",
+                "bigger",
+                "more big",
+                "bigest"
+              ],
+              "correctIndex": 1,
+              "explanation": "big تصبح bigger بمضاعفة حرف g.",
+              "difficulty": "easy",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q006",
+              "question": "Which word means \"الأكبر\"?",
+              "choices": [
+                "bigger",
+                "the biggest",
+                "big",
+                "the bigger"
+              ],
+              "correctIndex": 1,
+              "explanation": "the biggest تعني الأكبر.",
+              "difficulty": "easy",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q007",
+              "question": "\"Whales are fast, but dolphins are ___.\"",
+              "choices": [
+                "more faster",
+                "fastest",
+                "faster",
+                "fast"
+              ],
+              "correctIndex": 2,
+              "explanation": "للمقارنة: faster دون the.",
+              "difficulty": "medium",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q008",
+              "question": "Choose the correct sentence (comparing a shark and a seal)?",
+              "choices": [
+                "A shark is scary than a seal.",
+                "A shark is scarier than a seal.",
+                "A shark is more scarier than a seal.",
+                "A shark is the scarier than a seal."
+              ],
+              "correctIndex": 1,
+              "explanation": "صيغة المقارنة الصحيحة: scarier than.",
+              "difficulty": "medium",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q009",
+              "question": "\"This is the ___ animal in the sea.\" (الأكبر)",
+              "choices": [
+                "big",
+                "more big",
+                "biggest",
+                "bigger"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد the نستخدم صيغة التفضيل biggest.",
+              "difficulty": "medium",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q010",
+              "question": "\"A crab is ___ than a whale.\" (أصغر)",
+              "choices": [
+                "smallest",
+                "smaller",
+                "more small",
+                "small"
+              ],
+              "correctIndex": 1,
+              "explanation": "smaller تعني أصغر.",
+              "difficulty": "medium",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q011",
+              "question": "Which is correct?",
+              "choices": [
+                "Seals are cuter then sharks.",
+                "Seals are cuter than sharks.",
+                "Seals are cutest than sharks.",
+                "Seals are more cute than sharks."
+              ],
+              "correctIndex": 1,
+              "explanation": "cute تصبح cuter في المقارنة، وبعدها than.",
+              "difficulty": "hard",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q012",
+              "question": "\"Of the three animals, the dolphin is the ___.\"",
+              "choices": [
+                "fast",
+                "fastest",
+                "more fast",
+                "faster"
+              ],
+              "correctIndex": 1,
+              "explanation": "عند المقارنة بين ثلاثة فأكثر نستخدم the fastest.",
+              "difficulty": "hard",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u2-l2-q013",
+              "question": "True or false: \"bigger\" is the comparative form of \"big\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، big تصبح bigger في المقارنة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Reading: Just Like Something (نشيد التشبيه)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u2-l3-q001",
+              "question": "\"As slippery as an ___.\"",
+              "choices": [
+                "eel",
+                "crab",
+                "whale",
+                "seal"
+              ],
+              "correctIndex": 0,
+              "explanation": "في النشيد: as slippery as an eel أي زلق كالثعبان البحري.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q002",
+              "question": "\"As fat as a ___.\"",
+              "choices": [
+                "seagull",
+                "walrus",
+                "dolphin",
+                "shark"
+              ],
+              "correctIndex": 1,
+              "explanation": "في النشيد: as fat as a walrus.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q003",
+              "question": "\"As big as a ___.\"",
+              "choices": [
+                "crab",
+                "jellyfish",
+                "seahorse",
+                "whale"
+              ],
+              "correctIndex": 3,
+              "explanation": "في النشيد: as big as a whale.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q004",
+              "question": "\"As fast as a ___.\"",
+              "choices": [
+                "seal",
+                "seahorse",
+                "walrus",
+                "dolphin"
+              ],
+              "correctIndex": 3,
+              "explanation": "في النشيد: as fast as a dolphin.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q005",
+              "question": "Which word means \"بطيء\"?",
+              "choices": [
+                "noisy",
+                "slow",
+                "scary",
+                "fast"
+              ],
+              "correctIndex": 1,
+              "explanation": "slow تعني بطيء.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q006",
+              "question": "Which word means \"مزعج/صاخب\"?",
+              "choices": [
+                "noisy",
+                "cute",
+                "slippery",
+                "quiet"
+              ],
+              "correctIndex": 0,
+              "explanation": "noisy تعني صاخب.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q007",
+              "question": "\"As scary as a ___.\"",
+              "choices": [
+                "baby seal",
+                "shark",
+                "dolphin",
+                "seahorse"
+              ],
+              "correctIndex": 1,
+              "explanation": "في النشيد: as scary as a shark.",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q008",
+              "question": "\"As cute as a baby ___.\"",
+              "choices": [
+                "eel",
+                "whale",
+                "seal",
+                "shark"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: as cute as a baby seal.",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q009",
+              "question": "\"As slow as a ___.\"",
+              "choices": [
+                "dolphin",
+                "seagull",
+                "seahorse",
+                "shark"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: as slow as a seahorse.",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q010",
+              "question": "\"As noisy as a ___.\"",
+              "choices": [
+                "eel",
+                "seal",
+                "seagull",
+                "crab"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: as noisy as a seagull أي كالنورس.",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q011",
+              "question": "Which sentence uses \"as ... as\" correctly?",
+              "choices": [
+                "It is as quiet as a fish.",
+                "It is quiet as as a fish.",
+                "It is as quiet than a fish.",
+                "It is as quiet a fish."
+              ],
+              "correctIndex": 0,
+              "explanation": "تركيب التشبيه: as + صفة + as.",
+              "difficulty": "hard",
+              "skill": "تركيب الجملة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q012",
+              "question": "\"It is smaller ___ a cat.\"",
+              "choices": [
+                "as",
+                "than",
+                "then",
+                "to"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد smaller نستخدم than.",
+              "difficulty": "hard",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l3-q013",
+              "question": "True or false: \"As white as snow\" means \"أسود كالفحم\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، as white as snow تعني أبيض كالثلج.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: oa, ow, ou (أصوات oa وow وou)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u2-l4-q001",
+              "question": "\"g___t\" (ماعز) — choose the missing letters.",
+              "choices": [
+                "ow",
+                "ou",
+                "oe",
+                "oa"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة goat تكتب بـ oa.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q002",
+              "question": "\"sn___\" (ثلج) — choose the missing letters.",
+              "choices": [
+                "oa",
+                "ou",
+                "ow",
+                "oe"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة snow تكتب بـ ow.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q003",
+              "question": "Which word means \"بيت\"?",
+              "choices": [
+                "mouse",
+                "house",
+                "boat",
+                "cow"
+              ],
+              "correctIndex": 1,
+              "explanation": "house تعني بيت.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q004",
+              "question": "Which word means \"فأر\"?",
+              "choices": [
+                "mouse",
+                "house",
+                "mouth",
+                "cow"
+              ],
+              "correctIndex": 0,
+              "explanation": "mouse تعني فأر.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q005",
+              "question": "\"c___\" (بقرة) — choose the missing letters.",
+              "choices": [
+                "ow",
+                "ou",
+                "oe",
+                "oa"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة cow تكتب بـ ow.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q006",
+              "question": "Which word means \"قارب\"?",
+              "choices": [
+                "coat",
+                "goat",
+                "toe",
+                "boat"
+              ],
+              "correctIndex": 3,
+              "explanation": "boat تعني قارب.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q007",
+              "question": "\"wind___\" (نافذة) — choose the missing letters.",
+              "choices": [
+                "oa",
+                "ou",
+                "oe",
+                "ow"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة window تنتهي بـ ow.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q008",
+              "question": "\"yell___\" (أصفر) — choose the missing letters.",
+              "choices": [
+                "oa",
+                "ow",
+                "ou",
+                "oe"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة yellow تنتهي بـ ow.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q009",
+              "question": "\"br___n\" (بني) — choose the missing letters.",
+              "choices": [
+                "oe",
+                "ow",
+                "oa",
+                "ou"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة brown تكتب بـ ow.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q010",
+              "question": "Which word rhymes with \"house\"?",
+              "choices": [
+                "boat",
+                "snow",
+                "mouse",
+                "cow"
+              ],
+              "correctIndex": 2,
+              "explanation": "house وmouse لهما نفس النهاية الصوتية.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q011",
+              "question": "Which word has the \"oa\" sound?",
+              "choices": [
+                "house",
+                "snow",
+                "coat",
+                "cow"
+              ],
+              "correctIndex": 2,
+              "explanation": "coat فيها oa مثل boat وgoat.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q012",
+              "question": "Choose the correct spelling: \"The ___ eats the cheese.\" (الفأر)",
+              "choices": [
+                "moase",
+                "mouce",
+                "mouse",
+                "mowse"
+              ],
+              "correctIndex": 2,
+              "explanation": "التهجئة الصحيحة: mouse.",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u2-l4-q013",
+              "question": "True or false: \"cow\" and \"brown\" have the same \"ow\" sound.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الكلمتان فيهما صوت ow.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Sports and Activities (الرياضات والأنشطة)",
+      "lessons": [
+        {
+          "title": "Finding Out Time: What Sport Do You Like? (ما الرياضة التي تحبها؟)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u3-l1-q001",
+              "question": "\"What sport do you like?\" — \"I like ___.\" (كرة القدم)",
+              "choices": [
+                "golf",
+                "skiing",
+                "football",
+                "tennis"
+              ],
+              "correctIndex": 2,
+              "explanation": "football تعني كرة القدم.",
+              "difficulty": "easy",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q002",
+              "question": "Which word means \"كرة السلة\"?",
+              "choices": [
+                "tennis",
+                "basketball",
+                "volleyball",
+                "football"
+              ],
+              "correctIndex": 1,
+              "explanation": "basketball تعني كرة السلة.",
+              "difficulty": "easy",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q003",
+              "question": "Which word means \"ركوب الخيل\"?",
+              "choices": [
+                "horse riding",
+                "hang gliding",
+                "rock climbing",
+                "sky diving"
+              ],
+              "correctIndex": 0,
+              "explanation": "horse riding تعني ركوب الخيل.",
+              "difficulty": "easy",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q004",
+              "question": "\"What sport do you want to ___?\" — \"I want to try rock climbing.\"",
+              "choices": [
+                "like",
+                "play",
+                "do",
+                "try"
+              ],
+              "correctIndex": 3,
+              "explanation": "want to try تعني أريد أن أجرّب.",
+              "difficulty": "easy",
+              "skill": "أنشطة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q005",
+              "question": "Which is a dangerous sport?",
+              "choices": [
+                "golf",
+                "painting",
+                "sky diving",
+                "tennis"
+              ],
+              "correctIndex": 2,
+              "explanation": "sky diving (القفز بالمظلة) من الرياضات الخطيرة في الدرس.",
+              "difficulty": "easy",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q006",
+              "question": "Which word means \"تسلق الصخور\"?",
+              "choices": [
+                "rock climbing",
+                "hang gliding",
+                "bungee jumping",
+                "scuba diving"
+              ],
+              "correctIndex": 0,
+              "explanation": "rock climbing تعني تسلق الصخور.",
+              "difficulty": "easy",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q007",
+              "question": "\"What sport does your brother like?\" — \"He ___ tennis.\"",
+              "choices": [
+                "liking",
+                "liked",
+                "likes",
+                "like"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع he نضيف s للفعل: likes.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q008",
+              "question": "\"What does she want to try?\" — \"She ___ to try hang gliding.\"",
+              "choices": [
+                "wants",
+                "wanting",
+                "wanted",
+                "want"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع she نقول wants.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q009",
+              "question": "Which word means \"الغوص\"?",
+              "choices": [
+                "scuba diving",
+                "snowboarding",
+                "sky diving",
+                "bungee jumping"
+              ],
+              "correctIndex": 0,
+              "explanation": "scuba diving تعني الغوص.",
+              "difficulty": "medium",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q010",
+              "question": "\"I want to try ___.\" (القفز بالحبل المطاطي)",
+              "choices": [
+                "bungee jumping",
+                "volleyball",
+                "horse riding",
+                "pottery"
+              ],
+              "correctIndex": 0,
+              "explanation": "bungee jumping تعني القفز بالحبل المطاطي.",
+              "difficulty": "medium",
+              "skill": "رياضات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q011",
+              "question": "Which question is correct (asking about sports)?",
+              "choices": [
+                "What sport he does like?",
+                "What sport does he likes?",
+                "What sport do he likes?",
+                "What sport does he like?"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع he نستخدم does ثم الفعل دون s: does he like.",
+              "difficulty": "hard",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q012",
+              "question": "\"He wants ___ try falconry.\"",
+              "choices": [
+                "in",
+                "for",
+                "at",
+                "to"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد wants نستخدم to ثم الفعل.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u3-l1-q013",
+              "question": "True or false: Tennis is a water sport.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، التنس من رياضات الكرة لا الرياضات المائية.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar in Action: Do You...? Does He...? (الأسئلة القصيرة)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u3-l2-q001",
+              "question": "\"___ you play tennis?\" — \"Yes, I do.\"",
+              "choices": [
+                "Are",
+                "Do",
+                "Does",
+                "Is"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع you نبدأ السؤال بـ Do.",
+              "difficulty": "easy",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q002",
+              "question": "\"___ he play golf?\" — \"Yes, he does.\"",
+              "choices": [
+                "Do",
+                "Does",
+                "Is",
+                "Are"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع he نبدأ السؤال بـ Does.",
+              "difficulty": "easy",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q003",
+              "question": "\"Does she play computer games?\" — \"No, she ___.\"",
+              "choices": [
+                "don't",
+                "doesn't",
+                "aren't",
+                "isn't"
+              ],
+              "correctIndex": 1,
+              "explanation": "نفي does هو doesn't.",
+              "difficulty": "easy",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q004",
+              "question": "\"Do they play word games?\" — \"Yes, they ___.\"",
+              "choices": [
+                "are",
+                "is",
+                "do",
+                "does"
+              ],
+              "correctIndex": 2,
+              "explanation": "الإجابة القصيرة مع they: Yes, they do.",
+              "difficulty": "easy",
+              "skill": "إجابات قصيرة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q005",
+              "question": "Which activity means \"صناعة الفخار\"?",
+              "choices": [
+                "skiing",
+                "painting",
+                "jogging",
+                "pottery"
+              ],
+              "correctIndex": 3,
+              "explanation": "pottery تعني صناعة الفخار.",
+              "difficulty": "easy",
+              "skill": "أنشطة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q006",
+              "question": "Which word means \"الرسم/التلوين\"?",
+              "choices": [
+                "computer games",
+                "pottery",
+                "word games",
+                "painting"
+              ],
+              "correctIndex": 3,
+              "explanation": "painting تعني الرسم والتلوين.",
+              "difficulty": "easy",
+              "skill": "أنشطة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q007",
+              "question": "\"Does your father play golf?\" — \"No, he ___.\"",
+              "choices": [
+                "does",
+                "isn't",
+                "doesn't",
+                "don't"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع father (he) النفي doesn't.",
+              "difficulty": "medium",
+              "skill": "إجابات قصيرة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q008",
+              "question": "\"___ we play basketball?\" — \"Yes, you do.\"",
+              "choices": [
+                "Is",
+                "Does",
+                "Are",
+                "Do"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع we نستخدم Do.",
+              "difficulty": "medium",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q009",
+              "question": "Which verb goes with \"tennis\"?",
+              "choices": [
+                "play",
+                "go",
+                "do",
+                "make"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقول play tennis.",
+              "difficulty": "medium",
+              "skill": "متلازمات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q010",
+              "question": "\"He ___ karate.\" (يمارس)",
+              "choices": [
+                "does",
+                "do",
+                "play",
+                "plays"
+              ],
+              "correctIndex": 0,
+              "explanation": "نقول does karate.",
+              "difficulty": "medium",
+              "skill": "متلازمات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q011",
+              "question": "Which sentence is correct (asking about painting)?",
+              "choices": [
+                "Do she like painting?",
+                "Does she liking painting?",
+                "Does she likes painting?",
+                "Does she like painting?"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد Does يأتي الفعل في صورته الأساسية like.",
+              "difficulty": "hard",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q012",
+              "question": "\"Do you ___ computer games?\"",
+              "choices": [
+                "played",
+                "play",
+                "plays",
+                "playing"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد Do يأتي الفعل الأساسي play.",
+              "difficulty": "hard",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l2-q013",
+              "question": "True or false: We say \"play football\" and \"play tennis\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، نستخدم play مع رياضات الكرة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Reading: More and Most (المقارنة الطويلة)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u3-l3-q001",
+              "question": "\"Horse riding is more exciting ___ cycling.\"",
+              "choices": [
+                "the",
+                "then",
+                "than",
+                "that"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد more exciting نستخدم than.",
+              "difficulty": "easy",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q002",
+              "question": "\"Rock climbing is more ___ than jogging.\" (خطورة)",
+              "choices": [
+                "boring",
+                "exciting",
+                "difficult",
+                "dangerous"
+              ],
+              "correctIndex": 3,
+              "explanation": "more dangerous تعني أكثر خطورة.",
+              "difficulty": "easy",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q003",
+              "question": "\"Hang gliding is the most ___.\" (الأخطر)",
+              "choices": [
+                "dangers",
+                "dangerous",
+                "dangerously",
+                "danger"
+              ],
+              "correctIndex": 1,
+              "explanation": "the most dangerous تعني الأخطر.",
+              "difficulty": "easy",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q004",
+              "question": "Which word means \"ممل\"?",
+              "choices": [
+                "boring",
+                "exciting",
+                "dangerous",
+                "difficult"
+              ],
+              "correctIndex": 0,
+              "explanation": "boring تعني ممل.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q005",
+              "question": "Which word means \"صعب\"?",
+              "choices": [
+                "difficult",
+                "exciting",
+                "boring",
+                "easy"
+              ],
+              "correctIndex": 0,
+              "explanation": "difficult تعني صعب.",
+              "difficulty": "easy",
+              "skill": "صفات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q006",
+              "question": "Falcons are very ___ birds.",
+              "choices": [
+                "strong",
+                "weak",
+                "slow",
+                "small"
+              ],
+              "correctIndex": 0,
+              "explanation": "في نص الصقارة: Falcons are very strong birds.",
+              "difficulty": "easy",
+              "skill": "قراءة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q007",
+              "question": "\"Roller skating is more exciting than ___.\"",
+              "choices": [
+                "run",
+                "running",
+                "ran",
+                "runs"
+              ],
+              "correctIndex": 1,
+              "explanation": "في النشيد: more exciting than running.",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q008",
+              "question": "Falcons can see very ___.",
+              "choices": [
+                "slow",
+                "far",
+                "near",
+                "low"
+              ],
+              "correctIndex": 1,
+              "explanation": "الصقور ترى بعيدًا جدًا: see very far.",
+              "difficulty": "medium",
+              "skill": "قراءة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q009",
+              "question": "Falcons have very sharp ___.",
+              "choices": [
+                "talons",
+                "tails",
+                "ears",
+                "teeth"
+              ],
+              "correctIndex": 0,
+              "explanation": "للصقور مخالب حادة: sharp talons.",
+              "difficulty": "medium",
+              "skill": "قراءة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q010",
+              "question": "Falconry is a popular sport in ___.",
+              "choices": [
+                "Egypt",
+                "Dubai",
+                "Jordan",
+                "Saudi Arabia"
+              ],
+              "correctIndex": 3,
+              "explanation": "الصقارة رياضة شعبية في المملكة العربية السعودية.",
+              "difficulty": "medium",
+              "skill": "قراءة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q011",
+              "question": "Which sentence is correct (comparing skiing and jogging)?",
+              "choices": [
+                "Skiing is the more difficult than jogging.",
+                "Skiing is difficulter than jogging.",
+                "Skiing is more difficult than jogging.",
+                "Skiing is more difficult then jogging."
+              ],
+              "correctIndex": 2,
+              "explanation": "الصفات الطويلة تستخدم more قبلها في المقارنة.",
+              "difficulty": "hard",
+              "skill": "المقارنة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q012",
+              "question": "\"This is the most ___ sport for me.\" (الأكثر إثارة)",
+              "choices": [
+                "exciting",
+                "excited",
+                "excites",
+                "excite"
+              ],
+              "correctIndex": 0,
+              "explanation": "the most exciting تعني الأكثر إثارة.",
+              "difficulty": "hard",
+              "skill": "التفضيل"
+            },
+            {
+              "id": "g3-eng-s1-u3-l3-q013",
+              "question": "True or false: Falcons slow down when they dive to catch an animal.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الصقور تسرع عند الانقضاض: dive even faster.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: oy, oi, ere, ear, air (أصوات oy وoi)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u3-l4-q001",
+              "question": "\"t___\" (لعبة) — choose the missing letters.",
+              "choices": [
+                "oi",
+                "air",
+                "ere",
+                "oy"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة toy تنتهي بـ oy.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q002",
+              "question": "\"c___n\" (عملة معدنية) — choose the missing letters.",
+              "choices": [
+                "ere",
+                "oy",
+                "ear",
+                "oi"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة coin تكتب بـ oi.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q003",
+              "question": "Which word means \"ولد\"?",
+              "choices": [
+                "point",
+                "coin",
+                "toy",
+                "boy"
+              ],
+              "correctIndex": 3,
+              "explanation": "boy تعني ولد.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q004",
+              "question": "Which word means \"كرسي\"?",
+              "choices": [
+                "hair",
+                "bear",
+                "chair",
+                "pear"
+              ],
+              "correctIndex": 2,
+              "explanation": "chair تعني كرسي.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q005",
+              "question": "Which word means \"شعر\"?",
+              "choices": [
+                "hair",
+                "bear",
+                "where",
+                "chair"
+              ],
+              "correctIndex": 0,
+              "explanation": "hair تعني شعر.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q006",
+              "question": "\"b___\" (دب) — choose the missing letters.",
+              "choices": [
+                "ear",
+                "ere",
+                "oy",
+                "air"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة bear تكتب بـ ear.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q007",
+              "question": "\"p___\" (كمثرى) — choose the missing letters.",
+              "choices": [
+                "oi",
+                "ere",
+                "ear",
+                "air"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة pear تكتب بـ ear.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q008",
+              "question": "\"a pair of ___\" (حذاء)",
+              "choices": [
+                "coins",
+                "shoes",
+                "chairs",
+                "boys"
+              ],
+              "correctIndex": 1,
+              "explanation": "a pair of shoes تعني زوج حذاء.",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q009",
+              "question": "\"He's w___ing a blue coat.\" (يلبس)",
+              "choices": [
+                "ear",
+                "oy",
+                "ere",
+                "air"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة wearing فيها ear.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q010",
+              "question": "Which word rhymes with \"boy\"?",
+              "choices": [
+                "coin",
+                "toy",
+                "point",
+                "chair"
+              ],
+              "correctIndex": 1,
+              "explanation": "boy وtoy لهما نفس النهاية oy.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q011",
+              "question": "Which word has the \"oi\" sound?",
+              "choices": [
+                "point",
+                "chair",
+                "toy",
+                "boy"
+              ],
+              "correctIndex": 0,
+              "explanation": "point فيها oi مثل coin.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q012",
+              "question": "Choose the correct spelling: \"___ is the bear?\" (أين)",
+              "choices": [
+                "Whare",
+                "Were",
+                "Wear",
+                "Where"
+              ],
+              "correctIndex": 3,
+              "explanation": "Where تعني أين، وwear تعني يلبس.",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u3-l4-q013",
+              "question": "True or false: \"boy\" is spelled with \"oi\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، boy تكتب بـ oy في آخرها.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Chores (الأعمال المنزلية)",
+      "lessons": [
+        {
+          "title": "Finding Out Time: What Chores Do You Do? (ما أعمالك المنزلية؟)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u4-l1-q001",
+              "question": "\"What chores do you do?\" — \"I ___ the fish.\" (أطعم)",
+              "choices": [
+                "set",
+                "fold",
+                "feed",
+                "wash"
+              ],
+              "correctIndex": 2,
+              "explanation": "feed the fish تعني أطعم السمك.",
+              "difficulty": "easy",
+              "skill": "أعمال منزلية"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q002",
+              "question": "Which phrase means \"أغسل الأطباق\"?",
+              "choices": [
+                "wash the dishes",
+                "take out the trash",
+                "set the table",
+                "fold the laundry"
+              ],
+              "correctIndex": 0,
+              "explanation": "wash the dishes تعني أغسل الأطباق.",
+              "difficulty": "easy",
+              "skill": "أعمال منزلية"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q003",
+              "question": "Which phrase means \"أرتب الطاولة\"?",
+              "choices": [
+                "set the table",
+                "go shopping",
+                "feed the fish",
+                "clean my room"
+              ],
+              "correctIndex": 0,
+              "explanation": "set the table تعني أرتب/أجهز الطاولة.",
+              "difficulty": "easy",
+              "skill": "أعمال منزلية"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q004",
+              "question": "\"Do you take out the ___ too?\" (القمامة)",
+              "choices": [
+                "fish",
+                "laundry",
+                "trash",
+                "table"
+              ],
+              "correctIndex": 2,
+              "explanation": "take out the trash تعني أخرج القمامة.",
+              "difficulty": "easy",
+              "skill": "أعمال منزلية"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q005",
+              "question": "Which phrase means \"أطوي الغسيل\"?",
+              "choices": [
+                "wash the dishes",
+                "clean up",
+                "fold the laundry",
+                "vacuum the floor"
+              ],
+              "correctIndex": 2,
+              "explanation": "fold the laundry تعني أطوي الغسيل.",
+              "difficulty": "easy",
+              "skill": "أعمال منزلية"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q006",
+              "question": "\"Yes, I do ___.\" (أحيانًا)",
+              "choices": [
+                "never",
+                "today",
+                "sometimes",
+                "always"
+              ],
+              "correctIndex": 2,
+              "explanation": "sometimes تعني أحيانًا.",
+              "difficulty": "easy",
+              "skill": "ظروف التكرار"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q007",
+              "question": "\"What chores does your sister do?\" — \"She ___ the table.\"",
+              "choices": [
+                "set",
+                "setting",
+                "setted",
+                "sets"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع she نضيف s: sets.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q008",
+              "question": "\"Does she vacuum the floor?\" — \"Yes, she does ___.\"",
+              "choices": [
+                "always do",
+                "never",
+                "sometimes",
+                "sometime"
+              ],
+              "correctIndex": 2,
+              "explanation": "الإجابة في الدرس: Yes, she does sometimes.",
+              "difficulty": "medium",
+              "skill": "إجابات قصيرة"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q009",
+              "question": "Which phrase means \"أكنس الأرضية بالمكنسة الكهربائية\"?",
+              "choices": [
+                "feed the fish",
+                "vacuum the floor",
+                "clean my room",
+                "go shopping"
+              ],
+              "correctIndex": 1,
+              "explanation": "vacuum the floor تعني أكنس الأرضية بالمكنسة الكهربائية.",
+              "difficulty": "medium",
+              "skill": "أعمال منزلية"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q010",
+              "question": "\"I ___ help at home.\" (دائمًا)",
+              "choices": [
+                "always",
+                "sometimes do",
+                "never",
+                "yesterday"
+              ],
+              "correctIndex": 0,
+              "explanation": "always تعني دائمًا.",
+              "difficulty": "medium",
+              "skill": "ظروف التكرار"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q011",
+              "question": "Which question is correct (asking about chores)?",
+              "choices": [
+                "Does she washing the dishes?",
+                "Does she washes the dishes?",
+                "Do she wash the dishes?",
+                "Does she wash the dishes?"
+              ],
+              "correctIndex": 3,
+              "explanation": "بعد Does يأتي الفعل الأساسي wash.",
+              "difficulty": "hard",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q012",
+              "question": "\"He ___ shopping with his mother.\" (يذهب للتسوق)",
+              "choices": [
+                "go",
+                "going",
+                "goes",
+                "goed"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع he نقول goes shopping.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l1-q013",
+              "question": "True or false: \"I never fold the laundry\" means \"أطوي الغسيل دائمًا\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، never تعني أبدًا، فالمعنى: لا أطوي الغسيل أبدًا.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar in Action: Wash / Washes (الفعل مع he وshe)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u4-l2-q001",
+              "question": "\"I wash the dishes. He ___ the dishes.\"",
+              "choices": [
+                "washed",
+                "wash",
+                "washes",
+                "washing"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع he نضيف es لفعل wash فتصبح washes.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q002",
+              "question": "\"They ___ the table.\"",
+              "choices": [
+                "setted",
+                "sets",
+                "setting",
+                "set"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع they يبقى الفعل set دون إضافة.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q003",
+              "question": "\"She ___ the fish.\"",
+              "choices": [
+                "feeds",
+                "feeding",
+                "feeded",
+                "feed"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع she نقول feeds.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q004",
+              "question": "\"We ___ the floor.\" (نكنس بالمكنسة الكهربائية)",
+              "choices": [
+                "vacuumed",
+                "vacuum",
+                "vacuums",
+                "vacuuming"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع we يبقى الفعل vacuum.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q005",
+              "question": "\"He ___ his room.\" (ينظف)",
+              "choices": [
+                "cleaning",
+                "cleaned",
+                "cleans",
+                "clean"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع he نقول cleans.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q006",
+              "question": "\"She ___ the laundry.\" (تطوي)",
+              "choices": [
+                "fold",
+                "folds",
+                "folded",
+                "folding"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع she نقول folds.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q007",
+              "question": "\"He ___ out the trash.\" (يأخذ/يخرج)",
+              "choices": [
+                "take",
+                "takes",
+                "taking",
+                "taked"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع he نقول takes.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q008",
+              "question": "\"She ___ shopping on Friday.\"",
+              "choices": [
+                "goes",
+                "gos",
+                "going",
+                "go"
+              ],
+              "correctIndex": 0,
+              "explanation": "go مع she تصبح goes.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q009",
+              "question": "Choose the correct sentence (about washing dishes)?",
+              "choices": [
+                "She washing the dishes.",
+                "She wash the dishes.",
+                "She washs the dishes.",
+                "She washes the dishes."
+              ],
+              "correctIndex": 3,
+              "explanation": "wash تنتهي بـ sh فتأخذ es مع she.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q010",
+              "question": "\"You ___ the fish every day.\"",
+              "choices": [
+                "feed",
+                "feeding",
+                "feeds",
+                "feeded"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع you يبقى الفعل feed.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q011",
+              "question": "Which sentence is correct (about chores at home)?",
+              "choices": [
+                "He goes shopping and she fold the laundry.",
+                "He go shopping and she fold the laundry.",
+                "He goes shopping and she folds the laundry.",
+                "He go shopping and she folds the laundry."
+              ],
+              "correctIndex": 2,
+              "explanation": "مع he/she نضيف s/es للفعل: goes وfolds.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q012",
+              "question": "\"My sister ___ up her room on Saturday.\" (تنظف/ترتب)",
+              "choices": [
+                "cleaning",
+                "clean",
+                "cleans",
+                "cleaned"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع sister (she) نقول cleans up.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l2-q013",
+              "question": "True or false: We say \"He washes\" but \"They wash\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، نضيف es مع he ولا نضيف مع they.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Reading: Clever Robot (الروبوت الذكي)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u4-l3-q001",
+              "question": "\"I have a little ___.\"",
+              "choices": [
+                "car",
+                "robot",
+                "cat",
+                "book"
+              ],
+              "correctIndex": 1,
+              "explanation": "في النشيد: I have a little robot.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q002",
+              "question": "\"He ___ my dishes.\"",
+              "choices": [
+                "washes",
+                "wash",
+                "washed",
+                "washing"
+              ],
+              "correctIndex": 0,
+              "explanation": "في النشيد: He washes my dishes.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q003",
+              "question": "\"He keeps the house ___.\"",
+              "choices": [
+                "clean",
+                "dirty",
+                "small",
+                "big"
+              ],
+              "correctIndex": 0,
+              "explanation": "في النشيد: keeps the house clean أي يبقي البيت نظيفًا.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q004",
+              "question": "\"He ___ my bread.\" (يخبز)",
+              "choices": [
+                "washes",
+                "bakes",
+                "takes",
+                "makes"
+              ],
+              "correctIndex": 1,
+              "explanation": "في النشيد: He bakes my bread.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q005",
+              "question": "Which word means \"ذكي\"?",
+              "choices": [
+                "clean",
+                "happy",
+                "clever",
+                "little"
+              ],
+              "correctIndex": 2,
+              "explanation": "clever تعني ذكي.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q006",
+              "question": "\"He sits by the ___.\" (النار/المدفأة)",
+              "choices": [
+                "table",
+                "fire",
+                "door",
+                "window"
+              ],
+              "correctIndex": 1,
+              "explanation": "في النشيد: sits by the fire.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q007",
+              "question": "\"He gives me a ___.\" (ابتسامة)",
+              "choices": [
+                "fish",
+                "book",
+                "drink",
+                "smile"
+              ],
+              "correctIndex": 3,
+              "explanation": "في النشيد: gives me a smile.",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q008",
+              "question": "\"What is she doing now?\" — \"She's ___ a snack.\" (تأكل)",
+              "choices": [
+                "eats",
+                "eating",
+                "ate",
+                "eat"
+              ],
+              "correctIndex": 1,
+              "explanation": "للحاضر المستمر: is eating.",
+              "difficulty": "medium",
+              "skill": "الحاضر المستمر"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q009",
+              "question": "\"They ___ playing games now.\"",
+              "choices": [
+                "is",
+                "be",
+                "am",
+                "are"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع they في الحاضر المستمر نستخدم are.",
+              "difficulty": "medium",
+              "skill": "الحاضر المستمر"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q010",
+              "question": "\"He is ___ back.\" (قادم)",
+              "choices": [
+                "come",
+                "comes",
+                "came",
+                "coming"
+              ],
+              "correctIndex": 3,
+              "explanation": "is coming تعني قادم الآن.",
+              "difficulty": "medium",
+              "skill": "الحاضر المستمر"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q011",
+              "question": "Which sentence is correct (about now)?",
+              "choices": [
+                "She is vacuum her room now.",
+                "She is vacuuming her room now.",
+                "She vacuums her room now is.",
+                "She vacuuming her room now."
+              ],
+              "correctIndex": 1,
+              "explanation": "الحاضر المستمر: is + فعل-ing.",
+              "difficulty": "hard",
+              "skill": "الحاضر المستمر"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q012",
+              "question": "\"The fish is full. His chores are all ___!\" (منتهية)",
+              "choices": [
+                "done",
+                "doing",
+                "does",
+                "do"
+              ],
+              "correctIndex": 0,
+              "explanation": "all done تعني منتهية كلها.",
+              "difficulty": "hard",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l3-q013",
+              "question": "True or false: The clever robot washes a car.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الروبوت في النشيد يغسل الأطباق: washes my dishes.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: ar, or, er (أصوات ar وor وer)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u4-l4-q001",
+              "question": "\"c___\" (سيارة) — choose the missing letters.",
+              "choices": [
+                "ar",
+                "or",
+                "ir",
+                "er"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة car تنتهي بـ ar.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q002",
+              "question": "\"f___k\" (شوكة) — choose the missing letters.",
+              "choices": [
+                "or",
+                "ur",
+                "ar",
+                "er"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة fork تكتب بـ or.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q003",
+              "question": "\"teach___\" (معلم) — choose the missing letters.",
+              "choices": [
+                "ar",
+                "er",
+                "or",
+                "ir"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة teacher تنتهي بـ er.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q004",
+              "question": "Which word means \"مزرعة\"?",
+              "choices": [
+                "dark",
+                "farm",
+                "park",
+                "car"
+              ],
+              "correctIndex": 1,
+              "explanation": "farm تعني مزرعة.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q005",
+              "question": "Which word means \"حديقة عامة\"?",
+              "choices": [
+                "farm",
+                "doctor",
+                "fork",
+                "park"
+              ],
+              "correctIndex": 3,
+              "explanation": "park تعني حديقة عامة/منتزه.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q006",
+              "question": "Which word ends with \"or\"?",
+              "choices": [
+                "sister",
+                "teacher",
+                "brother",
+                "doctor"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة doctor تنتهي بـ or، والبقية تنتهي بـ er.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q007",
+              "question": "\"Judy has three broth___s.\" (إخوة)",
+              "choices": [
+                "ar",
+                "er",
+                "or",
+                "ir"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة brothers فيها er.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q008",
+              "question": "\"Do you have a sist___?\" (أخت)",
+              "choices": [
+                "ar",
+                "ur",
+                "or",
+                "er"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة sister تنتهي بـ er.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q009",
+              "question": "\"It's d___k at night.\" (مظلم)",
+              "choices": [
+                "ar",
+                "ir",
+                "or",
+                "er"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة dark تكتب بـ ar.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q010",
+              "question": "How do you spell \"teacher\"?",
+              "choices": [
+                "t-e-a-c-h-e-r",
+                "t-e-a-c-h-a-r",
+                "t-a-e-c-h-e-r",
+                "t-e-c-h-e-r"
+              ],
+              "correctIndex": 0,
+              "explanation": "تهجئة teacher: t-e-a-c-h-e-r.",
+              "difficulty": "medium",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q011",
+              "question": "Which word has the \"or\" sound?",
+              "choices": [
+                "teacher",
+                "park",
+                "car",
+                "fork"
+              ],
+              "correctIndex": 3,
+              "explanation": "fork فيها صوت or.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q012",
+              "question": "Choose the correct spelling: \"There is a horse on the ___.\" (المزرعة)",
+              "choices": [
+                "furm",
+                "farm",
+                "form",
+                "ferm"
+              ],
+              "correctIndex": 1,
+              "explanation": "التهجئة الصحيحة: farm.",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u4-l4-q013",
+              "question": "True or false: \"car\" and \"park\" have the same \"ar\" sound.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الكلمتان فيهما صوت ar.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Yesterday and Today (أمس واليوم)",
+      "lessons": [
+        {
+          "title": "Finding Out Time: What Time Do You Get Up? (متى تستيقظ؟)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u5-l1-q001",
+              "question": "\"What time do you get up?\" — \"I usually get up at ___.\"",
+              "choices": [
+                "six o'clocks",
+                "six o'clock",
+                "six clock",
+                "o'clock six"
+              ],
+              "correctIndex": 1,
+              "explanation": "نقول six o'clock أي الساعة السادسة تمامًا.",
+              "difficulty": "easy",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q002",
+              "question": "Which phrase means \"أذهب إلى النوم\"?",
+              "choices": [
+                "go to bed",
+                "get up",
+                "eat lunch",
+                "come home"
+              ],
+              "correctIndex": 0,
+              "explanation": "go to bed تعني أذهب إلى النوم.",
+              "difficulty": "easy",
+              "skill": "الروتين اليومي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q003",
+              "question": "Which phrase means \"أستيقظ/أنهض\"?",
+              "choices": [
+                "go to bed",
+                "take a bath",
+                "get up",
+                "do homework"
+              ],
+              "correctIndex": 2,
+              "explanation": "get up تعني أنهض من النوم.",
+              "difficulty": "easy",
+              "skill": "الروتين اليومي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q004",
+              "question": "\"What time is it?\" — \"It's ___.\" (7:00)",
+              "choices": [
+                "a quarter past seven",
+                "half past seven",
+                "seven thirty",
+                "seven o'clock"
+              ],
+              "correctIndex": 3,
+              "explanation": "7:00 تقرأ seven o'clock.",
+              "difficulty": "easy",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q005",
+              "question": "\"It's ___.\" (7:30)",
+              "choices": [
+                "seven o'clock",
+                "seven thirty",
+                "seven thirteen",
+                "thirty seven"
+              ],
+              "correctIndex": 1,
+              "explanation": "7:30 تقرأ seven thirty.",
+              "difficulty": "easy",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q006",
+              "question": "Which word means \"عادةً\"?",
+              "choices": [
+                "yesterday",
+                "today",
+                "usually",
+                "tomorrow"
+              ],
+              "correctIndex": 2,
+              "explanation": "usually تعني عادةً.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q007",
+              "question": "\"What time did you get up yesterday?\" — \"Yesterday, I ___ up at seven.\"",
+              "choices": [
+                "getting",
+                "gets",
+                "got",
+                "get"
+              ],
+              "correctIndex": 2,
+              "explanation": "الماضي من get هو got.",
+              "difficulty": "medium",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q008",
+              "question": "\"Yesterday, I ___ to bed at ten o'clock.\"",
+              "choices": [
+                "go",
+                "going",
+                "went",
+                "goes"
+              ],
+              "correctIndex": 2,
+              "explanation": "الماضي من go هو went.",
+              "difficulty": "medium",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q009",
+              "question": "\"I usually go to bed at nine thirty.\" What time is that?",
+              "choices": [
+                "9:03",
+                "9:30",
+                "19:30",
+                "9:13"
+              ],
+              "correctIndex": 1,
+              "explanation": "nine thirty تعني 9:30.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q010",
+              "question": "Which word means \"أمس\"?",
+              "choices": [
+                "usually",
+                "yesterday",
+                "today",
+                "morning"
+              ],
+              "correctIndex": 1,
+              "explanation": "yesterday تعني أمس.",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q011",
+              "question": "Which question is correct (asking about yesterday)?",
+              "choices": [
+                "What time do you went to bed yesterday?",
+                "What time did you go to bed yesterday?",
+                "What time you did go to bed yesterday?",
+                "What time did you went to bed yesterday?"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد did يأتي الفعل الأساسي go.",
+              "difficulty": "hard",
+              "skill": "أسئلة الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q012",
+              "question": "\"A quarter past seven\" means ___.",
+              "choices": [
+                "7:45",
+                "7:30",
+                "7:05",
+                "7:15"
+              ],
+              "correctIndex": 3,
+              "explanation": "a quarter past seven تعني 7:15.",
+              "difficulty": "hard",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l1-q013",
+              "question": "True or false: \"half past twelve\" means 12:15.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، half past twelve تعني 12:30.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar in Action: Usually / Yesterday (العادة والماضي)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u5-l2-q001",
+              "question": "\"I usually get up at six. Yesterday I ___ up at seven.\"",
+              "choices": [
+                "got",
+                "gets",
+                "getting",
+                "get"
+              ],
+              "correctIndex": 0,
+              "explanation": "ماضي get up هو got up.",
+              "difficulty": "easy",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q002",
+              "question": "\"She usually eats lunch at one. Yesterday she ___ lunch at two.\"",
+              "choices": [
+                "eating",
+                "eats",
+                "eat",
+                "ate"
+              ],
+              "correctIndex": 3,
+              "explanation": "ماضي eat هو ate.",
+              "difficulty": "easy",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q003",
+              "question": "\"We usually come home at two. Yesterday we ___ home at three.\"",
+              "choices": [
+                "came",
+                "comes",
+                "come",
+                "coming"
+              ],
+              "correctIndex": 0,
+              "explanation": "ماضي come هو came.",
+              "difficulty": "easy",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q004",
+              "question": "\"I usually do my homework at four. Yesterday I ___ my homework at five.\"",
+              "choices": [
+                "do",
+                "does",
+                "did",
+                "doing"
+              ],
+              "correctIndex": 2,
+              "explanation": "ماضي do هو did.",
+              "difficulty": "easy",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q005",
+              "question": "\"He usually takes a bath at eight. Yesterday he ___ a bath at nine.\"",
+              "choices": [
+                "taking",
+                "took",
+                "takes",
+                "take"
+              ],
+              "correctIndex": 1,
+              "explanation": "ماضي take هو took.",
+              "difficulty": "easy",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q006",
+              "question": "\"They usually go to bed at nine. Yesterday they ___ to bed at ten.\"",
+              "choices": [
+                "go",
+                "goes",
+                "went",
+                "going"
+              ],
+              "correctIndex": 2,
+              "explanation": "ماضي go هو went.",
+              "difficulty": "easy",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q007",
+              "question": "\"What time is it?\" — \"It's ___.\" (1:10)",
+              "choices": [
+                "one o'clock",
+                "ten one",
+                "ten o'clock",
+                "one ten"
+              ],
+              "correctIndex": 3,
+              "explanation": "1:10 تقرأ one ten.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q008",
+              "question": "\"It's ___.\" (4:15)",
+              "choices": [
+                "a quarter to four",
+                "four fifty",
+                "fifteen four",
+                "four fifteen"
+              ],
+              "correctIndex": 3,
+              "explanation": "4:15 تقرأ four fifteen.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q009",
+              "question": "\"It's ___.\" (11:45)",
+              "choices": [
+                "eleven o'clock",
+                "eleven fifteen",
+                "forty-five eleven",
+                "eleven forty-five"
+              ],
+              "correctIndex": 3,
+              "explanation": "11:45 تقرأ eleven forty-five.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q010",
+              "question": "\"Yesterday\" goes with which verb?",
+              "choices": [
+                "go",
+                "going",
+                "goes",
+                "went"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع yesterday نستخدم الماضي went.",
+              "difficulty": "medium",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q011",
+              "question": "Which sentence is correct (about lunch yesterday)?",
+              "choices": [
+                "Yesterday, I ate lunch at home.",
+                "Yesterday, I eats lunch at home.",
+                "Yesterday, I eat lunch at home.",
+                "Yesterday, I eating lunch at home."
+              ],
+              "correctIndex": 0,
+              "explanation": "مع yesterday نستخدم الماضي ate.",
+              "difficulty": "hard",
+              "skill": "الماضي"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q012",
+              "question": "\"Usually\" goes with which sentence?",
+              "choices": [
+                "I usually went to bed yesterday.",
+                "I usually got up at six yesterday.",
+                "I usually get up at six.",
+                "I usually ate lunch yesterday."
+              ],
+              "correctIndex": 2,
+              "explanation": "usually تستخدم مع العادة في الحاضر.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l2-q013",
+              "question": "True or false: The past of \"take a bath\" is \"took a bath\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، ماضي take هو took.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Reading: What Time Do You Do It? (نشيد الوقت)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u5-l3-q001",
+              "question": "\"At six o'clock, I jump out of ___.\"",
+              "choices": [
+                "bus",
+                "home",
+                "bed",
+                "school"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: I jump out of bed.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q002",
+              "question": "\"And brush my ___.\"",
+              "choices": [
+                "teeth",
+                "shoes",
+                "hands",
+                "hair"
+              ],
+              "correctIndex": 0,
+              "explanation": "brush my teeth تعني أفرّش أسناني.",
+              "difficulty": "easy",
+              "skill": "روتين"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q003",
+              "question": "\"At one o'clock, I finish ___.\"",
+              "choices": [
+                "lunch",
+                "homework",
+                "school",
+                "bed"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: I finish school.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q004",
+              "question": "\"And ride the ___ home.\"",
+              "choices": [
+                "train",
+                "car",
+                "bus",
+                "bike"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: ride the bus home.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q005",
+              "question": "\"At two o'clock, I eat my ___.\"",
+              "choices": [
+                "dinner",
+                "snack",
+                "lunch",
+                "breakfast"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: I eat my lunch.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q006",
+              "question": "\"At ten o'clock, I jump into ___.\"",
+              "choices": [
+                "bed",
+                "home",
+                "bus",
+                "school"
+              ],
+              "correctIndex": 0,
+              "explanation": "في النشيد: I jump into bed.",
+              "difficulty": "easy",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q007",
+              "question": "\"And ___ a lot!\" (أحلم)",
+              "choices": [
+                "play",
+                "eat",
+                "dream",
+                "sleep"
+              ],
+              "correctIndex": 2,
+              "explanation": "في النشيد: And dream a lot!",
+              "difficulty": "medium",
+              "skill": "نشيد"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q008",
+              "question": "\"A quarter past seven, I jump out of bed!\" What time is it?",
+              "choices": [
+                "7:30",
+                "7:15",
+                "7:45",
+                "7:00"
+              ],
+              "correctIndex": 1,
+              "explanation": "a quarter past seven تعني 7:15.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q009",
+              "question": "\"Half past twelve\" means ___.",
+              "choices": [
+                "12:45",
+                "12:15",
+                "12:30",
+                "12:00"
+              ],
+              "correctIndex": 2,
+              "explanation": "half past twelve تعني 12:30.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q010",
+              "question": "\"A quarter to nine\" means ___.",
+              "choices": [
+                "8:45",
+                "9:45",
+                "9:15",
+                "8:15"
+              ],
+              "correctIndex": 0,
+              "explanation": "a quarter to nine تعني التاسعة إلا ربعًا: 8:45.",
+              "difficulty": "medium",
+              "skill": "الوقت"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q011",
+              "question": "Which sentence is correct (about the morning)?",
+              "choices": [
+                "At seven o'clock, I brush my tooths.",
+                "At seven o'clock, I brush my teeth.",
+                "At seven clock, I brush my teeth.",
+                "At seven o'clock, I brushes my teeth."
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة الصحيحة بفعل brush وجمع teeth.",
+              "difficulty": "hard",
+              "skill": "تركيب الجملة"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q012",
+              "question": "\"I meet my friends at two.\" The word \"meet\" means ___.",
+              "choices": [
+                "أزور",
+                "أترك",
+                "أتصل",
+                "أقابل"
+              ],
+              "correctIndex": 3,
+              "explanation": "meet تعني أقابل.",
+              "difficulty": "hard",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l3-q013",
+              "question": "True or false: In the chant, the boy eats lunch at ten o'clock.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، في النشيد يأكل الغداء الساعة الثانية، وينام الساعة العاشرة.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: nk, ng, ck (أصوات nk وng وck)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u5-l4-q001",
+              "question": "\"thi___\" (يفكر) — choose the missing letters.",
+              "choices": [
+                "ng",
+                "ck",
+                "nk",
+                "kn"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة think تنتهي بـ nk.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q002",
+              "question": "\"ri___\" (خاتم) — choose the missing letters.",
+              "choices": [
+                "ng",
+                "ck",
+                "gn",
+                "nk"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة ring تنتهي بـ ng.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q003",
+              "question": "\"ro___\" (صخرة) — choose the missing letters.",
+              "choices": [
+                "ng",
+                "kc",
+                "nk",
+                "ck"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة rock تنتهي بـ ck.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q004",
+              "question": "Which word means \"ساعة حائط\"?",
+              "choices": [
+                "clock",
+                "swing",
+                "drink",
+                "ink"
+              ],
+              "correctIndex": 0,
+              "explanation": "clock تعني ساعة حائط.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q005",
+              "question": "Which word means \"يشرب\"?",
+              "choices": [
+                "ink",
+                "drink",
+                "wing",
+                "think"
+              ],
+              "correctIndex": 1,
+              "explanation": "drink تعني يشرب.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q006",
+              "question": "Which word means \"جناح\"?",
+              "choices": [
+                "ring",
+                "swing",
+                "spring",
+                "wing"
+              ],
+              "correctIndex": 3,
+              "explanation": "wing تعني جناح.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q007",
+              "question": "\"spri___\" (ربيع) — choose the missing letters.",
+              "choices": [
+                "ck",
+                "gn",
+                "nk",
+                "ng"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة spring تنتهي بـ ng.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q008",
+              "question": "\"ba___\" (ظهر/خلف) — choose the missing letters.",
+              "choices": [
+                "kc",
+                "ng",
+                "ck",
+                "nk"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة back تنتهي بـ ck.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q009",
+              "question": "\"i___\" (حبر) — choose the missing letters.",
+              "choices": [
+                "ng",
+                "ck",
+                "nk",
+                "kn"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة ink تنتهي بـ nk.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q010",
+              "question": "\"thi___\" (سميك) — choose the missing letters.",
+              "choices": [
+                "nk",
+                "kc",
+                "ng",
+                "ck"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة thick تنتهي بـ ck.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q011",
+              "question": "Which word ends with \"ng\"?",
+              "choices": [
+                "swing",
+                "ink",
+                "clock",
+                "think"
+              ],
+              "correctIndex": 0,
+              "explanation": "swing تنتهي بـ ng.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q012",
+              "question": "Choose the correct spelling: \"Can you call me on the ___?\" (الهاتف)",
+              "choices": [
+                "phonne",
+                "phone",
+                "fone",
+                "phoen"
+              ],
+              "correctIndex": 1,
+              "explanation": "التهجئة الصحيحة: phone.",
+              "difficulty": "hard",
+              "skill": "تهجئة"
+            },
+            {
+              "id": "g3-eng-s1-u5-l4-q013",
+              "question": "True or false: \"ring\" and \"wing\" end with the same \"ng\" sound.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، الكلمتان تنتهيان بصوت ng.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Jobs (الوظائف)",
+      "lessons": [
+        {
+          "title": "Finding Out Time: What Does Your Dad Do? (ما عمل والدك؟)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u6-l1-q001",
+              "question": "\"What does your dad do?\" — \"He's a ___.\" (طيار)",
+              "choices": [
+                "pilot",
+                "doctor",
+                "teacher",
+                "cook"
+              ],
+              "correctIndex": 0,
+              "explanation": "pilot تعني طيار.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q002",
+              "question": "Which word means \"طبيب\"?",
+              "choices": [
+                "doctor",
+                "lawyer",
+                "engineer",
+                "nurse"
+              ],
+              "correctIndex": 0,
+              "explanation": "doctor تعني طبيب.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q003",
+              "question": "Which word means \"معلم\"?",
+              "choices": [
+                "diver",
+                "reporter",
+                "teacher",
+                "architect"
+              ],
+              "correctIndex": 2,
+              "explanation": "teacher تعني معلم.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q004",
+              "question": "Which word means \"طبّاخ\"?",
+              "choices": [
+                "nurse",
+                "pilot",
+                "cook",
+                "businessman"
+              ],
+              "correctIndex": 2,
+              "explanation": "cook تعني طبّاخ.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q005",
+              "question": "\"What does your mom do?\" — \"She's a ___.\" (ممرضة)",
+              "choices": [
+                "diver",
+                "nurse",
+                "doctor",
+                "lawyer"
+              ],
+              "correctIndex": 1,
+              "explanation": "nurse تعني ممرضة.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q006",
+              "question": "Which word means \"رائد فضاء\"?",
+              "choices": [
+                "reporter",
+                "engineer",
+                "architect",
+                "astronaut"
+              ],
+              "correctIndex": 3,
+              "explanation": "astronaut تعني رائد فضاء.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q007",
+              "question": "\"He's ___ engineer.\"",
+              "choices": [
+                "an",
+                "one",
+                "the",
+                "a"
+              ],
+              "correctIndex": 0,
+              "explanation": "قبل engineer (حرف متحرك) نستخدم an.",
+              "difficulty": "medium",
+              "skill": "a / an"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q008",
+              "question": "Which word means \"رجل إطفاء\"?",
+              "choices": [
+                "firefighter",
+                "lawyer",
+                "housewife",
+                "computer technician"
+              ],
+              "correctIndex": 0,
+              "explanation": "firefighter تعني رجل إطفاء.",
+              "difficulty": "medium",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q009",
+              "question": "Which word means \"مهندس معماري\"?",
+              "choices": [
+                "reporter",
+                "engineer",
+                "businessman",
+                "architect"
+              ],
+              "correctIndex": 3,
+              "explanation": "architect تعني مهندسًا معماريًا.",
+              "difficulty": "medium",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q010",
+              "question": "Which word means \"غوّاص\"?",
+              "choices": [
+                "cook",
+                "nurse",
+                "diver",
+                "pilot"
+              ],
+              "correctIndex": 2,
+              "explanation": "diver تعني غوّاص.",
+              "difficulty": "medium",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q011",
+              "question": "Which question is correct (asking about a job)?",
+              "choices": [
+                "What does she does?",
+                "What she does do?",
+                "What do she does?",
+                "What does she do?"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع she نستخدم does ثم الفعل do الأساسي.",
+              "difficulty": "hard",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q012",
+              "question": "\"She's ___ architect.\"",
+              "choices": [
+                "the",
+                "one",
+                "an",
+                "a"
+              ],
+              "correctIndex": 2,
+              "explanation": "قبل architect نستخدم an.",
+              "difficulty": "hard",
+              "skill": "a / an"
+            },
+            {
+              "id": "g3-eng-s1-u6-l1-q013",
+              "question": "True or false: A pilot drives trains.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الطيار يقود الطائرات لا القطارات.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Grammar in Action: Space Station Crew (طاقم محطة الفضاء)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u6-l2-q001",
+              "question": "\"Who's he?\" — \"He's ___.\" (عبد الله)",
+              "choices": [
+                "in a station",
+                "a doctor",
+                "a pilot",
+                "Abdullah"
+              ],
+              "correctIndex": 3,
+              "explanation": "Who's he? تسأل عن الاسم/الشخص.",
+              "difficulty": "easy",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q002",
+              "question": "\"What does he do?\" — \"He's the ___.\" (الطيار)",
+              "choices": [
+                "Abdullah",
+                "station",
+                "pilot",
+                "hospital"
+              ],
+              "correctIndex": 2,
+              "explanation": "What does he do? تسأل عن الوظيفة.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q003",
+              "question": "\"Where does he work?\" — \"In a ___.\" (محطة)",
+              "choices": [
+                "restaurant",
+                "school",
+                "hospital",
+                "station"
+              ],
+              "correctIndex": 3,
+              "explanation": "Where does he work? تسأل عن مكان العمل.",
+              "difficulty": "easy",
+              "skill": "أماكن العمل"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q004",
+              "question": "\"He's a doctor. He works in a ___.\"",
+              "choices": [
+                "restaurant",
+                "station",
+                "hospital",
+                "school"
+              ],
+              "correctIndex": 2,
+              "explanation": "الطبيب يعمل في المستشفى hospital.",
+              "difficulty": "easy",
+              "skill": "أماكن العمل"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q005",
+              "question": "\"They're the cooks. They work in a ___.\"",
+              "choices": [
+                "office",
+                "restaurant",
+                "hospital",
+                "station"
+              ],
+              "correctIndex": 1,
+              "explanation": "الطبّاخون يعملون في المطعم restaurant.",
+              "difficulty": "easy",
+              "skill": "أماكن العمل"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q006",
+              "question": "Which word means \"محطة قطار\"?",
+              "choices": [
+                "space station",
+                "hospital",
+                "fast-food restaurant",
+                "train station"
+              ],
+              "correctIndex": 3,
+              "explanation": "train station تعني محطة قطار.",
+              "difficulty": "easy",
+              "skill": "أماكن"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q007",
+              "question": "\"Who are they?\" — \"___ Ali and Omar.\"",
+              "choices": [
+                "She's",
+                "They're",
+                "It's",
+                "He's"
+              ],
+              "correctIndex": 1,
+              "explanation": "للجمع نقول They're.",
+              "difficulty": "medium",
+              "skill": "ضمائر"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q008",
+              "question": "\"What do they do?\" — \"They're ___.\" (طبّاخون)",
+              "choices": [
+                "a cook",
+                "cook",
+                "cooks",
+                "cooking"
+              ],
+              "correctIndex": 2,
+              "explanation": "للجمع نقول cooks.",
+              "difficulty": "medium",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q009",
+              "question": "\"Where do they work?\" — \"In the ___ restaurant.\" (الوجبات السريعة)",
+              "choices": [
+                "space",
+                "train",
+                "fast-food",
+                "city"
+              ],
+              "correctIndex": 2,
+              "explanation": "fast-food restaurant تعني مطعم وجبات سريعة.",
+              "difficulty": "medium",
+              "skill": "أماكن"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q010",
+              "question": "A firefighter puts out ___.",
+              "choices": [
+                "food",
+                "fires",
+                "planes",
+                "sick people"
+              ],
+              "correctIndex": 1,
+              "explanation": "رجل الإطفاء يطفئ الحرائق: puts out fires.",
+              "difficulty": "medium",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q011",
+              "question": "Which sentence is correct (asking about work)?",
+              "choices": [
+                "Where do she works?",
+                "Where does she work?",
+                "Where she does work?",
+                "Where does she works?"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد does يأتي الفعل الأساسي work.",
+              "difficulty": "hard",
+              "skill": "أسئلة"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q012",
+              "question": "\"He helps sick people. He is a ___.\"",
+              "choices": [
+                "pilot",
+                "cook",
+                "doctor",
+                "firefighter"
+              ],
+              "correctIndex": 2,
+              "explanation": "الطبيب يساعد المرضى.",
+              "difficulty": "hard",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l2-q013",
+              "question": "True or false: A teacher works in a school.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، المعلم يعمل في المدرسة.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Rhythms and Reading: When I Grow Up (عندما أكبر)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u6-l3-q001",
+              "question": "\"When I grow up, I want to be a ___.\" (مصمم)",
+              "choices": [
+                "designer",
+                "doctor",
+                "baker",
+                "writer"
+              ],
+              "correctIndex": 0,
+              "explanation": "designer تعني مصمم.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q002",
+              "question": "Which word means \"خبّاز\"?",
+              "choices": [
+                "scientist",
+                "designer",
+                "baker",
+                "presenter"
+              ],
+              "correctIndex": 2,
+              "explanation": "baker تعني خبّاز.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q003",
+              "question": "Which word means \"عالِم\"?",
+              "choices": [
+                "teacher",
+                "scientist",
+                "writer",
+                "doctor"
+              ],
+              "correctIndex": 1,
+              "explanation": "scientist تعني عالِم.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q004",
+              "question": "Which word means \"كاتب\"?",
+              "choices": [
+                "baker",
+                "presenter",
+                "writer",
+                "designer"
+              ],
+              "correctIndex": 2,
+              "explanation": "writer تعني كاتب.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q005",
+              "question": "\"I want to be a TV ___.\" (مراسل)",
+              "choices": [
+                "scientist",
+                "baker",
+                "reporter",
+                "presenter"
+              ],
+              "correctIndex": 2,
+              "explanation": "TV reporter تعني مراسل تلفزيوني.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q006",
+              "question": "Which word means \"مقدّم برامج\"?",
+              "choices": [
+                "reporter",
+                "writer",
+                "presenter",
+                "teacher"
+              ],
+              "correctIndex": 2,
+              "explanation": "presenter تعني مقدّم برامج.",
+              "difficulty": "easy",
+              "skill": "وظائف"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q007",
+              "question": "\"When I grow up\" means ___.",
+              "choices": [
+                "عندما ألعب",
+                "عندما أدرس",
+                "عندما أنام",
+                "عندما أكبر"
+              ],
+              "correctIndex": 3,
+              "explanation": "When I grow up تعني عندما أكبر.",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q008",
+              "question": "\"I want to travel and meet ___.\"",
+              "choices": [
+                "places",
+                "languages",
+                "people",
+                "offices"
+              ],
+              "correctIndex": 2,
+              "explanation": "meet people تعني أقابل الناس.",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q009",
+              "question": "\"Do you want to learn many ___?\"",
+              "choices": [
+                "offices",
+                "countries",
+                "people",
+                "languages"
+              ],
+              "correctIndex": 3,
+              "explanation": "learn languages تعني أتعلم لغات.",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q010",
+              "question": "\"I want to live in the city and work in an ___.\"",
+              "choices": [
+                "hospital",
+                "office",
+                "station",
+                "restaurant"
+              ],
+              "correctIndex": 1,
+              "explanation": "work in an office تعني أعمل في مكتب.",
+              "difficulty": "medium",
+              "skill": "أماكن العمل"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q011",
+              "question": "Which sentence is correct (about the future job)?",
+              "choices": [
+                "I want to be a teacher.",
+                "I want to being a teacher.",
+                "I want be a teacher.",
+                "I wants to be a teacher."
+              ],
+              "correctIndex": 0,
+              "explanation": "want to + فعل: I want to be.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q012",
+              "question": "\"She wants to ___ people.\" (تساعد)",
+              "choices": [
+                "helps",
+                "help",
+                "helping",
+                "helped"
+              ],
+              "correctIndex": 1,
+              "explanation": "بعد wants to يأتي الفعل الأساسي help.",
+              "difficulty": "hard",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l3-q013",
+              "question": "True or false: \"I want to be a doctor\" means \"أريد أن أكون معلمًا\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، doctor تعني طبيب، فالمعنى: أريد أن أكون طبيبًا.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        },
+        {
+          "title": "Phonics: kn, gh and Final s/es (الحروف الصامتة)",
+          "questions": [
+            {
+              "id": "g3-eng-s1-u6-l4-q001",
+              "question": "\"__ife\" (سكين) — choose the missing letters.",
+              "choices": [
+                "ng",
+                "kn",
+                "gh",
+                "ck"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة knife تبدأ بـ kn وحرف k صامت.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q002",
+              "question": "\"ni__t\" (ليل) — choose the missing letters.",
+              "choices": [
+                "gh",
+                "kn",
+                "ck",
+                "ng"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة night فيها gh صامتة.",
+              "difficulty": "easy",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q003",
+              "question": "Which word means \"ضوء/مصباح\"?",
+              "choices": [
+                "right",
+                "light",
+                "night",
+                "knife"
+              ],
+              "correctIndex": 1,
+              "explanation": "light تعني ضوء.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q004",
+              "question": "Which word means \"ركبة\"?",
+              "choices": [
+                "knock",
+                "knob",
+                "knife",
+                "knee"
+              ],
+              "correctIndex": 3,
+              "explanation": "knee تعني ركبة.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q005",
+              "question": "\"He ___ books.\" (يقرأ)",
+              "choices": [
+                "readed",
+                "read",
+                "reading",
+                "reads"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع he نضيف s: reads.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q006",
+              "question": "\"She ___ TV.\" (تشاهد)",
+              "choices": [
+                "watching",
+                "watchs",
+                "watch",
+                "watches"
+              ],
+              "correctIndex": 3,
+              "explanation": "watch تنتهي بـ ch فتأخذ es: watches.",
+              "difficulty": "easy",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q007",
+              "question": "\"__ock\" (يطرق) — choose the missing letters.",
+              "choices": [
+                "gh",
+                "ck",
+                "ng",
+                "kn"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة knock تبدأ بـ kn.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q008",
+              "question": "\"ri__t\" (يمين/صحيح) — choose the missing letters.",
+              "choices": [
+                "ck",
+                "kn",
+                "gh",
+                "ng"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة right فيها gh صامتة.",
+              "difficulty": "medium",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q009",
+              "question": "\"He ___ his teeth.\" (يفرّش)",
+              "choices": [
+                "brushs",
+                "brushing",
+                "brush",
+                "brushes"
+              ],
+              "correctIndex": 3,
+              "explanation": "brush تنتهي بـ sh فتأخذ es: brushes.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q010",
+              "question": "\"She ___ the ball.\" (تمسك)",
+              "choices": [
+                "catching",
+                "catchs",
+                "catches",
+                "catch"
+              ],
+              "correctIndex": 2,
+              "explanation": "catch تنتهي بـ ch فتأخذ es: catches.",
+              "difficulty": "medium",
+              "skill": "قواعد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q011",
+              "question": "Which word has a silent letter?",
+              "choices": [
+                "knife",
+                "cat",
+                "fish",
+                "dog"
+              ],
+              "correctIndex": 0,
+              "explanation": "في knife حرف k صامت لا ينطق.",
+              "difficulty": "hard",
+              "skill": "صوتيات"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q012",
+              "question": "\"One thousand\" is ___.",
+              "choices": [
+                "10000",
+                "1000",
+                "100000",
+                "100"
+              ],
+              "correctIndex": 1,
+              "explanation": "one thousand تعني ألفًا: 1000.",
+              "difficulty": "hard",
+              "skill": "أعداد"
+            },
+            {
+              "id": "g3-eng-s1-u6-l4-q013",
+              "question": "True or false: In \"night\", the letters \"gh\" are silent.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، gh في night لا تنطق.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

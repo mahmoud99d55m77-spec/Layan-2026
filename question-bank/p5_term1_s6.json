@@ -1,0 +1,5205 @@
+{
+  "metadata": {
+    "stage": "المرحلة الابتدائية",
+    "grade": "الصف الخامس الابتدائي",
+    "semester": 1,
+    "subject": "اللغة الإنجليزية",
+    "sourceBook": "Top Goal 2",
+    "totalQuestions": 364
+  },
+  "units": [
+    {
+      "title": "Welcome! (أهلًا بكم!)",
+      "lessons": [
+        {
+          "title": "Vocabulary: Months, Dates and Numbers (مفردات: الشهور والتواريخ والأعداد)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u0-l1-q001",
+              "question": "What does \"ago\" mean?",
+              "choices": [
+                "قبل / منذ",
+                "مبكرًا",
+                "سنة / عام",
+                "أسد"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة ago تعني «قبل / منذ».",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q002",
+              "question": "What does \"calendar\" mean?",
+              "choices": [
+                "متأخر",
+                "تقويم",
+                "جبل",
+                "مهرجان"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة calendar تعني «تقويم».",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q003",
+              "question": "What does \"date\" mean?",
+              "choices": [
+                "شهر",
+                "كتاب قصص مصورة",
+                "تاريخ",
+                "قوس قزح"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة date تعني «تاريخ».",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q004",
+              "question": "True or false: \"tired\" means «متعب».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، tired تعني «متعب».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q005",
+              "question": "What does \"early\" mean?",
+              "choices": [
+                "سنة / عام",
+                "حلزون",
+                "أسد",
+                "مبكرًا"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة early تعني «مبكرًا».",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q006",
+              "question": "Which word means «متأخر»?",
+              "choices": [
+                "late",
+                "mountain",
+                "festival",
+                "tired"
+              ],
+              "correctIndex": 0,
+              "explanation": "«متأخر» بالإنجليزية هي late.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q007",
+              "question": "Which word means «شهر»?",
+              "choices": [
+                "ago",
+                "month",
+                "comic book",
+                "rainbow"
+              ],
+              "correctIndex": 1,
+              "explanation": "«شهر» بالإنجليزية هي month.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q008",
+              "question": "Which word means «سنة / عام»?",
+              "choices": [
+                "calendar",
+                "lion",
+                "year",
+                "snail"
+              ],
+              "correctIndex": 2,
+              "explanation": "«سنة / عام» بالإنجليزية هي year.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q009",
+              "question": "Which word means «مهرجان»?",
+              "choices": [
+                "tired",
+                "mountain",
+                "date",
+                "festival"
+              ],
+              "correctIndex": 3,
+              "explanation": "«مهرجان» بالإنجليزية هي festival.",
+              "difficulty": "easy",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q010",
+              "question": "True or false: \"date\" means «مهرجان».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، date تعني «تاريخ» وليس «مهرجان».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q011",
+              "question": "He reads a ___ with funny pictures.",
+              "choices": [
+                "comic book",
+                "tired",
+                "mountain",
+                "date"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي comic book وتعني «كتاب قصص مصورة».",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q012",
+              "question": "The ___ is a strong wild animal.",
+              "choices": [
+                "rainbow",
+                "lion",
+                "early",
+                "ago"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي lion وتعني «أسد».",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q013",
+              "question": "Snow covers the top of the ___.",
+              "choices": [
+                "snail",
+                "late",
+                "mountain",
+                "calendar"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي mountain وتعني «جبل».",
+              "difficulty": "medium",
+              "skill": "مفردات"
+            },
+            {
+              "id": "g5-eng-s1-u0-l1-q014",
+              "question": "After the rain, we saw a colorful ___.",
+              "choices": [
+                "date",
+                "month",
+                "tired",
+                "rainbow"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي rainbow وتعني «قوس قزح».",
+              "difficulty": "hard",
+              "skill": "مفردات"
+            }
+          ]
+        },
+        {
+          "title": "Do You Remember? How Many / How Long, Simple Past and Superlatives (هل تتذكر؟ كم العدد/كم المدة والماضي والتفضيل)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u0-l2-q001",
+              "question": "___ classes do you have on Wednesdays?",
+              "choices": [
+                "How many",
+                "How long",
+                "How often",
+                "How much"
+              ],
+              "correctIndex": 0,
+              "explanation": "How many تسأل عن عدد أشياء معدودة.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q002",
+              "question": "___ students are in your class?",
+              "choices": [
+                "How often",
+                "How many",
+                "How long",
+                "How much"
+              ],
+              "correctIndex": 1,
+              "explanation": "How many تسأل عن عدد أشياء معدودة.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q003",
+              "question": "___ books did you read last month?",
+              "choices": [
+                "How long",
+                "How often",
+                "How many",
+                "How much"
+              ],
+              "correctIndex": 2,
+              "explanation": "How many تسأل عن عدد أشياء معدودة.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q004",
+              "question": "True or false: \"How many\" asks about a number of things.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، How many تسأل عن العدد.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q005",
+              "question": "___ teachers do you have this year?",
+              "choices": [
+                "How much",
+                "How often",
+                "How long",
+                "How many"
+              ],
+              "correctIndex": 3,
+              "explanation": "How many تسأل عن عدد أشياء معدودة.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q006",
+              "question": "___ is the lunch break?",
+              "choices": [
+                "How long",
+                "How often",
+                "How many",
+                "How much"
+              ],
+              "correctIndex": 0,
+              "explanation": "How long تسأل عن مدة زمنية.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q007",
+              "question": "___ was your vacation?",
+              "choices": [
+                "How much",
+                "How long",
+                "How many",
+                "How often"
+              ],
+              "correctIndex": 1,
+              "explanation": "How long تسأل عن مدة زمنية.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q008",
+              "question": "___ is your journey to school?",
+              "choices": [
+                "How often",
+                "How much",
+                "How long",
+                "How many"
+              ],
+              "correctIndex": 2,
+              "explanation": "How long تسأل عن مدة زمنية.",
+              "difficulty": "easy",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q009",
+              "question": "Yesterday, Tang ___ (wake) up at eight.",
+              "choices": [
+                "wakes",
+                "wake",
+                "waking",
+                "woke"
+              ],
+              "correctIndex": 3,
+              "explanation": "الماضي من wake هو woke.",
+              "difficulty": "medium",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q010",
+              "question": "Last Sunday, he ___ (eat) pancakes.",
+              "choices": [
+                "ate",
+                "eat",
+                "eating",
+                "eats"
+              ],
+              "correctIndex": 0,
+              "explanation": "الماضي من eat هو ate.",
+              "difficulty": "medium",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q011",
+              "question": "They ___ (see) a butterfly in the park.",
+              "choices": [
+                "sees",
+                "saw",
+                "seeing",
+                "see"
+              ],
+              "correctIndex": 1,
+              "explanation": "الماضي من see هو saw.",
+              "difficulty": "medium",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q012",
+              "question": "He ___ (go) to bed at eight.",
+              "choices": [
+                "going",
+                "go",
+                "went",
+                "goes"
+              ],
+              "correctIndex": 2,
+              "explanation": "الماضي من go هو went.",
+              "difficulty": "medium",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q013",
+              "question": "Mount Everest is the ___ mountain in the world.",
+              "choices": [
+                "taller",
+                "more tall",
+                "tall",
+                "tallest"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع the نستخدم صيغة التفضيل tallest.",
+              "difficulty": "medium",
+              "skill": "قواعد المراجعة"
+            },
+            {
+              "id": "g5-eng-s1-u0-l2-q014",
+              "question": "This is the ___ book in the library.",
+              "choices": [
+                "best",
+                "better",
+                "more good",
+                "good"
+              ],
+              "correctIndex": 0,
+              "explanation": "صيغة التفضيل من good هي best.",
+              "difficulty": "medium",
+              "skill": "قواعد المراجعة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 1: Personal Interests (اهتمامات شخصية)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Describing Interests (مفردات: وصف الاهتمامات)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u1-l1-q001",
+              "question": "What does \"amazing\" mean?",
+              "choices": [
+                "مثير للاهتمام",
+                "مدهش",
+                "ودود",
+                "صاخب / مزعج"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة amazing تعني «مدهش».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q002",
+              "question": "What does \"enormous\" mean?",
+              "choices": [
+                "جميل / محبب",
+                "مشهور / محبوب",
+                "ضخم جدًا",
+                "مضحك"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة enormous تعني «ضخم جدًا».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q003",
+              "question": "What does \"excellent\" mean?",
+              "choices": [
+                "محظوظ",
+                "خاص / مميز",
+                "مهم",
+                "ممتاز"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة excellent تعني «ممتاز».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q004",
+              "question": "True or false: \"tidy\" means «مضحك».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، tidy تعني «مرتب / منظم» وليس «مضحك».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q005",
+              "question": "What does \"friendly\" mean?",
+              "choices": [
+                "ودود",
+                "رائع",
+                "صاخب / مزعج",
+                "مثير للاهتمام"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة friendly تعني «ودود».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q006",
+              "question": "Which word means «مضحك»?",
+              "choices": [
+                "popular",
+                "funny",
+                "lovely",
+                "tidy"
+              ],
+              "correctIndex": 1,
+              "explanation": "«مضحك» بالإنجليزية هي funny.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q007",
+              "question": "Which word means «مهم»?",
+              "choices": [
+                "lucky",
+                "special",
+                "important",
+                "amazing"
+              ],
+              "correctIndex": 2,
+              "explanation": "«مهم» بالإنجليزية هي important.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q008",
+              "question": "Which word means «مثير للاهتمام»?",
+              "choices": [
+                "wonderful",
+                "enormous",
+                "noisy",
+                "interesting"
+              ],
+              "correctIndex": 3,
+              "explanation": "«مثير للاهتمام» بالإنجليزية هي interesting.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q009",
+              "question": "Which word means «جميل / محبب»?",
+              "choices": [
+                "lovely",
+                "popular",
+                "excellent",
+                "tidy"
+              ],
+              "correctIndex": 0,
+              "explanation": "«جميل / محبب» بالإنجليزية هي lovely.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q010",
+              "question": "You are ___ to win the prize.",
+              "choices": [
+                "popular",
+                "lucky",
+                "excellent",
+                "tidy"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي lucky وتعني «محظوظ».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q011",
+              "question": "The classroom was ___ during the game.",
+              "choices": [
+                "friendly",
+                "amazing",
+                "noisy",
+                "special"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي noisy وتعني «صاخب / مزعج».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q012",
+              "question": "Football is a ___ sport at our school.",
+              "choices": [
+                "funny",
+                "enormous",
+                "wonderful",
+                "popular"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي popular وتعني «مشهور / محبوب».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q013",
+              "question": "Today is a ___ day for our family.",
+              "choices": [
+                "special",
+                "excellent",
+                "important",
+                "tidy"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي special وتعني «خاص / مميز».",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l1-q014",
+              "question": "We had a ___ time at the park.",
+              "choices": [
+                "interesting",
+                "wonderful",
+                "amazing",
+                "friendly"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي wonderful وتعني «رائع».",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Simple Present vs. Simple Past (قواعد: المضارع البسيط والماضي البسيط)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u1-l2-q001",
+              "question": "I ___ to the youth center nearly every day.",
+              "choices": [
+                "went",
+                "gos",
+                "go",
+                "going"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع every day نستخدم المضارع البسيط go.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q002",
+              "question": "I ___ football nearly every day.",
+              "choices": [
+                "played",
+                "plays",
+                "playing",
+                "play"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع every day نستخدم المضارع البسيط play.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q003",
+              "question": "I ___ my cousins nearly every day.",
+              "choices": [
+                "visit",
+                "visited",
+                "visits",
+                "visiting"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع every day نستخدم المضارع البسيط visit.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q004",
+              "question": "True or false: We use the Simple Past with \"yesterday\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، yesterday تدل على الماضي البسيط.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q005",
+              "question": "I ___ a film nearly every day.",
+              "choices": [
+                "watching",
+                "watch",
+                "watched",
+                "watchs"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع every day نستخدم المضارع البسيط watch.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q006",
+              "question": "Yesterday, I ___ a film.",
+              "choices": [
+                "watchs",
+                "watch",
+                "watched",
+                "watching"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع Yesterday نستخدم الماضي البسيط watched.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q007",
+              "question": "Yesterday, I ___ pictures.",
+              "choices": [
+                "drawing",
+                "draw",
+                "draws",
+                "drew"
+              ],
+              "correctIndex": 3,
+              "explanation": "مع Yesterday نستخدم الماضي البسيط drew.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q008",
+              "question": "Yesterday, I ___ stories.",
+              "choices": [
+                "wrote",
+                "writes",
+                "write",
+                "writeing"
+              ],
+              "correctIndex": 0,
+              "explanation": "مع Yesterday نستخدم الماضي البسيط wrote.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q009",
+              "question": "Yesterday, I ___ in the pool.",
+              "choices": [
+                "swim",
+                "swam",
+                "swiming",
+                "swims"
+              ],
+              "correctIndex": 1,
+              "explanation": "مع Yesterday نستخدم الماضي البسيط swam.",
+              "difficulty": "easy",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q010",
+              "question": "She ___ to school by bus every day.",
+              "choices": [
+                "going",
+                "go",
+                "goes",
+                "went"
+              ],
+              "correctIndex": 2,
+              "explanation": "مع she في المضارع نضيف es: goes.",
+              "difficulty": "medium",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q011",
+              "question": "Yesterday, she ___ to school by bus.",
+              "choices": [
+                "going",
+                "goes",
+                "go",
+                "went"
+              ],
+              "correctIndex": 3,
+              "explanation": "Yesterday تدل على الماضي: went.",
+              "difficulty": "medium",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q012",
+              "question": "Choose the correct sentence about yesterday at the fair.",
+              "choices": [
+                "Yesterday, I didn't go to the fair.",
+                "Yesterday, I not go to the fair.",
+                "Yesterday, I don't go to the fair.",
+                "Yesterday, I didn't went to the fair."
+              ],
+              "correctIndex": 0,
+              "explanation": "في نفي الماضي: didn't + الفعل الأساسي go.",
+              "difficulty": "hard",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q013",
+              "question": "Choose the correct sentence about tennis on Fridays.",
+              "choices": [
+                "He play tennis on Fridays.",
+                "He plays tennis on Fridays.",
+                "He played tennis on Fridays every week.",
+                "He playing tennis on Fridays."
+              ],
+              "correctIndex": 1,
+              "explanation": "عادة متكررة مع he: plays.",
+              "difficulty": "hard",
+              "skill": "المضارع والماضي البسيط"
+            },
+            {
+              "id": "g5-eng-s1-u1-l2-q014",
+              "question": "Did you ___ the fair last week?",
+              "choices": [
+                "visiting",
+                "visited",
+                "visit",
+                "visits"
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد Did يأتي الفعل الأساسي visit.",
+              "difficulty": "medium",
+              "skill": "المضارع والماضي البسيط"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: Making a New Friend (القصة والاستماع: تكوين صديق جديد)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u1-l3-q001",
+              "question": "Read: \"Sara makes origami animals at the youth center on Saturdays with her cousin because she loves folding paper.\" Who is the sentence about?",
+              "choices": [
+                "Layla",
+                "Adam",
+                "Omar",
+                "Sara"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة تتحدث عن Sara.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q002",
+              "question": "Read: \"Omar draws comic books in the school library after class with his best friend because he enjoys funny stories.\" What does Omar do?",
+              "choices": [
+                "Draws comic books",
+                "Plays the guitar",
+                "Collects unusual stones",
+                "Writes short stories"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يقول إن Omar يقوم بـ: draws comic books.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q003",
+              "question": "Read: \"Layla plays the guitar at the fair on Fridays with her sister because music makes her happy.\" Where does this happen?",
+              "choices": [
+                "At the youth center",
+                "At the fair",
+                "In her tidy room",
+                "Near the river"
+              ],
+              "correctIndex": 1,
+              "explanation": "المكان في النص هو: at the fair.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q004",
+              "question": "True or false: Sara makes origami animals at the youth center.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، النص يقول إن Sara makes origami animals at the youth center.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q005",
+              "question": "Read: \"Adam collects unusual stones near the river every weekend with his grandfather because each stone has a different shape.\" When does this happen?",
+              "choices": [
+                "In the evening",
+                "On Saturdays",
+                "Every weekend",
+                "After class"
+              ],
+              "correctIndex": 2,
+              "explanation": "الوقت في النص هو: every weekend.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q006",
+              "question": "Read: \"Noura writes short stories in her tidy room in the evening with her cat because she wants to be a writer.\" Who is with Noura?",
+              "choices": [
+                "Her sister",
+                "Her cousin",
+                "His best friend",
+                "Her cat"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أن مع Noura: her cat.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q007",
+              "question": "Read: \"Sara makes origami animals at the youth center on Saturdays with her cousin because she loves folding paper.\" Where does this happen?",
+              "choices": [
+                "At the youth center",
+                "Near the river",
+                "At the fair",
+                "In the school library"
+              ],
+              "correctIndex": 0,
+              "explanation": "المكان في النص هو: at the youth center.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q008",
+              "question": "Read: \"Omar draws comic books in the school library after class with his best friend because he enjoys funny stories.\" When does this happen?",
+              "choices": [
+                "Every weekend",
+                "After class",
+                "On Fridays",
+                "In the evening"
+              ],
+              "correctIndex": 1,
+              "explanation": "الوقت في النص هو: after class.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q009",
+              "question": "Read: \"Layla plays the guitar at the fair on Fridays with her sister because music makes her happy.\" Who is with Layla?",
+              "choices": [
+                "His grandfather",
+                "Her cat",
+                "Her sister",
+                "Her cousin"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر أن مع Layla: her sister.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q010",
+              "question": "Read: \"Adam collects unusual stones near the river every weekend with his grandfather because each stone has a different shape.\" Why does Adam do this?",
+              "choices": [
+                "Because he enjoys funny stories",
+                "Because she wants to be a writer",
+                "Because she loves folding paper",
+                "Because each stone has a different shape"
+              ],
+              "correctIndex": 3,
+              "explanation": "السبب في النص: each stone has a different shape.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q011",
+              "question": "Read: \"Noura writes short stories in her tidy room in the evening with her cat because she wants to be a writer.\" Who is the sentence about?",
+              "choices": [
+                "Noura",
+                "Sara",
+                "Layla",
+                "Omar"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة تتحدث عن Noura.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q012",
+              "question": "Read: \"Sara makes origami animals at the youth center on Saturdays with her cousin because she loves folding paper.\" Who is with Sara?",
+              "choices": [
+                "Her sister",
+                "Her cousin",
+                "His grandfather",
+                "His best friend"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن مع Sara: her cousin.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q013",
+              "question": "Read: \"Omar draws comic books in the school library after class with his best friend because he enjoys funny stories.\" Why does Omar do this?",
+              "choices": [
+                "Because she wants to be a writer",
+                "Because music makes her happy",
+                "Because he enjoys funny stories",
+                "Because each stone has a different shape"
+              ],
+              "correctIndex": 2,
+              "explanation": "السبب في النص: he enjoys funny stories.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u1-l3-q014",
+              "question": "Read: \"Layla plays the guitar at the fair on Fridays with her sister because music makes her happy.\" Who is the sentence about?",
+              "choices": [
+                "Adam",
+                "Sara",
+                "Noura",
+                "Layla"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة تتحدث عن Layla.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Feelings and Opposites (مفردات: المشاعر والأضداد)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u1-l4-q001",
+              "question": "What does \"enjoy\" mean?",
+              "choices": [
+                "يستمتع بـ",
+                "فوضوي / غير مرتب",
+                "غير عادي / غريب",
+                "غير لطيف"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة enjoy تعني «يستمتع بـ».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q002",
+              "question": "What does \"excited\" mean?",
+              "choices": [
+                "وقح / غير مهذب",
+                "متحمس",
+                "مخيف",
+                "غير محظوظ / سيئ الحظ"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة excited تعني «متحمس».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q003",
+              "question": "What does \"horrible\" mean?",
+              "choices": [
+                "غير مرتب",
+                "غير ودود",
+                "فظيع / سيئ جدًا",
+                "حزين"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة horrible تعني «فظيع / سيئ جدًا».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q004",
+              "question": "True or false: \"clean\" means «نظيف».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، clean تعني «نظيف».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q005",
+              "question": "What does \"messy\" mean?",
+              "choices": [
+                "عالي الصوت",
+                "غير لطيف",
+                "غير عادي / غريب",
+                "فوضوي / غير مرتب"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة messy تعني «فوضوي / غير مرتب».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q006",
+              "question": "Which word means «وقح / غير مهذب»?",
+              "choices": [
+                "rude",
+                "clean",
+                "unlucky",
+                "scary"
+              ],
+              "correctIndex": 0,
+              "explanation": "«وقح / غير مهذب» بالإنجليزية هي rude.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q007",
+              "question": "Which word means «غير ودود»?",
+              "choices": [
+                "sad",
+                "unfriendly",
+                "untidy",
+                "enjoy"
+              ],
+              "correctIndex": 1,
+              "explanation": "«غير ودود» بالإنجليزية هي unfriendly.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q008",
+              "question": "Which word means «غير لطيف»?",
+              "choices": [
+                "loud",
+                "unusual",
+                "unkind",
+                "excited"
+              ],
+              "correctIndex": 2,
+              "explanation": "«غير لطيف» بالإنجليزية هي unkind.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q009",
+              "question": "Which word means «غير محظوظ / سيئ الحظ»?",
+              "choices": [
+                "clean",
+                "scary",
+                "horrible",
+                "unlucky"
+              ],
+              "correctIndex": 3,
+              "explanation": "«غير محظوظ / سيئ الحظ» بالإنجليزية هي unlucky.",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q010",
+              "question": "True or false: \"horrible\" means «غير محظوظ / سيئ الحظ».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، horrible تعني «فظيع / سيئ جدًا» وليس «غير محظوظ / سيئ الحظ».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q011",
+              "question": "Her bag is ___; she cannot find her pen.",
+              "choices": [
+                "untidy",
+                "scary",
+                "horrible",
+                "clean"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي untidy وتعني «غير مرتب».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q012",
+              "question": "It is ___ to see snow in our city.",
+              "choices": [
+                "messy",
+                "unusual",
+                "enjoy",
+                "sad"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي unusual وتعني «غير عادي / غريب».",
+              "difficulty": "medium",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q013",
+              "question": "The dark cave looked ___.",
+              "choices": [
+                "excited",
+                "loud",
+                "scary",
+                "rude"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي scary وتعني «مخيف».",
+              "difficulty": "easy",
+              "skill": "مفردات الوصف"
+            },
+            {
+              "id": "g5-eng-s1-u1-l4-q014",
+              "question": "She felt ___ when her friend moved away.",
+              "choices": [
+                "unfriendly",
+                "horrible",
+                "clean",
+                "sad"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي sad وتعني «حزين».",
+              "difficulty": "hard",
+              "skill": "مفردات الوصف"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: State Verbs vs. Action Verbs (قواعد: أفعال الحالة وأفعال الحركة)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u1-l5-q001",
+              "question": "I ___ the answer. (a feeling or state, not an action now)",
+              "choices": [
+                "know",
+                "knowing",
+                "am knowing",
+                "knows"
+              ],
+              "correctIndex": 0,
+              "explanation": "know فعل حالة، فنستخدم المضارع البسيط لا المستمر.",
+              "difficulty": "hard",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q002",
+              "question": "I ___ origami. (a feeling or state, not an action now)",
+              "choices": [
+                "loves",
+                "love",
+                "loveing",
+                "am loveing"
+              ],
+              "correctIndex": 1,
+              "explanation": "love فعل حالة، فنستخدم المضارع البسيط لا المستمر.",
+              "difficulty": "medium",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q003",
+              "question": "I ___ a new comic book. (a feeling or state, not an action now)",
+              "choices": [
+                "wanting",
+                "am wanting",
+                "want",
+                "wants"
+              ],
+              "correctIndex": 2,
+              "explanation": "want فعل حالة، فنستخدم المضارع البسيط لا المستمر.",
+              "difficulty": "medium",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q004",
+              "question": "True or false: \"Know\" is an action verb.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، know فعل حالة لا فعل حركة.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q005",
+              "question": "I ___ your story. (a feeling or state, not an action now)",
+              "choices": [
+                "believes",
+                "believeing",
+                "am believeing",
+                "believe"
+              ],
+              "correctIndex": 3,
+              "explanation": "believe فعل حالة، فنستخدم المضارع البسيط لا المستمر.",
+              "difficulty": "medium",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q006",
+              "question": "Look! My cousin is ___ football right now.",
+              "choices": [
+                "playing",
+                "play",
+                "played",
+                "plays"
+              ],
+              "correctIndex": 0,
+              "explanation": "right now تدل على حدث يحدث الآن: is playing.",
+              "difficulty": "easy",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q007",
+              "question": "Look! My cousin is ___ a picture right now.",
+              "choices": [
+                "drawed",
+                "drawing",
+                "draws",
+                "draw"
+              ],
+              "correctIndex": 1,
+              "explanation": "right now تدل على حدث يحدث الآن: is drawing.",
+              "difficulty": "easy",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q008",
+              "question": "Look! My cousin is ___ in the park right now.",
+              "choices": [
+                "runed",
+                "runs",
+                "running",
+                "run"
+              ],
+              "correctIndex": 2,
+              "explanation": "right now تدل على حدث يحدث الآن: is running.",
+              "difficulty": "easy",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q009",
+              "question": "Look! My cousin is ___ a story right now.",
+              "choices": [
+                "read",
+                "readed",
+                "reads",
+                "reading"
+              ],
+              "correctIndex": 3,
+              "explanation": "right now تدل على حدث يحدث الآن: is reading.",
+              "difficulty": "easy",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q010",
+              "question": "Which verb is a state verb?",
+              "choices": [
+                "believe",
+                "jump",
+                "draw",
+                "run"
+              ],
+              "correctIndex": 0,
+              "explanation": "believe يعبر عن اعتقاد، وهو فعل حالة.",
+              "difficulty": "medium",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q011",
+              "question": "Which verb is an action verb?",
+              "choices": [
+                "love",
+                "climb",
+                "know",
+                "want"
+              ],
+              "correctIndex": 1,
+              "explanation": "climb فعل حركة يمكن رؤيته.",
+              "difficulty": "easy",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q012",
+              "question": "Choose the correct sentence about wanting to go to the fair.",
+              "choices": [
+                "I wanting to go to the fair again.",
+                "I wants to go to the fair again.",
+                "I want to go to the fair again.",
+                "I am wanting to go to the fair again."
+              ],
+              "correctIndex": 2,
+              "explanation": "want فعل حالة في المضارع البسيط.",
+              "difficulty": "hard",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q013",
+              "question": "Choose the correct sentence about playing right now.",
+              "choices": [
+                "She playing at the fair right now.",
+                "She plays at the fair right now every day.",
+                "She is play at the fair right now.",
+                "She is playing at the fair right now."
+              ],
+              "correctIndex": 3,
+              "explanation": "حدث الآن: is + playing.",
+              "difficulty": "hard",
+              "skill": "أفعال الحالة والحركة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l5-q014",
+              "question": "He ___ the answer, so he is quiet.",
+              "choices": [
+                "knows",
+                "knowing",
+                "know",
+                "is knowing"
+              ],
+              "correctIndex": 0,
+              "explanation": "know فعل حالة، ومع he نضيف s: knows.",
+              "difficulty": "medium",
+              "skill": "أفعال الحالة والحركة"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: An E-mail About a Special Interest (القراءة والكتابة: إيميل عن اهتمام خاص)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u1-l6-q001",
+              "question": "Read: \"Huda writes an e-mail about yarn bombing at home on Sunday with her pen friend because she wants to share her special interest.\" Who is the sentence about?",
+              "choices": [
+                "Khalid",
+                "Huda",
+                "Maha",
+                "Youssef"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة تتحدث عن Huda.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q002",
+              "question": "Read: \"Khalid makes a community-interests poster at school this week with his classmates because they want to show unusual hobbies.\" What does Khalid do?",
+              "choices": [
+                "Practices origami cranes",
+                "Reads about interests around the world",
+                "Makes a community-interests poster",
+                "Takes photos of colorful doors"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إن Khalid يقوم بـ: makes a community-interests poster.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q003",
+              "question": "Read: \"Maha reads about interests around the world in the library every Monday with her teacher because she is curious about other countries.\" Where does this happen?",
+              "choices": [
+                "At the youth center",
+                "At home",
+                "In the old town",
+                "In the library"
+              ],
+              "correctIndex": 3,
+              "explanation": "المكان في النص هو: in the library.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q004",
+              "question": "True or false: Khalid makes a community-interests poster at the youth center.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، المكان الصحيح هو at school لا at the youth center.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q005",
+              "question": "Read: \"Youssef practices origami cranes at the youth center after school with a new friend because he wants to make a gift.\" When does this happen?",
+              "choices": [
+                "After school",
+                "On Sunday",
+                "On holidays",
+                "This week"
+              ],
+              "correctIndex": 0,
+              "explanation": "الوقت في النص هو: after school.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q006",
+              "question": "Read: \"Reem takes photos of colorful doors in the old town on holidays with her mother because she loves bright colors.\" Who is with Reem?",
+              "choices": [
+                "Her pen friend",
+                "Her mother",
+                "Her teacher",
+                "His classmates"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن مع Reem: her mother.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q007",
+              "question": "Read: \"Huda writes an e-mail about yarn bombing at home on Sunday with her pen friend because she wants to share her special interest.\" Where does this happen?",
+              "choices": [
+                "At the youth center",
+                "In the library",
+                "At home",
+                "At school"
+              ],
+              "correctIndex": 2,
+              "explanation": "المكان في النص هو: at home.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q008",
+              "question": "Read: \"Khalid makes a community-interests poster at school this week with his classmates because they want to show unusual hobbies.\" When does this happen?",
+              "choices": [
+                "Every Monday",
+                "On holidays",
+                "After school",
+                "This week"
+              ],
+              "correctIndex": 3,
+              "explanation": "الوقت في النص هو: this week.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q009",
+              "question": "Read: \"Maha reads about interests around the world in the library every Monday with her teacher because she is curious about other countries.\" Who is with Maha?",
+              "choices": [
+                "Her teacher",
+                "A new friend",
+                "Her mother",
+                "Her pen friend"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر أن مع Maha: her teacher.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q010",
+              "question": "Read: \"Youssef practices origami cranes at the youth center after school with a new friend because he wants to make a gift.\" Why does Youssef do this?",
+              "choices": [
+                "Because they want to show unusual hobbies",
+                "Because he wants to make a gift",
+                "Because she wants to share her special interest",
+                "Because she loves bright colors"
+              ],
+              "correctIndex": 1,
+              "explanation": "السبب في النص: he wants to make a gift.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q011",
+              "question": "Add the prefix un- to \"kind\". What do you get?",
+              "choices": [
+                "kindun",
+                "unkindly yesterday",
+                "unkind",
+                "unkinds"
+              ],
+              "correctIndex": 2,
+              "explanation": "البادئة un- تعني النفي: unkind أي غير لطيف.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q012",
+              "question": "Which word means the opposite of \"tidy\"?",
+              "choices": [
+                "tidier",
+                "tidily",
+                "tidy",
+                "untidy"
+              ],
+              "correctIndex": 3,
+              "explanation": "untidy عكس tidy وتعني غير مرتب.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q013",
+              "question": "Which word is the opposite of \"friendly\"?",
+              "choices": [
+                "unfriendly",
+                "friendship",
+                "friend",
+                "friendly"
+              ],
+              "correctIndex": 0,
+              "explanation": "unfriendly تعني غير ودود.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u1-l6-q014",
+              "question": "In an e-mail about a special interest, a good opening is:",
+              "choices": [
+                "How much is it?",
+                "Dear friend, I want to tell you about my hobby.",
+                "The end.",
+                "Yesterday I went."
+              ],
+              "correctIndex": 1,
+              "explanation": "نبدأ الإيميل بتحية وذكر الموضوع.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: House Designs (تصاميم المنازل)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Parts of a House (مفردات: أجزاء المنزل)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u2-l1-q001",
+              "question": "What does \"architect\" mean?",
+              "choices": [
+                "مدخل",
+                "قياسات",
+                "مهندس معماري",
+                "مفتاح"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة architect تعني «مهندس معماري».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q002",
+              "question": "What does \"basement\" mean?",
+              "choices": [
+                "تخطيط / توزيع الغرف",
+                "ثلاجة",
+                "فرن",
+                "قبو / بدروم"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة basement تعني «قبو / بدروم».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q003",
+              "question": "What does \"design\" mean?",
+              "choices": [
+                "تصميم / يصمم",
+                "بوابة",
+                "هاتف",
+                "مواد / خامات"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة design تعني «تصميم / يصمم».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q004",
+              "question": "True or false: \"Wi-Fi\" means «شبكة لاسلكية / واي فاي».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، Wi-Fi تعني «شبكة لاسلكية / واي فاي».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q005",
+              "question": "What does \"entrance\" mean?",
+              "choices": [
+                "قياسات",
+                "مدخل",
+                "شاشة",
+                "مفتاح"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة entrance تعني «مدخل».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q006",
+              "question": "Which word means «ثلاجة»?",
+              "choices": [
+                "layout",
+                "oven",
+                "fridge",
+                "Wi-Fi"
+              ],
+              "correctIndex": 2,
+              "explanation": "«ثلاجة» بالإنجليزية هي fridge.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q007",
+              "question": "Which word means «بوابة»?",
+              "choices": [
+                "phone",
+                "materials",
+                "architect",
+                "gate"
+              ],
+              "correctIndex": 3,
+              "explanation": "«بوابة» بالإنجليزية هي gate.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q008",
+              "question": "Which word means «مفتاح»?",
+              "choices": [
+                "key",
+                "screen",
+                "measurements",
+                "basement"
+              ],
+              "correctIndex": 0,
+              "explanation": "«مفتاح» بالإنجليزية هي key.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q009",
+              "question": "Which word means «تخطيط / توزيع الغرف»?",
+              "choices": [
+                "design",
+                "layout",
+                "Wi-Fi",
+                "oven"
+              ],
+              "correctIndex": 1,
+              "explanation": "«تخطيط / توزيع الغرف» بالإنجليزية هي layout.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q010",
+              "question": "Wood and glass are building ___.",
+              "choices": [
+                "Wi-Fi",
+                "design",
+                "materials",
+                "oven"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي materials وتعني «مواد / خامات».",
+              "difficulty": "medium",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q011",
+              "question": "Take the ___ of the room before buying a carpet.",
+              "choices": [
+                "architect",
+                "entrance",
+                "phone",
+                "measurements"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي measurements وتعني «قياسات».",
+              "difficulty": "medium",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q012",
+              "question": "Bake the bread in a hot ___.",
+              "choices": [
+                "oven",
+                "fridge",
+                "screen",
+                "basement"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي oven وتعني «فرن».",
+              "difficulty": "medium",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q013",
+              "question": "Answer the ___; it is ringing.",
+              "choices": [
+                "Wi-Fi",
+                "phone",
+                "design",
+                "gate"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي phone وتعني «هاتف».",
+              "difficulty": "hard",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l1-q014",
+              "question": "The TV ___ is very big and clear.",
+              "choices": [
+                "key",
+                "architect",
+                "screen",
+                "entrance"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي screen وتعني «شاشة».",
+              "difficulty": "hard",
+              "skill": "مفردات المنزل"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Future Plans with Will (قواعد: خطط المستقبل بـ will)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u2-l2-q001",
+              "question": "I ___ for the key tomorrow.",
+              "choices": [
+                "will to look",
+                "won't to look",
+                "will looks",
+                "will look"
+              ],
+              "correctIndex": 3,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: will look.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q002",
+              "question": "We ___ here again next year.",
+              "choices": [
+                "won't come",
+                "will come not",
+                "willn't come",
+                "won't to come"
+              ],
+              "correctIndex": 0,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: won't come.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q003",
+              "question": "She ___ us design the house.",
+              "choices": [
+                "won't to help",
+                "will help",
+                "will to help",
+                "wills help"
+              ],
+              "correctIndex": 1,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: will help.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q004",
+              "question": "True or false: \"Won't\" is the negative of \"will\".",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، won't هي نفي will.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q005",
+              "question": "They ___ a new gate next week.",
+              "choices": [
+                "wills build",
+                "will to build",
+                "will build",
+                "won't to build"
+              ],
+              "correctIndex": 2,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: will build.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q006",
+              "question": "He ___ late; he promised.",
+              "choices": [
+                "won't to be",
+                "will be not",
+                "willn't be",
+                "won't be"
+              ],
+              "correctIndex": 3,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: won't be.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q007",
+              "question": "I ___ the screen for you.",
+              "choices": [
+                "will fix",
+                "will to fix",
+                "won't to fix",
+                "wills fix"
+              ],
+              "correctIndex": 0,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: will fix.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q008",
+              "question": "We ___ to the new house in June.",
+              "choices": [
+                "will to move",
+                "will move",
+                "won't to move",
+                "wills move"
+              ],
+              "correctIndex": 1,
+              "explanation": "المستقبل بـ will/won't + الفعل الأساسي: will move.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q009",
+              "question": "Choose the correct sentence about helping with the cushion.",
+              "choices": [
+                "I will helps you carry the cushion.",
+                "I will to help you carry the cushion.",
+                "I will help you carry the cushion.",
+                "I helps will you carry the cushion."
+              ],
+              "correctIndex": 2,
+              "explanation": "بعد will يأتي الفعل الأساسي help.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q010",
+              "question": "Choose the correct sentence about not coming again.",
+              "choices": [
+                "We willn't come here again.",
+                "We won't to come here again.",
+                "We won't comes here again.",
+                "We won't come here again."
+              ],
+              "correctIndex": 3,
+              "explanation": "النفي won't + الفعل الأساسي come.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q011",
+              "question": "___ you open the gate, please?",
+              "choices": [
+                "Will",
+                "Will to",
+                "Are will",
+                "Wills"
+              ],
+              "correctIndex": 0,
+              "explanation": "سؤال بـ Will + الفاعل + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q012",
+              "question": "Tomorrow, the architect ___ the measurements.",
+              "choices": [
+                "will taking",
+                "will take",
+                "takes yesterday",
+                "will takes"
+              ],
+              "correctIndex": 1,
+              "explanation": "tomorrow تدل على المستقبل: will take.",
+              "difficulty": "easy",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q013",
+              "question": "It is heavy. I ___ you.",
+              "choices": [
+                "helps",
+                "help yesterday",
+                "will help",
+                "am help"
+              ],
+              "correctIndex": 2,
+              "explanation": "قرار سريع للمساعدة نستخدم will help.",
+              "difficulty": "hard",
+              "skill": "المستقبل بـ will"
+            },
+            {
+              "id": "g5-eng-s1-u2-l2-q014",
+              "question": "They ___ empty boxes in the basement next week.",
+              "choices": [
+                "won't puts",
+                "won't to put",
+                "willn't put",
+                "won't put"
+              ],
+              "correctIndex": 3,
+              "explanation": "won't + الفعل الأساسي put.",
+              "difficulty": "medium",
+              "skill": "المستقبل بـ will"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: Moving House (القصة والاستماع: الانتقال إلى منزل جديد)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u2-l3-q001",
+              "question": "Read: \"Fahad moves to a new house near the school this month with his family because the old house is too small.\" Who is the sentence about?",
+              "choices": [
+                "Fahad",
+                "Aisha",
+                "Dana",
+                "Sami"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة تتحدث عن Fahad.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q002",
+              "question": "Read: \"Dana designs a house for her cat in the garden on weekends with her brother because the cat needs a warm corner.\" What does Dana do?",
+              "choices": [
+                "Looks for the basement key",
+                "Designs a house for her cat",
+                "Builds a model house",
+                "Paints her bedroom wall"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يقول إن Dana يقوم بـ: designs a house for her cat.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q003",
+              "question": "Read: \"Sami looks for the basement key in the entrance hall in the morning with his father because he wants his old bike.\" Where does this happen?",
+              "choices": [
+                "At home",
+                "Near the school",
+                "In the entrance hall",
+                "In the classroom"
+              ],
+              "correctIndex": 2,
+              "explanation": "المكان في النص هو: in the entrance hall.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q004",
+              "question": "True or false: Fahad moves to a new house in the entrance hall.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، المكان الصحيح هو near the school لا in the entrance hall.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q005",
+              "question": "Read: \"Aisha paints her bedroom wall at home during the holiday with her sister because she loves light blue.\" When does this happen?",
+              "choices": [
+                "On weekends",
+                "This month",
+                "On Thursdays",
+                "During the holiday"
+              ],
+              "correctIndex": 3,
+              "explanation": "الوقت في النص هو: during the holiday.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q006",
+              "question": "Read: \"Tariq builds a model house in the classroom on Thursdays with his team because they are learning about materials.\" Who is with Tariq?",
+              "choices": [
+                "His team",
+                "His father",
+                "Her brother",
+                "His family"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر أن مع Tariq: his team.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q007",
+              "question": "Read: \"Fahad moves to a new house near the school this month with his family because the old house is too small.\" Where does this happen?",
+              "choices": [
+                "In the garden",
+                "Near the school",
+                "At home",
+                "In the entrance hall"
+              ],
+              "correctIndex": 1,
+              "explanation": "المكان في النص هو: near the school.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q008",
+              "question": "Read: \"Dana designs a house for her cat in the garden on weekends with her brother because the cat needs a warm corner.\" When does this happen?",
+              "choices": [
+                "On Thursdays",
+                "During the holiday",
+                "On weekends",
+                "In the morning"
+              ],
+              "correctIndex": 2,
+              "explanation": "الوقت في النص هو: on weekends.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q009",
+              "question": "Read: \"Sami looks for the basement key in the entrance hall in the morning with his father because he wants his old bike.\" Who is with Sami?",
+              "choices": [
+                "Her sister",
+                "His family",
+                "His team",
+                "His father"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أن مع Sami: his father.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q010",
+              "question": "True or false: Aisha paints her bedroom wall at home.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، النص يقول إن Aisha paints her bedroom wall at home.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q011",
+              "question": "Read: \"Aisha paints her bedroom wall at home during the holiday with her sister because she loves light blue.\" Why does Aisha do this?",
+              "choices": [
+                "Because she loves light blue",
+                "Because the cat needs a warm corner",
+                "Because they are learning about materials",
+                "Because the old house is too small"
+              ],
+              "correctIndex": 0,
+              "explanation": "السبب في النص: she loves light blue.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q012",
+              "question": "Read: \"Tariq builds a model house in the classroom on Thursdays with his team because they are learning about materials.\" Who is the sentence about?",
+              "choices": [
+                "Sami",
+                "Tariq",
+                "Dana",
+                "Fahad"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة تتحدث عن Tariq.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q013",
+              "question": "Read: \"Fahad moves to a new house near the school this month with his family because the old house is too small.\" Who is with Fahad?",
+              "choices": [
+                "Her sister",
+                "His father",
+                "His family",
+                "Her brother"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر أن مع Fahad: his family.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u2-l3-q014",
+              "question": "Read: \"Dana designs a house for her cat in the garden on weekends with her brother because the cat needs a warm corner.\" Why does Dana do this?",
+              "choices": [
+                "Because they are learning about materials",
+                "Because he wants his old bike",
+                "Because she loves light blue",
+                "Because the cat needs a warm corner"
+              ],
+              "correctIndex": 3,
+              "explanation": "السبب في النص: the cat needs a warm corner.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Around the House (مفردات: حول المنزل)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u2-l4-q001",
+              "question": "What does \"actually\" mean?",
+              "choices": [
+                "في الحقيقة / فعلًا",
+                "بدلًا من ذلك",
+                "آخر / غير ذلك",
+                "باب"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة actually تعني «في الحقيقة / فعلًا».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q002",
+              "question": "What does \"corner\" mean?",
+              "choices": [
+                "لاحقًا",
+                "ركن / زاوية",
+                "أرضية / طابق",
+                "فارغ"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة corner تعني «ركن / زاوية».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q003",
+              "question": "What does \"cushion\" mean?",
+              "choices": [
+                "أمامي / واجهة",
+                "رف",
+                "وسادة",
+                "سلالم / درج"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة cushion تعني «وسادة».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q004",
+              "question": "True or false: \"haunted\" means «فارغ».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، haunted تعني «مسكون بالأشباح» وليس «فارغ».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q005",
+              "question": "What does \"else\" mean?",
+              "choices": [
+                "بدلًا من ذلك",
+                "زحليقة",
+                "باب",
+                "آخر / غير ذلك"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة else تعني «آخر / غير ذلك».",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q006",
+              "question": "Which word means «فارغ»?",
+              "choices": [
+                "empty",
+                "later",
+                "haunted",
+                "floor"
+              ],
+              "correctIndex": 0,
+              "explanation": "«فارغ» بالإنجليزية هي empty.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q007",
+              "question": "Which word means «أمامي / واجهة»?",
+              "choices": [
+                "stairs",
+                "front",
+                "actually",
+                "shelf"
+              ],
+              "correctIndex": 1,
+              "explanation": "«أمامي / واجهة» بالإنجليزية هي front.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q008",
+              "question": "Which word means «بدلًا من ذلك»?",
+              "choices": [
+                "slide",
+                "door",
+                "instead",
+                "corner"
+              ],
+              "correctIndex": 2,
+              "explanation": "«بدلًا من ذلك» بالإنجليزية هي instead.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q009",
+              "question": "Which word means «لاحقًا»?",
+              "choices": [
+                "haunted",
+                "cushion",
+                "floor",
+                "later"
+              ],
+              "correctIndex": 3,
+              "explanation": "«لاحقًا» بالإنجليزية هي later.",
+              "difficulty": "easy",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q010",
+              "question": "Put the books on the top ___.",
+              "choices": [
+                "shelf",
+                "haunted",
+                "cushion",
+                "floor"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي shelf وتعني «رف».",
+              "difficulty": "medium",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q011",
+              "question": "Please knock on the ___ before you enter.",
+              "choices": [
+                "stairs",
+                "door",
+                "actually",
+                "else"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي door وتعني «باب».",
+              "difficulty": "medium",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q012",
+              "question": "Our flat is on the third ___.",
+              "choices": [
+                "empty",
+                "corner",
+                "floor",
+                "slide"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي floor وتعني «أرضية / طابق».",
+              "difficulty": "medium",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q013",
+              "question": "Walk up the ___ to the second floor.",
+              "choices": [
+                "haunted",
+                "cushion",
+                "front",
+                "stairs"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي stairs وتعني «سلالم / درج».",
+              "difficulty": "hard",
+              "skill": "مفردات المنزل"
+            },
+            {
+              "id": "g5-eng-s1-u2-l4-q014",
+              "question": "Children love the ___ in the playground.",
+              "choices": [
+                "slide",
+                "instead",
+                "actually",
+                "else"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي slide وتعني «زحليقة».",
+              "difficulty": "hard",
+              "skill": "مفردات المنزل"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Will vs. Be Going To (قواعد: will مقابل be going to)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u2-l5-q001",
+              "question": "I ___ at Luna's house tonight. (a plan)",
+              "choices": [
+                "am go to sleep",
+                "am going to sleep",
+                "will sleep yesterday",
+                "going sleep"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطة مرتبة مسبقًا: be going to + الفعل، أي am going to sleep.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q002",
+              "question": "We ___ our bedroom this weekend. (a plan)",
+              "choices": [
+                "will redesign yesterday",
+                "am go to redesign",
+                "are going to redesign",
+                "going redesign"
+              ],
+              "correctIndex": 2,
+              "explanation": "خطة مرتبة مسبقًا: be going to + الفعل، أي are going to redesign.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q003",
+              "question": "She ___ a new shelf tomorrow. (a plan)",
+              "choices": [
+                "will buy yesterday",
+                "am go to buy",
+                "going buy",
+                "is going to buy"
+              ],
+              "correctIndex": 3,
+              "explanation": "خطة مرتبة مسبقًا: be going to + الفعل، أي is going to buy.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q004",
+              "question": "True or false: \"Be going to\" is used for yesterday.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، be going to لخطط المستقبل لا للماضي.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q005",
+              "question": "They ___ the house next month. (a plan)",
+              "choices": [
+                "are going to paint",
+                "going paint",
+                "will paint yesterday",
+                "am go to paint"
+              ],
+              "correctIndex": 0,
+              "explanation": "خطة مرتبة مسبقًا: be going to + الفعل، أي are going to paint.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q006",
+              "question": "The phone is ringing. I ___ it.",
+              "choices": [
+                "will to answer",
+                "will answer",
+                "will answers",
+                "am going to answer yesterday"
+              ],
+              "correctIndex": 1,
+              "explanation": "قرار لحظي عند الكلام نستخدم will: will answer.",
+              "difficulty": "easy",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q007",
+              "question": "You look tired. I ___ your bag.",
+              "choices": [
+                "am going to carry yesterday",
+                "will to carry",
+                "will carry",
+                "will carrys"
+              ],
+              "correctIndex": 2,
+              "explanation": "قرار لحظي عند الكلام نستخدم will: will carry.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q008",
+              "question": "We need strawberries. I ___ a few.",
+              "choices": [
+                "will adds",
+                "am going to add yesterday",
+                "will to add",
+                "will add"
+              ],
+              "correctIndex": 3,
+              "explanation": "قرار لحظي عند الكلام نستخدم will: will add.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q009",
+              "question": "It is dark. I ___ the flashlight.",
+              "choices": [
+                "will get",
+                "am going to get yesterday",
+                "will gets",
+                "will to get"
+              ],
+              "correctIndex": 0,
+              "explanation": "قرار لحظي عند الكلام نستخدم will: will get.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q010",
+              "question": "Choose the sentence about a plan.",
+              "choices": [
+                "I'm go to sleep at Luna's house tonight.",
+                "I'm going to sleep at Luna's house tonight.",
+                "I going to sleep at Luna's house tonight.",
+                "I will sleep at Luna's house yesterday."
+              ],
+              "correctIndex": 1,
+              "explanation": "خطة الليلة: I'm going to sleep.",
+              "difficulty": "hard",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q011",
+              "question": "Choose the correct sentence about telling Dad.",
+              "choices": [
+                "I'll tells my dad you don't like fish.",
+                "I'll to tell my dad you don't like fish.",
+                "I'll tell my dad you don't like fish.",
+                "I will telling my dad you don't like fish."
+              ],
+              "correctIndex": 2,
+              "explanation": "I'll + الفعل الأساسي tell.",
+              "difficulty": "medium",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q012",
+              "question": "Look at those clouds! It ___ rain.",
+              "choices": [
+                "will rains",
+                "going rain",
+                "is go to",
+                "is going to"
+              ],
+              "correctIndex": 3,
+              "explanation": "دليل حاضر على المستقبل: is going to rain.",
+              "difficulty": "hard",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q013",
+              "question": "We ___ a party on Friday. We already bought the food.",
+              "choices": [
+                "are going to have",
+                "will has",
+                "having",
+                "are go to have"
+              ],
+              "correctIndex": 0,
+              "explanation": "خطة جاهزة: are going to have.",
+              "difficulty": "easy",
+              "skill": "will وgoing to"
+            },
+            {
+              "id": "g5-eng-s1-u2-l5-q014",
+              "question": "A few strawberries and a little cereal: which phrase is correct?",
+              "choices": [
+                "many cereal",
+                "a few strawberries",
+                "a few cereal",
+                "a little strawberries"
+              ],
+              "correctIndex": 1,
+              "explanation": "strawberries معدودة فنقول a few، وcereal غير معدودة فنقول a little.",
+              "difficulty": "hard",
+              "skill": "will وgoing to"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: Redesigning a Bedroom (القراءة والكتابة: إعادة تصميم غرفة نوم)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u2-l6-q001",
+              "question": "Read: \"Lina redesigns her bedroom at home this summer with her mother because her room is messy and small.\" Who is the sentence about?",
+              "choices": [
+                "Sara",
+                "Adam",
+                "Lina",
+                "Omar"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة تتحدث عن Lina.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q002",
+              "question": "Read: \"Omar writes an e-mail about his new room at his desk in the evening with his friend because he wants to describe the layout.\" What does Omar do?",
+              "choices": [
+                "Reads about buildings of the future",
+                "Chooses cushions for the corner",
+                "Measures the shelf",
+                "Writes an e-mail about his new room"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يقول إن Omar يقوم بـ: writes an e-mail about his new room.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q003",
+              "question": "Read: \"Sara chooses cushions for the corner at the furniture shop on Saturday with her aunt because she wants a reading corner.\" Where does this happen?",
+              "choices": [
+                "At the furniture shop",
+                "In the library",
+                "At home",
+                "In his bedroom"
+              ],
+              "correctIndex": 0,
+              "explanation": "المكان في النص هو: at the furniture shop.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q004",
+              "question": "True or false: Omar writes an e-mail about his new room at his desk.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، النص يقول إن Omar writes an e-mail about his new room at his desk.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q005",
+              "question": "Read: \"Adam measures the shelf in his bedroom after school with his father because he needs space for his books.\" When does this happen?",
+              "choices": [
+                "In the evening",
+                "After school",
+                "This summer",
+                "Every week"
+              ],
+              "correctIndex": 1,
+              "explanation": "الوقت في النص هو: after school.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q006",
+              "question": "Read: \"Noura reads about buildings of the future in the library every week with her class because she dreams of being an architect.\" Who is with Noura?",
+              "choices": [
+                "Her aunt",
+                "Her mother",
+                "Her class",
+                "His friend"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر أن مع Noura: her class.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q007",
+              "question": "Read: \"Lina redesigns her bedroom at home this summer with her mother because her room is messy and small.\" Where does this happen?",
+              "choices": [
+                "At his desk",
+                "At the furniture shop",
+                "In his bedroom",
+                "At home"
+              ],
+              "correctIndex": 3,
+              "explanation": "المكان في النص هو: at home.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q008",
+              "question": "Read: \"Omar writes an e-mail about his new room at his desk in the evening with his friend because he wants to describe the layout.\" When does this happen?",
+              "choices": [
+                "In the evening",
+                "Every week",
+                "On Saturday",
+                "After school"
+              ],
+              "correctIndex": 0,
+              "explanation": "الوقت في النص هو: in the evening.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q009",
+              "question": "Read: \"Sara chooses cushions for the corner at the furniture shop on Saturday with her aunt because she wants a reading corner.\" Who is with Sara?",
+              "choices": [
+                "Her mother",
+                "Her aunt",
+                "Her class",
+                "His father"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن مع Sara: her aunt.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q010",
+              "question": "Read: \"Adam measures the shelf in his bedroom after school with his father because he needs space for his books.\" Why does Adam do this?",
+              "choices": [
+                "Because she dreams of being an architect",
+                "Because he wants to describe the layout",
+                "Because he needs space for his books",
+                "Because her room is messy and small"
+              ],
+              "correctIndex": 2,
+              "explanation": "السبب في النص: he needs space for his books.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q011",
+              "question": "Which word can be both a verb and a noun? (about houses)",
+              "choices": [
+                "cushion",
+                "basement",
+                "shelf",
+                "design"
+              ],
+              "correctIndex": 3,
+              "explanation": "design تأتي اسمًا بمعنى تصميم وفعلًا بمعنى يصمم.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q012",
+              "question": "Which word can be both a verb and a noun? (about communication)",
+              "choices": [
+                "phone",
+                "oven",
+                "fridge",
+                "gate"
+              ],
+              "correctIndex": 0,
+              "explanation": "phone اسم بمعنى هاتف وفعل بمعنى يتصل.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q013",
+              "question": "In an e-mail about redesigning a bedroom, a good sentence is:",
+              "choices": [
+                "How many shelf?",
+                "I am going to put a shelf in the corner.",
+                "Shelf corner is.",
+                "I went yesterday corner."
+              ],
+              "correctIndex": 1,
+              "explanation": "جملة صحيحة عن خطة إعادة التصميم.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u2-l6-q014",
+              "question": "Which word can be both a verb and a noun? (about a TV)",
+              "choices": [
+                "materials",
+                "entrance",
+                "screen",
+                "layout"
+              ],
+              "correctIndex": 2,
+              "explanation": "screen اسم بمعنى شاشة وفعل بمعنى يعرض على الشاشة.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Job Paths (مسارات مهنية)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Jobs and Professions (مفردات: الوظائف والمهن)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u3-l1-q001",
+              "question": "What does \"actor\" mean?",
+              "choices": [
+                "مهندس",
+                "صحفي",
+                "رجل أعمال",
+                "ممثل"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة actor تعني «ممثل».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q002",
+              "question": "What does \"actress\" mean?",
+              "choices": [
+                "ممثلة",
+                "مصمم أزياء",
+                "سيدة أعمال",
+                "مدير"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة actress تعني «ممثلة».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q003",
+              "question": "What does \"artist\" mean?",
+              "choices": [
+                "مضيف طيران",
+                "فنان / رسام",
+                "سائق",
+                "ميكانيكي"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة artist تعني «فنان / رسام».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q004",
+              "question": "True or false: \"pilot\" means «سيدة أعمال».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، pilot تعني «طيار» وليس «سيدة أعمال».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q005",
+              "question": "What does \"businessman\" mean?",
+              "choices": [
+                "مصور",
+                "مهندس",
+                "رجل أعمال",
+                "صحفي"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة businessman تعني «رجل أعمال».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q006",
+              "question": "Which word means «سيدة أعمال»?",
+              "choices": [
+                "manager",
+                "fashion designer",
+                "pilot",
+                "businesswoman"
+              ],
+              "correctIndex": 3,
+              "explanation": "«سيدة أعمال» بالإنجليزية هي businesswoman.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q007",
+              "question": "Which word means «سائق»?",
+              "choices": [
+                "driver",
+                "mechanic",
+                "flight attendant",
+                "actor"
+              ],
+              "correctIndex": 0,
+              "explanation": "«سائق» بالإنجليزية هي driver.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q008",
+              "question": "Which word means «مهندس»?",
+              "choices": [
+                "journalist",
+                "engineer",
+                "actress",
+                "photographer"
+              ],
+              "correctIndex": 1,
+              "explanation": "«مهندس» بالإنجليزية هي engineer.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q009",
+              "question": "Which word means «مصمم أزياء»?",
+              "choices": [
+                "pilot",
+                "manager",
+                "fashion designer",
+                "artist"
+              ],
+              "correctIndex": 2,
+              "explanation": "«مصمم أزياء» بالإنجليزية هي fashion designer.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q010",
+              "question": "A ___ helps passengers on the plane.",
+              "choices": [
+                "manager",
+                "pilot",
+                "artist",
+                "flight attendant"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي flight attendant وتعني «مضيف طيران».",
+              "difficulty": "medium",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q011",
+              "question": "A ___ writes news for a newspaper.",
+              "choices": [
+                "journalist",
+                "businessman",
+                "actor",
+                "mechanic"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي journalist وتعني «صحفي».",
+              "difficulty": "medium",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q012",
+              "question": "The ___ leads the team at work.",
+              "choices": [
+                "actress",
+                "manager",
+                "photographer",
+                "businesswoman"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي manager وتعني «مدير».",
+              "difficulty": "medium",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q013",
+              "question": "A ___ repairs cars in a garage.",
+              "choices": [
+                "pilot",
+                "artist",
+                "mechanic",
+                "driver"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي mechanic وتعني «ميكانيكي».",
+              "difficulty": "hard",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l1-q014",
+              "question": "A ___ takes photos for magazines.",
+              "choices": [
+                "businessman",
+                "actor",
+                "engineer",
+                "photographer"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي photographer وتعني «مصور».",
+              "difficulty": "hard",
+              "skill": "مفردات المهن"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: May and Might for Future Possibility (قواعد: may وmight للاحتمال المستقبلي)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u3-l2-q001",
+              "question": "She ___ be a pilot because she likes flying. (possible, not sure)",
+              "choices": [
+                "may",
+                "is may",
+                "may to",
+                "mights"
+              ],
+              "correctIndex": 0,
+              "explanation": "may تعبر عن احتمال مستقبلي غير مؤكد، ويليها الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q002",
+              "question": "Julian ___ not be a pilot because he's scared of planes.",
+              "choices": [
+                "is may",
+                "might",
+                "may to",
+                "mights"
+              ],
+              "correctIndex": 1,
+              "explanation": "might تعبر عن احتمال مستقبلي غير مؤكد، ويليها الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q003",
+              "question": "He ___ become an engineer one day. (possible)",
+              "choices": [
+                "may to",
+                "is may",
+                "might",
+                "mights"
+              ],
+              "correctIndex": 2,
+              "explanation": "might تعبر عن احتمال مستقبلي غير مؤكد، ويليها الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q004",
+              "question": "True or false: \"Might\" shows something is not sure.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، might تدل على احتمال غير مؤكد.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q005",
+              "question": "They ___ open a gallery in the future. (possible)",
+              "choices": [
+                "mights",
+                "may to",
+                "is may",
+                "may"
+              ],
+              "correctIndex": 3,
+              "explanation": "may تعبر عن احتمال مستقبلي غير مؤكد، ويليها الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q006",
+              "question": "I ___ work in an office; I'm not sure.",
+              "choices": [
+                "may",
+                "mights",
+                "is may",
+                "may to"
+              ],
+              "correctIndex": 0,
+              "explanation": "may تعبر عن احتمال مستقبلي غير مؤكد، ويليها الفعل الأساسي.",
+              "difficulty": "hard",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q007",
+              "question": "She ___ be a journalist; she loves news.",
+              "choices": [
+                "may to",
+                "might",
+                "mights",
+                "is may"
+              ],
+              "correctIndex": 1,
+              "explanation": "might تعبر عن احتمال مستقبلي غير مؤكد، ويليها الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q008",
+              "question": "I'm ___ work in an office. (my plan: no)",
+              "choices": [
+                "goes to",
+                "going",
+                "not going to",
+                "go to"
+              ],
+              "correctIndex": 2,
+              "explanation": "خطة مستقبلية: be not going to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q009",
+              "question": "She is ___ study engineering. (her plan)",
+              "choices": [
+                "going",
+                "goes to",
+                "go to",
+                "going to"
+              ],
+              "correctIndex": 3,
+              "explanation": "خطة مستقبلية: be going to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q010",
+              "question": "We are ___ meet the manager tomorrow. (our plan)",
+              "choices": [
+                "going to",
+                "goes to",
+                "going",
+                "go to"
+              ],
+              "correctIndex": 0,
+              "explanation": "خطة مستقبلية: be going to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q011",
+              "question": "He is ___ apply for college next year. (his plan)",
+              "choices": [
+                "go to",
+                "going to",
+                "going",
+                "goes to"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطة مستقبلية: be going to + الفعل الأساسي.",
+              "difficulty": "easy",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q012",
+              "question": "Choose the correct sentence about a possible future pilot.",
+              "choices": [
+                "She may to be a pilot one day.",
+                "She may is a pilot one day.",
+                "She may be a pilot one day.",
+                "She mays be a pilot one day."
+              ],
+              "correctIndex": 2,
+              "explanation": "may + الفعل الأساسي be.",
+              "difficulty": "hard",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q013",
+              "question": "Choose the correct sentence about Julian and flying.",
+              "choices": [
+                "Julian might is not a pilot.",
+                "Julian mights not be a pilot.",
+                "Julian might not to be a pilot.",
+                "Julian might not be a pilot."
+              ],
+              "correctIndex": 3,
+              "explanation": "might not + الفعل الأساسي be.",
+              "difficulty": "hard",
+              "skill": "may وmight"
+            },
+            {
+              "id": "g5-eng-s1-u3-l2-q014",
+              "question": "Which sentence shows something is NOT sure?",
+              "choices": [
+                "He might become a singer.",
+                "He becomes a singer every day.",
+                "He is going to become a singer tomorrow.",
+                "He became a singer yesterday."
+              ],
+              "correctIndex": 0,
+              "explanation": "might تدل على احتمال غير مؤكد.",
+              "difficulty": "medium",
+              "skill": "may وmight"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: Applying for College (القصة والاستماع: التقديم للجامعة)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u3-l3-q001",
+              "question": "Read: \"Rami applies for college online at home this year with his parents because he wants to study engineering.\" Who is the sentence about?",
+              "choices": [
+                "Hana",
+                "Rami",
+                "Jana",
+                "Bilal"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة تتحدث عن Rami.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q002",
+              "question": "Read: \"Jana talks about moving abroad at the airport cafe on Friday with her cousin because her family may work in another country.\" What does Jana do?",
+              "choices": [
+                "Helps a mechanic",
+                "Interviews a pilot",
+                "Talks about moving abroad",
+                "Visits a fashion gallery"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يقول إن Jana يقوم بـ: talks about moving abroad.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q003",
+              "question": "Read: \"Bilal interviews a pilot at the airport in the morning with his teacher because he loves planes.\" Where does this happen?",
+              "choices": [
+                "Online at home",
+                "In the city",
+                "In the garage",
+                "At the airport"
+              ],
+              "correctIndex": 3,
+              "explanation": "المكان في النص هو: at the airport.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q004",
+              "question": "True or false: Rami applies for college online at home.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، النص يقول إن Rami applies for college online at home.",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q005",
+              "question": "Read: \"Hana visits a fashion gallery in the city on holidays with her sister because she wants to be a fashion designer.\" When does this happen?",
+              "choices": [
+                "On holidays",
+                "On Friday",
+                "This year",
+                "On weekends"
+              ],
+              "correctIndex": 0,
+              "explanation": "الوقت في النص هو: on holidays.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q006",
+              "question": "Read: \"Karim helps a mechanic in the garage on weekends with his uncle because he enjoys repairing cars.\" Who is with Karim?",
+              "choices": [
+                "His teacher",
+                "His uncle",
+                "Her cousin",
+                "His parents"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن مع Karim: his uncle.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q007",
+              "question": "Read: \"Rami applies for college online at home this year with his parents because he wants to study engineering.\" Where does this happen?",
+              "choices": [
+                "At the airport",
+                "In the city",
+                "Online at home",
+                "At the airport cafe"
+              ],
+              "correctIndex": 2,
+              "explanation": "المكان في النص هو: online at home.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q008",
+              "question": "Read: \"Jana talks about moving abroad at the airport cafe on Friday with her cousin because her family may work in another country.\" When does this happen?",
+              "choices": [
+                "On holidays",
+                "In the morning",
+                "On weekends",
+                "On Friday"
+              ],
+              "correctIndex": 3,
+              "explanation": "الوقت في النص هو: on Friday.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q009",
+              "question": "Read: \"Bilal interviews a pilot at the airport in the morning with his teacher because he loves planes.\" Who is with Bilal?",
+              "choices": [
+                "His teacher",
+                "His uncle",
+                "His parents",
+                "Her sister"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر أن مع Bilal: his teacher.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q010",
+              "question": "Read: \"Hana visits a fashion gallery in the city on holidays with her sister because she wants to be a fashion designer.\" Why does Hana do this?",
+              "choices": [
+                "Because he enjoys repairing cars",
+                "Because she wants to be a fashion designer",
+                "Because he wants to study engineering",
+                "Because her family may work in another country"
+              ],
+              "correctIndex": 1,
+              "explanation": "السبب في النص: she wants to be a fashion designer.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q011",
+              "question": "Read: \"Karim helps a mechanic in the garage on weekends with his uncle because he enjoys repairing cars.\" Who is the sentence about?",
+              "choices": [
+                "Rami",
+                "Jana",
+                "Karim",
+                "Bilal"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة تتحدث عن Karim.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q012",
+              "question": "Read: \"Rami applies for college online at home this year with his parents because he wants to study engineering.\" Who is with Rami?",
+              "choices": [
+                "Her sister",
+                "Her cousin",
+                "His teacher",
+                "His parents"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أن مع Rami: his parents.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q013",
+              "question": "Read: \"Jana talks about moving abroad at the airport cafe on Friday with her cousin because her family may work in another country.\" Why does Jana do this?",
+              "choices": [
+                "Because her family may work in another country",
+                "Because he loves planes",
+                "Because he enjoys repairing cars",
+                "Because she wants to be a fashion designer"
+              ],
+              "correctIndex": 0,
+              "explanation": "السبب في النص: her family may work in another country.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u3-l3-q014",
+              "question": "Read: \"Bilal interviews a pilot at the airport in the morning with his teacher because he loves planes.\" Who is the sentence about?",
+              "choices": [
+                "Rami",
+                "Bilal",
+                "Karim",
+                "Hana"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجملة تتحدث عن Bilal.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Places of Work (مفردات: أماكن العمل)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u3-l4-q001",
+              "question": "What does \"singer\" mean?",
+              "choices": [
+                "أخبار",
+                "مصنع",
+                "مغنٍّ",
+                "مسرح / خشبة المسرح"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة singer تعني «مغنٍّ».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q002",
+              "question": "What does \"waiter\" mean?",
+              "choices": [
+                "عمل / يعمل",
+                "اجتماع",
+                "معرض فني",
+                "نادل"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة waiter تعني «نادل».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q003",
+              "question": "What does \"airport\" mean?",
+              "choices": [
+                "مطار",
+                "مكتب",
+                "يفضل",
+                "وظيفة / عمل"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة airport تعني «مطار».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q004",
+              "question": "True or false: \"population\" means «عدد السكان».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، population تعني «عدد السكان».",
+              "difficulty": "medium",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q005",
+              "question": "What does \"factory\" mean?",
+              "choices": [
+                "يصلح",
+                "مصنع",
+                "أخبار",
+                "مسرح / خشبة المسرح"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة factory تعني «مصنع».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q006",
+              "question": "Which word means «معرض فني»?",
+              "choices": [
+                "meeting",
+                "population",
+                "gallery",
+                "work"
+              ],
+              "correctIndex": 2,
+              "explanation": "«معرض فني» بالإنجليزية هي gallery.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q007",
+              "question": "Which word means «وظيفة / عمل»?",
+              "choices": [
+                "singer",
+                "office",
+                "prefer",
+                "job"
+              ],
+              "correctIndex": 3,
+              "explanation": "«وظيفة / عمل» بالإنجليزية هي job.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q008",
+              "question": "Which word means «أخبار»?",
+              "choices": [
+                "news",
+                "repair",
+                "waiter",
+                "stage"
+              ],
+              "correctIndex": 0,
+              "explanation": "«أخبار» بالإنجليزية هي news.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q009",
+              "question": "Which word means «اجتماع»?",
+              "choices": [
+                "airport",
+                "meeting",
+                "population",
+                "work"
+              ],
+              "correctIndex": 1,
+              "explanation": "«اجتماع» بالإنجليزية هي meeting.",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q010",
+              "question": "She works in an ___ with a computer.",
+              "choices": [
+                "airport",
+                "population",
+                "office",
+                "work"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي office وتعني «مكتب».",
+              "difficulty": "medium",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q011",
+              "question": "The actors stood on the ___.",
+              "choices": [
+                "singer",
+                "factory",
+                "prefer",
+                "stage"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي stage وتعني «مسرح / خشبة المسرح».",
+              "difficulty": "easy",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q012",
+              "question": "He goes to ___ early every day.",
+              "choices": [
+                "work",
+                "gallery",
+                "repair",
+                "waiter"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي work وتعني «عمل / يعمل».",
+              "difficulty": "medium",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q013",
+              "question": "I ___ tea to coffee.",
+              "choices": [
+                "job",
+                "prefer",
+                "population",
+                "airport"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي prefer وتعني «يفضل».",
+              "difficulty": "hard",
+              "skill": "مفردات المهن"
+            },
+            {
+              "id": "g5-eng-s1-u3-l4-q014",
+              "question": "Can you ___ my broken bike?",
+              "choices": [
+                "factory",
+                "news",
+                "repair",
+                "singer"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي repair وتعني «يصلح».",
+              "difficulty": "hard",
+              "skill": "مفردات المهن"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Question Tags (قواعد: الأسئلة الذيلية)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u3-l5-q001",
+              "question": "This is a theater, ___?",
+              "choices": [
+                "is it",
+                "aren't you",
+                "doesn't it",
+                "isn't it"
+              ],
+              "correctIndex": 3,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: isn't it.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q002",
+              "question": "I can come, ___?",
+              "choices": [
+                "can't I",
+                "aren't you",
+                "doesn't it",
+                "is it"
+              ],
+              "correctIndex": 0,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: can't I.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q003",
+              "question": "She is a pilot, ___?",
+              "choices": [
+                "is it",
+                "isn't she",
+                "aren't you",
+                "doesn't it"
+              ],
+              "correctIndex": 1,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: isn't she.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q004",
+              "question": "True or false: The question tag for \"This is a theater\" is \"is it?\"",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الصواب isn't it لأن الجملة مثبتة.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q005",
+              "question": "They work in a factory, ___?",
+              "choices": [
+                "is it",
+                "doesn't it",
+                "don't they",
+                "aren't you"
+              ],
+              "correctIndex": 2,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: don't they.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q006",
+              "question": "He repaired the car, ___?",
+              "choices": [
+                "is it",
+                "aren't you",
+                "doesn't it",
+                "didn't he"
+              ],
+              "correctIndex": 3,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: didn't he.",
+              "difficulty": "hard",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q007",
+              "question": "You like your job, ___?",
+              "choices": [
+                "don't you",
+                "is it",
+                "doesn't it",
+                "aren't you"
+              ],
+              "correctIndex": 0,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: don't you.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q008",
+              "question": "We will meet at the office, ___?",
+              "choices": [
+                "doesn't it",
+                "won't we",
+                "is it",
+                "aren't you"
+              ],
+              "correctIndex": 1,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: won't we.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q009",
+              "question": "She can sing well, ___?",
+              "choices": [
+                "is it",
+                "aren't you",
+                "can't she",
+                "doesn't it"
+              ],
+              "correctIndex": 2,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: can't she.",
+              "difficulty": "medium",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q010",
+              "question": "It is a big airport, ___?",
+              "choices": [
+                "doesn't it",
+                "aren't you",
+                "is it",
+                "isn't it"
+              ],
+              "correctIndex": 3,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: isn't it.",
+              "difficulty": "hard",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q011",
+              "question": "He doesn't work here, ___?",
+              "choices": [
+                "does he",
+                "doesn't it",
+                "aren't you",
+                "is it"
+              ],
+              "correctIndex": 0,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: does he.",
+              "difficulty": "hard",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q012",
+              "question": "They aren't late, ___?",
+              "choices": [
+                "aren't you",
+                "are they",
+                "doesn't it",
+                "is it"
+              ],
+              "correctIndex": 1,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: are they.",
+              "difficulty": "hard",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q013",
+              "question": "You went to the gallery, ___?",
+              "choices": [
+                "doesn't it",
+                "is it",
+                "didn't you",
+                "aren't you"
+              ],
+              "correctIndex": 2,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: didn't you.",
+              "difficulty": "hard",
+              "skill": "الأسئلة الذيلية"
+            },
+            {
+              "id": "g5-eng-s1-u3-l5-q014",
+              "question": "She has a meeting today, ___?",
+              "choices": [
+                "is it",
+                "doesn't it",
+                "aren't you",
+                "doesn't she"
+              ],
+              "correctIndex": 3,
+              "explanation": "السؤال الذيلي يعكس الإثبات والنفي ويطابق الفاعل والفعل المساعد. الصواب: doesn't she.",
+              "difficulty": "hard",
+              "skill": "الأسئلة الذيلية"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: Jobs of the Future (القراءة والكتابة: وظائف المستقبل)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u3-l6-q001",
+              "question": "Read: \"Mona reads about jobs of the future in the school library every Tuesday with her friends because she wants to choose a career.\" Who is the sentence about?",
+              "choices": [
+                "Mona",
+                "Dina",
+                "Faris",
+                "Adel"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة تتحدث عن Mona.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q002",
+              "question": "Read: \"Adel makes a poster about community jobs at school this week with his team because they compare jobs now and in the future.\" What does Adel do?",
+              "choices": [
+                "Counts workers in his town",
+                "Makes a poster about community jobs",
+                "Meets a businesswoman",
+                "Writes about her professional plans"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يقول إن Adel يقوم بـ: makes a poster about community jobs.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q003",
+              "question": "Read: \"Dina writes about her professional plans in her notebook at night with her mother because she hopes to be a journalist.\" Where does this happen?",
+              "choices": [
+                "Near the factory",
+                "In the school library",
+                "In her notebook",
+                "At her office"
+              ],
+              "correctIndex": 2,
+              "explanation": "المكان في النص هو: in her notebook.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q004",
+              "question": "True or false: Adel makes a poster about community jobs near the factory.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، المكان الصحيح هو at school لا near the factory.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q005",
+              "question": "Read: \"Faris counts workers in his town near the factory on Saturday with his class because they are studying numbers about jobs.\" When does this happen?",
+              "choices": [
+                "In the afternoon",
+                "Every Tuesday",
+                "This week",
+                "On Saturday"
+              ],
+              "correctIndex": 3,
+              "explanation": "الوقت في النص هو: on Saturday.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q006",
+              "question": "Read: \"Sana meets a businesswoman at her office in the afternoon with her teacher because she wants to learn about business.\" Who is with Sana?",
+              "choices": [
+                "Her teacher",
+                "Her friends",
+                "Her mother",
+                "His team"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يذكر أن مع Sana: her teacher.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q007",
+              "question": "Read: \"Mona reads about jobs of the future in the school library every Tuesday with her friends because she wants to choose a career.\" Where does this happen?",
+              "choices": [
+                "Near the factory",
+                "In the school library",
+                "At school",
+                "In her notebook"
+              ],
+              "correctIndex": 1,
+              "explanation": "المكان في النص هو: in the school library.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q008",
+              "question": "Read: \"Adel makes a poster about community jobs at school this week with his team because they compare jobs now and in the future.\" When does this happen?",
+              "choices": [
+                "In the afternoon",
+                "On Saturday",
+                "This week",
+                "At night"
+              ],
+              "correctIndex": 2,
+              "explanation": "الوقت في النص هو: this week.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q009",
+              "question": "Read: \"Dina writes about her professional plans in her notebook at night with her mother because she hopes to be a journalist.\" Who is with Dina?",
+              "choices": [
+                "Her friends",
+                "Her teacher",
+                "His class",
+                "Her mother"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أن مع Dina: her mother.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q010",
+              "question": "Read: \"Faris counts workers in his town near the factory on Saturday with his class because they are studying numbers about jobs.\" Why does Faris do this?",
+              "choices": [
+                "Because they are studying numbers about jobs",
+                "Because she wants to choose a career",
+                "Because she wants to learn about business",
+                "Because they compare jobs now and in the future"
+              ],
+              "correctIndex": 0,
+              "explanation": "السبب في النص: they are studying numbers about jobs.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q011",
+              "question": "Add the suffix -ist to \"art\". What do you get?",
+              "choices": [
+                "artest",
+                "artist",
+                "artly",
+                "arting"
+              ],
+              "correctIndex": 1,
+              "explanation": "artist تعني فنان.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q012",
+              "question": "A person who writes news is a ___. (journal + -ist)",
+              "choices": [
+                "journaler",
+                "journaling",
+                "journalist",
+                "journally"
+              ],
+              "correctIndex": 2,
+              "explanation": "journalist تعني صحفي.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q013",
+              "question": "Which word ends with the suffix -ist?",
+              "choices": [
+                "singer",
+                "waiter",
+                "driver",
+                "scientist"
+              ],
+              "correctIndex": 3,
+              "explanation": "scientist تنتهي بـ -ist وتعني عالم.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u3-l6-q014",
+              "question": "Writing about professional plans: a good sentence is:",
+              "choices": [
+                "I am going to study engineering at college.",
+                "I study yesterday college.",
+                "Engineering me college.",
+                "How many engineer?"
+              ],
+              "correctIndex": 0,
+              "explanation": "جملة صحيحة عن خطة مهنية.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Glorious Food (طعام رائع)",
+      "lessons": [
+        {
+          "title": "Vocabulary 1: Food and Ingredients (مفردات: الطعام والمكونات)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u4-l1-q001",
+              "question": "What does \"bake\" mean?",
+              "choices": [
+                "سطح عمل المطبخ",
+                "يخبز",
+                "عسل",
+                "رائحة"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة bake تعني «يخبز».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q002",
+              "question": "What does \"butter\" mean?",
+              "choices": [
+                "مكونات",
+                "وجبة خفيفة",
+                "زبدة",
+                "يجلب / يحضر"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة butter تعني «زبدة».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q003",
+              "question": "What does \"cookies\" mean?",
+              "choices": [
+                "دقيق",
+                "سكر",
+                "وصفة طبخ",
+                "بسكويت / كعك صغير"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة cookies تعني «بسكويت / كعك صغير».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q004",
+              "question": "True or false: \"yogurt\" means «زبادي».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، yogurt تعني «زبادي».",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q005",
+              "question": "What does \"countertop\" mean?",
+              "choices": [
+                "سطح عمل المطبخ",
+                "عسل",
+                "رائحة",
+                "إضافة على الوجه"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة countertop تعني «سطح عمل المطبخ».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q006",
+              "question": "Which word means «يجلب / يحضر»?",
+              "choices": [
+                "snack",
+                "fetch",
+                "ingredients",
+                "yogurt"
+              ],
+              "correctIndex": 1,
+              "explanation": "«يجلب / يحضر» بالإنجليزية هي fetch.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q007",
+              "question": "Which word means «دقيق»?",
+              "choices": [
+                "bake",
+                "recipe",
+                "flour",
+                "sugar"
+              ],
+              "correctIndex": 2,
+              "explanation": "«دقيق» بالإنجليزية هي flour.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q008",
+              "question": "Which word means «عسل»?",
+              "choices": [
+                "smell",
+                "topping",
+                "butter",
+                "honey"
+              ],
+              "correctIndex": 3,
+              "explanation": "«عسل» بالإنجليزية هي honey.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q009",
+              "question": "Which word means «مكونات»?",
+              "choices": [
+                "ingredients",
+                "yogurt",
+                "snack",
+                "cookies"
+              ],
+              "correctIndex": 0,
+              "explanation": "«مكونات» بالإنجليزية هي ingredients.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q010",
+              "question": "Follow the ___ to make the cake.",
+              "choices": [
+                "cookies",
+                "recipe",
+                "snack",
+                "yogurt"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي recipe وتعني «وصفة طبخ».",
+              "difficulty": "medium",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q011",
+              "question": "The ___ of fresh bread is lovely.",
+              "choices": [
+                "countertop",
+                "bake",
+                "smell",
+                "sugar"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي smell وتعني «رائحة».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q012",
+              "question": "An apple is a healthy ___.",
+              "choices": [
+                "butter",
+                "fetch",
+                "topping",
+                "snack"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي snack وتعني «وجبة خفيفة».",
+              "difficulty": "medium",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q013",
+              "question": "Do not put too much ___ in your tea.",
+              "choices": [
+                "sugar",
+                "cookies",
+                "flour",
+                "yogurt"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي sugar وتعني «سكر».",
+              "difficulty": "hard",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l1-q014",
+              "question": "Cheese is my favorite pizza ___.",
+              "choices": [
+                "bake",
+                "topping",
+                "countertop",
+                "honey"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي topping وتعني «إضافة على الوجه».",
+              "difficulty": "hard",
+              "skill": "مفردات الطعام"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 1: Should and Had Better (قواعد: النصيحة والتحذير)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u4-l2-q001",
+              "question": "You ___ get your ingredients ready first. (advice)",
+              "choices": [
+                "is should",
+                "shoulds",
+                "should",
+                "should to"
+              ],
+              "correctIndex": 2,
+              "explanation": "should/shouldn't للنصيحة ويليها الفعل الأساسي: should.",
+              "difficulty": "easy",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q002",
+              "question": "You ___ eat too much sugar. (advice: no)",
+              "choices": [
+                "should to",
+                "shoulds",
+                "is should",
+                "shouldn't"
+              ],
+              "correctIndex": 3,
+              "explanation": "should/shouldn't للنصيحة ويليها الفعل الأساسي: shouldn't.",
+              "difficulty": "easy",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q003",
+              "question": "She ___ drink more water. (advice)",
+              "choices": [
+                "should",
+                "should to",
+                "is should",
+                "shoulds"
+              ],
+              "correctIndex": 0,
+              "explanation": "should/shouldn't للنصيحة ويليها الفعل الأساسي: should.",
+              "difficulty": "easy",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q004",
+              "question": "True or false: \"Should\" is used to give advice.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، should للنصيحة.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q005",
+              "question": "We ___ taste the soup before serving it. (advice)",
+              "choices": [
+                "should to",
+                "should",
+                "shoulds",
+                "is should"
+              ],
+              "correctIndex": 1,
+              "explanation": "should/shouldn't للنصيحة ويليها الفعل الأساسي: should.",
+              "difficulty": "easy",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q006",
+              "question": "He ___ skip breakfast. (advice: no)",
+              "choices": [
+                "is should",
+                "shoulds",
+                "shouldn't",
+                "should to"
+              ],
+              "correctIndex": 2,
+              "explanation": "should/shouldn't للنصيحة ويليها الفعل الأساسي: shouldn't.",
+              "difficulty": "easy",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q007",
+              "question": "You ___ leave the cookies in the oven too long! (warning)",
+              "choices": [
+                "had betters",
+                "better had",
+                "had better to",
+                "had better not"
+              ],
+              "correctIndex": 3,
+              "explanation": "had better للنصيحة القوية أو التحذير: had better not + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q008",
+              "question": "You ___ wash your hands before cooking. (strong advice)",
+              "choices": [
+                "had better",
+                "had better to",
+                "better had",
+                "had betters"
+              ],
+              "correctIndex": 0,
+              "explanation": "had better للنصيحة القوية أو التحذير: had better + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q009",
+              "question": "She ___ touch the hot oven. (warning)",
+              "choices": [
+                "better had",
+                "had better not",
+                "had betters",
+                "had better to"
+              ],
+              "correctIndex": 1,
+              "explanation": "had better للنصيحة القوية أو التحذير: had better not + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q010",
+              "question": "We ___ measure the flour carefully. (strong advice)",
+              "choices": [
+                "had betters",
+                "better had",
+                "had better",
+                "had better to"
+              ],
+              "correctIndex": 2,
+              "explanation": "had better للنصيحة القوية أو التحذير: had better + الفعل الأساسي.",
+              "difficulty": "medium",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q011",
+              "question": "Choose the correct sentence about getting ingredients ready.",
+              "choices": [
+                "You shoulds get your ingredients ready first.",
+                "You should to get your ingredients ready first.",
+                "You should getting your ingredients ready first.",
+                "You should get your ingredients ready first."
+              ],
+              "correctIndex": 3,
+              "explanation": "should + الفعل الأساسي get.",
+              "difficulty": "hard",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q012",
+              "question": "Choose the correct sentence about cookies in the oven.",
+              "choices": [
+                "You had better not leave the cookies too long.",
+                "You better had not leave the cookies too long.",
+                "You had better don't leave the cookies too long.",
+                "You had better not to leave the cookies too long."
+              ],
+              "correctIndex": 0,
+              "explanation": "had better not + الفعل الأساسي leave.",
+              "difficulty": "hard",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q013",
+              "question": "Which sentence is a warning?",
+              "choices": [
+                "You should taste the honey.",
+                "You had better not touch the hot pan!",
+                "You may add sugar.",
+                "You can fetch the flour."
+              ],
+              "correctIndex": 1,
+              "explanation": "had better not تحذر من خطر.",
+              "difficulty": "medium",
+              "skill": "should وhad better"
+            },
+            {
+              "id": "g5-eng-s1-u4-l2-q014",
+              "question": "A balanced diet ___ include vegetables.",
+              "choices": [
+                "is should",
+                "shoulds",
+                "should",
+                "should to"
+              ],
+              "correctIndex": 2,
+              "explanation": "نصيحة: should include.",
+              "difficulty": "easy",
+              "skill": "should وhad better"
+            }
+          ]
+        },
+        {
+          "title": "Story and Listening: An Experiment in Cooking Class (القصة والاستماع: تجربة في حصة الطبخ)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u4-l3-q001",
+              "question": "Read: \"Layla does a cooking experiment in the school kitchen on Mondays with her classmates because she wants to learn how dough rises.\" Who is the sentence about?",
+              "choices": [
+                "Sara",
+                "Adam",
+                "Omar",
+                "Layla"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة تتحدث عن Layla.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q002",
+              "question": "Read: \"Omar talks to a doctor about healthy eating at the clinic in the morning with his father because he wants a balanced diet.\" What does Omar do?",
+              "choices": [
+                "Talks to a doctor about healthy eating",
+                "Measures flour for pancakes",
+                "Tastes a new yogurt snack",
+                "Bakes cookies with honey"
+              ],
+              "correctIndex": 0,
+              "explanation": "النص يقول إن Omar يقوم بـ: talks to a doctor about healthy eating.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q003",
+              "question": "Read: \"Sara bakes cookies with honey at home on Fridays with her grandmother because honey makes them sweet.\" Where does this happen?",
+              "choices": [
+                "In the school kitchen",
+                "At home",
+                "At the market",
+                "In the kitchen"
+              ],
+              "correctIndex": 1,
+              "explanation": "المكان في النص هو: at home.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q004",
+              "question": "True or false: Layla does a cooking experiment at home.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، المكان الصحيح هو in the school kitchen لا at home.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q005",
+              "question": "Read: \"Adam measures flour for pancakes in the kitchen at breakfast with his sister because the recipe needs two cups.\" When does this happen?",
+              "choices": [
+                "On Saturday",
+                "In the morning",
+                "At breakfast",
+                "On Mondays"
+              ],
+              "correctIndex": 2,
+              "explanation": "الوقت في النص هو: at breakfast.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q006",
+              "question": "Read: \"Noura tastes a new yogurt snack at the market on Saturday with her mother because she likes trying new food.\" Who is with Noura?",
+              "choices": [
+                "Her classmates",
+                "Her grandmother",
+                "His father",
+                "Her mother"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يذكر أن مع Noura: her mother.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q007",
+              "question": "Read: \"Layla does a cooking experiment in the school kitchen on Mondays with her classmates because she wants to learn how dough rises.\" Where does this happen?",
+              "choices": [
+                "In the school kitchen",
+                "At the clinic",
+                "At home",
+                "In the kitchen"
+              ],
+              "correctIndex": 0,
+              "explanation": "المكان في النص هو: in the school kitchen.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q008",
+              "question": "Read: \"Omar talks to a doctor about healthy eating at the clinic in the morning with his father because he wants a balanced diet.\" When does this happen?",
+              "choices": [
+                "On Fridays",
+                "In the morning",
+                "On Saturday",
+                "At breakfast"
+              ],
+              "correctIndex": 1,
+              "explanation": "الوقت في النص هو: in the morning.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q009",
+              "question": "Read: \"Sara bakes cookies with honey at home on Fridays with her grandmother because honey makes them sweet.\" Who is with Sara?",
+              "choices": [
+                "His sister",
+                "Her classmates",
+                "Her grandmother",
+                "Her mother"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر أن مع Sara: her grandmother.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q010",
+              "question": "Read: \"Adam measures flour for pancakes in the kitchen at breakfast with his sister because the recipe needs two cups.\" Why does Adam do this?",
+              "choices": [
+                "Because she wants to learn how dough rises",
+                "Because he wants a balanced diet",
+                "Because she likes trying new food",
+                "Because the recipe needs two cups"
+              ],
+              "correctIndex": 3,
+              "explanation": "السبب في النص: the recipe needs two cups.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q011",
+              "question": "Read: \"Noura tastes a new yogurt snack at the market on Saturday with her mother because she likes trying new food.\" Who is the sentence about?",
+              "choices": [
+                "Noura",
+                "Sara",
+                "Layla",
+                "Omar"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجملة تتحدث عن Noura.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q012",
+              "question": "Read: \"Layla does a cooking experiment in the school kitchen on Mondays with her classmates because she wants to learn how dough rises.\" Who is with Layla?",
+              "choices": [
+                "Her grandmother",
+                "Her classmates",
+                "His father",
+                "His sister"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن مع Layla: her classmates.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q013",
+              "question": "Read: \"Omar talks to a doctor about healthy eating at the clinic in the morning with his father because he wants a balanced diet.\" Why does Omar do this?",
+              "choices": [
+                "Because honey makes them sweet",
+                "Because she likes trying new food",
+                "Because he wants a balanced diet",
+                "Because the recipe needs two cups"
+              ],
+              "correctIndex": 2,
+              "explanation": "السبب في النص: he wants a balanced diet.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء"
+            },
+            {
+              "id": "g5-eng-s1-u4-l3-q014",
+              "question": "Read: \"Sara bakes cookies with honey at home on Fridays with her grandmother because honey makes them sweet.\" Who is the sentence about?",
+              "choices": [
+                "Adam",
+                "Noura",
+                "Layla",
+                "Sara"
+              ],
+              "correctIndex": 3,
+              "explanation": "الجملة تتحدث عن Sara.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء"
+            }
+          ]
+        },
+        {
+          "title": "Vocabulary 2: Cooking Verbs (مفردات: أفعال الطبخ)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u4-l4-q001",
+              "question": "What does \"cut\" mean?",
+              "choices": [
+                "يقطع",
+                "يفرد / يدحرج",
+                "يقيس / يكيل",
+                "يشتري"
+              ],
+              "correctIndex": 0,
+              "explanation": "كلمة cut تعني «يقطع».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q002",
+              "question": "What does \"dough\" mean?",
+              "choices": [
+                "يطبخ",
+                "عجين",
+                "يخلط",
+                "يقلّب"
+              ],
+              "correctIndex": 1,
+              "explanation": "كلمة dough تعني «عجين».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q003",
+              "question": "What does \"enough\" mean?",
+              "choices": [
+                "شوكولاتة",
+                "يتذوق / طعم",
+                "كافٍ",
+                "يصب"
+              ],
+              "correctIndex": 2,
+              "explanation": "كلمة enough تعني «كافٍ».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q004",
+              "question": "True or false: \"sweet\" means «يخلط».",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، sweet تعني «حلو» وليس «يخلط».",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q005",
+              "question": "What does \"measure\" mean?",
+              "choices": [
+                "يفرد / يدحرج",
+                "فطيرة محلاة / بان كيك",
+                "يشتري",
+                "يقيس / يكيل"
+              ],
+              "correctIndex": 3,
+              "explanation": "كلمة measure تعني «يقيس / يكيل».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q006",
+              "question": "Which word means «يخلط»?",
+              "choices": [
+                "mix",
+                "stir",
+                "sweet",
+                "cook"
+              ],
+              "correctIndex": 0,
+              "explanation": "«يخلط» بالإنجليزية هي mix.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q007",
+              "question": "Which word means «يصب»?",
+              "choices": [
+                "chocolate",
+                "pour",
+                "taste",
+                "cut"
+              ],
+              "correctIndex": 1,
+              "explanation": "«يصب» بالإنجليزية هي pour.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q008",
+              "question": "Which word means «يفرد / يدحرج»?",
+              "choices": [
+                "pancake",
+                "dough",
+                "roll",
+                "buy"
+              ],
+              "correctIndex": 2,
+              "explanation": "«يفرد / يدحرج» بالإنجليزية هي roll.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q009",
+              "question": "Which word means «يقلّب»?",
+              "choices": [
+                "enough",
+                "cook",
+                "sweet",
+                "stir"
+              ],
+              "correctIndex": 3,
+              "explanation": "«يقلّب» بالإنجليزية هي stir.",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q010",
+              "question": "___ the sauce to check the salt.",
+              "choices": [
+                "taste",
+                "enough",
+                "cook",
+                "sweet"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي taste وتعني «يتذوق / طعم».",
+              "difficulty": "medium",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q011",
+              "question": "We ___ vegetables at the market.",
+              "choices": [
+                "chocolate",
+                "buy",
+                "cut",
+                "measure"
+              ],
+              "correctIndex": 1,
+              "explanation": "الكلمة الصحيحة هي buy وتعني «يشتري».",
+              "difficulty": "easy",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q012",
+              "question": "Dad likes to ___ dinner on Fridays.",
+              "choices": [
+                "pancake",
+                "dough",
+                "cook",
+                "mix"
+              ],
+              "correctIndex": 2,
+              "explanation": "الكلمة الصحيحة هي cook وتعني «يطبخ».",
+              "difficulty": "medium",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q013",
+              "question": "This cake is made with dark ___.",
+              "choices": [
+                "sweet",
+                "pour",
+                "enough",
+                "chocolate"
+              ],
+              "correctIndex": 3,
+              "explanation": "الكلمة الصحيحة هي chocolate وتعني «شوكولاتة».",
+              "difficulty": "hard",
+              "skill": "مفردات الطعام"
+            },
+            {
+              "id": "g5-eng-s1-u4-l4-q014",
+              "question": "She ate a ___ with honey.",
+              "choices": [
+                "pancake",
+                "measure",
+                "cut",
+                "roll"
+              ],
+              "correctIndex": 0,
+              "explanation": "الكلمة الصحيحة هي pancake وتعني «فطيرة محلاة / بان كيك».",
+              "difficulty": "hard",
+              "skill": "مفردات الطعام"
+            }
+          ]
+        },
+        {
+          "title": "Grammar 2: Zero Conditional (قواعد: الشرط الصفري)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u4-l5-q001",
+              "question": "We add more water if the sauce ___ too thick.",
+              "choices": [
+                "was",
+                "is",
+                "will be",
+                "be"
+              ],
+              "correctIndex": 1,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: is.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q002",
+              "question": "If it ___ taste great, I stir in more salt.",
+              "choices": [
+                "isn't",
+                "didn't",
+                "doesn't",
+                "don't"
+              ],
+              "correctIndex": 2,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: doesn't.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q003",
+              "question": "If you heat ice, it ___.",
+              "choices": [
+                "melt",
+                "melted",
+                "will melt",
+                "melts"
+              ],
+              "correctIndex": 3,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: melts.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q004",
+              "question": "True or false: In zero conditional, both parts use the Simple Past.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "خطأ، الشرط الصفري بالمضارع البسيط في الجزأين.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q005",
+              "question": "If she ___ flour and water, she makes dough.",
+              "choices": [
+                "mixes",
+                "mix",
+                "mixed",
+                "will mix"
+              ],
+              "correctIndex": 0,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: mixes.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q006",
+              "question": "Plants die if they ___ get water.",
+              "choices": [
+                "doesn't",
+                "don't",
+                "didn't",
+                "aren't"
+              ],
+              "correctIndex": 1,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: don't.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q007",
+              "question": "If you ___ sugar in tea, it tastes sweet.",
+              "choices": [
+                "putting",
+                "putted",
+                "put",
+                "puts"
+              ],
+              "correctIndex": 2,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: put.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q008",
+              "question": "Water boils if you ___ it.",
+              "choices": [
+                "heats",
+                "heating",
+                "heated",
+                "heat"
+              ],
+              "correctIndex": 3,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: heat.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q009",
+              "question": "If he ___ too much, he feels ill.",
+              "choices": [
+                "eats",
+                "ate",
+                "will eat",
+                "eat"
+              ],
+              "correctIndex": 0,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: eats.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q010",
+              "question": "The cookies burn if the oven ___ too hot.",
+              "choices": [
+                "be",
+                "is",
+                "will be",
+                "was"
+              ],
+              "correctIndex": 1,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: is.",
+              "difficulty": "medium",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q011",
+              "question": "If we ___ the recipe, the cake is good.",
+              "choices": [
+                "followed",
+                "follows",
+                "follow",
+                "following"
+              ],
+              "correctIndex": 2,
+              "explanation": "في الشرط الصفري نستخدم المضارع البسيط في الجزأين: follow.",
+              "difficulty": "easy",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q012",
+              "question": "Choose the zero conditional sentence.",
+              "choices": [
+                "If you heated water, it boils yesterday.",
+                "If you heat water, it will boils.",
+                "If you will heat water, it boils.",
+                "If you heat water, it boils."
+              ],
+              "correctIndex": 3,
+              "explanation": "if + مضارع بسيط، ثم مضارع بسيط.",
+              "difficulty": "hard",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q013",
+              "question": "Choose the correct sentence about sauce and water.",
+              "choices": [
+                "We add more water if the sauce is too thick.",
+                "We adds more water if the sauce is too thick.",
+                "We add more water if the sauce will be too thick.",
+                "We add more water if the sauce be too thick."
+              ],
+              "correctIndex": 0,
+              "explanation": "حقيقة عامة بالمضارع البسيط.",
+              "difficulty": "hard",
+              "skill": "الشرط الصفري"
+            },
+            {
+              "id": "g5-eng-s1-u4-l5-q014",
+              "question": "If it doesn't taste great, I ___ in more salt.",
+              "choices": [
+                "stirred yesterday",
+                "stir",
+                "will stirs",
+                "stirs"
+              ],
+              "correctIndex": 1,
+              "explanation": "الجزء الثاني مضارع بسيط: stir.",
+              "difficulty": "easy",
+              "skill": "الشرط الصفري"
+            }
+          ]
+        },
+        {
+          "title": "Reading, Word Work and Writing: Food Advice and Healthy Eating (القراءة والكتابة: نصائح غذائية وأكل صحي)",
+          "questions": [
+            {
+              "id": "g5-eng-s1-u4-l6-q001",
+              "question": "Read: \"Huda writes an article about food advice for the school magazine this month with her editor because she wants students to eat well.\" Who is the sentence about?",
+              "choices": [
+                "Khalid",
+                "Maha",
+                "Huda",
+                "Youssef"
+              ],
+              "correctIndex": 2,
+              "explanation": "الجملة تتحدث عن Huda.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q002",
+              "question": "Read: \"Khalid reads dos and don'ts for sports food in the gym before training with his coach because he wants energy for the game.\" What does Khalid do?",
+              "choices": [
+                "Stirs the soup slowly",
+                "Makes a pancake recipe card",
+                "Chooses a balanced snack",
+                "Reads dos and don'ts for sports food"
+              ],
+              "correctIndex": 3,
+              "explanation": "النص يقول إن Khalid يقوم بـ: reads dos and don'ts for sports food.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q003",
+              "question": "Read: \"Maha makes a pancake recipe card in the kitchen on Sunday with her brother because their class is creating a recipe book.\" Where does this happen?",
+              "choices": [
+                "In the kitchen",
+                "At the school cafeteria",
+                "At home",
+                "For the school magazine"
+              ],
+              "correctIndex": 0,
+              "explanation": "المكان في النص هو: in the kitchen.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q004",
+              "question": "True or false: Khalid reads dos and don'ts for sports food in the gym.",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 0,
+              "explanation": "صحيح، النص يقول إن Khalid reads dos and don'ts for sports food in the gym.",
+              "difficulty": "easy",
+              "skill": "صح أو خطأ"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q005",
+              "question": "Read: \"Youssef chooses a balanced snack at the school cafeteria every day with his friends because he wants to stay healthy.\" When does this happen?",
+              "choices": [
+                "Before training",
+                "Every day",
+                "In the evening",
+                "This month"
+              ],
+              "correctIndex": 1,
+              "explanation": "الوقت في النص هو: every day.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q006",
+              "question": "Read: \"Reem stirs the soup slowly at home in the evening with her grandmother because the sauce is too thick.\" Who is with Reem?",
+              "choices": [
+                "His coach",
+                "Her brother",
+                "Her grandmother",
+                "Her editor"
+              ],
+              "correctIndex": 2,
+              "explanation": "النص يذكر أن مع Reem: her grandmother.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q007",
+              "question": "Read: \"Huda writes an article about food advice for the school magazine this month with her editor because she wants students to eat well.\" Where does this happen?",
+              "choices": [
+                "In the kitchen",
+                "At the school cafeteria",
+                "In the gym",
+                "For the school magazine"
+              ],
+              "correctIndex": 3,
+              "explanation": "المكان في النص هو: for the school magazine.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q008",
+              "question": "Read: \"Khalid reads dos and don'ts for sports food in the gym before training with his coach because he wants energy for the game.\" When does this happen?",
+              "choices": [
+                "Before training",
+                "In the evening",
+                "Every day",
+                "On Sunday"
+              ],
+              "correctIndex": 0,
+              "explanation": "الوقت في النص هو: before training.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q009",
+              "question": "Read: \"Maha makes a pancake recipe card in the kitchen on Sunday with her brother because their class is creating a recipe book.\" Who is with Maha?",
+              "choices": [
+                "His friends",
+                "Her brother",
+                "Her grandmother",
+                "Her editor"
+              ],
+              "correctIndex": 1,
+              "explanation": "النص يذكر أن مع Maha: her brother.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q010",
+              "question": "Read: \"Youssef chooses a balanced snack at the school cafeteria every day with his friends because he wants to stay healthy.\" Why does Youssef do this?",
+              "choices": [
+                "Because the sauce is too thick",
+                "Because he wants energy for the game",
+                "Because he wants to stay healthy",
+                "Because she wants students to eat well"
+              ],
+              "correctIndex": 2,
+              "explanation": "السبب في النص: he wants to stay healthy.",
+              "difficulty": "hard",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q011",
+              "question": "Which word can be both a verb and a noun? (about flavor)",
+              "choices": [
+                "yogurt",
+                "flour",
+                "honey",
+                "taste"
+              ],
+              "correctIndex": 3,
+              "explanation": "taste فعل يتذوق واسم طعم.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q012",
+              "question": "Which word can be both a verb and a noun? (about the nose)",
+              "choices": [
+                "smell",
+                "butter",
+                "sugar",
+                "snack"
+              ],
+              "correctIndex": 0,
+              "explanation": "smell فعل يشم واسم رائحة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q013",
+              "question": "Which word can be both a verb and a noun? (about a person in the kitchen)",
+              "choices": [
+                "topping",
+                "cook",
+                "countertop",
+                "recipe"
+              ],
+              "correctIndex": 1,
+              "explanation": "cook فعل يطبخ واسم طباخ.",
+              "difficulty": "easy",
+              "skill": "فهم المقروء والكتابة"
+            },
+            {
+              "id": "g5-eng-s1-u4-l6-q014",
+              "question": "In an article about food advice, a good sentence is:",
+              "choices": [
+                "You should to eat balanced.",
+                "How many diet?",
+                "You should eat a balanced diet.",
+                "Balanced diet eat you."
+              ],
+              "correctIndex": 2,
+              "explanation": "نصيحة غذائية بجملة صحيحة.",
+              "difficulty": "medium",
+              "skill": "فهم المقروء والكتابة"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
