@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<title>كراسة التأسيس في الرياضيات — من الصفر</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #1e293b;
+}
+.page {
+  width: 210mm;
+  height: 296.2mm;
+  padding: 8.5mm 10.5mm 8mm 10.5mm;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.page:last-child {
+  page-break-after: auto;
+}
+.page-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 4px;
+  margin-bottom: 5px;
+}
+.page-header .ph-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.page-header .ph-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.page-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 4px;
+  margin-top: 5px;
+  font-size: 9.5px;
+  color: #64748b;
+}
+.card {
+  border: 1.3px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #ffffff;
+}
+.card-soft {
+  border: 1.3px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #f8fafc;
+}
+.sec-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  margin: 0 0 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.math-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-family: "Segoe UI", "Calibri", "Arial", sans-serif;
+}
+
+    body {
+      font-family: "Segoe UI", "Tahoma", "Arial", sans-serif;
+      direction: rtl;
+    }
+    .math-banner {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 11px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .math-banner h1 { margin: 0 0 3px 0; font-size: 20.5px; font-weight: 800; }
+    .math-banner p { margin: 0; font-size: 11.5px; color: #dbeafe; }
+    .student-strip {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 8px;
+      background: #eff6ff;
+      border: 1.2px solid #93c5fd;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+    .num-grid-11 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .num-card {
+      border: 1.3px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 5px 7px;
+      background: #f8fafc;
+      text-align: center;
+    }
+    .num-top {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+    .num-big { font-size: 22px; font-weight: 900; color: #1d4ed8; }
+    .num-ind { font-size: 17px; font-weight: 700; color: #64748b; }
+    .num-word { font-size: 11px; font-weight: 800; color: #0f172a; margin-bottom: 3px; }
+    .trace-grid-21 {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+    }
+    .num-trace-cell {
+      border: 1.2px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 5px 4px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background: #ffffff;
+    }
+    .nt-model { font-size: 15px; font-weight: 800; color: #1d4ed8; }
+    .nt-ghost { font-size: 15px; font-weight: 800; color: #cbd5e1; }
+    .nt-blank { font-size: 12px; color: #94a3b8; }
+    table.hundred-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      direction: ltr;
+    }
+    table.hundred-tbl td {
+      border: 1.2px solid #cbd5e1;
+      text-align: center;
+      padding: 6px 2px;
+      font-size: 15px;
+      font-weight: 700;
+      width: 10%;
+    }
+    table.math-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    table.math-tbl th {
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 5px 4px;
+      border: 1px solid #1d4ed8;
+      font-size: 11px;
+    }
+    table.math-tbl td {
+      border: 1px solid #cbd5e1;
+      padding: 4.5px 5px;
+      text-align: center;
+      font-weight: 700;
+    }
+    .drill-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+    .drill-item {
+      border: 1.2px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      background: #ffffff;
+    }
+    .vert-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 7px;
+    }
+    .vert-box {
+      border: 1.3px solid #cbd5e1;
+      border-radius: 7px;
+      padding: 6px 8px;
+      text-align: center;
+      font-family: "Consolas", "Segoe UI", monospace;
+      font-size: 16px;
+      font-weight: 800;
+      background: #f8fafc;
+      direction: ltr;
+    }
+    .vert-line {
+      border-top: 2px solid #0f172a;
+      margin: 3px 6px 14px 6px;
+    }
+    .mul-grid-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+    .mul-card {
+      border: 1.4px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .mul-hdr {
+      color: #ffffff;
+      text-align: center;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 5px;
+    }
+    .mul-body {
+      padding: 5px 7px;
+      text-align: center;
+    }
+    .mul-line {
+      font-size: 14.5px;
+      line-height: 1.78;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+    .mul-line:last-child { border-bottom: none; }
+    </style>
+
+<style>
+  .screen-toolbar { display: none; }
+  @media screen {
+    body { background: #eef2ff; padding: 54px 10px 24px; }
+    .screen-toolbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+      background: #0f172a; color: #fff; padding: 8px 14px; font-family: Tahoma, Arial, sans-serif;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .screen-toolbar button, .screen-toolbar a {
+      background: #2563eb; color: #fff; border: 0; border-radius: 8px; padding: 6px 12px;
+      font-weight: 700; font-size: 12.5px; cursor: pointer; text-decoration: none;
+    }
+    .screen-toolbar a.pdf-dl { background: #16a34a; }
+    .page {
+      width: 100%; max-width: 820px; height: auto !important; min-height: auto;
+      margin: 0 auto 14px auto; border: 1px solid #cbd5e1; border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(15,23,42,0.08); overflow: visible !important;
+      page-break-after: auto;
+    }
+    @media (max-width: 640px) {
+      .page { padding: 12px 10px !important; }
+      table { font-size: 11px !important; }
+      .letter-grid, .mad-grid, .cmp-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)) !important; }
+    }
+  }
+  @media print { .screen-toolbar { display: none !important; } }
+</style>
+
+</head>
+<body>
+<div class="screen-toolbar" dir="rtl"><span style="font-size:13px;font-weight:700;">📘 كراسة التأسيس التفاعلية — منصة ليان</span><div style="display:flex;gap:8px;"><button type="button" onclick="window.print()">🖨️ طباعة / حفظ PDF</button><a class="pdf-dl" href="./foundation_math.pdf" download>⬇️ تنزيل PDF</a></div></div>
+
+<!-- PAGE 1: Cover + Numbers 0-20 -->
+<div class="page">
+  <div class="page-body">
+    <div class="math-banner">
+      <div>
+        <h1>كُرَّاسَةُ التَّأْسِيسِ فِي الرِّيَاضِيَّاتِ (مِنَ الصِّفْرِ)</h1>
+        <p>الأعداد 0–100 • الآحاد والعشرات • المقارنة • الجمع والطرح • جداول الضرب 1–10 • القسمة والكسور والساعة</p>
+      </div>
+      <div style="text-align:center;background:rgba(255,255,255,0.16);padding:6px 12px;border-radius:8px;font-size:11px;font-weight:700;">
+        مِنَصَّةُ لَيَانَ التَّعْلِيمِيَّةُ<br>إصدار التأسيس الشامل
+      </div>
+    </div>
+
+    <div class="student-strip">
+      <div>اسْمُ الطَّالِبِ/ـةِ: _________________________</div>
+      <div>الصَّفُّ: _______________</div>
+      <div>التَّارِيخُ: ____ / ____ / 2026</div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#1e40af;">١. الْأَعْدَادُ مِنَ الصِّفْرِ إِلَى الْعَشَرَةِ (0 – 10) وَمَدْلُولُهَا</h2>
+      <div class="num-grid-11">
+        <div class="num-card"><div class="num-top"><span class="math-ltr num-big">0</span><span class="num-ind">٠</span></div><div class="num-word">صِفْرٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">1</span><span class="num-ind">١</span></div><div class="num-word">وَاحِدٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">2</span><span class="num-ind">٢</span></div><div class="num-word">اِثْنَانِ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">3</span><span class="num-ind">٣</span></div><div class="num-word">ثَلَاثَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">4</span><span class="num-ind">٤</span></div><div class="num-word">أَرْبَعَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">5</span><span class="num-ind">٥</span></div><div class="num-word">خَمْسَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="7" r="4.2" fill="#2563eb"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">6</span><span class="num-ind">٦</span></div><div class="num-word">سِتَّةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="7" r="4.2" fill="#2563eb"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="20" r="4.2" fill="#2563eb"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">7</span><span class="num-ind">٧</span></div><div class="num-word">سَبْعَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="7" r="4.2" fill="#2563eb"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="20" r="4.2" fill="#2563eb"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="20" r="4.2" fill="#2563eb"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">8</span><span class="num-ind">٨</span></div><div class="num-word">ثَمَانِيَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="7" r="4.2" fill="#2563eb"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="20" r="4.2" fill="#2563eb"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="20" r="4.2" fill="#2563eb"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="20" r="4.2" fill="#2563eb"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">9</span><span class="num-ind">٩</span></div><div class="num-word">تِسْعَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="7" r="4.2" fill="#2563eb"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="20" r="4.2" fill="#2563eb"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="20" r="4.2" fill="#2563eb"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="20" r="4.2" fill="#2563eb"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="20" r="4.2" fill="#2563eb"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/></svg></div><div class="num-card"><div class="num-top"><span class="math-ltr num-big">10</span><span class="num-ind">١٠</span></div><div class="num-word">عَشَرَةٌ</div><svg width="68" height="28" viewBox="0 0 68 28"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="7" r="4.2" fill="#2563eb"/><rect x="14" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="7" r="4.2" fill="#2563eb"/><rect x="27" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="7" r="4.2" fill="#2563eb"/><rect x="40" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="7" r="4.2" fill="#2563eb"/><rect x="53" y="1" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="7" r="4.2" fill="#2563eb"/><rect x="1" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="7" cy="20" r="4.2" fill="#2563eb"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="20" cy="20" r="4.2" fill="#2563eb"/><rect x="27" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="33" cy="20" r="4.2" fill="#2563eb"/><rect x="40" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="46" cy="20" r="4.2" fill="#2563eb"/><rect x="53" y="14" width="12" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="59" cy="20" r="4.2" fill="#2563eb"/></svg></div>
+        <div class="num-card" style="background:#eff6ff;border-color:#60a5fa;display:flex;flex-direction:column;justify-content:center;">
+          <div style="font-size:11.5px;font-weight:800;color:#1e40af;">مَلْحُوظَةٌ</div>
+          <div style="font-size:10.5px;color:#334155;font-weight:700;">الصِّفْرُ (0) يَعْنِي لَا يُوجَدُ شَيْءٌ، وَالعَشَرَةُ (10) تَكْوِّنُ حُزْمَةً وَاحِدَةً.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#0f766e;">٢. تَتَبَّعْ وَاكْتُبِ الْأَعْدَادَ (0 – 20)</h2>
+      <div class="trace-grid-21"><div class="num-trace-cell"><span class="math-ltr nt-model">0</span><span class="math-ltr nt-ghost">0</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">1</span><span class="math-ltr nt-ghost">1</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">2</span><span class="math-ltr nt-ghost">2</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">3</span><span class="math-ltr nt-ghost">3</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">4</span><span class="math-ltr nt-ghost">4</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">5</span><span class="math-ltr nt-ghost">5</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">6</span><span class="math-ltr nt-ghost">6</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">7</span><span class="math-ltr nt-ghost">7</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">8</span><span class="math-ltr nt-ghost">8</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">9</span><span class="math-ltr nt-ghost">9</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">10</span><span class="math-ltr nt-ghost">10</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">11</span><span class="math-ltr nt-ghost">11</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">12</span><span class="math-ltr nt-ghost">12</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">13</span><span class="math-ltr nt-ghost">13</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">14</span><span class="math-ltr nt-ghost">14</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">15</span><span class="math-ltr nt-ghost">15</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">16</span><span class="math-ltr nt-ghost">16</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">17</span><span class="math-ltr nt-ghost">17</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">18</span><span class="math-ltr nt-ghost">18</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">19</span><span class="math-ltr nt-ghost">19</span><span class="nt-blank">___</span></div><div class="num-trace-cell"><span class="math-ltr nt-model">20</span><span class="math-ltr nt-ghost">20</span><span class="nt-blank">___</span></div></div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#b45309;">٣. عُدَّ النُّجُومَ وَاكْتُبِ الْعَدَدَ الْمُنَاسِبَ</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:13px;font-weight:800;text-align:center;">
+        <div class="card-soft"><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><br>العدد = _____</div>
+        <div class="card-soft"><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#3b82f6" stroke="#b45309" stroke-width="1.2"/></svg><br>العدد = _____</div>
+        <div class="card-soft"><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#10b981" stroke="#b45309" stroke-width="1.2"/></svg><br>العدد = _____</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>ابدأ بالعدّ على الأصابع ثم انتقل إلى لوحة الأعداد الذهنية</span><span>1 / 8</span></div>
+</div>
+
+<!-- PAGE 2: Hundred Chart 0-100 & Skip Counting -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">لَوْحَةُ الْمِئَةِ (0 – 100) وَالْعَدُّ الْقَفْزِيُّ</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 2 من 8</div></div>
+    <div class="card" style="padding:7px 9px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+        <h2 class="sec-title" style="margin:0;color:#1e40af;">لَوْحَةُ الْأَعْدَادِ الكَامِلَةُ (0 – 100)</h2>
+        <span style="font-size:11px;font-weight:800;background:#f1f5f9;padding:2px 8px;border-radius:6px;border:1px solid #cbd5e1;">
+          نَبْدَأُ مِنَ الصِّفْرِ: <span class="math-ltr"><b>0</b></span>
+        </span>
+      </div>
+      <table class="hundred-tbl">
+        <tbody><tr><td style="background:#fef2f2;"><span class="math-ltr">1</span></td><td style="background:#fef2f2;"><span class="math-ltr">2</span></td><td style="background:#fef2f2;"><span class="math-ltr">3</span></td><td style="background:#fef2f2;"><span class="math-ltr">4</span></td><td style="background:#fef2f2;"><span class="math-ltr">5</span></td><td style="background:#fef2f2;"><span class="math-ltr">6</span></td><td style="background:#fef2f2;"><span class="math-ltr">7</span></td><td style="background:#fef2f2;"><span class="math-ltr">8</span></td><td style="background:#fef2f2;"><span class="math-ltr">9</span></td><td style="background:#fef2f2;font-weight:900;color:#1d4ed8;"><span class="math-ltr">10</span></td></tr><tr><td style="background:#fff7ed;"><span class="math-ltr">11</span></td><td style="background:#fff7ed;"><span class="math-ltr">12</span></td><td style="background:#fff7ed;"><span class="math-ltr">13</span></td><td style="background:#fff7ed;"><span class="math-ltr">14</span></td><td style="background:#fff7ed;"><span class="math-ltr">15</span></td><td style="background:#fff7ed;"><span class="math-ltr">16</span></td><td style="background:#fff7ed;"><span class="math-ltr">17</span></td><td style="background:#fff7ed;"><span class="math-ltr">18</span></td><td style="background:#fff7ed;"><span class="math-ltr">19</span></td><td style="background:#fff7ed;font-weight:900;color:#1d4ed8;"><span class="math-ltr">20</span></td></tr><tr><td style="background:#fffbeb;"><span class="math-ltr">21</span></td><td style="background:#fffbeb;"><span class="math-ltr">22</span></td><td style="background:#fffbeb;"><span class="math-ltr">23</span></td><td style="background:#fffbeb;"><span class="math-ltr">24</span></td><td style="background:#fffbeb;"><span class="math-ltr">25</span></td><td style="background:#fffbeb;"><span class="math-ltr">26</span></td><td style="background:#fffbeb;"><span class="math-ltr">27</span></td><td style="background:#fffbeb;"><span class="math-ltr">28</span></td><td style="background:#fffbeb;"><span class="math-ltr">29</span></td><td style="background:#fffbeb;font-weight:900;color:#1d4ed8;"><span class="math-ltr">30</span></td></tr><tr><td style="background:#f0fdf4;"><span class="math-ltr">31</span></td><td style="background:#f0fdf4;"><span class="math-ltr">32</span></td><td style="background:#f0fdf4;"><span class="math-ltr">33</span></td><td style="background:#f0fdf4;"><span class="math-ltr">34</span></td><td style="background:#f0fdf4;"><span class="math-ltr">35</span></td><td style="background:#f0fdf4;"><span class="math-ltr">36</span></td><td style="background:#f0fdf4;"><span class="math-ltr">37</span></td><td style="background:#f0fdf4;"><span class="math-ltr">38</span></td><td style="background:#f0fdf4;"><span class="math-ltr">39</span></td><td style="background:#f0fdf4;font-weight:900;color:#1d4ed8;"><span class="math-ltr">40</span></td></tr><tr><td style="background:#ecfeff;"><span class="math-ltr">41</span></td><td style="background:#ecfeff;"><span class="math-ltr">42</span></td><td style="background:#ecfeff;"><span class="math-ltr">43</span></td><td style="background:#ecfeff;"><span class="math-ltr">44</span></td><td style="background:#ecfeff;"><span class="math-ltr">45</span></td><td style="background:#ecfeff;"><span class="math-ltr">46</span></td><td style="background:#ecfeff;"><span class="math-ltr">47</span></td><td style="background:#ecfeff;"><span class="math-ltr">48</span></td><td style="background:#ecfeff;"><span class="math-ltr">49</span></td><td style="background:#ecfeff;font-weight:900;color:#1d4ed8;"><span class="math-ltr">50</span></td></tr><tr><td style="background:#eff6ff;"><span class="math-ltr">51</span></td><td style="background:#eff6ff;"><span class="math-ltr">52</span></td><td style="background:#eff6ff;"><span class="math-ltr">53</span></td><td style="background:#eff6ff;"><span class="math-ltr">54</span></td><td style="background:#eff6ff;"><span class="math-ltr">55</span></td><td style="background:#eff6ff;"><span class="math-ltr">56</span></td><td style="background:#eff6ff;"><span class="math-ltr">57</span></td><td style="background:#eff6ff;"><span class="math-ltr">58</span></td><td style="background:#eff6ff;"><span class="math-ltr">59</span></td><td style="background:#eff6ff;font-weight:900;color:#1d4ed8;"><span class="math-ltr">60</span></td></tr><tr><td style="background:#eef2ff;"><span class="math-ltr">61</span></td><td style="background:#eef2ff;"><span class="math-ltr">62</span></td><td style="background:#eef2ff;"><span class="math-ltr">63</span></td><td style="background:#eef2ff;"><span class="math-ltr">64</span></td><td style="background:#eef2ff;"><span class="math-ltr">65</span></td><td style="background:#eef2ff;"><span class="math-ltr">66</span></td><td style="background:#eef2ff;"><span class="math-ltr">67</span></td><td style="background:#eef2ff;"><span class="math-ltr">68</span></td><td style="background:#eef2ff;"><span class="math-ltr">69</span></td><td style="background:#eef2ff;font-weight:900;color:#1d4ed8;"><span class="math-ltr">70</span></td></tr><tr><td style="background:#faf5ff;"><span class="math-ltr">71</span></td><td style="background:#faf5ff;"><span class="math-ltr">72</span></td><td style="background:#faf5ff;"><span class="math-ltr">73</span></td><td style="background:#faf5ff;"><span class="math-ltr">74</span></td><td style="background:#faf5ff;"><span class="math-ltr">75</span></td><td style="background:#faf5ff;"><span class="math-ltr">76</span></td><td style="background:#faf5ff;"><span class="math-ltr">77</span></td><td style="background:#faf5ff;"><span class="math-ltr">78</span></td><td style="background:#faf5ff;"><span class="math-ltr">79</span></td><td style="background:#faf5ff;font-weight:900;color:#1d4ed8;"><span class="math-ltr">80</span></td></tr><tr><td style="background:#fdf2f8;"><span class="math-ltr">81</span></td><td style="background:#fdf2f8;"><span class="math-ltr">82</span></td><td style="background:#fdf2f8;"><span class="math-ltr">83</span></td><td style="background:#fdf2f8;"><span class="math-ltr">84</span></td><td style="background:#fdf2f8;"><span class="math-ltr">85</span></td><td style="background:#fdf2f8;"><span class="math-ltr">86</span></td><td style="background:#fdf2f8;"><span class="math-ltr">87</span></td><td style="background:#fdf2f8;"><span class="math-ltr">88</span></td><td style="background:#fdf2f8;"><span class="math-ltr">89</span></td><td style="background:#fdf2f8;font-weight:900;color:#1d4ed8;"><span class="math-ltr">90</span></td></tr><tr><td style="background:#f8fafc;"><span class="math-ltr">91</span></td><td style="background:#f8fafc;"><span class="math-ltr">92</span></td><td style="background:#f8fafc;"><span class="math-ltr">93</span></td><td style="background:#f8fafc;"><span class="math-ltr">94</span></td><td style="background:#f8fafc;"><span class="math-ltr">95</span></td><td style="background:#f8fafc;"><span class="math-ltr">96</span></td><td style="background:#f8fafc;"><span class="math-ltr">97</span></td><td style="background:#f8fafc;"><span class="math-ltr">98</span></td><td style="background:#f8fafc;"><span class="math-ltr">99</span></td><td style="background:#f8fafc;font-weight:900;color:#1d4ed8;"><span class="math-ltr">100</span></td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#047857;">الْعَدُّ الْقَفْزِيُّ (أَكْمِلِ النَّمَطَ)</h2>
+      <div style="display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:800;">
+        <div class="card">بالِاثْنَيْنَاتِ (<span class="math-ltr">+2</span>): <span class="math-ltr">2 ، 4 ، 6 ، ___ ، 10 ، ___ ، 14 ، ___ ، 18 ، 20</span></div>
+        <div class="card">بِالْخَمْسَاتِ (<span class="math-ltr">+5</span>): <span class="math-ltr">5 ، 10 ، 15 ، ___ ، 25 ، ___ ، 35 ، ___ ، 45 ، 50</span></div>
+        <div class="card">بِالْعَشَرَاتِ (<span class="math-ltr">+10</span>): <span class="math-ltr">10 ، 20 ، ___ ، 40 ، ___ ، 60 ، ___ ، 80 ، 90 ، 100</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#b45309;">أَكْمِلِ الْعَدَدَ السَّابِقَ وَالْعَدَدَ التَّالِيَ</h2>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:7px;font-size:14px;font-weight:800;text-align:center;">
+        <div class="card-soft"><span class="math-ltr">___ ← 15 ← ___</span></div>
+        <div class="card-soft"><span class="math-ltr">___ ← 30 ← ___</span></div>
+        <div class="card-soft"><span class="math-ltr">___ ← 59 ← ___</span></div>
+        <div class="card-soft"><span class="math-ltr">___ ← 99 ← ___</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>لاحظ أن كل صف في لوحة المئة يزيد بمقدار 10 عن الصف الذي يسبقه</span><span>2 / 8</span></div>
+</div>
+
+<!-- PAGE 3: Place Value & Comparing Numbers -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">الْآحَادُ وَالْعَشَرَاتُ (الْقِيمَةُ الْمَنْزِلِيَّةُ) وَمُقَارَنَةُ الْأَعْدَادِ</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 3 من 8</div></div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#1d4ed8;">١. فَهْمُ الْآحَادِ وَالْعَشَرَاتِ (كُلُّ عَمُودٍ يُسَاوِي عَشَرَةً = 10)</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;">
+        <div class="card-soft">
+          <svg width="55" height="40" viewBox="0 0 55 40"><rect x="2" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="26" y="29" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="26" y="22" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="26" y="15" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="26" y="8" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/></svg>
+          <div style="font-size:14px;font-weight:800;color:#1d4ed8;margin-top:3px;"><span class="math-ltr">24 = 4 + 20</span></div>
+          <div style="font-size:11px;font-weight:700;">4 آحَادٍ وَ 2 عَشَرَاتٍ</div>
+        </div>
+        <div class="card-soft">
+          <svg width="58" height="40" viewBox="0 0 58 40"><rect x="2" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="36" y="29" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="36" y="22" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="36" y="15" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="36" y="8" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="36" y="1" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/></svg>
+          <div style="font-size:14px;font-weight:800;color:#0f766e;margin-top:3px;"><span class="math-ltr">35 = ___ + ___</span></div>
+          <div style="font-size:11px;font-weight:700;">___ آحَادٍ وَ ___ عَشَرَاتٍ</div>
+        </div>
+        <div class="card-soft">
+          <svg width="68" height="40" viewBox="0 0 68 40"><rect x="2" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="2" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="12" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="22" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="32" y="2" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="32" y="9" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="32" y="16" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="32" y="23" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="32" y="30" width="7" height="6.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="0.6"/><rect x="46" y="29" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/><rect x="46" y="22" width="7" height="6.5" fill="#f59e0b" stroke="#b45309" stroke-width="0.6"/></svg>
+          <div style="font-size:14px;font-weight:800;color:#b45309;margin-top:3px;"><span class="math-ltr">___ = ___ + ___</span></div>
+          <div style="font-size:11px;font-weight:700;">___ آحَادٍ وَ ___ عَشَرَاتٍ</div>
+        </div>
+      </div>
+
+      <table class="math-tbl" style="margin-top:7px;">
+        <thead><tr><th>الْعَدَدُ</th><th>الْآحَادُ</th><th>الْعَشَرَاتُ</th><th>الصِّيغَةُ التَّحْلِيلِيَّةُ</th><th>الْعَدَدُ</th><th>الْآحَادُ</th><th>الْعَشَرَاتُ</th><th>الصِّيغَةُ التَّحْلِيلِيَّةُ</th></tr></thead>
+        <tbody>
+          <tr><td><span class="math-ltr">47</span></td><td>7</td><td>4</td><td><span class="math-ltr">7 + 40</span></td><td><span class="math-ltr">63</span></td><td></td><td></td><td></td></tr>
+          <tr><td><span class="math-ltr">85</span></td><td></td><td></td><td></td><td><span class="math-ltr">91</span></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#be123c;">٢. مُقَارَنَةُ الْأَعْدَادِ (<span class="math-ltr">&gt; ، &lt; ، =</span>)</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:7px;text-align:center;font-size:12px;font-weight:800;">
+        <div class="card" style="background:#fef2f2;"><span class="math-ltr" style="font-size:17px;color:#b91c1c;">&gt;</span> أَكْبَرُ مِنْ (<span class="math-ltr">18 &gt; 12</span>)</div>
+        <div class="card" style="background:#eff6ff;"><span class="math-ltr" style="font-size:17px;color:#1d4ed8;">&lt;</span> أَصْغَرُ مِنْ (<span class="math-ltr">9 &lt; 15</span>)</div>
+        <div class="card" style="background:#ecfdf5;"><span class="math-ltr" style="font-size:17px;color:#047857;">=</span> يُسَاوِي (<span class="math-ltr">25 = 25</span>)</div>
+      </div>
+      <div class="drill-grid-3">
+        <div class="drill-item"><span class="math-ltr">14 &nbsp;(&nbsp;&nbsp;)&nbsp; 9</span></div>
+        <div class="drill-item"><span class="math-ltr">27 &nbsp;(&nbsp;&nbsp;)&nbsp; 31</span></div>
+        <div class="drill-item"><span class="math-ltr">40 &nbsp;(&nbsp;&nbsp;)&nbsp; 40</span></div>
+        <div class="drill-item"><span class="math-ltr">56 &nbsp;(&nbsp;&nbsp;)&nbsp; 65</span></div>
+        <div class="drill-item"><span class="math-ltr">89 &nbsp;(&nbsp;&nbsp;)&nbsp; 79</span></div>
+        <div class="drill-item"><span class="math-ltr">100 &nbsp;(&nbsp;&nbsp;)&nbsp; 99</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f766e;">٣. رَتِّبِ الْأَعْدَادَ التَّالِيَةَ:</h2>
+      <div style="font-size:12.5px;font-weight:800;line-height:1.9;">
+        • تَصَاعُدِيّاً (مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ): <span class="math-ltr">42 ، 15 ، 78 ، 9 ، 30</span> &nbsp;←&nbsp; ____ ، ____ ، ____ ، ____ ، ____<br>
+        • تَنَازُلِيّاً (مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ): <span class="math-ltr">25 ، 91 ، 60 ، 18 ، 84</span> &nbsp;←&nbsp; ____ ، ____ ، ____ ، ____ ، ____
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>عند مقارنة عددين من منزلتين: انظر أولاً إلى خانة العشرات!</span><span>3 / 8</span></div>
+</div>
+
+<!-- PAGE 4: Addition -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">الْجَمْعُ التَّأْسِيسِيُّ (أُفُقِيّاً وَعَمُودِيّاً وَمَعَ إِعَادَةِ التَّجْمِيعِ)</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 4 من 8</div></div>
+
+    <div class="card" style="background:#f0fdf4;border-color:#86efac;">
+      <h2 class="sec-title" style="color:#166534;">١. أَصْدِقَاءُ الْعَشَرَةِ (احْفَظْهَا لِسُرْعَةِ الْجَمْعِ الذِّهْنِيِّ)</h2>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center;font-size:13.5px;font-weight:800;">
+        <div class="card"><span class="math-ltr">1 + 9 = 10</span></div>
+        <div class="card"><span class="math-ltr">2 + 8 = 10</span></div>
+        <div class="card"><span class="math-ltr">3 + 7 = 10</span></div>
+        <div class="card"><span class="math-ltr">4 + 6 = 10</span></div>
+        <div class="card"><span class="math-ltr">5 + 5 = 10</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#1d4ed8;">٢. تَدْرِيبَاتُ الْجَمْعِ الْأُفُقِيِّ (ضِمْنَ 10 وَ 20)</h2>
+      <div class="drill-grid-3">
+        <div class="drill-item"><span class="math-ltr">3 + 4 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">6 + 2 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">5 + 0 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">7 + 5 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">8 + 6 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">9 + 7 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">12 + 4 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">11 + 8 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">6 + 6 = ____</span></div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#7c3aed;">٣. الْجَمْعُ الْعَمُودِيُّ (ابْدَأْ دَائِماً بِالْآحَادِ ثُمَّ الْعَشَرَاتِ)</h2>
+      <div class="vert-grid">
+        <div class="vert-box"><div>&nbsp;23</div><div>+14</div><div class="vert-line"></div></div>
+        <div class="vert-box"><div>&nbsp;45</div><div>+32</div><div class="vert-line"></div></div>
+        <div class="vert-box"><div>&nbsp;51</div><div>+28</div><div class="vert-line"></div></div>
+        <div class="vert-box" style="background:#fffbeb;"><div>&nbsp;28</div><div>+15</div><div class="vert-line"></div></div>
+        <div class="vert-box" style="background:#fffbeb;"><div>&nbsp;37</div><div>+26</div><div class="vert-line"></div></div>
+        <div class="vert-box" style="background:#fffbeb;"><div>&nbsp;49</div><div>+34</div><div class="vert-line"></div></div>
+      </div>
+      <div style="font-size:11px;font-weight:700;color:#92400e;margin-top:5px;">
+        تَذْكِيرٌ: فِي الْمَسَائِلِ الصَّفْرَاءِ إِذَا كَانَ مَجْمُوعُ الْآحَادِ 10 أَوْ أَكْثَرَ، نَضَعُ الْآحَادَ وَنَحْمِلُ 1 فَوْقَ الْعَشَرَاتِ!
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f172a;">٤. مَسْأَلَةٌ لَفْظِيَّةٌ</h2>
+      <div style="font-size:12.5px;font-weight:700;">
+        مَعَ سَارَةَ 14 قَلَماً، وَأَعْطَاهَا وَالِدُهَا 12 قَلَماً إِضَافِيّاً. كَمْ قَلَماً أَصْبَحَ مَعَ سَارَةَ؟
+        <div style="margin-top:5px;">الْحَلُّ: <span class="math-ltr">____ + ____ = ____</span> قَلَماً.</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>في الجمع: ضع العدد الأكبر في ذهنك وأضف إليه العدد الأصغر</span><span>4 / 8</span></div>
+</div>
+
+<!-- PAGE 5: Subtraction & Word Problems -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">الطَّرْحُ التَّأْسِيسِيُّ وَالْحَقَائِقُ الْمُتَرَابِطَةُ وَالْمَسَائِلُ اللَّفْظِيَّةُ</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 5 من 8</div></div>
+
+    <div class="card" style="background:#fff1f2;border-color:#fda4af;">
+      <h2 class="sec-title" style="color:#9f1239;">١. عَلَاقَةُ الطَّرْحِ بِالْجَمْعِ (عَائِلَةُ الْحَقَائِقِ)</h2>
+      <div style="display:flex;justify-content:space-around;font-size:13.5px;font-weight:800;">
+        <span class="math-ltr">5 + 3 = 8</span>
+        <span class="math-ltr">8 - 3 = 5</span>
+        <span class="math-ltr">8 - 5 = 3</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#be123c;">٢. تَدْرِيبَاتُ الطَّرْحِ الْأُفُقِيِّ</h2>
+      <div class="drill-grid-3">
+        <div class="drill-item"><span class="math-ltr">9 - 3 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">8 - 5 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">7 - 0 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">10 - 4 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">15 - 6 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">18 - 9 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">14 - 7 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">20 - 5 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">16 - 8 = ____</span></div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#1d4ed8;">٣. الطَّرْحُ الْعَمُودِيُّ (بِدُونِ اسْتِلَافٍ وَمَعَ الِاسْتِلَافِ)</h2>
+      <div class="vert-grid">
+        <div class="vert-box"><div>&nbsp;48</div><div>-23</div><div class="vert-line"></div></div>
+        <div class="vert-box"><div>&nbsp;76</div><div>-35</div><div class="vert-line"></div></div>
+        <div class="vert-box"><div>&nbsp;95</div><div>-41</div><div class="vert-line"></div></div>
+        <div class="vert-box" style="background:#eff6ff;"><div>&nbsp;32</div><div>-15</div><div class="vert-line"></div></div>
+        <div class="vert-box" style="background:#eff6ff;"><div>&nbsp;54</div><div>-28</div><div class="vert-line"></div></div>
+        <div class="vert-box" style="background:#eff6ff;"><div>&nbsp;70</div><div>-24</div><div class="vert-line"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f766e;">٤. مَسَائِلُ لَفْظِيَّةٌ مُتَنَوِّعَةٌ</h2>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:12.5px;font-weight:700;">
+        <div class="card-soft">
+          ١) فِي حَافِلَةٍ 25 رَاكِباً، نَزَلَ مِنْهُمْ 11 رَاكِباً فِي الْمَحَطَّةِ. كَمْ رَاكِباً بَقِيَ فِي الْحَافِلَةِ؟<br>
+          الْحَلُّ: <span class="math-ltr">____ - ____ = ____</span> رَاكِباً.
+        </div>
+        <div class="card-soft">
+          ٢) مَعَ عُمَرَ 50 رِيَالاً، اشْتَرَى كِتَاباً بِـ 18 رِيَالاً. كَمْ رِيَالاً تَبَقَّى مَعَهُ؟<br>
+          الْحَلُّ: <span class="math-ltr">____ - ____ = ____</span> رِيَالاً.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>تحقّق من إجابتك في الطرح بجمع الناتج مع المطروح!</span><span>5 / 8</span></div>
+</div>
+
+<!-- PAGE 6: Complete Multiplication Tables 1-10 -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">جَدَاوِلُ الضَّرْبِ (1 – 10) كَامِلَةً وَمُرَتَّبَةً</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 6 من 8</div></div>
+    <div class="card" style="background:#fffbeb;border-color:#fcd34d;padding:5px 10px;font-size:11px;font-weight:800;color:#92400e;">
+      مَفْهُومُ الضَّرْبِ: الضَّرْبُ هُوَ جَمْعٌ مُتَكَرِّرٌ (<span class="math-ltr">3 × 4 = 4 + 4 + 4 = 12</span>) • الضَّرْبُ فِي 0 = 0 • الضَّرْبُ فِي 1 = الْعَدَدُ نَفْسُهُ • الضَّرْبُ إِبْدَالِيٌّ (<span class="math-ltr">3 × 5 = 5 × 3</span>).
+    </div>
+    <div class="mul-grid-5">
+      <div class="mul-card"><div class="mul-hdr" style="background:#0284c7;">جَدْوَلُ (<span class="math-ltr">1</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">1 × 1 = <b>1</b></span></div><div class="mul-line"><span class="math-ltr">1 × 2 = <b>2</b></span></div><div class="mul-line"><span class="math-ltr">1 × 3 = <b>3</b></span></div><div class="mul-line"><span class="math-ltr">1 × 4 = <b>4</b></span></div><div class="mul-line"><span class="math-ltr">1 × 5 = <b>5</b></span></div><div class="mul-line"><span class="math-ltr">1 × 6 = <b>6</b></span></div><div class="mul-line"><span class="math-ltr">1 × 7 = <b>7</b></span></div><div class="mul-line"><span class="math-ltr">1 × 8 = <b>8</b></span></div><div class="mul-line"><span class="math-ltr">1 × 9 = <b>9</b></span></div><div class="mul-line"><span class="math-ltr">1 × 10 = <b>10</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#0d9488;">جَدْوَلُ (<span class="math-ltr">2</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">2 × 1 = <b>2</b></span></div><div class="mul-line"><span class="math-ltr">2 × 2 = <b>4</b></span></div><div class="mul-line"><span class="math-ltr">2 × 3 = <b>6</b></span></div><div class="mul-line"><span class="math-ltr">2 × 4 = <b>8</b></span></div><div class="mul-line"><span class="math-ltr">2 × 5 = <b>10</b></span></div><div class="mul-line"><span class="math-ltr">2 × 6 = <b>12</b></span></div><div class="mul-line"><span class="math-ltr">2 × 7 = <b>14</b></span></div><div class="mul-line"><span class="math-ltr">2 × 8 = <b>16</b></span></div><div class="mul-line"><span class="math-ltr">2 × 9 = <b>18</b></span></div><div class="mul-line"><span class="math-ltr">2 × 10 = <b>20</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#16a34a;">جَدْوَلُ (<span class="math-ltr">3</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">3 × 1 = <b>3</b></span></div><div class="mul-line"><span class="math-ltr">3 × 2 = <b>6</b></span></div><div class="mul-line"><span class="math-ltr">3 × 3 = <b>9</b></span></div><div class="mul-line"><span class="math-ltr">3 × 4 = <b>12</b></span></div><div class="mul-line"><span class="math-ltr">3 × 5 = <b>15</b></span></div><div class="mul-line"><span class="math-ltr">3 × 6 = <b>18</b></span></div><div class="mul-line"><span class="math-ltr">3 × 7 = <b>21</b></span></div><div class="mul-line"><span class="math-ltr">3 × 8 = <b>24</b></span></div><div class="mul-line"><span class="math-ltr">3 × 9 = <b>27</b></span></div><div class="mul-line"><span class="math-ltr">3 × 10 = <b>30</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#ca8a04;">جَدْوَلُ (<span class="math-ltr">4</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">4 × 1 = <b>4</b></span></div><div class="mul-line"><span class="math-ltr">4 × 2 = <b>8</b></span></div><div class="mul-line"><span class="math-ltr">4 × 3 = <b>12</b></span></div><div class="mul-line"><span class="math-ltr">4 × 4 = <b>16</b></span></div><div class="mul-line"><span class="math-ltr">4 × 5 = <b>20</b></span></div><div class="mul-line"><span class="math-ltr">4 × 6 = <b>24</b></span></div><div class="mul-line"><span class="math-ltr">4 × 7 = <b>28</b></span></div><div class="mul-line"><span class="math-ltr">4 × 8 = <b>32</b></span></div><div class="mul-line"><span class="math-ltr">4 × 9 = <b>36</b></span></div><div class="mul-line"><span class="math-ltr">4 × 10 = <b>40</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#ea580c;">جَدْوَلُ (<span class="math-ltr">5</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">5 × 1 = <b>5</b></span></div><div class="mul-line"><span class="math-ltr">5 × 2 = <b>10</b></span></div><div class="mul-line"><span class="math-ltr">5 × 3 = <b>15</b></span></div><div class="mul-line"><span class="math-ltr">5 × 4 = <b>20</b></span></div><div class="mul-line"><span class="math-ltr">5 × 5 = <b>25</b></span></div><div class="mul-line"><span class="math-ltr">5 × 6 = <b>30</b></span></div><div class="mul-line"><span class="math-ltr">5 × 7 = <b>35</b></span></div><div class="mul-line"><span class="math-ltr">5 × 8 = <b>40</b></span></div><div class="mul-line"><span class="math-ltr">5 × 9 = <b>45</b></span></div><div class="mul-line"><span class="math-ltr">5 × 10 = <b>50</b></span></div></div></div>
+    </div>
+    <div class="mul-grid-5">
+      <div class="mul-card"><div class="mul-hdr" style="background:#dc2626;">جَدْوَلُ (<span class="math-ltr">6</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">6 × 1 = <b>6</b></span></div><div class="mul-line"><span class="math-ltr">6 × 2 = <b>12</b></span></div><div class="mul-line"><span class="math-ltr">6 × 3 = <b>18</b></span></div><div class="mul-line"><span class="math-ltr">6 × 4 = <b>24</b></span></div><div class="mul-line"><span class="math-ltr">6 × 5 = <b>30</b></span></div><div class="mul-line"><span class="math-ltr">6 × 6 = <b>36</b></span></div><div class="mul-line"><span class="math-ltr">6 × 7 = <b>42</b></span></div><div class="mul-line"><span class="math-ltr">6 × 8 = <b>48</b></span></div><div class="mul-line"><span class="math-ltr">6 × 9 = <b>54</b></span></div><div class="mul-line"><span class="math-ltr">6 × 10 = <b>60</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#db2777;">جَدْوَلُ (<span class="math-ltr">7</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">7 × 1 = <b>7</b></span></div><div class="mul-line"><span class="math-ltr">7 × 2 = <b>14</b></span></div><div class="mul-line"><span class="math-ltr">7 × 3 = <b>21</b></span></div><div class="mul-line"><span class="math-ltr">7 × 4 = <b>28</b></span></div><div class="mul-line"><span class="math-ltr">7 × 5 = <b>35</b></span></div><div class="mul-line"><span class="math-ltr">7 × 6 = <b>42</b></span></div><div class="mul-line"><span class="math-ltr">7 × 7 = <b>49</b></span></div><div class="mul-line"><span class="math-ltr">7 × 8 = <b>56</b></span></div><div class="mul-line"><span class="math-ltr">7 × 9 = <b>63</b></span></div><div class="mul-line"><span class="math-ltr">7 × 10 = <b>70</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#9333ea;">جَدْوَلُ (<span class="math-ltr">8</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">8 × 1 = <b>8</b></span></div><div class="mul-line"><span class="math-ltr">8 × 2 = <b>16</b></span></div><div class="mul-line"><span class="math-ltr">8 × 3 = <b>24</b></span></div><div class="mul-line"><span class="math-ltr">8 × 4 = <b>32</b></span></div><div class="mul-line"><span class="math-ltr">8 × 5 = <b>40</b></span></div><div class="mul-line"><span class="math-ltr">8 × 6 = <b>48</b></span></div><div class="mul-line"><span class="math-ltr">8 × 7 = <b>56</b></span></div><div class="mul-line"><span class="math-ltr">8 × 8 = <b>64</b></span></div><div class="mul-line"><span class="math-ltr">8 × 9 = <b>72</b></span></div><div class="mul-line"><span class="math-ltr">8 × 10 = <b>80</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#4f46e5;">جَدْوَلُ (<span class="math-ltr">9</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">9 × 1 = <b>9</b></span></div><div class="mul-line"><span class="math-ltr">9 × 2 = <b>18</b></span></div><div class="mul-line"><span class="math-ltr">9 × 3 = <b>27</b></span></div><div class="mul-line"><span class="math-ltr">9 × 4 = <b>36</b></span></div><div class="mul-line"><span class="math-ltr">9 × 5 = <b>45</b></span></div><div class="mul-line"><span class="math-ltr">9 × 6 = <b>54</b></span></div><div class="mul-line"><span class="math-ltr">9 × 7 = <b>63</b></span></div><div class="mul-line"><span class="math-ltr">9 × 8 = <b>72</b></span></div><div class="mul-line"><span class="math-ltr">9 × 9 = <b>81</b></span></div><div class="mul-line"><span class="math-ltr">9 × 10 = <b>90</b></span></div></div></div><div class="mul-card"><div class="mul-hdr" style="background:#334155;">جَدْوَلُ (<span class="math-ltr">10</span>)</div><div class="mul-body"><div class="mul-line"><span class="math-ltr">10 × 1 = <b>10</b></span></div><div class="mul-line"><span class="math-ltr">10 × 2 = <b>20</b></span></div><div class="mul-line"><span class="math-ltr">10 × 3 = <b>30</b></span></div><div class="mul-line"><span class="math-ltr">10 × 4 = <b>40</b></span></div><div class="mul-line"><span class="math-ltr">10 × 5 = <b>50</b></span></div><div class="mul-line"><span class="math-ltr">10 × 6 = <b>60</b></span></div><div class="mul-line"><span class="math-ltr">10 × 7 = <b>70</b></span></div><div class="mul-line"><span class="math-ltr">10 × 8 = <b>80</b></span></div><div class="mul-line"><span class="math-ltr">10 × 9 = <b>90</b></span></div><div class="mul-line"><span class="math-ltr">10 × 10 = <b>100</b></span></div></div></div>
+    </div>
+    <div class="card-soft" style="background:#f8fafc;border-color:#cbd5e1;padding:7px 10px;">
+      <div style="font-size:12px;font-weight:800;color:#1e3a8a;margin-bottom:4px;">مُرَبَّعَاتُ الْأَعْدَادِ (حَاصِلُ ضَرْبِ الْعَدَدِ فِي نَفْسِهِ):</div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center;font-size:12.5px;font-weight:800;">
+        <div class="card" style="padding:4px;"><span class="math-ltr">2×2 = 4</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">3×3 = 9</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">4×4 = 16</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">5×5 = 25</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">6×6 = 36</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">7×7 = 49</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">8×8 = 64</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">9×9 = 81</span></div>
+        <div class="card" style="padding:4px;"><span class="math-ltr">10×10 = 100</span></div>
+        <div class="card" style="padding:4px;background:#fef3c7;"><span class="math-ltr">1×1 = 1</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>احفظ جدولاً واحداً كل يوم وراجعه مع والديك شفهياً</span><span>6 / 8</span></div>
+</div>
+
+<!-- PAGE 7: Multiplication Drills & Intro to Division -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">تَدْرِيبَاتُ الضَّرْبِ وَمُقَدِّمَةُ الْقِسْمَةِ التَّأْسِيسِيَّةِ</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 7 من 8</div></div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#b45309;">١. اخْتِبَارُ السُّرْعَةِ فِي الضَّرْبِ</h2>
+      <div class="drill-grid-3">
+        <div class="drill-item"><span class="math-ltr">2 × 7 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">3 × 6 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">4 × 5 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">5 × 9 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">6 × 4 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">7 × 3 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">7 × 8 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">8 × 6 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">9 × 4 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">9 × 9 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">10 × 7 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">8 × 0 = ____</span></div>
+      </div>
+    </div>
+
+    <div class="card-soft" style="background:#f0fdfa;border-color:#5eead4;">
+      <h2 class="sec-title" style="color:#0f766e;">٢. مَفْهُومُ الْقِسْمَةِ: تَوْزِيعُ الْكُلِّ بِالتَّسَاوِي (عَكْسُ الضَّرْبِ)</h2>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div style="font-size:12.5px;font-weight:700;line-height:1.7;">
+          إِذَا وَزَّعْنَا <b>12</b> نَجْمَةً عَلَى <b>3</b> مَجْمُوعَاتٍ بِالتَّسَاوِي، فَفِي كُلِّ مَجْمُوعَةٍ <b>4</b> نُجُومٍ.<br>
+          <span class="math-ltr" style="font-size:16px;font-weight:800;color:#0f766e;">12 ÷ 3 = 4</span> &nbsp; (لِأَنَّ <span class="math-ltr">4 × 3 = 12</span>)
+        </div>
+        <div style="display:flex;gap:6px;">
+          <div class="card" style="padding:4px 6px;"><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg></div>
+          <div class="card" style="padding:4px 6px;"><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg></div>
+          <div class="card" style="padding:4px 6px;"><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#1d4ed8;">٣. تَدْرِيبَاتُ الْقِسْمَةِ</h2>
+      <div class="drill-grid-3">
+        <div class="drill-item"><span class="math-ltr">10 ÷ 2 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">15 ÷ 3 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">20 ÷ 4 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">25 ÷ 5 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">24 ÷ 6 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">35 ÷ 7 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">48 ÷ 8 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">63 ÷ 9 = ____</span></div>
+        <div class="drill-item"><span class="math-ltr">70 ÷ 10 = ____</span></div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <div style="font-size:12.5px;font-weight:700;">
+        <b>مَسْأَلَةٌ:</b> وَزَّعَ مُعَلِّمٌ 24 هَدِيَّةً عَلَى 6 طُلَّابٍ بِالتَّسَاوِي. كَمْ هَدِيَّةً أَخَذَ كُلُّ طَالِبٍ؟ &nbsp;
+        الْحَلُّ: <span class="math-ltr">____ ÷ ____ = ____</span> هَدَايَا.
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>لإيجاد ناتج القسمة: اسأل نفسك ما العدد الذي أضربه في المقسوم عليه؟</span><span>7 / 8</span></div>
+</div>
+
+<!-- PAGE 8: Fractions, Telling Time & Shapes -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">الْكُسُورُ الْبَسِيطَةُ • قِرَاءَةُ السَّاعَةِ • الْأَشْكَالُ الْهَنْدَسِيَّةُ</div><div class="ph-badge" style="background:#dbeafe;color:#1e40af;">كراسة التأسيس في الرياضيات • صفحة 8 من 8</div></div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f766e;">١. الْكُسُورُ الْبَسِيطَةُ (الْبَسْطُ = الْأَجْزَاءُ الْمُظَلَّلَةُ ، الْمَقَامُ = كُلُّ الْأَجْزَاءِ الْمُتَسَاوِيَةِ)</h2>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;">
+        <div class="card-soft"><svg width="58" height="58" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 30.00 55.00 Z" fill="#0d9488" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 30.00 55.00 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg><div style="font-size:13px;font-weight:800;"><span class="math-ltr">1/2</span> — نِصْفٌ</div></div>
+        <div class="card-soft"><svg width="58" height="58" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 51.65 42.50 Z" fill="#2563eb" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 51.65 42.50 A 25 25 0 0 1 8.35 42.50 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 8.35 42.50 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg><div style="font-size:13px;font-weight:800;"><span class="math-ltr">1/3</span> — ثُلُثٌ</div></div>
+        <div class="card-soft"><svg width="58" height="58" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 55.00 30.00 Z" fill="#d97706" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 55.00 30.00 A 25 25 0 0 1 30.00 55.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 30.00 55.00 A 25 25 0 0 1 5.00 30.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 5.00 30.00 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg><div style="font-size:13px;font-weight:800;"><span class="math-ltr">1/4</span> — رُبْعٌ</div></div>
+        <div class="card-soft"><svg width="58" height="58" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 55.00 30.00 Z" fill="#db2777" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 55.00 30.00 A 25 25 0 0 1 30.00 55.00 Z" fill="#db2777" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 30.00 55.00 A 25 25 0 0 1 5.00 30.00 Z" fill="#db2777" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 5.00 30.00 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg><div style="font-size:13px;font-weight:800;"><span class="math-ltr">3/4</span> — ثَلَاثَةُ أَرْبَاعٍ</div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px;text-align:center;font-size:12px;font-weight:800;">
+        <div class="card"><svg width="44" height="44" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 30.00 55.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 30.00 55.00 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg> ظَلِّلْ <span class="math-ltr">1/2</span> الشَّكْلِ</div>
+        <div class="card"><svg width="44" height="44" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 55.00 30.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 55.00 30.00 A 25 25 0 0 1 30.00 55.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 30.00 55.00 A 25 25 0 0 1 5.00 30.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 5.00 30.00 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg> ظَلِّلْ <span class="math-ltr">2/4</span> الشَّكْلِ</div>
+        <div class="card"><svg width="44" height="44" viewBox="0 0 60 60"><circle cx="30" cy="30" r="25" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/><path d="M 30 30 L 30.00 5.00 A 25 25 0 0 1 51.65 42.50 Z" fill="#f59e0b" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 51.65 42.50 A 25 25 0 0 1 8.35 42.50 Z" fill="#f59e0b" stroke="#334155" stroke-width="1.2"/><path d="M 30 30 L 8.35 42.50 A 25 25 0 0 1 30.00 5.00 Z" fill="#ffffff" stroke="#334155" stroke-width="1.2"/></svg> اكْتُبِ الْكَسْرَ: <span class="math-ltr">___ / ___</span></div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#1d4ed8;">٢. قِرَاءَةُ السَّاعَةِ (الْعَقْرَبُ الْقَصِيرُ لِلسَّاعَاتِ وَالطَّوِيلُ لِلدَّقَائِقِ)</h2>
+      <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;text-align:center;font-size:11px;font-weight:800;">
+        <div class="card"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><text x="53.2" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">1</text><text x="62.9" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">2</text><text x="66.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">3</text><text x="62.9" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">4</text><text x="53.2" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">5</text><text x="40.0" y="69.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">6</text><text x="26.8" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">7</text><text x="17.1" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">8</text><text x="13.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">9</text><text x="17.1" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">10</text><text x="26.7" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">11</text><text x="40.0" y="16.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">12</text><line x1="40" y1="40" x2="57.0" y2="40.0" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/><line x1="40" y1="40" x2="40.0" y2="16.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/><circle cx="40" cy="40" r="2.5" fill="#0f172a"/></svg><div><span class="math-ltr">3:00</span><br>الثَّالِثَةُ تَمَاماً</div></div>
+        <div class="card"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><text x="53.2" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">1</text><text x="62.9" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">2</text><text x="66.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">3</text><text x="62.9" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">4</text><text x="53.2" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">5</text><text x="40.0" y="69.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">6</text><text x="26.8" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">7</text><text x="17.1" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">8</text><text x="13.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">9</text><text x="17.1" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">10</text><text x="26.7" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">11</text><text x="40.0" y="16.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">12</text><line x1="40" y1="40" x2="35.6" y2="56.4" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/><line x1="40" y1="40" x2="40.0" y2="64.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/><circle cx="40" cy="40" r="2.5" fill="#0f172a"/></svg><div><span class="math-ltr">6:30</span><br>السَّادِسَةُ وَالنِّصْفُ</div></div>
+        <div class="card"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><text x="53.2" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">1</text><text x="62.9" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">2</text><text x="66.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">3</text><text x="62.9" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">4</text><text x="53.2" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">5</text><text x="40.0" y="69.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">6</text><text x="26.8" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">7</text><text x="17.1" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">8</text><text x="13.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">9</text><text x="17.1" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">10</text><text x="26.7" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">11</text><text x="40.0" y="16.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">12</text><line x1="40" y1="40" x2="23.1" y2="37.8" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/><line x1="40" y1="40" x2="64.0" y2="40.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/><circle cx="40" cy="40" r="2.5" fill="#0f172a"/></svg><div><span class="math-ltr">9:15</span><br>التَّاسِعَةُ وَالرُّبْعُ</div></div>
+        <div class="card"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><text x="53.2" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">1</text><text x="62.9" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">2</text><text x="66.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">3</text><text x="62.9" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">4</text><text x="53.2" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">5</text><text x="40.0" y="69.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">6</text><text x="26.8" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">7</text><text x="17.1" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">8</text><text x="13.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">9</text><text x="17.1" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">10</text><text x="26.7" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">11</text><text x="40.0" y="16.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">12</text><line x1="40" y1="40" x2="46.5" y2="24.3" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/><line x1="40" y1="40" x2="16.0" y2="40.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/><circle cx="40" cy="40" r="2.5" fill="#0f172a"/></svg><div><span class="math-ltr">12:45</span><br>الْوَاحِدَةُ إِلَّا رُبْعاً</div></div>
+        <div class="card" style="background:#fffbeb;"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><text x="53.2" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">1</text><text x="62.9" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">2</text><text x="66.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">3</text><text x="62.9" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">4</text><text x="53.2" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">5</text><text x="40.0" y="69.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">6</text><text x="26.8" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">7</text><text x="17.1" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">8</text><text x="13.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">9</text><text x="17.1" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">10</text><text x="26.7" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">11</text><text x="40.0" y="16.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">12</text><circle cx="40" cy="40" r="2.5" fill="#0f172a"/></svg><div>ارْسُمِ الْعَقَارِبَ<br><span class="math-ltr">5:00</span></div></div>
+        <div class="card" style="background:#fffbeb;"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="35" fill="#ffffff" stroke="#1e293b" stroke-width="2"/><text x="53.2" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">1</text><text x="62.9" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">2</text><text x="66.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">3</text><text x="62.9" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">4</text><text x="53.2" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">5</text><text x="40.0" y="69.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">6</text><text x="26.8" y="66.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">7</text><text x="17.1" y="56.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">8</text><text x="13.5" y="43.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">9</text><text x="17.1" y="29.9" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">10</text><text x="26.7" y="20.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">11</text><text x="40.0" y="16.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">12</text><circle cx="40" cy="40" r="2.5" fill="#0f172a"/></svg><div>ارْسُمِ الْعَقَارِبَ<br><span class="math-ltr">8:30</span></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#7c3aed;">٣. الْأَشْكَالُ الْهَنْدَسِيَّةُ الْأَسَاسِيَّةُ</h2>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:11.5px;font-weight:800;">
+        <div class="card-soft">
+          <svg width="36" height="36" viewBox="0 0 40 40"><rect x="6" y="6" width="28" height="28" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/></svg>
+          <div>مُرَبَّعٌ (4 أَضْلَاعٍ مُتَسَاوِيَةٍ)</div>
+        </div>
+        <div class="card-soft">
+          <svg width="44" height="36" viewBox="0 0 50 40"><rect x="4" y="9" width="42" height="22" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/></svg>
+          <div>مُسْتَطِيلٌ (4 أَضْلَاعٍ)</div>
+        </div>
+        <div class="card-soft">
+          <svg width="36" height="36" viewBox="0 0 40 40"><polygon points="20,5 35,34 5,34" fill="#fef3c7" stroke="#d97706" stroke-width="2"/></svg>
+          <div>مُثَلَّثٌ (3 أَضْلَاعٍ)</div>
+        </div>
+        <div class="card-soft">
+          <svg width="36" height="36" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/></svg>
+          <div>دَائِرَةٌ (لَا أَضْلَاعَ)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#0f172a;">٤. الْمُجَسَّمَاتُ ثُلَاثِيَّةُ الْأَبْعَادِ وَالْقِيَاسُ</h2>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:11.5px;font-weight:800;">
+        <div class="card">
+          <svg width="38" height="34" viewBox="0 0 44 40"><polygon points="10,12 28,12 36,6 18,6" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/><rect x="10" y="12" width="18" height="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/><polygon points="28,12 36,6 36,24 28,30" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/></svg>
+          <div>مُكَعَّبٌ (٦ أَوْجُهٍ)</div>
+        </div>
+        <div class="card">
+          <svg width="36" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/><ellipse cx="20" cy="20" rx="14" ry="5" fill="none" stroke="#b45309" stroke-width="1" stroke-dasharray="2 2"/></svg>
+          <div>كُرَةٌ (تَتَدَحْرَجُ)</div>
+        </div>
+        <div class="card">
+          <svg width="36" height="34" viewBox="0 0 40 40"><ellipse cx="20" cy="10" rx="11" ry="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/><path d="M9,10 L9,30 A11,4 0 0,0 31,30 L31,10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/></svg>
+          <div>أُسْطُوَانَةٌ (وَجْهَانِ دَائِرِيَّانِ)</div>
+        </div>
+        <div class="card">
+          <svg width="36" height="34" viewBox="0 0 40 40"><polygon points="20,5 32,29 8,29" fill="#fbcfe8" stroke="#be185d" stroke-width="1.5"/><ellipse cx="20" cy="29" rx="12" ry="4" fill="#f9a8d4" stroke="#be185d" stroke-width="1.5"/></svg>
+          <div>مَخْرُوطٌ (رَأْسٌ وَاحِدٌ)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في الرياضيات</span><span>مبارك لك إتمام كراسة التأسيس في الرياضيات!</span><span>8 / 8</span></div>
+</div>
+
+</body>
+</html>

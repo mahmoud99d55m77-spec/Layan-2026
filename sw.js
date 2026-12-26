@@ -1,4 +1,4 @@
-const CACHE_NAME = "layan-edu-v29";
+const CACHE_NAME = "layan-edu-v30";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -6,6 +6,10 @@ const APP_SHELL = [
   "./seed_middle.js",
   "./seed_high.js",
   "./seed_foundation.js",
+  "./seed_foundation_audio.js",
+  "./books/foundation_arabic.html",
+  "./books/foundation_math.html",
+  "./books/foundation_english.html",
   "./books/foundation_arabic.pdf",
   "./books/foundation_math.pdf",
   "./books/foundation_english.pdf",

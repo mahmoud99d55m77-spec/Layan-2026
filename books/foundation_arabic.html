@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<title>كراسة التأسيس في لغتي — من الصفر</title>
+<style>
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #1e293b;
+}
+.page {
+  width: 210mm;
+  height: 296.2mm;
+  padding: 8.5mm 10.5mm 8mm 10.5mm;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.page:last-child {
+  page-break-after: auto;
+}
+.page-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 4px;
+  margin-bottom: 5px;
+}
+.page-header .ph-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.page-header .ph-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.page-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 4px;
+  margin-top: 5px;
+  font-size: 9.5px;
+  color: #64748b;
+}
+.card {
+  border: 1.3px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #ffffff;
+}
+.card-soft {
+  border: 1.3px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #f8fafc;
+}
+.sec-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  margin: 0 0 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.math-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-family: "Segoe UI", "Calibri", "Arial", sans-serif;
+}
+
+    body {
+      font-family: "Segoe UI", "Tahoma", "Arial", sans-serif;
+      direction: rtl;
+    }
+    .ar-cover-banner {
+      background: linear-gradient(135deg, #065f46 0%, #0d9488 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .ar-cover-banner h1 {
+      margin: 0 0 3px 0;
+      font-size: 21px;
+      font-weight: 800;
+    }
+    .ar-cover-banner p {
+      margin: 0;
+      font-size: 11.5px;
+      color: #d1fae5;
+    }
+    .student-strip {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 8px;
+      background: #f0fdf4;
+      border: 1.2px solid #86efac;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #065f46;
+    }
+    .alpha-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+    }
+    .alpha-cell {
+      border: 1.4px solid #cbd5e1;
+      border-radius: 8px;
+      text-align: center;
+      padding: 5px 2px 4px 2px;
+    }
+    .alpha-big {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #0f172a;
+    }
+    .alpha-name {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: #475569;
+    }
+    .vowels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .v-card {
+      border-radius: 8px;
+      padding: 7px 8px;
+      text-align: center;
+      border: 1.3px solid #cbd5e1;
+    }
+    .v-symbol {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .v-name {
+      font-size: 12px;
+      font-weight: 800;
+      margin: 2px 0;
+    }
+    .v-desc {
+      font-size: 10px;
+      color: #475569;
+    }
+    .two-tables {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    table.ar-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    table.ar-tbl th {
+      background: #0f766e;
+      color: #ffffff;
+      padding: 5px 4px;
+      font-size: 11px;
+      border: 1px solid #0f766e;
+    }
+    table.ar-tbl td {
+      border: 1px solid #cbd5e1;
+      text-align: center;
+      padding: 3.5px 3px;
+    }
+    table.ar-tbl tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .ar-ltr { font-size: 17px; font-weight: 800; color: #0f172a; }
+    .ar-f { font-size: 17px; font-weight: 700; color: #b91c1c; background: #fef2f2 !important; }
+    .ar-k { font-size: 17px; font-weight: 700; color: #1d4ed8; background: #eff6ff !important; }
+    .ar-d { font-size: 17px; font-weight: 700; color: #047857; background: #ecfdf5 !important; }
+    .ar-ex { font-size: 13px; font-weight: 700; color: #334155; }
+    .drill-pills {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 5px;
+    }
+    .drill-pill {
+      background: #fffbeb;
+      border: 1.2px solid #fcd34d;
+      border-radius: 6px;
+      text-align: center;
+      padding: 5px 4px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #78350f;
+    }
+    .sh-name { font-size: 11px; font-weight: 700; color: #334155; }
+    .sh-cell { font-size: 18px; font-weight: 800; color: #0f172a; }
+    .non-conn-row td { background: #fff7ed !important; }
+    .nc-tag {
+      font-size: 8.5px;
+      background: #fed7aa;
+      color: #9a3412;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .mad-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+    .mad-card {
+      border-radius: 8px;
+      padding: 8px;
+      border: 1.5px solid;
+    }
+    .mad-big {
+      font-size: 22px;
+      font-weight: 800;
+      text-align: center;
+      margin: 2px 0;
+    }
+    .cmp-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 5px;
+      text-align: center;
+    }
+    .cmp-box {
+      border: 1.2px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 4px;
+      background: #f8fafc;
+    }
+    .cmp-short { font-size: 14px; font-weight: 700; color: #64748b; }
+    .cmp-long { font-size: 18px; font-weight: 800; color: #0f766e; }
+    .trace-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .trace-box {
+      position: relative;
+      height: 48px;
+      border: 1.2px solid #cbd5e1;
+      border-radius: 6px;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 0 6px;
+    }
+    .trace-line-top {
+      position: absolute;
+      left: 5px; right: 5px; top: 13px;
+      border-top: 1px dashed #cbd5e1;
+    }
+    .trace-line-base {
+      position: absolute;
+      left: 5px; right: 5px; bottom: 11px;
+      border-bottom: 1.3px solid #94a3b8;
+    }
+    .trace-model {
+      position: relative; z-index: 2;
+      font-size: 22px; font-weight: 800; color: #0f766e;
+    }
+    .trace-ghost {
+      position: relative; z-index: 2;
+      font-size: 22px; font-weight: 800; color: #cbd5e1;
+    }
+    .word-trace-row {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr 1.3fr 1.3fr;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .wt-model {
+      border: 1.3px solid #0d9488;
+      background: #f0fdfa;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f766e;
+      height: 43px;
+    }
+    .wt-slot {
+      position: relative;
+      border: 1.2px solid #cbd5e1;
+      border-radius: 6px;
+      height: 43px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+    }
+    .ruled-base {
+      position: absolute;
+      left: 6px; right: 6px; bottom: 9px;
+      border-bottom: 1.3px solid #94a3b8;
+    }
+    .wt-ghost {
+      position: relative; z-index: 2;
+      font-size: 20px;
+      font-weight: 800;
+      color: #cbd5e1;
+    }
+    .ruled-line {
+      height: 24px;
+      border-bottom: 1.3px solid #94a3b8;
+      margin-bottom: 4px;
+    }
+    .dict-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 14px;
+    }
+    .dict-item {
+      display: flex;
+      align-items: flex-end;
+      gap: 6px;
+      height: 26px;
+    }
+    .dict-num {
+      font-size: 11px;
+      font-weight: 800;
+      color: #0f766e;
+      width: 18px;
+    }
+    .dict-line {
+      flex: 1;
+      border-bottom: 1.3px solid #64748b;
+      height: 18px;
+    }
+    </style>
+
+<style>
+  .screen-toolbar { display: none; }
+  @media screen {
+    body { background: #eef2ff; padding: 54px 10px 24px; }
+    .screen-toolbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+      background: #0f172a; color: #fff; padding: 8px 14px; font-family: Tahoma, Arial, sans-serif;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .screen-toolbar button, .screen-toolbar a {
+      background: #2563eb; color: #fff; border: 0; border-radius: 8px; padding: 6px 12px;
+      font-weight: 700; font-size: 12.5px; cursor: pointer; text-decoration: none;
+    }
+    .screen-toolbar a.pdf-dl { background: #16a34a; }
+    .page {
+      width: 100%; max-width: 820px; height: auto !important; min-height: auto;
+      margin: 0 auto 14px auto; border: 1px solid #cbd5e1; border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(15,23,42,0.08); overflow: visible !important;
+      page-break-after: auto;
+    }
+    @media (max-width: 640px) {
+      .page { padding: 12px 10px !important; }
+      table { font-size: 11px !important; }
+      .letter-grid, .mad-grid, .cmp-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)) !important; }
+    }
+  }
+  @media print { .screen-toolbar { display: none !important; } }
+</style>
+
+</head>
+<body>
+<div class="screen-toolbar" dir="rtl"><span style="font-size:13px;font-weight:700;">📘 كراسة التأسيس التفاعلية — منصة ليان</span><div style="display:flex;gap:8px;"><button type="button" onclick="window.print()">🖨️ طباعة / حفظ PDF</button><a class="pdf-dl" href="./foundation_arabic.pdf" download>⬇️ تنزيل PDF</a></div></div>
+
+<!-- PAGE 1: Cover + Alphabet + Short Vowels -->
+<div class="page">
+  <div class="page-body">
+    <div class="ar-cover-banner">
+      <div>
+        <h1>كُرَّاسَةُ التَّأْسِيسِ فِي لُغَتِي (مِنَ الصِّفْرِ)</h1>
+        <p>الحروف الهجائية • الحركات القصيرة • أشكال الحرف • المدود • التنوين • الشدة • اللام الشمسية والقمرية • الكتابة والإملاء</p>
+      </div>
+      <div style="text-align:center;background:rgba(255,255,255,0.16);padding:6px 12px;border-radius:8px;font-size:11px;font-weight:700;">
+        مِنَصَّةُ لَيَانَ التَّعْلِيمِيَّةُ<br>إصدار التأسيس الشامل
+      </div>
+    </div>
+
+    <div class="student-strip">
+      <div>اسْمُ الطَّالِبِ/ـةِ: _________________________</div>
+      <div>الصَّفُّ: _______________</div>
+      <div>التَّارِيخُ: ____ / ____ / 2026</div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#065f46;">١. لَوْحَةُ الْحُرُوفِ الْهِجَائِيَّةِ (٢٨ حَرْفاً)</h2>
+      <div class="alpha-grid">
+        <div class="alpha-cell" style="background:#ecfdf5;border-color:#10b981"><div class="alpha-big">أ</div><div class="alpha-name">أَلِف</div></div><div class="alpha-cell" style="background:#eff6ff;border-color:#3b82f6"><div class="alpha-big">ب</div><div class="alpha-name">بَاء</div></div><div class="alpha-cell" style="background:#fef3c7;border-color:#f59e0b"><div class="alpha-big">ت</div><div class="alpha-name">تَاء</div></div><div class="alpha-cell" style="background:#fdf2f8;border-color:#ec4899"><div class="alpha-big">ث</div><div class="alpha-name">ثَاء</div></div><div class="alpha-cell" style="background:#f0f9ff;border-color:#0ea5e9"><div class="alpha-big">ج</div><div class="alpha-name">جِيم</div></div><div class="alpha-cell" style="background:#f5f3ff;border-color:#8b5cf6"><div class="alpha-big">ح</div><div class="alpha-name">حَاء</div></div><div class="alpha-cell" style="background:#fff7ed;border-color:#f97316"><div class="alpha-big">خ</div><div class="alpha-name">خَاء</div></div><div class="alpha-cell" style="background:#ecfdf5;border-color:#10b981"><div class="alpha-big">د</div><div class="alpha-name">دَال</div></div><div class="alpha-cell" style="background:#eff6ff;border-color:#3b82f6"><div class="alpha-big">ذ</div><div class="alpha-name">ذَال</div></div><div class="alpha-cell" style="background:#fef3c7;border-color:#f59e0b"><div class="alpha-big">ر</div><div class="alpha-name">رَاء</div></div><div class="alpha-cell" style="background:#fdf2f8;border-color:#ec4899"><div class="alpha-big">ز</div><div class="alpha-name">زَاي</div></div><div class="alpha-cell" style="background:#f0f9ff;border-color:#0ea5e9"><div class="alpha-big">س</div><div class="alpha-name">سِين</div></div><div class="alpha-cell" style="background:#f5f3ff;border-color:#8b5cf6"><div class="alpha-big">ش</div><div class="alpha-name">شِين</div></div><div class="alpha-cell" style="background:#fff7ed;border-color:#f97316"><div class="alpha-big">ص</div><div class="alpha-name">صَاد</div></div><div class="alpha-cell" style="background:#ecfdf5;border-color:#10b981"><div class="alpha-big">ض</div><div class="alpha-name">ضَاد</div></div><div class="alpha-cell" style="background:#eff6ff;border-color:#3b82f6"><div class="alpha-big">ط</div><div class="alpha-name">طَاء</div></div><div class="alpha-cell" style="background:#fef3c7;border-color:#f59e0b"><div class="alpha-big">ظ</div><div class="alpha-name">ظَاء</div></div><div class="alpha-cell" style="background:#fdf2f8;border-color:#ec4899"><div class="alpha-big">ع</div><div class="alpha-name">عَيْن</div></div><div class="alpha-cell" style="background:#f0f9ff;border-color:#0ea5e9"><div class="alpha-big">غ</div><div class="alpha-name">غَيْن</div></div><div class="alpha-cell" style="background:#f5f3ff;border-color:#8b5cf6"><div class="alpha-big">ف</div><div class="alpha-name">فَاء</div></div><div class="alpha-cell" style="background:#fff7ed;border-color:#f97316"><div class="alpha-big">ق</div><div class="alpha-name">قَاف</div></div><div class="alpha-cell" style="background:#ecfdf5;border-color:#10b981"><div class="alpha-big">ك</div><div class="alpha-name">كَاف</div></div><div class="alpha-cell" style="background:#eff6ff;border-color:#3b82f6"><div class="alpha-big">ل</div><div class="alpha-name">لَام</div></div><div class="alpha-cell" style="background:#fef3c7;border-color:#f59e0b"><div class="alpha-big">م</div><div class="alpha-name">مِيم</div></div><div class="alpha-cell" style="background:#fdf2f8;border-color:#ec4899"><div class="alpha-big">ن</div><div class="alpha-name">نُون</div></div><div class="alpha-cell" style="background:#f0f9ff;border-color:#0ea5e9"><div class="alpha-big">هـ</div><div class="alpha-name">هَاء</div></div><div class="alpha-cell" style="background:#f5f3ff;border-color:#8b5cf6"><div class="alpha-big">و</div><div class="alpha-name">وَاو</div></div><div class="alpha-cell" style="background:#fff7ed;border-color:#f97316"><div class="alpha-big">ي</div><div class="alpha-name">يَاء</div></div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#0f172a;">٢. الْحَرَكَاتُ الْقَصِيرَةُ وَالسُّكُونُ</h2>
+      <div class="vowels-grid">
+        <div class="v-card" style="background:#fef2f2;border-color:#fca5a5;">
+          <div class="v-symbol" style="color:#b91c1c;">بَ — تَ — سَ</div>
+          <div class="v-name" style="color:#991b1b;">الْفَتْحَةُ (ـَ)</div>
+          <div class="v-desc">شَرْطَةٌ فَوْقَ الْحَرْفِ، نَفْتَحُ فَمَنَا عِنْدَ نُطْقِهَا.</div>
+        </div>
+        <div class="v-card" style="background:#eff6ff;border-color:#93c5fd;">
+          <div class="v-symbol" style="color:#1d4ed8;">بِ — تِ — سِ</div>
+          <div class="v-name" style="color:#1e40af;">الْكَسْرَةُ (ـِ)</div>
+          <div class="v-desc">شَرْطَةٌ تَحْتَ الْحَرْفِ، نَخْفِضُ الْفَكَ عِنْدَ نُطْقِهَا.</div>
+        </div>
+        <div class="v-card" style="background:#ecfdf5;border-color:#6ee7b7;">
+          <div class="v-symbol" style="color:#047857;">بُ — تُ — سُ</div>
+          <div class="v-name" style="color:#065f46;">الضَّمَّةُ (ـُ)</div>
+          <div class="v-desc">وَاوٌ صَغِيرَةٌ فَوْقَ الْحَرْفِ، نَضُمُّ الشَّفَتَيْنِ.</div>
+        </div>
+        <div class="v-card" style="background:#fffbeb;border-color:#fcd34d;">
+          <div class="v-symbol" style="color:#b45309;">أَبْ — قُمْ — مِنْ</div>
+          <div class="v-name" style="color:#92400e;">السُّكُونُ (ـْ)</div>
+          <div class="v-desc">دَائِرَةٌ صَغِيرَةٌ، يُنْطَقُ مَعَ الْحَرْفِ الْمُتَحَرِّكِ قَبْلَهُ.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="background:#f0f9ff;border-color:#bae6fd;padding:6px 10px;">
+      <div style="font-size:11.5px;font-weight:700;color:#0369a1;">
+        تَذَكَّرْ: الْحَرْفُ السَّاكِنُ ضَعِيفٌ لَا يُنْطَقُ وَحْدَهُ، بَلْ نَنْطِقُهُ مَعَ الْحَرْفِ الَّذِي قَبْلَهُ فِي مَقْطَعٍ وَاحِدٍ مِثْلَ:
+        <span style="color:#0f172a;font-size:13px;margin-right:6px;">(مَكْـ) تَبٌ • (بَيْـ) تٌ • (شَمْـ) سٌ • (قَلْـ) بٌ</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>نصيحة: اقرأ الحروف بصوت واضح ومميّز بين الفتحة والكسرة والضمة</span><span>1 / 8</span></div>
+</div>
+
+<!-- PAGE 2: All 28 Letters with Fatha, Kasra, Damma -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">جَدْوَلُ الْحُرُوفِ بِالْحَرَكَاتِ الثَّلَاثِ (الْفَتْحَةُ • الْكَسْرَةُ • الضَّمَّةُ)</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 2 من 8</div></div>
+    <div class="two-tables">
+      <table class="ar-tbl">
+        <thead>
+          <tr><th>الحرف</th><th>فَتْحَة (ـَ)</th><th>كَسْرَة (ـِ)</th><th>ضَمَّة (ـُ)</th><th>مِثَالٌ</th></tr>
+        </thead>
+        <tbody><tr><td class="ar-ltr">أ</td><td class="ar-f">أَ</td><td class="ar-k">إِ</td><td class="ar-d">أُ</td><td class="ar-ex">أَسَدٌ</td></tr><tr><td class="ar-ltr">ب</td><td class="ar-f">بَ</td><td class="ar-k">بِ</td><td class="ar-d">بُ</td><td class="ar-ex">بَيْتٌ</td></tr><tr><td class="ar-ltr">ت</td><td class="ar-f">تَ</td><td class="ar-k">تِ</td><td class="ar-d">تُ</td><td class="ar-ex">تَاجٌ</td></tr><tr><td class="ar-ltr">ث</td><td class="ar-f">ثَ</td><td class="ar-k">ثِ</td><td class="ar-d">ثُ</td><td class="ar-ex">ثَعْلَبٌ</td></tr><tr><td class="ar-ltr">ج</td><td class="ar-f">جَ</td><td class="ar-k">جِ</td><td class="ar-d">جُ</td><td class="ar-ex">جَمَلٌ</td></tr><tr><td class="ar-ltr">ح</td><td class="ar-f">حَ</td><td class="ar-k">حِ</td><td class="ar-d">حُ</td><td class="ar-ex">حِصَانٌ</td></tr><tr><td class="ar-ltr">خ</td><td class="ar-f">خَ</td><td class="ar-k">خِ</td><td class="ar-d">خُ</td><td class="ar-ex">خُبْزٌ</td></tr><tr><td class="ar-ltr">د</td><td class="ar-f">دَ</td><td class="ar-k">دِ</td><td class="ar-d">دُ</td><td class="ar-ex">دِيكٌ</td></tr><tr><td class="ar-ltr">ذ</td><td class="ar-f">ذَ</td><td class="ar-k">ذِ</td><td class="ar-d">ذُ</td><td class="ar-ex">ذَهَبٌ</td></tr><tr><td class="ar-ltr">ر</td><td class="ar-f">رَ</td><td class="ar-k">رِ</td><td class="ar-d">رُ</td><td class="ar-ex">رُمَّانٌ</td></tr><tr><td class="ar-ltr">ز</td><td class="ar-f">زَ</td><td class="ar-k">زِ</td><td class="ar-d">زُ</td><td class="ar-ex">زَهْرَةٌ</td></tr><tr><td class="ar-ltr">س</td><td class="ar-f">سَ</td><td class="ar-k">سِ</td><td class="ar-d">سُ</td><td class="ar-ex">سَمَكٌ</td></tr><tr><td class="ar-ltr">ش</td><td class="ar-f">شَ</td><td class="ar-k">شِ</td><td class="ar-d">شُ</td><td class="ar-ex">شَمْسٌ</td></tr><tr><td class="ar-ltr">ص</td><td class="ar-f">صَ</td><td class="ar-k">صِ</td><td class="ar-d">صُ</td><td class="ar-ex">صَقْرٌ</td></tr></tbody>
+      </table>
+      <table class="ar-tbl">
+        <thead>
+          <tr><th>الحرف</th><th>فَتْحَة (ـَ)</th><th>كَسْرَة (ـِ)</th><th>ضَمَّة (ـُ)</th><th>مِثَالٌ</th></tr>
+        </thead>
+        <tbody><tr><td class="ar-ltr">ض</td><td class="ar-f">ضَ</td><td class="ar-k">ضِ</td><td class="ar-d">ضُ</td><td class="ar-ex">ضِفْدَعٌ</td></tr><tr><td class="ar-ltr">ط</td><td class="ar-f">طَ</td><td class="ar-k">طِ</td><td class="ar-d">طُ</td><td class="ar-ex">طَائِرٌ</td></tr><tr><td class="ar-ltr">ظ</td><td class="ar-f">ظَ</td><td class="ar-k">ظِ</td><td class="ar-d">ظُ</td><td class="ar-ex">ظَرْفٌ</td></tr><tr><td class="ar-ltr">ع</td><td class="ar-f">عَ</td><td class="ar-k">عِ</td><td class="ar-d">عُ</td><td class="ar-ex">عِنَبٌ</td></tr><tr><td class="ar-ltr">غ</td><td class="ar-f">غَ</td><td class="ar-k">غِ</td><td class="ar-d">غُ</td><td class="ar-ex">غَزَالٌ</td></tr><tr><td class="ar-ltr">ف</td><td class="ar-f">فَ</td><td class="ar-k">فِ</td><td class="ar-d">فُ</td><td class="ar-ex">فِيلٌ</td></tr><tr><td class="ar-ltr">ق</td><td class="ar-f">قَ</td><td class="ar-k">قِ</td><td class="ar-d">قُ</td><td class="ar-ex">قَمَرٌ</td></tr><tr><td class="ar-ltr">ك</td><td class="ar-f">كَ</td><td class="ar-k">كِ</td><td class="ar-d">كُ</td><td class="ar-ex">كِتَابٌ</td></tr><tr><td class="ar-ltr">ل</td><td class="ar-f">لَ</td><td class="ar-k">لِ</td><td class="ar-d">لُ</td><td class="ar-ex">لَيْمُونٌ</td></tr><tr><td class="ar-ltr">م</td><td class="ar-f">مَ</td><td class="ar-k">مِ</td><td class="ar-d">مُ</td><td class="ar-ex">مَدْرَسَةٌ</td></tr><tr><td class="ar-ltr">ن</td><td class="ar-f">نَ</td><td class="ar-k">نِ</td><td class="ar-d">نُ</td><td class="ar-ex">نَحْلَةٌ</td></tr><tr><td class="ar-ltr">هـ</td><td class="ar-f">هَ</td><td class="ar-k">هِ</td><td class="ar-d">هُ</td><td class="ar-ex">هِلَالٌ</td></tr><tr><td class="ar-ltr">و</td><td class="ar-f">وَ</td><td class="ar-k">وِ</td><td class="ar-d">وُ</td><td class="ar-ex">وَرْدَةٌ</td></tr><tr><td class="ar-ltr">ي</td><td class="ar-f">يَ</td><td class="ar-k">يِ</td><td class="ar-d">يُ</td><td class="ar-ex">يَدٌ</td></tr></tbody>
+      </table>
+    </div>
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#b45309;">تَدْرِيبُ قِرَاءَةِ الْكَلِمَاتِ الثُّلَاثِيَّةِ الْمَضْبُوطَةِ بِالشَّكْلِ</h2>
+      <div class="drill-pills">
+        <div class="drill-pill">كَتَبَ</div><div class="drill-pill">قَرَأَ</div><div class="drill-pill">ذَهَبَ</div>
+        <div class="drill-pill">جَلَسَ</div><div class="drill-pill">رَسَمَ</div><div class="drill-pill">فَتَحَ</div>
+        <div class="drill-pill">شَرِبَ</div><div class="drill-pill">فَرِحَ</div><div class="drill-pill">سَمِعَ</div>
+        <div class="drill-pill">عَمِلَ</div><div class="drill-pill">كَبُرَ</div><div class="drill-pill">حَسُنَ</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>تدريب عملي: أشر بإصبعك واقرأ كل صف بسرعة ودقة</span><span>2 / 8</span></div>
+</div>
+
+<!-- PAGE 3: Letter Shapes -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">أَشْكَالُ الْحَرْفِ فِي الْكَلِمَةِ (أَوَّلُ • وَسَطُ • آخِرُ الْكَلِمَةِ)</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 3 من 8</div></div>
+    <div class="card" style="background:#fff7ed;border-color:#fdba74;padding:5px 10px;font-size:11px;color:#9a3412;font-weight:700;">
+      قَاعِدَةٌ ذَهَبِيَّةٌ — الْحُرُوفُ الرَّافِسَةُ (الشَّقِيَّةُ) السِّتَّةُ:
+      <span style="font-size:14px;color:#c2410c;margin:0 6px;">( ا — د — ذ — ر — ز — و )</span>
+      تَتَّصِلُ بِمَا قَبْلَهَا فَقَطْ وَلَا تَتَّصِلُ بِمَا بَعْدَهَا أَبَداً!
+    </div>
+    <div class="two-tables">
+      <table class="ar-tbl">
+        <thead>
+          <tr><th>الِاسْمُ</th><th>مُنْفَرِداً</th><th>أَوَّلَ</th><th>وَسَطَ</th><th>آخِرَ</th></tr>
+        </thead>
+        <tbody><tr class="non-conn-row"><td class="sh-name">أَلِف <span class="nc-tag">رافس</span></td><td class="sh-cell">ا / أ</td><td class="sh-cell">أ</td><td class="sh-cell">ـأ</td><td class="sh-cell">ـا / ـأ</td></tr><tr><td class="sh-name">بَاء</td><td class="sh-cell">ب</td><td class="sh-cell">بـ</td><td class="sh-cell">ـبـ</td><td class="sh-cell">ـب</td></tr><tr><td class="sh-name">تَاء</td><td class="sh-cell">ت</td><td class="sh-cell">تـ</td><td class="sh-cell">ـتـ</td><td class="sh-cell">ـت</td></tr><tr><td class="sh-name">ثَاء</td><td class="sh-cell">ث</td><td class="sh-cell">ثـ</td><td class="sh-cell">ـثـ</td><td class="sh-cell">ـث</td></tr><tr><td class="sh-name">جِيم</td><td class="sh-cell">ج</td><td class="sh-cell">جـ</td><td class="sh-cell">ـجـ</td><td class="sh-cell">ـج</td></tr><tr><td class="sh-name">حَاء</td><td class="sh-cell">ح</td><td class="sh-cell">حـ</td><td class="sh-cell">ـحـ</td><td class="sh-cell">ـح</td></tr><tr><td class="sh-name">خَاء</td><td class="sh-cell">خ</td><td class="sh-cell">خـ</td><td class="sh-cell">ـخـ</td><td class="sh-cell">ـخ</td></tr><tr class="non-conn-row"><td class="sh-name">دَال <span class="nc-tag">رافس</span></td><td class="sh-cell">د</td><td class="sh-cell">د</td><td class="sh-cell">ـد</td><td class="sh-cell">ـد</td></tr><tr class="non-conn-row"><td class="sh-name">ذَال <span class="nc-tag">رافس</span></td><td class="sh-cell">ذ</td><td class="sh-cell">ذ</td><td class="sh-cell">ـذ</td><td class="sh-cell">ـذ</td></tr><tr class="non-conn-row"><td class="sh-name">رَاء <span class="nc-tag">رافس</span></td><td class="sh-cell">ر</td><td class="sh-cell">ر</td><td class="sh-cell">ـر</td><td class="sh-cell">ـر</td></tr><tr class="non-conn-row"><td class="sh-name">زَاي <span class="nc-tag">رافس</span></td><td class="sh-cell">ز</td><td class="sh-cell">ز</td><td class="sh-cell">ـز</td><td class="sh-cell">ـز</td></tr><tr><td class="sh-name">سِين</td><td class="sh-cell">س</td><td class="sh-cell">سـ</td><td class="sh-cell">ـسـ</td><td class="sh-cell">ـس</td></tr><tr><td class="sh-name">شِين</td><td class="sh-cell">ش</td><td class="sh-cell">شـ</td><td class="sh-cell">ـشـ</td><td class="sh-cell">ـش</td></tr><tr><td class="sh-name">صَاد</td><td class="sh-cell">ص</td><td class="sh-cell">صـ</td><td class="sh-cell">ـصـ</td><td class="sh-cell">ـص</td></tr></tbody>
+      </table>
+      <table class="ar-tbl">
+        <thead>
+          <tr><th>الِاسْمُ</th><th>مُنْفَرِداً</th><th>أَوَّلَ</th><th>وَسَطَ</th><th>آخِرَ</th></tr>
+        </thead>
+        <tbody><tr><td class="sh-name">ضَاد</td><td class="sh-cell">ض</td><td class="sh-cell">ضـ</td><td class="sh-cell">ـضـ</td><td class="sh-cell">ـض</td></tr><tr><td class="sh-name">طَاء</td><td class="sh-cell">ط</td><td class="sh-cell">طـ</td><td class="sh-cell">ـطـ</td><td class="sh-cell">ـط</td></tr><tr><td class="sh-name">ظَاء</td><td class="sh-cell">ظ</td><td class="sh-cell">ظـ</td><td class="sh-cell">ـظـ</td><td class="sh-cell">ـظ</td></tr><tr><td class="sh-name">عَيْن</td><td class="sh-cell">ع</td><td class="sh-cell">عـ</td><td class="sh-cell">ـعـ</td><td class="sh-cell">ـع</td></tr><tr><td class="sh-name">غَيْن</td><td class="sh-cell">غ</td><td class="sh-cell">غـ</td><td class="sh-cell">ـغـ</td><td class="sh-cell">ـغ</td></tr><tr><td class="sh-name">فَاء</td><td class="sh-cell">ف</td><td class="sh-cell">فـ</td><td class="sh-cell">ـفـ</td><td class="sh-cell">ـف</td></tr><tr><td class="sh-name">قَاف</td><td class="sh-cell">ق</td><td class="sh-cell">قـ</td><td class="sh-cell">ـقـ</td><td class="sh-cell">ـق</td></tr><tr><td class="sh-name">كَاف</td><td class="sh-cell">ك</td><td class="sh-cell">كـ</td><td class="sh-cell">ـكـ</td><td class="sh-cell">ـك</td></tr><tr><td class="sh-name">لَام</td><td class="sh-cell">ل</td><td class="sh-cell">لـ</td><td class="sh-cell">ـلـ</td><td class="sh-cell">ـل</td></tr><tr><td class="sh-name">مِيم</td><td class="sh-cell">م</td><td class="sh-cell">مـ</td><td class="sh-cell">ـمـ</td><td class="sh-cell">ـم</td></tr><tr><td class="sh-name">نُون</td><td class="sh-cell">ن</td><td class="sh-cell">نـ</td><td class="sh-cell">ـنـ</td><td class="sh-cell">ـن</td></tr><tr><td class="sh-name">هَاء</td><td class="sh-cell">ه / هـ</td><td class="sh-cell">هـ</td><td class="sh-cell">ـهـ</td><td class="sh-cell">ـه / ه</td></tr><tr class="non-conn-row"><td class="sh-name">وَاو <span class="nc-tag">رافس</span></td><td class="sh-cell">و</td><td class="sh-cell">و</td><td class="sh-cell">ـو</td><td class="sh-cell">ـو</td></tr><tr><td class="sh-name">يَاء</td><td class="sh-cell">ي</td><td class="sh-cell">يـ</td><td class="sh-cell">ـيـ</td><td class="sh-cell">ـي</td></tr></tbody>
+      </table>
+    </div>
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#0f766e;">تَدْرِيبٌ: ارْبِطِ الْحُرُوفَ لِتَكْوِينِ كَلِمَةٍ صَحِيحَةٍ</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:14px;font-weight:700;">
+        <div class="card">١) ك + ت + ب = ____________</div>
+        <div class="card">٢) د + ر + س = ____________</div>
+        <div class="card">٣) م + ل + ع + ب = ____________</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>لاحظ اتصال الحروف في وسط الكلمة وانفصال الحروف الرافسة عمّا بعدها</span><span>3 / 8</span></div>
+</div>
+
+<!-- PAGE 4: Long Vowels (Al-Mudood) -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">الْمُدُودُ الثَّلَاثَةُ (مَدُّ الْأَلِفِ • مَدُّ الْوَاوِ • مَدُّ الْيَاءِ)</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 4 من 8</div></div>
+    <div class="card" style="background:#f0fdfa;border-color:#5eead4;padding:6px 10px;font-size:11.5px;font-weight:700;color:#115e59;">
+      الْمَدُّ هُوَ إِطَالَةُ الصَّوْتِ بِأَحَدِ حُرُوفِ الْمَدِّ الثَّلَاثَةِ <span style="font-size:15px;">( ا — و — ي )</span>، وَحَرْفُ الْمَدِّ لَا تُوضَعُ عَلَيْهِ أَيُّ حَرَكَةٍ!
+    </div>
+
+    <div class="mad-grid">
+      <div class="mad-card" style="background:#fef2f2;border-color:#fca5a5;">
+        <div style="font-weight:800;font-size:13px;color:#b91c1c;text-align:center;">١. الْمَدُّ بِالْأَلِفِ (ا)</div>
+        <div style="font-size:10.5px;color:#7f1d1d;text-align:center;">يُحِبُّ الْفَتْحَةَ قَبْلَهُ (ـَ + ا)</div>
+        <div class="mad-big" style="color:#b91c1c;">بَا — تَا — قَا — سَا</div>
+        <div style="font-size:13px;font-weight:700;text-align:center;line-height:1.7;">
+          بَابٌ • كِتَابٌ • جَمَالٌ<br>سَمَاءٌ • غَزَالٌ • طَائِرٌ
+        </div>
+      </div>
+      <div class="mad-card" style="background:#ecfdf5;border-color:#6ee7b7;">
+        <div style="font-weight:800;font-size:13px;color:#047857;text-align:center;">٢. الْمَدُّ بِالْوَاوِ (و)</div>
+        <div style="font-size:10.5px;color:#065f46;text-align:center;">يُحِبُّ الضَّمَّةَ قَبْلَهُ (ـُ + و)</div>
+        <div class="mad-big" style="color:#047857;">بُو — تُو — قُو — سُو</div>
+        <div style="font-size:13px;font-weight:700;text-align:center;line-height:1.7;">
+          نُورٌ • تُوتٌ • حُوتٌ<br>عُصْفُورٌ • خَرُوفٌ • سُورٌ
+        </div>
+      </div>
+      <div class="mad-card" style="background:#eff6ff;border-color:#93c5fd;">
+        <div style="font-weight:800;font-size:13px;color:#1d4ed8;text-align:center;">٣. الْمَدُّ بِالْيَاءِ (ي)</div>
+        <div style="font-size:10.5px;color:#1e3a8a;text-align:center;">يُحِبُّ الْكَسْرَةَ قَبْلَهُ (ـِ + ي)</div>
+        <div class="mad-big" style="color:#1d4ed8;">بِي — تِي — قِي — سِي</div>
+        <div style="font-size:13px;font-weight:700;text-align:center;line-height:1.7;">
+          فِيلٌ • سَرِيرٌ • كَبِيرٌ<br>حَدِيقَةٌ • تِينٌ • طَوِيلٌ
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f172a;">مُقَارَنَةٌ بَيْنَ الصَّوْتِ الْقَصِيرِ (الْحَرَكَةِ) وَالصَّوْتِ الطَّوِيلِ (الْمَدِّ)</h2>
+      <div class="cmp-grid">
+        <div class="cmp-box"><div class="cmp-short">دَ</div><div class="cmp-long">دَا</div></div>
+        <div class="cmp-box"><div class="cmp-short">دُ</div><div class="cmp-long">دُو</div></div>
+        <div class="cmp-box"><div class="cmp-short">دِ</div><div class="cmp-long">دِي</div></div>
+        <div class="cmp-box"><div class="cmp-short">رَ</div><div class="cmp-long">رَا</div></div>
+        <div class="cmp-box"><div class="cmp-short">رُ</div><div class="cmp-long">رُو</div></div>
+        <div class="cmp-box"><div class="cmp-short">رِ</div><div class="cmp-long">رِي</div></div>
+        <div class="cmp-box"><div class="cmp-short">مَ</div><div class="cmp-long">مَا</div></div>
+        <div class="cmp-box"><div class="cmp-short">مُ</div><div class="cmp-long">مُو</div></div>
+        <div class="cmp-box"><div class="cmp-short">مِ</div><div class="cmp-long">مِي</div></div>
+        <div class="cmp-box"><div class="cmp-short">نَ</div><div class="cmp-long">نَا</div></div>
+        <div class="cmp-box"><div class="cmp-short">نُ</div><div class="cmp-long">نُو</div></div>
+        <div class="cmp-box"><div class="cmp-short">نِ</div><div class="cmp-long">نِي</div></div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#0f766e;">تَدْرِيبٌ: حَدِّدْ نَوْعَ الْمَدِّ وَالْحَرْفَ الْمَمْدُودَ فِي الْكَلِمَاتِ التَّالِيَةِ</h2>
+      <table class="ar-tbl">
+        <thead>
+          <tr><th>الْكَلِمَةُ</th><th>نَوْعُ الْمَدِّ (ا / و / ي)</th><th>الْحَرْفُ الْمَمْدُودُ</th><th>الْكَلِمَةُ</th><th>نَوْعُ الْمَدِّ (ا / و / ي)</th><th>الْحَرْفُ الْمَمْدُودُ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="ar-ex">طَعَامٌ</td><td style="color:#64748b;">مِثَال: مد بالألف</td><td style="color:#64748b;">عَ</td><td class="ar-ex">صُورَةٌ</td><td></td><td></td></tr>
+          <tr><td class="ar-ex">صَدِيقٌ</td><td></td><td></td><td class="ar-ex">جِبَالٌ</td><td></td><td></td></tr>
+          <tr><td class="ar-ex">بُيُوتٌ</td><td></td><td></td><td class="ar-ex">عَصِيرٌ</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>انتبه: المدّ يُنطق طويلاً بمقدار حركتين، مثل: قَالَ، يَقُولُ، قِيلَ</span><span>4 / 8</span></div>
+</div>
+
+<!-- PAGE 5: Tanween & Shadda -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">التَّنْوِينُ (ـً • ـٍ • ـٌ) وَالشَّدَّةُ (ـّ)</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 5 من 8</div></div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#7c3aed;">١. التَّنْوِينُ: نُونٌ سَاكِنَةٌ تَلْحَقُ آخِرَ الْاِسْمِ، تُنْطَقُ وَلَا تُكْتَبُ!</h2>
+      <table class="ar-tbl">
+        <thead>
+          <tr><th>نَوْعُ التَّنْوِينِ</th><th>شَكْلُهُ</th><th>أَمْثِلَةٌ مُنَوَّنَةٌ</th><th>مُلَاحَظَةٌ هَامَّةٌ</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:800;color:#b91c1c;">تَنْوِينُ الْفَتْحِ</td>
+            <td style="font-size:18px;font-weight:800;">ـً</td>
+            <td style="font-size:14px;font-weight:700;">قَلَماً • بَيْتاً • مَدْرَسَةً • سَمَاءً</td>
+            <td style="font-size:10.5px;">نُضِيفُ أَلِفاً بَعْدَهُ إِلَّا مَعَ (ة / ى / ء قَبْلَهَا ا)</td>
+          </tr>
+          <tr>
+            <td style="font-weight:800;color:#1d4ed8;">تَنْوِينُ الْكَسْرِ</td>
+            <td style="font-size:18px;font-weight:800;">ـٍ</td>
+            <td style="font-size:14px;font-weight:700;">قَلَمٍ • بَيْتٍ • مَدْرَسَةٍ • سَمَاءٍ</td>
+            <td style="font-size:10.5px;">يُوضَعُ تَحْتَ الْحَرْفِ الْأَخِيرِ دُونَ إِضَافَةِ أَلِفٍ</td>
+          </tr>
+          <tr>
+            <td style="font-weight:800;color:#047857;">تَنْوِينُ الضَّمِّ</td>
+            <td style="font-size:18px;font-weight:800;">ـٌ</td>
+            <td style="font-size:14px;font-weight:700;">قَلَمٌ • بَيْتٌ • مَدْرَسَةٌ • سَمَاءٌ</td>
+            <td style="font-size:10.5px;">يُوضَعُ فَوْقَ الْحَرْفِ الْأَخِيرِ دُونَ إِضَافَةِ أَلِفٍ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#be123c;">٢. الشَّدَّةُ (ـّ): حَرْفَانِ مُتَمَاثِلَانِ انْدَمَجَا مَعاً!</h2>
+      <p style="margin:0 0 6px 0;font-size:11.5px;font-weight:700;color:#334155;">
+        الْحَرْفُ الْمُشَدَّدُ يَتَكَوَّنُ مِنْ حَرْفَيْنِ: <span style="color:#be123c;">الْأَوَّلُ سَاكِنٌ (ـْ)</span> وَ<span style="color:#0f766e;">الثَّانِي مُتَحَرِّكٌ (ـَ / ـِ / ـُ)</span>.
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;">
+        <div class="card" style="text-align:center;background:#fff1f2;border-color:#fda4af;">
+          <div style="font-size:12px;font-weight:800;color:#9f1239;">شَدَّةٌ مَعَ الْفَتْحَةِ (ـَّ)</div>
+          <div style="font-size:17px;font-weight:800;margin:3px 0;">شَمَّ = شَمْ + مَ</div>
+          <div style="font-size:12px;font-weight:700;color:#475569;">قِطَّةٌ = قِطْ + طَ + ةٌ</div>
+        </div>
+        <div class="card" style="text-align:center;background:#eff6ff;border-color:#93c5fd;">
+          <div style="font-size:12px;font-weight:800;color:#1e40af;">شَدَّةٌ مَعَ الْكَسْرَةِ (ـِّ)</div>
+          <div style="font-size:17px;font-weight:800;margin:3px 0;">مُعَلِّمٌ = مُعَلْ + لِ + مٌ</div>
+          <div style="font-size:12px;font-weight:700;color:#475569;">رَبِّي = رَبْ + بِ + ي</div>
+        </div>
+        <div class="card" style="text-align:center;background:#ecfdf5;border-color:#6ee7b7;">
+          <div style="font-size:12px;font-weight:800;color:#065f46;">شَدَّةٌ مَعَ الضَّمَّةِ (ـُّ)</div>
+          <div style="font-size:17px;font-weight:800;margin:3px 0;">يَمُدُّ = يَمُدْ + دُ</div>
+          <div style="font-size:12px;font-weight:700;color:#475569;">أُحِبُّ = أُحِبْ + بُ</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f172a;">تَدْرِيبٌ تَطْبِيقِيٌّ عَلَى التَّنْوِينِ وَالشَّدَّةِ</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12.5px;font-weight:700;">
+        <div>
+          <div style="color:#7c3aed;margin-bottom:4px;">أ) نَوِّنِ الْكَلِمَاتِ التَّالِيَةَ بِالْفَتْحِ وَالْكَسْرِ وَالضَّمِّ:</div>
+          <table class="ar-tbl">
+            <thead><tr><th>الْكَلِمَةُ</th><th>تَنْوِينُ فَتْحٍ</th><th>تَنْوِينُ كَسْرٍ</th><th>تَنْوِينُ ضَمٍّ</th></tr></thead>
+            <tbody>
+              <tr><td>بَاب</td><td>بَاباً</td><td>بَابٍ</td><td>بَابٌ</td></tr>
+              <tr><td>شَجَرَة</td><td></td><td></td><td></td></tr>
+              <tr><td>كِتَاب</td><td></td><td></td><td></td></tr>
+              <tr><td>وَرْدَة</td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <div style="color:#be123c;margin-bottom:4px;">ب) فُكَّ الْحَرْفَ الْمُشَدَّدَ كَمَا فِي الْمِثَالِ:</div>
+          <table class="ar-tbl">
+            <thead><tr><th>الْكَلِمَةُ</th><th>الْحَرْفُ الْمُشَدَّدُ</th><th>فَكُّهُ (سَاكِن + مُتَحَرِّك)</th></tr></thead>
+            <tbody>
+              <tr><td>تُفَّاحٌ</td><td>فّ</td><td>فْ + فَ</td></tr>
+              <tr><td>دَرَّاجَةٌ</td><td></td><td></td></tr>
+              <tr><td>صَبُّورَةٌ</td><td></td><td></td></tr>
+              <tr><td>يُحِبُّ</td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>انتبه: التمييز بين التنوين والنون الأصلية يكون بحذفها عند الوقف (كتابٌ -> كتاب)</span><span>5 / 8</span></div>
+</div>
+
+<!-- PAGE 6: Sun & Moon Lam + Taa Marbuta/Maftuha -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">اللَّامُ الشَّمْسِيَّةُ وَاللَّامُ الْقَمَرِيَّةُ • التَّاءُ الْمَرْبُوطَةُ وَالْمَفْتُوحَةُ</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 6 من 8</div></div>
+
+    <div class="two-tables">
+      <div class="card" style="background:#fffbeb;border-color:#fbbf24;">
+        <h2 class="sec-title" style="color:#b45309;">١. اللَّامُ الشَّمْسِيَّةُ (الـ)</h2>
+        <ul style="margin:0 0 6px 0;padding-right:16px;font-size:11.5px;line-height:1.55;font-weight:700;">
+          <li>تُكْتَبُ وَلَا تُنْطَقُ أَبَداً.</li>
+          <li>لَا تُوضَعُ عَلَيْهَا سُكُونٌ، وَالْحَرْفُ بَعْدَهَا مُشَدَّدٌ (ـّ).</li>
+          <li>حُرُوفُهَا (١٤): <span style="color:#b45309;">ت ث د ذ ر ز س ش ص ض ط ظ ل ن</span></li>
+        </ul>
+        <div class="drill-pills" style="grid-template-columns:repeat(4,1fr);">
+          <div class="drill-pill">الشَّمْسُ</div><div class="drill-pill">التُّفَّاحُ</div>
+          <div class="drill-pill">الدَّرْسُ</div><div class="drill-pill">الرَّجُلُ</div>
+          <div class="drill-pill">السَّمَاءُ</div><div class="drill-pill">الطَّيْرُ</div>
+          <div class="drill-pill">اللَّيْلُ</div><div class="drill-pill">النُّورُ</div>
+        </div>
+      </div>
+
+      <div class="card" style="background:#eff6ff;border-color:#60a5fa;">
+        <h2 class="sec-title" style="color:#1d4ed8;">٢. اللَّامُ الْقَمَرِيَّةُ (الْـ)</h2>
+        <ul style="margin:0 0 6px 0;padding-right:16px;font-size:11.5px;line-height:1.55;font-weight:700;">
+          <li>تُكْتَبُ وَتُنْطَقُ بِوُضُوحٍ.</li>
+          <li>يُوضَعُ فَوْقَ اللَّامِ سُكُونٌ (الْـ).</li>
+          <li>حُرُوفُهَا (١٤) مَجْمُوعَةٌ فِي: <span style="color:#1d4ed8;">ابْغِ حَجَّكَ وَخَفْ عَقِيمَهُ</span></li>
+        </ul>
+        <div class="drill-pills" style="grid-template-columns:repeat(4,1fr);">
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْقَمَرُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْبَيْتُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْجَمَلُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْحَدِيقَةُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْعِلْمُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْفِيلُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْمَاءُ</div>
+          <div class="drill-pill" style="background:#dbeafe;border-color:#93c5fd;color:#1e3a8a;">الْوَرْدُ</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#0f172a;">٣. التَّفْرِيقُ بَيْنَ التَّاءِ الْمَرْبُوطَةِ (ة) وَالتَّاءِ الْمَفْتُوحَةِ (ت) وَالْهَاءِ (هـ)</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;font-size:11.5px;">
+        <div class="card" style="background:#f0fdf4;border-color:#86efac;">
+          <div style="font-weight:800;color:#166534;font-size:13px;">التَّاءُ الْمَرْبُوطَةُ (ة / ـة)</div>
+          <div>تُنْطَقُ <b>تَاءً</b> عِنْدَ الْحَرَكَةِ، وَ<b>هَاءً</b> عِنْدَ السُّكُونِ.</div>
+          <div style="font-weight:800;margin-top:3px;">مَدْرَسَةٌ — حَدِيقَةٌ — قِطَّةٌ</div>
+        </div>
+        <div class="card" style="background:#fdf2f8;border-color:#f9a8d4;">
+          <div style="font-weight:800;color:#9d174d;font-size:13px;">التَّاءُ الْمَفْتُوحَةُ (ت / ـت)</div>
+          <div>تُنْطَقُ <b>تَاءً</b> دَائِماً فِي الْحَرَكَةِ وَالسُّكُونِ.</div>
+          <div style="font-weight:800;margin-top:3px;">بَيْتٌ — بِنْتٌ — كَتَبَتْ</div>
+        </div>
+        <div class="card" style="background:#f5f3ff;border-color:#c4b5fd;">
+          <div style="font-weight:800;color:#5b21b6;font-size:13px;">الْهَاءُ الْمَرْبُوطَةُ (ه / ـه)</div>
+          <div>تُنْطَقُ <b>هَاءً</b> دَائِماً فِي الْحَرَكَةِ وَالسُّكُونِ (بِدُونِ نِقَاطٍ).</div>
+          <div style="font-weight:800;margin-top:3px;">مِيَاهٌ — وَجْهٌ — قَلَمُهُ</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#0f766e;">تَدْرِيبٌ: صَنِّفِ الْكَلِمَاتِ التَّالِيَةَ فِي الْجَدْوَلِ</h2>
+      <div style="background:#f1f5f9;padding:5px 8px;border-radius:6px;text-align:center;font-size:14px;font-weight:800;margin-bottom:6px;">
+        الْبَحْرُ • الزَّهْرَةُ • الْكَتَابُ • الصَّبَاحُ • الثَّوْبُ • الْمَدْرَسَةُ • الطَّالِبُ • الْقَلَمُ
+      </div>
+      <table class="ar-tbl">
+        <thead><tr><th>كَلِمَاتٌ تَبْدَأُ بِـ (الـ) الشَّمْسِيَّةِ</th><th>كَلِمَاتٌ تَبْدَأُ بِـ (الْـ) الْقَمَرِيَّةِ</th></tr></thead>
+        <tbody>
+          <tr><td style="height:24px;"></td><td></td></tr>
+          <tr><td style="height:24px;"></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>سر الإملاء الصحيح: جرّب نطق آخر الكلمة بالسكون لمعرفة التاء المربوطة من المفتوحة</span><span>6 / 8</span></div>
+</div>
+
+<!-- PAGE 7: Dotted Handwriting & Ruled Practice -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">تَمَارِينُ الْكِتَابَةِ الْمُنَقَّطَةِ وَالْمُسَطَّرَةِ (تَحْسِينُ الْخَطِّ)</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 7 من 8</div></div>
+    <div class="card" style="padding:6px 8px;">
+      <h2 class="sec-title" style="color:#0f766e;">١. مَرِّرِ الْقَلَمَ فَوْقَ الْحُرُوفِ وَالتَزِمْ بِالسَّطْرِ</h2>
+      <div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">أ</span><span class="trace-ghost">أ</span><span class="trace-ghost">أ</span><span class="trace-ghost">أ</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ب</span><span class="trace-ghost">ب</span><span class="trace-ghost">ب</span><span class="trace-ghost">ب</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ت</span><span class="trace-ghost">ت</span><span class="trace-ghost">ت</span><span class="trace-ghost">ت</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ث</span><span class="trace-ghost">ث</span><span class="trace-ghost">ث</span><span class="trace-ghost">ث</span></div></div><div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ج</span><span class="trace-ghost">ج</span><span class="trace-ghost">ج</span><span class="trace-ghost">ج</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ح</span><span class="trace-ghost">ح</span><span class="trace-ghost">ح</span><span class="trace-ghost">ح</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">خ</span><span class="trace-ghost">خ</span><span class="trace-ghost">خ</span><span class="trace-ghost">خ</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">د</span><span class="trace-ghost">د</span><span class="trace-ghost">د</span><span class="trace-ghost">د</span></div></div><div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ذ</span><span class="trace-ghost">ذ</span><span class="trace-ghost">ذ</span><span class="trace-ghost">ذ</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ر</span><span class="trace-ghost">ر</span><span class="trace-ghost">ر</span><span class="trace-ghost">ر</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ز</span><span class="trace-ghost">ز</span><span class="trace-ghost">ز</span><span class="trace-ghost">ز</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">س</span><span class="trace-ghost">س</span><span class="trace-ghost">س</span><span class="trace-ghost">س</span></div></div><div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ش</span><span class="trace-ghost">ش</span><span class="trace-ghost">ش</span><span class="trace-ghost">ش</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ص</span><span class="trace-ghost">ص</span><span class="trace-ghost">ص</span><span class="trace-ghost">ص</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ض</span><span class="trace-ghost">ض</span><span class="trace-ghost">ض</span><span class="trace-ghost">ض</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ط</span><span class="trace-ghost">ط</span><span class="trace-ghost">ط</span><span class="trace-ghost">ط</span></div></div><div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ظ</span><span class="trace-ghost">ظ</span><span class="trace-ghost">ظ</span><span class="trace-ghost">ظ</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ع</span><span class="trace-ghost">ع</span><span class="trace-ghost">ع</span><span class="trace-ghost">ع</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">غ</span><span class="trace-ghost">غ</span><span class="trace-ghost">غ</span><span class="trace-ghost">غ</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ف</span><span class="trace-ghost">ف</span><span class="trace-ghost">ف</span><span class="trace-ghost">ف</span></div></div><div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ق</span><span class="trace-ghost">ق</span><span class="trace-ghost">ق</span><span class="trace-ghost">ق</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ك</span><span class="trace-ghost">ك</span><span class="trace-ghost">ك</span><span class="trace-ghost">ك</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ل</span><span class="trace-ghost">ل</span><span class="trace-ghost">ل</span><span class="trace-ghost">ل</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">م</span><span class="trace-ghost">م</span><span class="trace-ghost">م</span><span class="trace-ghost">م</span></div></div><div class="trace-grid-4"><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ن</span><span class="trace-ghost">ن</span><span class="trace-ghost">ن</span><span class="trace-ghost">ن</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">هـ</span><span class="trace-ghost">هـ</span><span class="trace-ghost">هـ</span><span class="trace-ghost">هـ</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">و</span><span class="trace-ghost">و</span><span class="trace-ghost">و</span><span class="trace-ghost">و</span></div><div class="trace-box"><div class="trace-line-top"></div><div class="trace-line-base"></div><span class="trace-model">ي</span><span class="trace-ghost">ي</span><span class="trace-ghost">ي</span><span class="trace-ghost">ي</span></div></div>
+    </div>
+
+    <div class="card-soft" style="padding:6px 8px;">
+      <h2 class="sec-title" style="color:#0f172a;">٢. نَسْخُ الْكَلِمَاتِ (تَتَبَّعِ النِّقَاطَ ثُمَّ اكْتُبْ بِمُفْرَدِكَ)</h2>
+      <div class="word-trace-row"><div class="wt-model">بَيْتٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">بَيْتٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">بَيْتٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">قَلَمٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">قَلَمٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">قَلَمٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">كِتَابٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">كِتَابٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">كِتَابٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">مَدْرَسَةٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">مَدْرَسَةٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">مَدْرَسَةٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">شَمْسٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">شَمْسٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">شَمْسٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">قَمَرٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">قَمَرٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">قَمَرٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">وَرْدَةٌ</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">وَرْدَةٌ</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">وَرْدَةٌ</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div><div class="word-trace-row"><div class="wt-model">بِلَادِي</div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">بِلَادِي</span></div><div class="wt-slot"><div class="ruled-base"></div><span class="wt-ghost">بِلَادِي</span></div><div class="wt-slot"><div class="ruled-base"></div></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>امسك القلم برفق واكتب من اليمين إلى اليسار مع وضع النقاط والحركات بدقة</span><span>7 / 8</span></div>
+</div>
+
+<!-- PAGE 8: Reading, Syllable Analysis & Dictation -->
+<div class="page">
+  <div class="page-body">
+    <div class="page-header"><div class="ph-title">تَدْرِيبَاتُ الْقِرَاءَةِ وَالتَّحْلِيلِ الصَّوْتِيِّ وَالْإِمْلَاءِ</div><div class="ph-badge" style="background:#ccfbf1;color:#115e59;">كراسة التأسيس في لغتي • صفحة 8 من 8</div></div>
+
+    <div class="card" style="background:#f0fdf4;border-color:#86efac;">
+      <h2 class="sec-title" style="color:#166534;">١. الْقِرَاءَةُ الْمُتَدَرِّجَةُ وَالْفَهْمُ</h2>
+      <div style="background:#ffffff;border:1px solid #bbf7d0;border-radius:6px;padding:7px 10px;font-size:14.5px;font-weight:700;line-height:1.85;color:#0f172a;">
+        أَنَا طَالِبٌ نَشِيطٌ أُحِبُّ مَدْرَسَتِي. أَسْتَيْقِظُ كُلَّ صَبَاحٍ مُبَكِّراً، أَقْرَأُ كِتَابِي، وَأَكْتُبُ دُرُوسِي بِخَطٍّ جَمِيلٍ، وَأَتَعَاوَنُ مَعَ أَصْدِقَائِي فِي الصَّفِّ.
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;font-size:11.5px;font-weight:700;">
+        <div>١) مَتَى يَسْتَيْقِظُ الطَّالِبُ؟ ______________________</div>
+        <div>٢) اسْتَخْرِجْ مِنَ النَّصِّ كَلِمَةً بِهَا مَدٌّ بِالْيَاءِ: ____________</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="color:#1d4ed8;">٢. التَّحْلِيلُ الصَّوْتِيُّ (السَّاكِنُ مَعَ مَا قَبْلَهُ • الْمَدُّ مَعَ الْمَمْدُودِ)</h2>
+      <table class="ar-tbl">
+        <thead><tr><th>الْكَلِمَةُ</th><th>التَّحْلِيلُ إِلَى مَقَاطِعَ صَوْتِيَّةٍ</th><th>الْكَلِمَةُ</th><th>التَّحْلِيلُ إِلَى مَقَاطِعَ صَوْتِيَّةٍ</th></tr></thead>
+        <tbody>
+          <tr><td class="ar-ex">مَكْتَبٌ</td><td style="color:#0f766e;font-weight:800;">مَكْ / تَ / بٌ</td><td class="ar-ex">سَمَاءٌ</td><td>_____ / _____ / _____</td></tr>
+          <tr><td class="ar-ex">بَابٌ</td><td style="color:#0f766e;font-weight:800;">بَا / بٌ</td><td class="ar-ex">عُصْفُورٌ</td><td>_____ / _____ / _____</td></tr>
+          <tr><td class="ar-ex">الْقَمَرُ</td><td>_____ / _____ / _____ / _____</td><td class="ar-ex">مَدْرَسَةٌ</td><td>_____ / _____ / _____ / _____</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card-soft">
+      <h2 class="sec-title" style="color:#b45309;">٣. رُكْنُ الْإِمْلَاءِ الْاِخْتِبَارِيِّ (١٠ كَلِمَاتٍ + جُمْلَتَانِ)</h2>
+      <div class="dict-grid">
+        <div class="dict-item"><span class="dict-num">١.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٢.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٣.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٤.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٥.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٦.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٧.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٨.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">٩.</span><div class="dict-line"></div></div>
+        <div class="dict-item"><span class="dict-num">١٠.</span><div class="dict-line"></div></div>
+      </div>
+      <div style="margin-top:6px;font-size:11.5px;font-weight:800;color:#78350f;">جُمْلَةُ الْإِمْلَاءِ:</div>
+      <div class="ruled-line"></div>
+      <div class="ruled-line"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px;font-size:11.5px;font-weight:800;color:#065f46;">
+        <span>تَقْيِيمُ الْمُعَلِّمِ / وَلِيِّ الْأَمْرِ: <svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg><svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:middle"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.7 5.8,21.5 7.5,14.5 2,9.5 9,9" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/></svg></span>
+        <span>الدَّرَجَةُ: ____ / ١٠</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span>منصة ليان التعليمية — كراسة التأسيس في لغتي</span><span>مبارك لك إتمام كراسة التأسيس في لغتي!</span><span>8 / 8</span></div>
+</div>
+
+</body>
+</html>

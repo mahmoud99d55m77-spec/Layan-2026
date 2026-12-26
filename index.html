@@ -2842,6 +2842,7 @@
   <script src="./seed_middle.js"></script>
   <script src="./seed_high.js"></script>
   <script src="./seed_foundation.js"></script>
+  <script src="./seed_foundation_audio.js"></script>
 
   <script>
     "use strict";
@@ -3264,17 +3265,66 @@ function doPost(e) {
       return TERM_LABELS[termId] || "الفصل الدراسي الأول";
     }
 
-    function speakLayanText(text, forceLang = null) {
+    let _activeAudioEl = null;
+
+    function speakLayanText(text, forceLang = null, clipKey = null) {
       try {
-        if (!("speechSynthesis" in window)) return;
-        window.speechSynthesis.cancel();
-        const clean = String(text || "").replace(/[🏆🎬📺📘🗂️💡✅❌🎮🔊🔒🌐🕒]/g, "").trim();
+        if (_activeAudioEl) {
+          _activeAudioEl.pause();
+          _activeAudioEl.currentTime = 0;
+          _activeAudioEl = null;
+        }
+        const clips = window.__LAYAN_FOUNDATION_AUDIO__;
+        if (clipKey && clips && clips[clipKey]) {
+          const aud = new Audio(clips[clipKey]);
+          _activeAudioEl = aud;
+          aud.play().catch(() => {});
+          return;
+        }
+        const clean = String(text || "").replace(/[🏆🎬📺📘🗂️💡✅❌🎮🔊🔒🌐🕒📝🎹🐇🦆🍎🦊🐪🐴🐑🐓🌽🍇🦒🐟☀️🦅🐸✈️✉️🍯🌙📘🍋🕌🐝🌹✋]/g, "").trim();
         if (!clean) return;
-        const utter = new SpeechSynthesisUtterance(clean);
         const isEng = forceLang === "en" || (!forceLang && /[A-Za-z]/.test(clean) && !/[\u0600-\u06FF]/.test(clean));
-        utter.lang = isEng ? "en-US" : "ar-SA";
-        utter.rate = isEng ? 0.85 : 0.9;
-        window.speechSynthesis.speak(utter);
+        const targetLang = isEng ? "en-US" : "ar-SA";
+
+        const playOnlineTtsFallback = () => {
+          try {
+            const tl = isEng ? "en" : "ar";
+            const snippet = clean.slice(0, 180);
+            const ttsUrl = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${tl}&q=${encodeURIComponent(snippet)}`;
+            const aud = new Audio();
+            aud.referrerPolicy = "no-referrer";
+            aud.src = ttsUrl;
+            _activeAudioEl = aud;
+            aud.play().catch(() => {});
+          } catch {}
+        };
+
+        if (!("speechSynthesis" in window)) {
+          playOnlineTtsFallback();
+          return;
+        }
+        const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        const langPrefix = isEng ? "en" : "ar";
+        const matchedVoice = voices.find((v) => String(v.lang || "").toLowerCase().startsWith(langPrefix));
+        if (voices.length > 0 && !matchedVoice) {
+          // Device (e.g. Huawei tablet) lacks Arabic/English system TTS voice -> use audio TTS fallback directly
+          playOnlineTtsFallback();
+          return;
+        }
+        const runUtter = () => {
+          const utter = new SpeechSynthesisUtterance(clean);
+          if (matchedVoice) utter.voice = matchedVoice;
+          utter.lang = targetLang;
+          utter.rate = isEng ? 0.85 : 0.9;
+          utter.onerror = () => playOnlineTtsFallback();
+          window.speechSynthesis.speak(utter);
+        };
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+          window.speechSynthesis.cancel();
+          setTimeout(runUtter, 45);
+        } else {
+          runUtter();
+        }
       } catch {}
     }
 
@@ -3338,16 +3388,20 @@ function doPost(e) {
               ["يَ", "يَد ✋", "ياء فتحة يَ، يد"]
             ];
 
-      chips.forEach(([lbl, example, spoken]) => {
+      const clipPrefix = isEng ? "en" : isMath ? "math" : "ar";
+      chips.forEach(([lbl, example, spoken], idx) => {
+        const clipKey = `${clipPrefix}_${String(idx).padStart(2, "0")}`;
         const b = el("button", "btn btn-outline btn-sm", lbl);
         b.type = "button";
         b.style.minWidth = isMath ? "54px" : "44px";
         b.style.fontWeight = "800";
         b.style.fontSize = "1rem";
-        b.onclick = () => {
+        b.addEventListener("click", () => {
+          grid.querySelectorAll("button").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
           outExample.textContent = `🔊 ${lbl} — مثال: ${example}`;
-          speakLayanText(spoken, isEng ? "en" : "ar");
-        };
+          speakLayanText(spoken, isEng ? "en" : "ar", clipKey);
+        });
         grid.appendChild(b);
       });
 
@@ -3415,6 +3469,15 @@ function doPost(e) {
               hint: "يعرض الكتاب مباشرة من Google Drive — وفي حال ظهرت رسالة كبر الحجم اضغط «فتح مستقل» أو حمّله على جهازك ثم افتحه من «PDF من جهازي»."
             };
           }
+        }
+        if (u.pathname.toLowerCase().endsWith(".html") || u.pathname.toLowerCase().endsWith(".htm")) {
+          return {
+            kind: "doc",
+            badge: "كراسة التأسيس التفاعلية (جوال وتابلت)",
+            embedUrl: u.href,
+            altEmbedUrl: "",
+            hint: "تعمل الكراسة مباشرة على جميع الهواتف والتابلت ويمكن استخدام القلم والسبورة فوقها أو طباعتها."
+          };
         }
         if (u.pathname.toLowerCase().endsWith(".pdf")) {
           const isPublicHttp = /^https?:$/.test(u.protocol) && !["127.0.0.1", "localhost"].includes(u.hostname);
