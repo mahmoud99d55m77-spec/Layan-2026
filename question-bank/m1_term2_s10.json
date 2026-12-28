@@ -1,0 +1,4884 @@
+{
+ "metadata": {
+  "stage": "المرحلة المتوسطة",
+  "grade": "الأول المتوسط",
+  "semester": 2,
+  "subject": "اللغة الصينية",
+  "sourceBook": "كتاب الطالب للغة الصينية الجزء الثاني",
+  "totalQuestions": 344
+ },
+ "units": [
+  {
+   "title": "الوحدة الأولى: الوقت والتاريخ 时间与日期",
+   "lessons": [
+    {
+     "title": "الدرس الأول: كم الساعة الآن؟ 现在几点？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u1-l1-q001",
+       "question": "ما معنى الكلمة الصينية «现在»؟",
+       "choices": [
+        "الساعة (عند ذكر الوقت)",
+        "الآن",
+        "بدء الدراسة/افتتاح المدرسة",
+        "نصف"
+       ],
+       "correctIndex": 1,
+       "explanation": "«现在» تُنطق xiànzài ومعناها: الآن.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «الآن»؟",
+       "choices": [
+        "半",
+        "现在",
+        "开学",
+        "零"
+       ],
+       "correctIndex": 1,
+       "explanation": "«الآن» بالصينية 现在 وتُنطق xiànzài.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «现在»؟",
+       "choices": [
+        "fēn",
+        "líng",
+        "bàn",
+        "xiànzài"
+       ],
+       "correctIndex": 3,
+       "explanation": "«现在» تُنطق xiànzài ومعناها: الآن.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q004",
+       "question": "ما معنى الكلمة الصينية «点»؟",
+       "choices": [
+        "الساعة (عند ذكر الوقت)",
+        "بدء الدراسة/افتتاح المدرسة",
+        "دقيقة",
+        "صفر"
+       ],
+       "correctIndex": 0,
+       "explanation": "«点» تُنطق diǎn ومعناها: الساعة (عند ذكر الوقت).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «الساعة (عند ذكر الوقت)»؟",
+       "choices": [
+        "点",
+        "啊",
+        "明天",
+        "后天"
+       ],
+       "correctIndex": 0,
+       "explanation": "«الساعة (عند ذكر الوقت)» بالصينية 点 وتُنطق diǎn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «点»؟",
+       "choices": [
+        "diǎn",
+        "fēn",
+        "bàn",
+        "kāixué"
+       ],
+       "correctIndex": 0,
+       "explanation": "«点» تُنطق diǎn ومعناها: الساعة (عند ذكر الوقت).",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q007",
+       "question": "ما معنى الكلمة الصينية «零»؟",
+       "choices": [
+        "بعد غد",
+        "دقيقة",
+        "بدء الدراسة/افتتاح المدرسة",
+        "صفر"
+       ],
+       "correctIndex": 3,
+       "explanation": "«零» تُنطق líng ومعناها: صفر.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «صفر»؟",
+       "choices": [
+        "啊",
+        "零",
+        "点",
+        "半"
+       ],
+       "correctIndex": 1,
+       "explanation": "«صفر» بالصينية 零 وتُنطق líng.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «零»؟",
+       "choices": [
+        "yuè",
+        "kāixué",
+        "xiànzài",
+        "líng"
+       ],
+       "correctIndex": 3,
+       "explanation": "«零» تُنطق líng ومعناها: صفر.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q010",
+       "question": "ما معنى الكلمة الصينية «分»؟",
+       "choices": [
+        "الساعة (عند ذكر الوقت)",
+        "بدء الدراسة/افتتاح المدرسة",
+        "بعد غد",
+        "دقيقة"
+       ],
+       "correctIndex": 3,
+       "explanation": "«分» تُنطق fēn ومعناها: دقيقة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «دقيقة»؟",
+       "choices": [
+        "零",
+        "后天",
+        "半",
+        "分"
+       ],
+       "correctIndex": 3,
+       "explanation": "«دقيقة» بالصينية 分 وتُنطق fēn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «分»؟",
+       "choices": [
+        "á",
+        "kāixué",
+        "fēn",
+        "diǎn"
+       ],
+       "correctIndex": 2,
+       "explanation": "«分» تُنطق fēn ومعناها: دقيقة.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q013",
+       "question": "ما معنى الكلمة الصينية «半»؟",
+       "choices": [
+        "بعد غد",
+        "نصف",
+        "الآن",
+        "دقيقة"
+       ],
+       "correctIndex": 1,
+       "explanation": "«半» تُنطق bàn ومعناها: نصف.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «نصف»؟",
+       "choices": [
+        "现在",
+        "后天",
+        "半",
+        "点"
+       ],
+       "correctIndex": 2,
+       "explanation": "«نصف» بالصينية 半 وتُنطق bàn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «半»؟",
+       "choices": [
+        "bàn",
+        "yuè",
+        "kāixué",
+        "líng"
+       ],
+       "correctIndex": 0,
+       "explanation": "«半» تُنطق bàn ومعناها: نصف.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q016",
+       "question": "كيف تسأل: كم الساعة الآن؟",
+       "choices": [
+        "现在几点？",
+        "现在几分吗？",
+        "现在什么点？",
+        "几点现在是？"
+       ],
+       "correctIndex": 0,
+       "explanation": "现在几点؟ سؤال عن الوقت.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q017",
+       "question": "ما معنى 三点半؟",
+       "choices": [
+        "الساعة الثالثة والنصف",
+        "الساعة الثالثة تمامًا",
+        "ثلاث دقائق",
+        "نصف ساعة"
+       ],
+       "correctIndex": 0,
+       "explanation": "点 للساعة و半 للنصف: ثلاث ونصف.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q018",
+       "question": "كيف تقول: الساعة الخامسة وعشر دقائق؟",
+       "choices": [
+        "十点五分吗",
+        "五分十点",
+        "五点十分",
+        "五点半十"
+       ],
+       "correctIndex": 2,
+       "explanation": "الترتيب: الساعة ثم الدقائق 五点十分.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q019",
+       "question": "صح أم خطأ: كلمة «现在» تعني «الآن» وتُنطق xiànzài.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «现在» (xiànzài) معناها الآن.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l1-q020",
+       "question": "صح أم خطأ: كلمة «半» تعني «الآن».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «半» (bàn) معناها نصف.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس الثاني: متى تبدأ دراستكم؟ 你们几月几日开学？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u1-l2-q001",
+       "question": "ما معنى الكلمة الصينية «开学»؟",
+       "choices": [
+        "بدء الدراسة/افتتاح المدرسة",
+        "صفر",
+        "غدًا",
+        "الآن"
+       ],
+       "correctIndex": 0,
+       "explanation": "«开学» تُنطق kāixué ومعناها: بدء الدراسة/افتتاح المدرسة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «بدء الدراسة/افتتاح المدرسة»؟",
+       "choices": [
+        "点",
+        "半",
+        "开学",
+        "明天"
+       ],
+       "correctIndex": 2,
+       "explanation": "«بدء الدراسة/افتتاح المدرسة» بالصينية 开学 وتُنطق kāixué.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «开学»؟",
+       "choices": [
+        "míngtiān",
+        "kāixué",
+        "yuè",
+        "diǎn"
+       ],
+       "correctIndex": 1,
+       "explanation": "«开学» تُنطق kāixué ومعناها: بدء الدراسة/افتتاح المدرسة.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q004",
+       "question": "ما معنى الكلمة الصينية «月»؟",
+       "choices": [
+        "غدًا",
+        "شهر",
+        "أداة تعجب/استفهام",
+        "نصف"
+       ],
+       "correctIndex": 1,
+       "explanation": "«月» تُنطق yuè ومعناها: شهر.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «شهر»؟",
+       "choices": [
+        "点",
+        "开学",
+        "啊",
+        "月"
+       ],
+       "correctIndex": 3,
+       "explanation": "«شهر» بالصينية 月 وتُنطق yuè.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «月»؟",
+       "choices": [
+        "yuè",
+        "líng",
+        "fēn",
+        "xiànzài"
+       ],
+       "correctIndex": 0,
+       "explanation": "«月» تُنطق yuè ومعناها: شهر.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q007",
+       "question": "ما معنى الكلمة الصينية «啊»؟",
+       "choices": [
+        "صفر",
+        "غدًا",
+        "نصف",
+        "أداة تعجب/استفهام"
+       ],
+       "correctIndex": 3,
+       "explanation": "«啊» تُنطق á ومعناها: أداة تعجب/استفهام.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «أداة تعجب/استفهام»؟",
+       "choices": [
+        "啊",
+        "现在",
+        "分",
+        "零"
+       ],
+       "correctIndex": 0,
+       "explanation": "«أداة تعجب/استفهام» بالصينية 啊 وتُنطق á.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «啊»؟",
+       "choices": [
+        "á",
+        "hòutiān",
+        "míngtiān",
+        "líng"
+       ],
+       "correctIndex": 0,
+       "explanation": "«啊» تُنطق á ومعناها: أداة تعجب/استفهام.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q010",
+       "question": "ما معنى الكلمة الصينية «明天»؟",
+       "choices": [
+        "غدًا",
+        "الآن",
+        "بعد غد",
+        "شهر"
+       ],
+       "correctIndex": 0,
+       "explanation": "«明天» تُنطق míngtiān ومعناها: غدًا.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «غدًا»؟",
+       "choices": [
+        "开学",
+        "半",
+        "后天",
+        "明天"
+       ],
+       "correctIndex": 3,
+       "explanation": "«غدًا» بالصينية 明天 وتُنطق míngtiān.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «明天»؟",
+       "choices": [
+        "líng",
+        "míngtiān",
+        "kāixué",
+        "hòutiān"
+       ],
+       "correctIndex": 1,
+       "explanation": "«明天» تُنطق míngtiān ومعناها: غدًا.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q013",
+       "question": "ما معنى الكلمة الصينية «后天»؟",
+       "choices": [
+        "الساعة (عند ذكر الوقت)",
+        "شهر",
+        "أداة تعجب/استفهام",
+        "بعد غد"
+       ],
+       "correctIndex": 3,
+       "explanation": "«后天» تُنطق hòutiān ومعناها: بعد غد.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «بعد غد»؟",
+       "choices": [
+        "啊",
+        "开学",
+        "后天",
+        "明天"
+       ],
+       "correctIndex": 2,
+       "explanation": "«بعد غد» بالصينية 后天 وتُنطق hòutiān.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «后天»؟",
+       "choices": [
+        "hòutiān",
+        "bàn",
+        "diǎn",
+        "xiànzài"
+       ],
+       "correctIndex": 0,
+       "explanation": "«后天» تُنطق hòutiān ومعناها: بعد غد.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q016",
+       "question": "أكمل: 你们几月几日___？ (متى تبدأ دراستكم؟)",
+       "choices": [
+        "月",
+        "开学",
+        "啊",
+        "明天"
+       ],
+       "correctIndex": 1,
+       "explanation": "开学 بدء الدراسة.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q017",
+       "question": "ما معنى جملة 明天开学؟",
+       "choices": [
+        "غدًا تبدأ الدراسة",
+        "بعد غد عطلة",
+        "متى تبدأ الدراسة؟",
+        "اليوم تبدأ الدراسة"
+       ],
+       "correctIndex": 0,
+       "explanation": "明天 غدًا.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q018",
+       "question": "كيف تقول: الأول من سبتمبر؟",
+       "choices": [
+        "一九月日",
+        "一月九日",
+        "九月一日",
+        "九日一月"
+       ],
+       "correctIndex": 2,
+       "explanation": "الشهر قبل اليوم: 九月一日.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q019",
+       "question": "صح أم خطأ: كلمة «开学» تعني «بدء الدراسة/افتتاح المدرسة» وتُنطق kāixué.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «开学» (kāixué) معناها بدء الدراسة/افتتاح المدرسة.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u1-l2-q020",
+       "question": "صح أم خطأ: كلمة «后天» تعني «الآن».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «后天» (hòutiān) معناها بعد غد.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة الثانية: الجدول والخطط 日程与计划",
+   "lessons": [
+    {
+     "title": "الدرس الثالث: أستيقظ في الخامسة صباحًا 我早上五点起床",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u2-l1-q001",
+       "question": "ما معنى الكلمة الصينية «早上»؟",
+       "choices": [
+        "ينام",
+        "يلعب/يمرح",
+        "صباحًا",
+        "حقًا/فعلًا"
+       ],
+       "correctIndex": 2,
+       "explanation": "«早上» تُنطق zǎoshang ومعناها: صباحًا.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «صباحًا»؟",
+       "choices": [
+        "那儿",
+        "睡觉",
+        "早上",
+        "玩儿"
+       ],
+       "correctIndex": 2,
+       "explanation": "«صباحًا» بالصينية 早上 وتُنطق zǎoshang.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «早上»؟",
+       "choices": [
+        "dōngxi",
+        "zǎoshang",
+        "shàngkè",
+        "wǎnshang"
+       ],
+       "correctIndex": 1,
+       "explanation": "«早上» تُنطق zǎoshang ومعناها: صباحًا.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q004",
+       "question": "ما معنى الكلمة الصينية «晚上»؟",
+       "choices": [
+        "مساءً/ليلًا",
+        "ينام",
+        "يستيقظ/ينهض من النوم",
+        "صباحًا"
+       ],
+       "correctIndex": 0,
+       "explanation": "«晚上» تُنطق wǎnshang ومعناها: مساءً/ليلًا.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «مساءً/ليلًا»؟",
+       "choices": [
+        "玩儿",
+        "东西",
+        "真",
+        "晚上"
+       ],
+       "correctIndex": 3,
+       "explanation": "«مساءً/ليلًا» بالصينية 晚上 وتُنطق wǎnshang.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «晚上»؟",
+       "choices": [
+        "hǎochī",
+        "shuìjiào",
+        "wǎnshang",
+        "qǐchuáng"
+       ],
+       "correctIndex": 2,
+       "explanation": "«晚上» تُنطق wǎnshang ومعناها: مساءً/ليلًا.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q007",
+       "question": "ما معنى الكلمة الصينية «起床»؟",
+       "choices": [
+        "مساءً/ليلًا",
+        "يستيقظ/ينهض من النوم",
+        "عطلة نهاية الأسبوع",
+        "شيء/أغراض"
+       ],
+       "correctIndex": 1,
+       "explanation": "«起床» تُنطق qǐchuáng ومعناها: يستيقظ/ينهض من النوم.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «يستيقظ/ينهض من النوم»؟",
+       "choices": [
+        "起床",
+        "真",
+        "上课",
+        "那儿"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يستيقظ/ينهض من النوم» بالصينية 起床 وتُنطق qǐchuáng.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «起床»؟",
+       "choices": [
+        "qǐchuáng",
+        "zhōumò",
+        "zhēn",
+        "shuìjiào"
+       ],
+       "correctIndex": 0,
+       "explanation": "«起床» تُنطق qǐchuáng ومعناها: يستيقظ/ينهض من النوم.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q010",
+       "question": "ما معنى الكلمة الصينية «睡觉»؟",
+       "choices": [
+        "يحضر الدرس",
+        "هناك",
+        "ينام",
+        "عطلة نهاية الأسبوع"
+       ],
+       "correctIndex": 2,
+       "explanation": "«睡觉» تُنطق shuìjiào ومعناها: ينام.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «ينام»؟",
+       "choices": [
+        "周末",
+        "真",
+        "睡觉",
+        "早上"
+       ],
+       "correctIndex": 2,
+       "explanation": "«ينام» بالصينية 睡觉 وتُنطق shuìjiào.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «睡觉»؟",
+       "choices": [
+        "yào",
+        "zhēn",
+        "wǎnshang",
+        "shuìjiào"
+       ],
+       "correctIndex": 3,
+       "explanation": "«睡觉» تُنطق shuìjiào ومعناها: ينام.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q013",
+       "question": "ما معنى الكلمة الصينية «上课»؟",
+       "choices": [
+        "يحضر الدرس",
+        "حقًا/فعلًا",
+        "يلعب/يمرح",
+        "مساءً/ليلًا"
+       ],
+       "correctIndex": 0,
+       "explanation": "«上课» تُنطق shàngkè ومعناها: يحضر الدرس.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «يحضر الدرس»؟",
+       "choices": [
+        "真",
+        "玩儿",
+        "东西",
+        "上课"
+       ],
+       "correctIndex": 3,
+       "explanation": "«يحضر الدرس» بالصينية 上课 وتُنطق shàngkè.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «上课»؟",
+       "choices": [
+        "hǎochī",
+        "zhēn",
+        "qǐchuáng",
+        "shàngkè"
+       ],
+       "correctIndex": 3,
+       "explanation": "«上课» تُنطق shàngkè ومعناها: يحضر الدرس.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q016",
+       "question": "ما معنى الكلمة الصينية «真»؟",
+       "choices": [
+        "يستيقظ/ينهض من النوم",
+        "حقًا/فعلًا",
+        "صباحًا",
+        "لذيذ"
+       ],
+       "correctIndex": 1,
+       "explanation": "«真» تُنطق zhēn ومعناها: حقًا/فعلًا.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q017",
+       "question": "ما الكلمة الصينية التي تعني «حقًا/فعلًا»؟",
+       "choices": [
+        "上课",
+        "晚上",
+        "真",
+        "好吃"
+       ],
+       "correctIndex": 2,
+       "explanation": "«حقًا/فعلًا» بالصينية 真 وتُنطق zhēn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «真»؟",
+       "choices": [
+        "wǎnshang",
+        "zhēn",
+        "zhōumò",
+        "yào"
+       ],
+       "correctIndex": 1,
+       "explanation": "«真» تُنطق zhēn ومعناها: حقًا/فعلًا.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q019",
+       "question": "أكمل: 我早上五点___。 (أستيقظ في الخامسة صباحًا)",
+       "choices": [
+        "起床",
+        "睡觉",
+        "真",
+        "上课吗"
+       ],
+       "correctIndex": 0,
+       "explanation": "起床 يستيقظ وينهض.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q020",
+       "question": "ما معنى جملة 我晚上十点睡觉؟",
+       "choices": [
+        "الآن العاشرة",
+        "أنام في العاشرة مساءً",
+        "أستيقظ في العاشرة",
+        "أحضر درسًا مساءً"
+       ],
+       "correctIndex": 1,
+       "explanation": "晚上 مساءً، 睡觉 ينام.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q021",
+       "question": "أي جملة صحيحة الترتيب؟",
+       "choices": [
+        "上课我早上七点。",
+        "早上我上课七点。",
+        "我早上七点上课。",
+        "七点早上我上课是。"
+       ],
+       "correctIndex": 2,
+       "explanation": "الوقت يأتي قبل الفعل: صباحًا السابعة أحضر الدرس.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q022",
+       "question": "صح أم خطأ: كلمة «早上» تعني «صباحًا» وتُنطق zǎoshang.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «早上» (zǎoshang) معناها صباحًا.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l1-q023",
+       "question": "صح أم خطأ: كلمة «真» تعني «صباحًا».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «真» (zhēn) معناها حقًا/فعلًا.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس الرابع: أين تريد أن تذهب للعب؟ 你要去哪儿玩儿？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u2-l2-q001",
+       "question": "ما معنى الكلمة الصينية «周末»؟",
+       "choices": [
+        "يستيقظ/ينهض من النوم",
+        "يحضر الدرس",
+        "عطلة نهاية الأسبوع",
+        "ينام"
+       ],
+       "correctIndex": 2,
+       "explanation": "«周末» تُنطق zhōumò ومعناها: عطلة نهاية الأسبوع.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «عطلة نهاية الأسبوع»؟",
+       "choices": [
+        "玩儿",
+        "周末",
+        "东西",
+        "好吃"
+       ],
+       "correctIndex": 1,
+       "explanation": "«عطلة نهاية الأسبوع» بالصينية 周末 وتُنطق zhōumò.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «周末»؟",
+       "choices": [
+        "zhōumò",
+        "dōngxi",
+        "shàngkè",
+        "zhēn"
+       ],
+       "correctIndex": 0,
+       "explanation": "«周末» تُنطق zhōumò ومعناها: عطلة نهاية الأسبوع.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q004",
+       "question": "ما معنى الكلمة الصينية «要»؟",
+       "choices": [
+        "ينام",
+        "يحضر الدرس",
+        "يريد/سوف",
+        "مساءً/ليلًا"
+       ],
+       "correctIndex": 2,
+       "explanation": "«要» تُنطق yào ومعناها: يريد/سوف.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «يريد/سوف»؟",
+       "choices": [
+        "晚上",
+        "要",
+        "周末",
+        "睡觉"
+       ],
+       "correctIndex": 1,
+       "explanation": "«يريد/سوف» بالصينية 要 وتُنطق yào.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «要»؟",
+       "choices": [
+        "zhēn",
+        "dōngxi",
+        "wǎnshang",
+        "yào"
+       ],
+       "correctIndex": 3,
+       "explanation": "«要» تُنطق yào ومعناها: يريد/سوف.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q007",
+       "question": "ما معنى الكلمة الصينية «玩儿»؟",
+       "choices": [
+        "صباحًا",
+        "عطلة نهاية الأسبوع",
+        "يلعب/يمرح",
+        "هناك"
+       ],
+       "correctIndex": 2,
+       "explanation": "«玩儿» تُنطق wánr ومعناها: يلعب/يمرح.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «يلعب/يمرح»؟",
+       "choices": [
+        "周末",
+        "真",
+        "玩儿",
+        "上课"
+       ],
+       "correctIndex": 2,
+       "explanation": "«يلعب/يمرح» بالصينية 玩儿 وتُنطق wánr.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «玩儿»؟",
+       "choices": [
+        "wánr",
+        "zhōumò",
+        "yào",
+        "wǎnshang"
+       ],
+       "correctIndex": 0,
+       "explanation": "«玩儿» تُنطق wánr ومعناها: يلعب/يمرح.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q010",
+       "question": "ما معنى الكلمة الصينية «那儿»؟",
+       "choices": [
+        "ينام",
+        "صباحًا",
+        "هناك",
+        "يريد/سوف"
+       ],
+       "correctIndex": 2,
+       "explanation": "«那儿» تُنطق nàr ومعناها: هناك.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «هناك»؟",
+       "choices": [
+        "那儿",
+        "要",
+        "睡觉",
+        "晚上"
+       ],
+       "correctIndex": 0,
+       "explanation": "«هناك» بالصينية 那儿 وتُنطق nàr.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «那儿»؟",
+       "choices": [
+        "wánr",
+        "nàr",
+        "yào",
+        "zhōumò"
+       ],
+       "correctIndex": 1,
+       "explanation": "«那儿» تُنطق nàr ومعناها: هناك.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q013",
+       "question": "ما معنى الكلمة الصينية «好吃»؟",
+       "choices": [
+        "صباحًا",
+        "هناك",
+        "يستيقظ/ينهض من النوم",
+        "لذيذ"
+       ],
+       "correctIndex": 3,
+       "explanation": "«好吃» تُنطق hǎochī ومعناها: لذيذ.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «لذيذ»؟",
+       "choices": [
+        "玩儿",
+        "好吃",
+        "起床",
+        "睡觉"
+       ],
+       "correctIndex": 1,
+       "explanation": "«لذيذ» بالصينية 好吃 وتُنطق hǎochī.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «好吃»؟",
+       "choices": [
+        "dōngxi",
+        "yào",
+        "hǎochī",
+        "shuìjiào"
+       ],
+       "correctIndex": 2,
+       "explanation": "«好吃» تُنطق hǎochī ومعناها: لذيذ.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q016",
+       "question": "ما معنى الكلمة الصينية «东西»؟",
+       "choices": [
+        "شيء/أغراض",
+        "صباحًا",
+        "لذيذ",
+        "عطلة نهاية الأسبوع"
+       ],
+       "correctIndex": 0,
+       "explanation": "«东西» تُنطق dōngxi ومعناها: شيء/أغراض.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q017",
+       "question": "ما الكلمة الصينية التي تعني «شيء/أغراض»؟",
+       "choices": [
+        "东西",
+        "周末",
+        "睡觉",
+        "上课"
+       ],
+       "correctIndex": 0,
+       "explanation": "«شيء/أغراض» بالصينية 东西 وتُنطق dōngxi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «东西»؟",
+       "choices": [
+        "dōngxi",
+        "qǐchuáng",
+        "yào",
+        "zhēn"
+       ],
+       "correctIndex": 0,
+       "explanation": "«东西» تُنطق dōngxi ومعناها: شيء/أغراض.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q019",
+       "question": "أكمل: 周末你要去哪儿___？ (أين تريد الذهاب للعب في العطلة؟)",
+       "choices": [
+        "好吃",
+        "玩儿",
+        "那儿是",
+        "东西"
+       ],
+       "correctIndex": 1,
+       "explanation": "玩儿 يلعب/يمرح.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q020",
+       "question": "ما معنى جملة 这个东西很好吃؟",
+       "choices": [
+        "أين هذا الشيء؟",
+        "عطلة نهاية الأسبوع جميلة",
+        "هذا الشيء لذيذ جدًا",
+        "أريد الذهاب هناك"
+       ],
+       "correctIndex": 2,
+       "explanation": "东西 شيء، 好吃 لذيذ.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q021",
+       "question": "كيف تقول: أريد أن أذهب إلى هناك؟",
+       "choices": [
+        "我要去那儿。",
+        "那儿我要去吗。",
+        "要我去那儿是。",
+        "我去要那儿。"
+       ],
+       "correctIndex": 0,
+       "explanation": "要 قبل الفعل 去 تعبر عن الإرادة.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q022",
+       "question": "صح أم خطأ: كلمة «周末» تعني «عطلة نهاية الأسبوع» وتُنطق zhōumò.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «周末» (zhōumò) معناها عطلة نهاية الأسبوع.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u2-l2-q023",
+       "question": "صح أم خطأ: كلمة «东西» تعني «صباحًا».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «东西» (dōngxi) معناها شيء/أغراض.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة الثالثة: المهن والعمل 职业与工作",
+   "lessons": [
+    {
+     "title": "الدرس الخامس: أريد أن أصبح طبيبًا 我想当医生",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u3-l1-q001",
+       "question": "ما معنى الكلمة الصينية «医生»؟",
+       "choices": [
+        "في (للمكان)",
+        "في المستقبل/بعد ذلك",
+        "طبيب",
+        "مستشفى"
+       ],
+       "correctIndex": 2,
+       "explanation": "«医生» تُنطق yīshēng ومعناها: طبيب.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «طبيب»؟",
+       "choices": [
+        "图书馆",
+        "医生",
+        "中学生",
+        "在"
+       ],
+       "correctIndex": 1,
+       "explanation": "«طبيب» بالصينية 医生 وتُنطق yīshēng.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «医生»؟",
+       "choices": [
+        "yīshēng",
+        "yīyuàn",
+        "yǐhòu",
+        "gè"
+       ],
+       "correctIndex": 0,
+       "explanation": "«医生» تُنطق yīshēng ومعناها: طبيب.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q004",
+       "question": "ما معنى الكلمة الصينية «警察»؟",
+       "choices": [
+        "طالب مدرسة متوسطة/ثانوية",
+        "طبيب",
+        "في المستقبل/بعد ذلك",
+        "شرطي"
+       ],
+       "correctIndex": 3,
+       "explanation": "«警察» تُنطق jǐngchá ومعناها: شرطي.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «شرطي»؟",
+       "choices": [
+        "中学生",
+        "警察",
+        "图书馆",
+        "医院"
+       ],
+       "correctIndex": 1,
+       "explanation": "«شرطي» بالصينية 警察 وتُنطق jǐngchá.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «警察»؟",
+       "choices": [
+        "túshūguǎn",
+        "xiǎng",
+        "gè",
+        "jǐngchá"
+       ],
+       "correctIndex": 3,
+       "explanation": "«警察» تُنطق jǐngchá ومعناها: شرطي.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q007",
+       "question": "ما معنى الكلمة الصينية «工作»؟",
+       "choices": [
+        "عمل/يعمل",
+        "يصبح/يعمل بوصفه",
+        "في المستقبل/بعد ذلك",
+        "طبيب"
+       ],
+       "correctIndex": 0,
+       "explanation": "«工作» تُنطق gōngzuò ومعناها: عمل/يعمل.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «عمل/يعمل»؟",
+       "choices": [
+        "个",
+        "在",
+        "工作",
+        "当"
+       ],
+       "correctIndex": 2,
+       "explanation": "«عمل/يعمل» بالصينية 工作 وتُنطق gōngzuò.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «工作»؟",
+       "choices": [
+        "dāng",
+        "túshūguǎn",
+        "gè",
+        "gōngzuò"
+       ],
+       "correctIndex": 3,
+       "explanation": "«工作» تُنطق gōngzuò ومعناها: عمل/يعمل.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q010",
+       "question": "ما معنى الكلمة الصينية «以后»؟",
+       "choices": [
+        "يصبح/يعمل بوصفه",
+        "مستشفى",
+        "عمل/يعمل",
+        "في المستقبل/بعد ذلك"
+       ],
+       "correctIndex": 3,
+       "explanation": "«以后» تُنطق yǐhòu ومعناها: في المستقبل/بعد ذلك.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «في المستقبل/بعد ذلك»؟",
+       "choices": [
+        "以后",
+        "医院",
+        "警察",
+        "医生"
+       ],
+       "correctIndex": 0,
+       "explanation": "«في المستقبل/بعد ذلك» بالصينية 以后 وتُنطق yǐhòu.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «以后»؟",
+       "choices": [
+        "zài",
+        "dāng",
+        "yǐhòu",
+        "túshūguǎn"
+       ],
+       "correctIndex": 2,
+       "explanation": "«以后» تُنطق yǐhòu ومعناها: في المستقبل/بعد ذلك.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q013",
+       "question": "ما معنى الكلمة الصينية «想»؟",
+       "choices": [
+        "طبيب",
+        "مستشفى",
+        "في (للمكان)",
+        "يريد/يفكر"
+       ],
+       "correctIndex": 3,
+       "explanation": "«想» تُنطق xiǎng ومعناها: يريد/يفكر.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «يريد/يفكر»؟",
+       "choices": [
+        "医生",
+        "图书馆",
+        "想",
+        "在"
+       ],
+       "correctIndex": 2,
+       "explanation": "«يريد/يفكر» بالصينية 想 وتُنطق xiǎng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «想»؟",
+       "choices": [
+        "yīyuàn",
+        "zhōngxuéshēng",
+        "zài",
+        "xiǎng"
+       ],
+       "correctIndex": 3,
+       "explanation": "«想» تُنطق xiǎng ومعناها: يريد/يفكر.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q016",
+       "question": "ما معنى الكلمة الصينية «当»؟",
+       "choices": [
+        "طبيب",
+        "في المستقبل/بعد ذلك",
+        "يريد/يفكر",
+        "يصبح/يعمل بوصفه"
+       ],
+       "correctIndex": 3,
+       "explanation": "«当» تُنطق dāng ومعناها: يصبح/يعمل بوصفه.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q017",
+       "question": "ما الكلمة الصينية التي تعني «يصبح/يعمل بوصفه»؟",
+       "choices": [
+        "当",
+        "想",
+        "在",
+        "个"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يصبح/يعمل بوصفه» بالصينية 当 وتُنطق dāng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «当»؟",
+       "choices": [
+        "túshūguǎn",
+        "yīyuàn",
+        "dāng",
+        "xiǎng"
+       ],
+       "correctIndex": 2,
+       "explanation": "«当» تُنطق dāng ومعناها: يصبح/يعمل بوصفه.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q019",
+       "question": "أكمل: 我想___医生。 (أريد أن أصبح طبيبًا)",
+       "choices": [
+        "当",
+        "以后",
+        "是吗",
+        "工作"
+       ],
+       "correctIndex": 0,
+       "explanation": "当 تعني يصبح/يعمل بصفة مهنة.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q020",
+       "question": "ما معنى جملة 以后我想当警察؟",
+       "choices": [
+        "هل تريد أن تصبح طبيبًا؟",
+        "في المستقبل أريد أن أصبح شرطيًا",
+        "أبي شرطي",
+        "أعمل الآن"
+       ],
+       "correctIndex": 1,
+       "explanation": "以后 في المستقبل، 警察 شرطي.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q021",
+       "question": "كيف تقول: أنا لا أريد أن أصبح طبيبًا؟",
+       "choices": [
+        "我不想当医生。",
+        "我没想当医生。",
+        "我想不当医生是。",
+        "医生我不想吗。"
+       ],
+       "correctIndex": 0,
+       "explanation": "نفي 想 بـ不想.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q022",
+       "question": "صح أم خطأ: كلمة «医生» تعني «طبيب» وتُنطق yīshēng.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «医生» (yīshēng) معناها طبيب.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l1-q023",
+       "question": "صح أم خطأ: كلمة «当» تعني «طبيب».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «当» (dāng) معناها يصبح/يعمل بوصفه.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس السادس: أين يعمل والدك؟ 你爸爸在哪儿工作？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u3-l2-q001",
+       "question": "ما معنى الكلمة الصينية «在»؟",
+       "choices": [
+        "في (للمكان)",
+        "مستشفى",
+        "يريد/يفكر",
+        "شرطي"
+       ],
+       "correctIndex": 0,
+       "explanation": "«在» تُنطق zài ومعناها: في (للمكان).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «في (للمكان)»؟",
+       "choices": [
+        "以后",
+        "想",
+        "在",
+        "医生"
+       ],
+       "correctIndex": 2,
+       "explanation": "«في (للمكان)» بالصينية 在 وتُنطق zài.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «在»؟",
+       "choices": [
+        "zài",
+        "yīshēng",
+        "jǐngchá",
+        "yǐhòu"
+       ],
+       "correctIndex": 0,
+       "explanation": "«在» تُنطق zài ومعناها: في (للمكان).",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q004",
+       "question": "ما معنى الكلمة الصينية «医院»؟",
+       "choices": [
+        "طبيب",
+        "يريد/يفكر",
+        "مكتبة",
+        "مستشفى"
+       ],
+       "correctIndex": 3,
+       "explanation": "«医院» تُنطق yīyuàn ومعناها: مستشفى.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «مستشفى»؟",
+       "choices": [
+        "在",
+        "医院",
+        "工作",
+        "图书馆"
+       ],
+       "correctIndex": 1,
+       "explanation": "«مستشفى» بالصينية 医院 وتُنطق yīyuàn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «医院»؟",
+       "choices": [
+        "gōngzuò",
+        "yǐhòu",
+        "yīyuàn",
+        "yīshēng"
+       ],
+       "correctIndex": 2,
+       "explanation": "«医院» تُنطق yīyuàn ومعناها: مستشفى.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q007",
+       "question": "ما معنى الكلمة الصينية «个»؟",
+       "choices": [
+        "مكتبة",
+        "طالب مدرسة متوسطة/ثانوية",
+        "أداة عد عامة",
+        "في المستقبل/بعد ذلك"
+       ],
+       "correctIndex": 2,
+       "explanation": "«个» تُنطق gè ومعناها: أداة عد عامة.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «أداة عد عامة»؟",
+       "choices": [
+        "个",
+        "医院",
+        "警察",
+        "图书馆"
+       ],
+       "correctIndex": 0,
+       "explanation": "«أداة عد عامة» بالصينية 个 وتُنطق gè.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «个»؟",
+       "choices": [
+        "gè",
+        "zhōngxuéshēng",
+        "jǐngchá",
+        "yīshēng"
+       ],
+       "correctIndex": 0,
+       "explanation": "«个» تُنطق gè ومعناها: أداة عد عامة.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q010",
+       "question": "ما معنى الكلمة الصينية «图书馆»؟",
+       "choices": [
+        "مستشفى",
+        "مكتبة",
+        "طالب مدرسة متوسطة/ثانوية",
+        "في (للمكان)"
+       ],
+       "correctIndex": 1,
+       "explanation": "«图书馆» تُنطق túshūguǎn ومعناها: مكتبة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «مكتبة»؟",
+       "choices": [
+        "医生",
+        "警察",
+        "图书馆",
+        "工作"
+       ],
+       "correctIndex": 2,
+       "explanation": "«مكتبة» بالصينية 图书馆 وتُنطق túshūguǎn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «图书馆»؟",
+       "choices": [
+        "xiǎng",
+        "yīshēng",
+        "dāng",
+        "túshūguǎn"
+       ],
+       "correctIndex": 3,
+       "explanation": "«图书馆» تُنطق túshūguǎn ومعناها: مكتبة.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q013",
+       "question": "ما معنى الكلمة الصينية «中学生»؟",
+       "choices": [
+        "طالب مدرسة متوسطة/ثانوية",
+        "أداة عد عامة",
+        "طبيب",
+        "في المستقبل/بعد ذلك"
+       ],
+       "correctIndex": 0,
+       "explanation": "«中学生» تُنطق zhōngxuéshēng ومعناها: طالب مدرسة متوسطة/ثانوية.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «طالب مدرسة متوسطة/ثانوية»؟",
+       "choices": [
+        "在",
+        "警察",
+        "中学生",
+        "图书馆"
+       ],
+       "correctIndex": 2,
+       "explanation": "«طالب مدرسة متوسطة/ثانوية» بالصينية 中学生 وتُنطق zhōngxuéshēng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «中学生»؟",
+       "choices": [
+        "zhōngxuéshēng",
+        "yīyuàn",
+        "túshūguǎn",
+        "gè"
+       ],
+       "correctIndex": 0,
+       "explanation": "«中学生» تُنطق zhōngxuéshēng ومعناها: طالب مدرسة متوسطة/ثانوية.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q016",
+       "question": "أكمل: 我爸爸___医院工作。 (والدي يعمل في المستشفى)",
+       "choices": [
+        "是",
+        "个",
+        "在",
+        "去吗"
+       ],
+       "correctIndex": 2,
+       "explanation": "在 + مكان + فعل: يعمل في المستشفى.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q017",
+       "question": "ما معنى جملة 他是中学生؟",
+       "choices": [
+        "أين يدرس؟",
+        "هو طالب في المدرسة المتوسطة/الثانوية",
+        "هو يعمل في مكتبة",
+        "هو طبيب"
+       ],
+       "correctIndex": 1,
+       "explanation": "中学生 طالب مرحلة متوسطة/ثانوية.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q018",
+       "question": "أكمل: 一个___ (طالب واحد) باختيار أداة العد المناسبة قبل 学生",
+       "choices": [
+        "中学生",
+        "学生个",
+        "个学生是",
+        "图书馆"
+       ],
+       "correctIndex": 0,
+       "explanation": "الصواب 一个中学生: أداة العد 个 قبل الاسم، والخيار الأول يكمل العبارة طالبًا متوسطًا.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q019",
+       "question": "صح أم خطأ: كلمة «在» تعني «في (للمكان)» وتُنطق zài.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «在» (zài) معناها في (للمكان).",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u3-l2-q020",
+       "question": "صح أم خطأ: كلمة «中学生» تعني «طبيب».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «中学生» (zhōngxuéshēng) معناها طالب مدرسة متوسطة/ثانوية.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة الرابعة: الطقس ودرجة الحرارة 天气与温度",
+   "lessons": [
+    {
+     "title": "الدرس السابع: كيف سيكون الطقس غدًا؟ 明天天气怎么样？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u4-l1-q001",
+       "question": "ما معنى الكلمة الصينية «天气»؟",
+       "choices": [
+        "أداة تنبه/فهم",
+        "ريح",
+        "من (للمقارنة)",
+        "طقس"
+       ],
+       "correctIndex": 3,
+       "explanation": "«天气» تُنطق tiānqì ومعناها: طقس.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «طقس»؟",
+       "choices": [
+        "冷",
+        "度",
+        "天气",
+        "怎么样"
+       ],
+       "correctIndex": 2,
+       "explanation": "«طقس» بالصينية 天气 وتُنطق tiānqì.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «天气»؟",
+       "choices": [
+        "duōshao",
+        "liángkuai",
+        "lěng",
+        "tiānqì"
+       ],
+       "correctIndex": 3,
+       "explanation": "«天气» تُنطق tiānqì ومعناها: طقس.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q004",
+       "question": "ما معنى الكلمة الصينية «怎么样»؟",
+       "choices": [
+        "كيف (للسؤال عن الحال)",
+        "معتدل البرودة/منعش",
+        "بارد",
+        "أداة تنبه/فهم"
+       ],
+       "correctIndex": 0,
+       "explanation": "«怎么样» تُنطق zěnmeyàng ومعناها: كيف (للسؤال عن الحال).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «كيف (للسؤال عن الحال)»؟",
+       "choices": [
+        "太",
+        "怎么样",
+        "凉快",
+        "热"
+       ],
+       "correctIndex": 1,
+       "explanation": "«كيف (للسؤال عن الحال)» بالصينية 怎么样 وتُنطق zěnmeyàng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «怎么样»؟",
+       "choices": [
+        "fēng",
+        "lěng",
+        "xià yǔ",
+        "zěnmeyàng"
+       ],
+       "correctIndex": 3,
+       "explanation": "«怎么样» تُنطق zěnmeyàng ومعناها: كيف (للسؤال عن الحال).",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q007",
+       "question": "ما معنى الكلمة الصينية «冷»؟",
+       "choices": [
+        "أداة تنبه/فهم",
+        "ريح",
+        "يمطر",
+        "بارد"
+       ],
+       "correctIndex": 3,
+       "explanation": "«冷» تُنطق lěng ومعناها: بارد.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «بارد»؟",
+       "choices": [
+        "凉快",
+        "冷",
+        "比",
+        "风"
+       ],
+       "correctIndex": 1,
+       "explanation": "«بارد» بالصينية 冷 وتُنطق lěng.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «冷»؟",
+       "choices": [
+        "bǐ",
+        "zěnmeyàng",
+        "ò",
+        "lěng"
+       ],
+       "correctIndex": 3,
+       "explanation": "«冷» تُنطق lěng ومعناها: بارد.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q010",
+       "question": "ما معنى الكلمة الصينية «太»؟",
+       "choices": [
+        "أداة تنبه/فهم",
+        "بارد",
+        "معتدل البرودة/منعش",
+        "جدًا/للغاية"
+       ],
+       "correctIndex": 3,
+       "explanation": "«太» تُنطق tài ومعناها: جدًا/للغاية.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «جدًا/للغاية»؟",
+       "choices": [
+        "下雨",
+        "热",
+        "太",
+        "哦"
+       ],
+       "correctIndex": 2,
+       "explanation": "«جدًا/للغاية» بالصينية 太 وتُنطق tài.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «太»؟",
+       "choices": [
+        "rè",
+        "tiānqì",
+        "tài",
+        "xià yǔ"
+       ],
+       "correctIndex": 2,
+       "explanation": "«太» تُنطق tài ومعناها: جدًا/للغاية.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q013",
+       "question": "ما معنى الكلمة الصينية «下雨»؟",
+       "choices": [
+        "يمطر",
+        "معتدل البرودة/منعش",
+        "بارد",
+        "أداة تنبه/فهم"
+       ],
+       "correctIndex": 0,
+       "explanation": "«下雨» تُنطق xià yǔ ومعناها: يمطر.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «يمطر»؟",
+       "choices": [
+        "下雨",
+        "比",
+        "哦",
+        "热"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يمطر» بالصينية 下雨 وتُنطق xià yǔ.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «下雨»؟",
+       "choices": [
+        "rè",
+        "bǐ",
+        "xià yǔ",
+        "fēng"
+       ],
+       "correctIndex": 2,
+       "explanation": "«下雨» تُنطق xià yǔ ومعناها: يمطر.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q016",
+       "question": "ما معنى الكلمة الصينية «热»؟",
+       "choices": [
+        "حار",
+        "درجة (حرارة)",
+        "ريح",
+        "معتدل البرودة/منعش"
+       ],
+       "correctIndex": 0,
+       "explanation": "«热» تُنطق rè ومعناها: حار.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q017",
+       "question": "ما الكلمة الصينية التي تعني «حار»؟",
+       "choices": [
+        "多少",
+        "冷",
+        "热",
+        "比"
+       ],
+       "correctIndex": 2,
+       "explanation": "«حار» بالصينية 热 وتُنطق rè.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «热»؟",
+       "choices": [
+        "xià yǔ",
+        "tài",
+        "rè",
+        "dù"
+       ],
+       "correctIndex": 2,
+       "explanation": "«热» تُنطق rè ومعناها: حار.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q019",
+       "question": "كيف تسأل عن طقس الغد؟",
+       "choices": [
+        "天气明天几？",
+        "明天天气怎么样？",
+        "明天天气什么吗？",
+        "怎么样明天天气是？"
+       ],
+       "correctIndex": 1,
+       "explanation": "怎么样 تسأل عن حال الطقس.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q020",
+       "question": "ما معنى جملة 今天太冷了؟",
+       "choices": [
+        "اليوم بارد جدًا",
+        "كيف الطقس اليوم؟",
+        "الطقس حار",
+        "غدًا سيمطر"
+       ],
+       "correctIndex": 0,
+       "explanation": "太...了 صيغة مبالغة: بارد جدًا.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q021",
+       "question": "أكمل: 明天___，我不去公园。 (غدًا سيمطر، لن أذهب إلى الحديقة)",
+       "choices": [
+        "下雨",
+        "天气",
+        "怎么样",
+        "太"
+       ],
+       "correctIndex": 0,
+       "explanation": "下雨 يمطر.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q022",
+       "question": "صح أم خطأ: كلمة «天气» تعني «طقس» وتُنطق tiānqì.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «天气» (tiānqì) معناها طقس.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l1-q023",
+       "question": "صح أم خطأ: كلمة «热» تعني «طقس».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «热» (rè) معناها حار.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس الثامن: اليوم أحر من أمس 今天比昨天热",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u4-l2-q001",
+       "question": "ما معنى الكلمة الصينية «多少»؟",
+       "choices": [
+        "من (للمقارنة)",
+        "كيف (للسؤال عن الحال)",
+        "كم (للكمية)",
+        "حار"
+       ],
+       "correctIndex": 2,
+       "explanation": "«多少» تُنطق duōshao ومعناها: كم (للكمية).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «كم (للكمية)»؟",
+       "choices": [
+        "冷",
+        "热",
+        "多少",
+        "天气"
+       ],
+       "correctIndex": 2,
+       "explanation": "«كم (للكمية)» بالصينية 多少 وتُنطق duōshao.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «多少»؟",
+       "choices": [
+        "duōshao",
+        "zěnmeyàng",
+        "bǐ",
+        "ò"
+       ],
+       "correctIndex": 0,
+       "explanation": "«多少» تُنطق duōshao ومعناها: كم (للكمية).",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q004",
+       "question": "ما معنى الكلمة الصينية «度»؟",
+       "choices": [
+        "جدًا/للغاية",
+        "كم (للكمية)",
+        "درجة (حرارة)",
+        "ريح"
+       ],
+       "correctIndex": 2,
+       "explanation": "«度» تُنطق dù ومعناها: درجة (حرارة).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «درجة (حرارة)»؟",
+       "choices": [
+        "天气",
+        "度",
+        "哦",
+        "热"
+       ],
+       "correctIndex": 1,
+       "explanation": "«درجة (حرارة)» بالصينية 度 وتُنطق dù.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «度»؟",
+       "choices": [
+        "zěnmeyàng",
+        "tài",
+        "tiānqì",
+        "dù"
+       ],
+       "correctIndex": 3,
+       "explanation": "«度» تُنطق dù ومعناها: درجة (حرارة).",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q007",
+       "question": "ما معنى الكلمة الصينية «比»؟",
+       "choices": [
+        "من (للمقارنة)",
+        "حار",
+        "ريح",
+        "أداة تنبه/فهم"
+       ],
+       "correctIndex": 0,
+       "explanation": "«比» تُنطق bǐ ومعناها: من (للمقارنة).",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «من (للمقارنة)»؟",
+       "choices": [
+        "冷",
+        "怎么样",
+        "比",
+        "度"
+       ],
+       "correctIndex": 2,
+       "explanation": "«من (للمقارنة)» بالصينية 比 وتُنطق bǐ.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «比»؟",
+       "choices": [
+        "tiānqì",
+        "tài",
+        "bǐ",
+        "rè"
+       ],
+       "correctIndex": 2,
+       "explanation": "«比» تُنطق bǐ ومعناها: من (للمقارنة).",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q010",
+       "question": "ما معنى الكلمة الصينية «哦»؟",
+       "choices": [
+        "طقس",
+        "ريح",
+        "أداة تنبه/فهم",
+        "من (للمقارنة)"
+       ],
+       "correctIndex": 2,
+       "explanation": "«哦» تُنطق ò ومعناها: أداة تنبه/فهم.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «أداة تنبه/فهم»؟",
+       "choices": [
+        "风",
+        "比",
+        "哦",
+        "天气"
+       ],
+       "correctIndex": 2,
+       "explanation": "«أداة تنبه/فهم» بالصينية 哦 وتُنطق ò.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «哦»؟",
+       "choices": [
+        "tiānqì",
+        "bǐ",
+        "duōshao",
+        "ò"
+       ],
+       "correctIndex": 3,
+       "explanation": "«哦» تُنطق ò ومعناها: أداة تنبه/فهم.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q013",
+       "question": "ما معنى الكلمة الصينية «风»؟",
+       "choices": [
+        "من (للمقارنة)",
+        "ريح",
+        "حار",
+        "أداة تنبه/فهم"
+       ],
+       "correctIndex": 1,
+       "explanation": "«风» تُنطق fēng ومعناها: ريح.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «ريح»؟",
+       "choices": [
+        "凉快",
+        "度",
+        "热",
+        "风"
+       ],
+       "correctIndex": 3,
+       "explanation": "«ريح» بالصينية 风 وتُنطق fēng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «风»؟",
+       "choices": [
+        "fēng",
+        "duōshao",
+        "dù",
+        "zěnmeyàng"
+       ],
+       "correctIndex": 0,
+       "explanation": "«风» تُنطق fēng ومعناها: ريح.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q016",
+       "question": "ما معنى الكلمة الصينية «凉快»؟",
+       "choices": [
+        "ريح",
+        "جدًا/للغاية",
+        "حار",
+        "معتدل البرودة/منعش"
+       ],
+       "correctIndex": 3,
+       "explanation": "«凉快» تُنطق liángkuai ومعناها: معتدل البرودة/منعش.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q017",
+       "question": "ما الكلمة الصينية التي تعني «معتدل البرودة/منعش»؟",
+       "choices": [
+        "下雨",
+        "怎么样",
+        "度",
+        "凉快"
+       ],
+       "correctIndex": 3,
+       "explanation": "«معتدل البرودة/منعش» بالصينية 凉快 وتُنطق liángkuai.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «凉快»؟",
+       "choices": [
+        "duōshao",
+        "xià yǔ",
+        "lěng",
+        "liángkuai"
+       ],
+       "correctIndex": 3,
+       "explanation": "«凉快» تُنطق liángkuai ومعناها: معتدل البرودة/منعش.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q019",
+       "question": "أكمل: 今天___昨天热。 (اليوم أحر من أمس)",
+       "choices": [
+        "比",
+        "度",
+        "很是",
+        "多少"
+       ],
+       "correctIndex": 0,
+       "explanation": "比 أداة المقارنة: أحر من.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q020",
+       "question": "كيف تسأل: كم درجة الحرارة اليوم؟",
+       "choices": [
+        "今天几度热吗？",
+        "度今天多少是？",
+        "今天多少度？",
+        "多少今天度？"
+       ],
+       "correctIndex": 2,
+       "explanation": "多少度 كم درجة.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q021",
+       "question": "ما معنى جملة 今天三十五度，很热؟",
+       "choices": [
+        "اليوم 35 درجة، حار جدًا",
+        "الريح قوية اليوم",
+        "اليوم أبرد من أمس",
+        "غدًا 35 درجة"
+       ],
+       "correctIndex": 0,
+       "explanation": "三十五度 خمس وثلاثون درجة.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q022",
+       "question": "صح أم خطأ: كلمة «多少» تعني «كم (للكمية)» وتُنطق duōshao.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «多少» (duōshao) معناها كم (للكمية).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u4-l2-q023",
+       "question": "صح أم خطأ: كلمة «凉快» تعني «طقس».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «凉快» (liángkuai) معناها معتدل البرودة/منعش.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة الخامسة: وسائل المواصلات 交通方式",
+   "lessons": [
+    {
+     "title": "الدرس التاسع: كيف تذهب إلى المدرسة؟ 你怎么去学校？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u5-l1-q001",
+       "question": "ما معنى الكلمة الصينية «怎么»؟",
+       "choices": [
+        "غالٍ",
+        "كيف",
+        "يركب/يجلس",
+        "يقود (مركبة)"
+       ],
+       "correctIndex": 1,
+       "explanation": "«怎么» تُنطق zěnme ومعناها: كيف.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «كيف»؟",
+       "choices": [
+        "坐",
+        "送",
+        "开",
+        "怎么"
+       ],
+       "correctIndex": 3,
+       "explanation": "«كيف» بالصينية 怎么 وتُنطق zěnme.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «怎么»؟",
+       "choices": [
+        "zěnme",
+        "guì",
+        "jīpiào",
+        "fēijī"
+       ],
+       "correctIndex": 0,
+       "explanation": "«怎么» تُنطق zěnme ومعناها: كيف.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q004",
+       "question": "ما معنى الكلمة الصينية «坐»؟",
+       "choices": [
+        "حافلة مدرسية",
+        "طائرة",
+        "يقود (مركبة)",
+        "يركب/يجلس"
+       ],
+       "correctIndex": 3,
+       "explanation": "«坐» تُنطق zuò ومعناها: يركب/يجلس.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «يركب/يجلس»؟",
+       "choices": [
+        "坐",
+        "贵",
+        "怎么",
+        "车"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يركب/يجلس» بالصينية 坐 وتُنطق zuò.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «坐»؟",
+       "choices": [
+        "huǒchē",
+        "zuò",
+        "xiàochē",
+        "chē"
+       ],
+       "correctIndex": 1,
+       "explanation": "«坐» تُنطق zuò ومعناها: يركب/يجلس.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q007",
+       "question": "ما معنى الكلمة الصينية «校车»؟",
+       "choices": [
+        "حافلة مدرسية",
+        "كيف",
+        "يوصل/يرسل",
+        "طائرة"
+       ],
+       "correctIndex": 0,
+       "explanation": "«校车» تُنطق xiàochē ومعناها: حافلة مدرسية.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «حافلة مدرسية»؟",
+       "choices": [
+        "车",
+        "开",
+        "送",
+        "校车"
+       ],
+       "correctIndex": 3,
+       "explanation": "«حافلة مدرسية» بالصينية 校车 وتُنطق xiàochē.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «校车»؟",
+       "choices": [
+        "guì",
+        "xiàochē",
+        "kuài",
+        "huǒchē"
+       ],
+       "correctIndex": 1,
+       "explanation": "«校车» تُنطق xiàochē ومعناها: حافلة مدرسية.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q010",
+       "question": "ما معنى الكلمة الصينية «送»؟",
+       "choices": [
+        "كيف",
+        "يوصل/يرسل",
+        "طائرة",
+        "غالٍ"
+       ],
+       "correctIndex": 1,
+       "explanation": "«送» تُنطق sòng ومعناها: يوصل/يرسل.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «يوصل/يرسل»؟",
+       "choices": [
+        "怎么",
+        "车",
+        "快",
+        "送"
+       ],
+       "correctIndex": 3,
+       "explanation": "«يوصل/يرسل» بالصينية 送 وتُنطق sòng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «送»؟",
+       "choices": [
+        "sòng",
+        "jīpiào",
+        "kāi",
+        "guì"
+       ],
+       "correctIndex": 0,
+       "explanation": "«送» تُنطق sòng ومعناها: يوصل/يرسل.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q013",
+       "question": "ما معنى الكلمة الصينية «开»؟",
+       "choices": [
+        "سيارة/مركبة",
+        "يقود (مركبة)",
+        "قطار",
+        "كيف"
+       ],
+       "correctIndex": 1,
+       "explanation": "«开» تُنطق kāi ومعناها: يقود (مركبة).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «يقود (مركبة)»؟",
+       "choices": [
+        "怎么",
+        "坐",
+        "开",
+        "校车"
+       ],
+       "correctIndex": 2,
+       "explanation": "«يقود (مركبة)» بالصينية 开 وتُنطق kāi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «开»؟",
+       "choices": [
+        "kāi",
+        "fēijī",
+        "xiàochē",
+        "zuò"
+       ],
+       "correctIndex": 0,
+       "explanation": "«开» تُنطق kāi ومعناها: يقود (مركبة).",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q016",
+       "question": "ما معنى الكلمة الصينية «车»؟",
+       "choices": [
+        "سيارة/مركبة",
+        "حافلة مدرسية",
+        "غالٍ",
+        "يقود (مركبة)"
+       ],
+       "correctIndex": 0,
+       "explanation": "«车» تُنطق chē ومعناها: سيارة/مركبة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q017",
+       "question": "ما الكلمة الصينية التي تعني «سيارة/مركبة»؟",
+       "choices": [
+        "机票",
+        "车",
+        "怎么",
+        "送"
+       ],
+       "correctIndex": 1,
+       "explanation": "«سيارة/مركبة» بالصينية 车 وتُنطق chē.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «车»؟",
+       "choices": [
+        "chē",
+        "fēijī",
+        "sòng",
+        "zěnme"
+       ],
+       "correctIndex": 0,
+       "explanation": "«车» تُنطق chē ومعناها: سيارة/مركبة.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q019",
+       "question": "أكمل: 你___去学校？ (كيف تذهب إلى المدرسة؟)",
+       "choices": [
+        "哪儿是",
+        "什么",
+        "怎么",
+        "多少"
+       ],
+       "correctIndex": 2,
+       "explanation": "怎么 تسأل عن الكيفية.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q020",
+       "question": "ما معنى جملة 我坐校车去学校؟",
+       "choices": [
+        "أذهب إلى المدرسة بالحافلة المدرسية",
+        "أين حافلة المدرسة؟",
+        "والدي يوصلني",
+        "أقود سيارة إلى المدرسة"
+       ],
+       "correctIndex": 0,
+       "explanation": "坐校车 يركب الحافلة المدرسية.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q021",
+       "question": "أكمل: 爸爸开___送我。 (والدي يقود السيارة ويوصلني)",
+       "choices": [
+        "车",
+        "怎么",
+        "坐",
+        "校"
+       ],
+       "correctIndex": 0,
+       "explanation": "开车 يقود سيارة.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q022",
+       "question": "صح أم خطأ: كلمة «怎么» تعني «كيف» وتُنطق zěnme.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «怎么» (zěnme) معناها كيف.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l1-q023",
+       "question": "صح أم خطأ: كلمة «车» تعني «كيف».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «车» (chē) معناها سيارة/مركبة.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس العاشر: القطار ليس أسرع من الطائرة 坐火车没有坐飞机快",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u5-l2-q001",
+       "question": "ما معنى الكلمة الصينية «飞机»؟",
+       "choices": [
+        "غالٍ",
+        "سيارة/مركبة",
+        "حافلة مدرسية",
+        "طائرة"
+       ],
+       "correctIndex": 3,
+       "explanation": "«飞机» تُنطق fēijī ومعناها: طائرة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «طائرة»؟",
+       "choices": [
+        "机票",
+        "飞机",
+        "火车",
+        "快"
+       ],
+       "correctIndex": 1,
+       "explanation": "«طائرة» بالصينية 飞机 وتُنطق fēijī.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «飞机»؟",
+       "choices": [
+        "kuài",
+        "fēijī",
+        "zuò",
+        "zěnme"
+       ],
+       "correctIndex": 1,
+       "explanation": "«飞机» تُنطق fēijī ومعناها: طائرة.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q004",
+       "question": "ما معنى الكلمة الصينية «机票»؟",
+       "choices": [
+        "سريع",
+        "يقود (مركبة)",
+        "طائرة",
+        "تذكرة طائرة"
+       ],
+       "correctIndex": 3,
+       "explanation": "«机票» تُنطق jīpiào ومعناها: تذكرة طائرة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «تذكرة طائرة»؟",
+       "choices": [
+        "坐",
+        "机票",
+        "校车",
+        "火车"
+       ],
+       "correctIndex": 1,
+       "explanation": "«تذكرة طائرة» بالصينية 机票 وتُنطق jīpiào.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «机票»؟",
+       "choices": [
+        "xiàochē",
+        "jīpiào",
+        "zuò",
+        "guì"
+       ],
+       "correctIndex": 1,
+       "explanation": "«机票» تُنطق jīpiào ومعناها: تذكرة طائرة.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q007",
+       "question": "ما معنى الكلمة الصينية «贵»؟",
+       "choices": [
+        "يوصل/يرسل",
+        "طائرة",
+        "يركب/يجلس",
+        "غالٍ"
+       ],
+       "correctIndex": 3,
+       "explanation": "«贵» تُنطق guì ومعناها: غالٍ.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «غالٍ»؟",
+       "choices": [
+        "怎么",
+        "车",
+        "开",
+        "贵"
+       ],
+       "correctIndex": 3,
+       "explanation": "«غالٍ» بالصينية 贵 وتُنطق guì.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «贵»؟",
+       "choices": [
+        "huǒchē",
+        "xiàochē",
+        "guì",
+        "kāi"
+       ],
+       "correctIndex": 2,
+       "explanation": "«贵» تُنطق guì ومعناها: غالٍ.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q010",
+       "question": "ما معنى الكلمة الصينية «火车»؟",
+       "choices": [
+        "حافلة مدرسية",
+        "يقود (مركبة)",
+        "قطار",
+        "يركب/يجلس"
+       ],
+       "correctIndex": 2,
+       "explanation": "«火车» تُنطق huǒchē ومعناها: قطار.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «قطار»؟",
+       "choices": [
+        "火车",
+        "机票",
+        "怎么",
+        "快"
+       ],
+       "correctIndex": 0,
+       "explanation": "«قطار» بالصينية 火车 وتُنطق huǒchē.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «火车»؟",
+       "choices": [
+        "huǒchē",
+        "zuò",
+        "kuài",
+        "kāi"
+       ],
+       "correctIndex": 0,
+       "explanation": "«火车» تُنطق huǒchē ومعناها: قطار.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q013",
+       "question": "ما معنى الكلمة الصينية «快»؟",
+       "choices": [
+        "تذكرة طائرة",
+        "غالٍ",
+        "سريع",
+        "قطار"
+       ],
+       "correctIndex": 2,
+       "explanation": "«快» تُنطق kuài ومعناها: سريع.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «سريع»؟",
+       "choices": [
+        "开",
+        "怎么",
+        "快",
+        "机票"
+       ],
+       "correctIndex": 2,
+       "explanation": "«سريع» بالصينية 快 وتُنطق kuài.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «快»؟",
+       "choices": [
+        "kuài",
+        "jīpiào",
+        "zěnme",
+        "xiàochē"
+       ],
+       "correctIndex": 0,
+       "explanation": "«快» تُنطق kuài ومعناها: سريع.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q016",
+       "question": "أكمل: 坐火车没有坐飞机___。 (القطار ليس بسرعة الطائرة)",
+       "choices": [
+        "快",
+        "机票",
+        "火车",
+        "贵是"
+       ],
+       "correctIndex": 0,
+       "explanation": "没有...快 صيغة نفي المقارنة في السرعة.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q017",
+       "question": "ما معنى جملة 机票很贵؟",
+       "choices": [
+        "أريد تذكرة قطار",
+        "تذكرة الطائرة غالية جدًا",
+        "الطائرة سريعة",
+        "القطار رخيص"
+       ],
+       "correctIndex": 1,
+       "explanation": "机票 تذكرة طائرة، 贵 غالٍ.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q018",
+       "question": "أي وسيلة أسرع عادة بحسب الدرس؟",
+       "choices": [
+        "校车 الحافلة المدرسية",
+        "火车 القطار",
+        "飞机 الطائرة",
+        "车 السيارة"
+       ],
+       "correctIndex": 2,
+       "explanation": "الطائرة أسرع من القطار.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q019",
+       "question": "صح أم خطأ: كلمة «飞机» تعني «طائرة» وتُنطق fēijī.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «飞机» (fēijī) معناها طائرة.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u5-l2-q020",
+       "question": "صح أم خطأ: كلمة «快» تعني «كيف».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «快» (kuài) معناها سريع.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة السادسة: الاتجاهات والمرافق 方位与设施",
+   "lessons": [
+    {
+     "title": "الدرس الحادي عشر: المكتبة شرق المدرسة 书店在学校的东边",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u6-l1-q001",
+       "question": "ما معنى الكلمة الصينية «地图»؟",
+       "choices": [
+        "كرسي",
+        "أيضًا/ما زال",
+        "الجهة الشرقية/شرق",
+        "خريطة"
+       ],
+       "correctIndex": 3,
+       "explanation": "«地图» تُنطق dìtú ومعناها: خريطة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «خريطة»؟",
+       "choices": [
+        "书店",
+        "房间",
+        "椅子",
+        "地图"
+       ],
+       "correctIndex": 3,
+       "explanation": "«خريطة» بالصينية 地图 وتُنطق dìtú.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «地图»؟",
+       "choices": [
+        "fángjiān",
+        "lǐ",
+        "yǐzi",
+        "dìtú"
+       ],
+       "correctIndex": 3,
+       "explanation": "«地图» تُنطق dìtú ومعناها: خريطة.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q004",
+       "question": "ما معنى الكلمة الصينية «东边»؟",
+       "choices": [
+        "متجر",
+        "حاسوب",
+        "الجهة الشرقية/شرق",
+        "داخل"
+       ],
+       "correctIndex": 2,
+       "explanation": "«东边» تُنطق dōngbian ومعناها: الجهة الشرقية/شرق.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «الجهة الشرقية/شرق»؟",
+       "choices": [
+        "东边",
+        "椅子",
+        "里",
+        "还"
+       ],
+       "correctIndex": 0,
+       "explanation": "«الجهة الشرقية/شرق» بالصينية 东边 وتُنطق dōngbian.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «东边»؟",
+       "choices": [
+        "dìtú",
+        "dōngbian",
+        "fángjiān",
+        "hái"
+       ],
+       "correctIndex": 1,
+       "explanation": "«东边» تُنطق dōngbian ومعناها: الجهة الشرقية/شرق.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q007",
+       "question": "ما معنى الكلمة الصينية «西边»؟",
+       "choices": [
+        "حاسوب",
+        "الجهة الغربية/غرب",
+        "مكتبة (محل كتب)",
+        "متجر"
+       ],
+       "correctIndex": 1,
+       "explanation": "«西边» تُنطق xībian ومعناها: الجهة الغربية/غرب.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «الجهة الغربية/غرب»؟",
+       "choices": [
+        "地图",
+        "西边",
+        "东边",
+        "里"
+       ],
+       "correctIndex": 1,
+       "explanation": "«الجهة الغربية/غرب» بالصينية 西边 وتُنطق xībian.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «西边»؟",
+       "choices": [
+        "shāngdiàn",
+        "xībian",
+        "shūdiàn",
+        "yǐzi"
+       ],
+       "correctIndex": 1,
+       "explanation": "«西边» تُنطق xībian ومعناها: الجهة الغربية/غرب.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q010",
+       "question": "ما معنى الكلمة الصينية «书店»؟",
+       "choices": [
+        "سرير",
+        "حاسوب",
+        "مكتبة (محل كتب)",
+        "متجر"
+       ],
+       "correctIndex": 2,
+       "explanation": "«书店» تُنطق shūdiàn ومعناها: مكتبة (محل كتب).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «مكتبة (محل كتب)»؟",
+       "choices": [
+        "房间",
+        "电脑",
+        "书店",
+        "里"
+       ],
+       "correctIndex": 2,
+       "explanation": "«مكتبة (محل كتب)» بالصينية 书店 وتُنطق shūdiàn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «书店»؟",
+       "choices": [
+        "shūdiàn",
+        "chuáng",
+        "xībian",
+        "dìtú"
+       ],
+       "correctIndex": 0,
+       "explanation": "«书店» تُنطق shūdiàn ومعناها: مكتبة (محل كتب).",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q013",
+       "question": "ما معنى الكلمة الصينية «商店»؟",
+       "choices": [
+        "كرسي",
+        "خريطة",
+        "متجر",
+        "الجهة الشرقية/شرق"
+       ],
+       "correctIndex": 2,
+       "explanation": "«商店» تُنطق shāngdiàn ومعناها: متجر.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «متجر»؟",
+       "choices": [
+        "床",
+        "电脑",
+        "商店",
+        "里"
+       ],
+       "correctIndex": 2,
+       "explanation": "«متجر» بالصينية 商店 وتُنطق shāngdiàn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «商店»؟",
+       "choices": [
+        "hái",
+        "shāngdiàn",
+        "dōngbian",
+        "yǐzi"
+       ],
+       "correctIndex": 1,
+       "explanation": "«商店» تُنطق shāngdiàn ومعناها: متجر.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q016",
+       "question": "أكمل: 书店在学校的___。 (المكتبة شرق المدرسة)",
+       "choices": [
+        "地图",
+        "西边吗",
+        "商店是",
+        "东边"
+       ],
+       "correctIndex": 3,
+       "explanation": "东边 الجهة الشرقية.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q017",
+       "question": "ما معنى جملة 商店在学校西边؟",
+       "choices": [
+        "المكتبة شرق المدرسة",
+        "هذه خريطة المدرسة",
+        "أين المتجر؟",
+        "المتجر غرب المدرسة"
+       ],
+       "correctIndex": 3,
+       "explanation": "西边 غرب، 商店 متجر.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q018",
+       "question": "كيف تقول: أين المكتبة؟",
+       "choices": [
+        "书店怎么？",
+        "哪儿书店是吗？",
+        "书店什么？",
+        "书店在哪儿？"
+       ],
+       "correctIndex": 3,
+       "explanation": "在哪儿 أين يقع.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q019",
+       "question": "صح أم خطأ: كلمة «地图» تعني «خريطة» وتُنطق dìtú.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «地图» (dìtú) معناها خريطة.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l1-q020",
+       "question": "صح أم خطأ: كلمة «商店» تعني «خريطة».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «商店» (shāngdiàn) معناها متجر.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس الثاني عشر: هل في غرفتك حاسوب؟ 你的房间里有电脑吗？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u6-l2-q001",
+       "question": "ما معنى الكلمة الصينية «房间»؟",
+       "choices": [
+        "حاسوب",
+        "سرير",
+        "مكتبة (محل كتب)",
+        "غرفة"
+       ],
+       "correctIndex": 3,
+       "explanation": "«房间» تُنطق fángjiān ومعناها: غرفة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «غرفة»؟",
+       "choices": [
+        "床",
+        "里",
+        "书店",
+        "房间"
+       ],
+       "correctIndex": 3,
+       "explanation": "«غرفة» بالصينية 房间 وتُنطق fángjiān.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «房间»؟",
+       "choices": [
+        "shāngdiàn",
+        "fángjiān",
+        "shūdiàn",
+        "chuáng"
+       ],
+       "correctIndex": 1,
+       "explanation": "«房间» تُنطق fángjiān ومعناها: غرفة.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q004",
+       "question": "ما معنى الكلمة الصينية «里»؟",
+       "choices": [
+        "حاسوب",
+        "سرير",
+        "داخل",
+        "الجهة الغربية/غرب"
+       ],
+       "correctIndex": 2,
+       "explanation": "«里» تُنطق lǐ ومعناها: داخل.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «داخل»؟",
+       "choices": [
+        "床",
+        "里",
+        "西边",
+        "商店"
+       ],
+       "correctIndex": 1,
+       "explanation": "«داخل» بالصينية 里 وتُنطق lǐ.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «里»؟",
+       "choices": [
+        "dōngbian",
+        "lǐ",
+        "shāngdiàn",
+        "fángjiān"
+       ],
+       "correctIndex": 1,
+       "explanation": "«里» تُنطق lǐ ومعناها: داخل.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q007",
+       "question": "ما معنى الكلمة الصينية «电脑»؟",
+       "choices": [
+        "أيضًا/ما زال",
+        "داخل",
+        "حاسوب",
+        "غرفة"
+       ],
+       "correctIndex": 2,
+       "explanation": "«电脑» تُنطق diànnǎo ومعناها: حاسوب.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «حاسوب»؟",
+       "choices": [
+        "书店",
+        "电脑",
+        "东边",
+        "商店"
+       ],
+       "correctIndex": 1,
+       "explanation": "«حاسوب» بالصينية 电脑 وتُنطق diànnǎo.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «电脑»؟",
+       "choices": [
+        "diànnǎo",
+        "chuáng",
+        "hái",
+        "shūdiàn"
+       ],
+       "correctIndex": 0,
+       "explanation": "«电脑» تُنطق diànnǎo ومعناها: حاسوب.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q010",
+       "question": "ما معنى الكلمة الصينية «还»؟",
+       "choices": [
+        "غرفة",
+        "متجر",
+        "الجهة الشرقية/شرق",
+        "أيضًا/ما زال"
+       ],
+       "correctIndex": 3,
+       "explanation": "«还» تُنطق hái ومعناها: أيضًا/ما زال.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «أيضًا/ما زال»؟",
+       "choices": [
+        "还",
+        "商店",
+        "椅子",
+        "地图"
+       ],
+       "correctIndex": 0,
+       "explanation": "«أيضًا/ما زال» بالصينية 还 وتُنطق hái.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «还»؟",
+       "choices": [
+        "xībian",
+        "hái",
+        "chuáng",
+        "fángjiān"
+       ],
+       "correctIndex": 1,
+       "explanation": "«还» تُنطق hái ومعناها: أيضًا/ما زال.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q013",
+       "question": "ما معنى الكلمة الصينية «床»؟",
+       "choices": [
+        "غرفة",
+        "داخل",
+        "خريطة",
+        "سرير"
+       ],
+       "correctIndex": 3,
+       "explanation": "«床» تُنطق chuáng ومعناها: سرير.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «سرير»؟",
+       "choices": [
+        "还",
+        "床",
+        "椅子",
+        "地图"
+       ],
+       "correctIndex": 1,
+       "explanation": "«سرير» بالصينية 床 وتُنطق chuáng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «床»؟",
+       "choices": [
+        "dìtú",
+        "dōngbian",
+        "shūdiàn",
+        "chuáng"
+       ],
+       "correctIndex": 3,
+       "explanation": "«床» تُنطق chuáng ومعناها: سرير.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q016",
+       "question": "ما معنى الكلمة الصينية «椅子»؟",
+       "choices": [
+        "كرسي",
+        "الجهة الغربية/غرب",
+        "مكتبة (محل كتب)",
+        "غرفة"
+       ],
+       "correctIndex": 0,
+       "explanation": "«椅子» تُنطق yǐzi ومعناها: كرسي.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q017",
+       "question": "ما الكلمة الصينية التي تعني «كرسي»؟",
+       "choices": [
+        "椅子",
+        "地图",
+        "床",
+        "电脑"
+       ],
+       "correctIndex": 0,
+       "explanation": "«كرسي» بالصينية 椅子 وتُنطق yǐzi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «椅子»؟",
+       "choices": [
+        "dìtú",
+        "shūdiàn",
+        "yǐzi",
+        "shāngdiàn"
+       ],
+       "correctIndex": 2,
+       "explanation": "«椅子» تُنطق yǐzi ومعناها: كرسي.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q019",
+       "question": "أكمل: 你的房间___有电脑吗？ (هل في غرفتك حاسوب؟)",
+       "choices": [
+        "床",
+        "还",
+        "椅子是",
+        "里"
+       ],
+       "correctIndex": 3,
+       "explanation": "房间里 داخل الغرفة.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q020",
+       "question": "ما معنى جملة 我的房间里有床和椅子؟",
+       "choices": [
+        "في غرفتي سرير وكرسي",
+        "أحب غرفتي",
+        "غرفتي كبيرة",
+        "هل في غرفتك حاسوب؟"
+       ],
+       "correctIndex": 0,
+       "explanation": "床 سرير، 椅子 كرسي.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q021",
+       "question": "أكمل: 房间里还有___。 (في الغرفة أيضًا حاسوب)",
+       "choices": [
+        "里",
+        "房间",
+        "还",
+        "电脑"
+       ],
+       "correctIndex": 3,
+       "explanation": "还有 يوجد أيضًا، 电脑 حاسوب.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q022",
+       "question": "صح أم خطأ: كلمة «房间» تعني «غرفة» وتُنطق fángjiān.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «房间» (fángjiān) معناها غرفة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u6-l2-q023",
+       "question": "صح أم خطأ: كلمة «椅子» تعني «خريطة».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «椅子» (yǐzi) معناها كرسي.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة السابعة: الدراسة والمقررات 学习与课程",
+   "lessons": [
+    {
+     "title": "الدرس الثالث عشر: عندي درس صينية من الأحد إلى الخميس 我从星期天到星期四有中文课",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u7-l1-q001",
+       "question": "ما معنى الكلمة الصينية «天»؟",
+       "choices": [
+        "إلى/حتى",
+        "الصين",
+        "يستريح/عطلة",
+        "يوم (كما في 星期天: الأحد)"
+       ],
+       "correctIndex": 3,
+       "explanation": "«天» تُنطق tiān ومعناها: يوم (كما في 星期天: الأحد).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «يوم (كما في 星期天: الأحد)»؟",
+       "choices": [
+        "到",
+        "学习",
+        "天",
+        "写"
+       ],
+       "correctIndex": 2,
+       "explanation": "«يوم (كما في 星期天: الأحد)» بالصينية 天 وتُنطق tiān.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «天»؟",
+       "choices": [
+        "xīngqītiān",
+        "Zhōngguó",
+        "dào",
+        "tiān"
+       ],
+       "correctIndex": 3,
+       "explanation": "«天» تُنطق tiān ومعناها: يوم (كما في 星期天: الأحد).",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q004",
+       "question": "ما معنى الكلمة الصينية «从»؟",
+       "choices": [
+        "حرف صيني",
+        "يوم (كما في 星期天: الأحد)",
+        "يوم الأحد",
+        "من"
+       ],
+       "correctIndex": 3,
+       "explanation": "«从» تُنطق cóng ومعناها: من.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «من»؟",
+       "choices": [
+        "从",
+        "汉字",
+        "到",
+        "学习"
+       ],
+       "correctIndex": 0,
+       "explanation": "«من» بالصينية 从 وتُنطق cóng.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «从»؟",
+       "choices": [
+        "xiě",
+        "cóng",
+        "tiān",
+        "Zhōngguó"
+       ],
+       "correctIndex": 1,
+       "explanation": "«从» تُنطق cóng ومعناها: من.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q007",
+       "question": "ما معنى الكلمة الصينية «星期天»؟",
+       "choices": [
+        "يوم الأحد",
+        "يستريح/عطلة",
+        "حرف صيني",
+        "يدرس/يتعلم"
+       ],
+       "correctIndex": 0,
+       "explanation": "«星期天» تُنطق xīngqītiān ومعناها: يوم الأحد.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «يوم الأحد»؟",
+       "choices": [
+        "星期天",
+        "写",
+        "天",
+        "从"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يوم الأحد» بالصينية 星期天 وتُنطق xīngqītiān.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «星期天»؟",
+       "choices": [
+        "xiě",
+        "Hànzì",
+        "xīngqītiān",
+        "Zhōngguó"
+       ],
+       "correctIndex": 2,
+       "explanation": "«星期天» تُنطق xīngqītiān ومعناها: يوم الأحد.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q010",
+       "question": "ما معنى الكلمة الصينية «到»؟",
+       "choices": [
+        "حرف صيني",
+        "إلى/حتى",
+        "يوم الأحد",
+        "يكتب"
+       ],
+       "correctIndex": 1,
+       "explanation": "«到» تُنطق dào ومعناها: إلى/حتى.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «إلى/حتى»؟",
+       "choices": [
+        "汉字",
+        "到",
+        "星期天",
+        "学习"
+       ],
+       "correctIndex": 1,
+       "explanation": "«إلى/حتى» بالصينية 到 وتُنطق dào.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «到»؟",
+       "choices": [
+        "xiūxi",
+        "dào",
+        "xiě",
+        "xīngqītiān"
+       ],
+       "correctIndex": 1,
+       "explanation": "«到» تُنطق dào ومعناها: إلى/حتى.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q013",
+       "question": "ما معنى الكلمة الصينية «休息»؟",
+       "choices": [
+        "يستريح/عطلة",
+        "يوم (كما في 星期天: الأحد)",
+        "يوم الأحد",
+        "حرف صيني"
+       ],
+       "correctIndex": 0,
+       "explanation": "«休息» تُنطق xiūxi ومعناها: يستريح/عطلة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «يستريح/عطلة»؟",
+       "choices": [
+        "天",
+        "中国",
+        "从",
+        "休息"
+       ],
+       "correctIndex": 3,
+       "explanation": "«يستريح/عطلة» بالصينية 休息 وتُنطق xiūxi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «休息»؟",
+       "choices": [
+        "tiān",
+        "xiūxi",
+        "xuéxí",
+        "xīngqītiān"
+       ],
+       "correctIndex": 1,
+       "explanation": "«休息» تُنطق xiūxi ومعناها: يستريح/عطلة.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q016",
+       "question": "أكمل: 我___星期天到星期四有中文课。 (من الأحد إلى الخميس عندي درس صينية)",
+       "choices": [
+        "休息",
+        "天",
+        "到是",
+        "从"
+       ],
+       "correctIndex": 3,
+       "explanation": "从...到... من... إلى...",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q017",
+       "question": "ما معنى جملة 星期五我休息؟",
+       "choices": [
+        "يوم الجمعة أستريح/عطلة",
+        "من الجمعة إلى السبت",
+        "يوم الجمعة عندي درس",
+        "أحب يوم الجمعة"
+       ],
+       "correctIndex": 0,
+       "explanation": "休息 يستريح، وتستخدم للعطلة.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q018",
+       "question": "كيف تقول: يوم الأحد؟",
+       "choices": [
+        "星期日天",
+        "星期一",
+        "星期天",
+        "天星期"
+       ],
+       "correctIndex": 2,
+       "explanation": "الأحد 星期天 (ويقال أيضًا 星期日).",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q019",
+       "question": "صح أم خطأ: كلمة «天» تعني «يوم (كما في 星期天: الأحد)» وتُنطق tiān.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «天» (tiān) معناها يوم (كما في 星期天: الأحد).",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l1-q020",
+       "question": "صح أم خطأ: كلمة «休息» تعني «يوم (كما في 星期天: الأحد)».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «休息» (xiūxi) معناها يستريح/عطلة.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس الرابع عشر: أنا أدرس الصينية الآن 我在学习中文呢",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u7-l2-q001",
+       "question": "ما معنى الكلمة الصينية «学习»؟",
+       "choices": [
+        "يدرس/يتعلم",
+        "إلى/حتى",
+        "الصين",
+        "يستريح/عطلة"
+       ],
+       "correctIndex": 0,
+       "explanation": "«学习» تُنطق xuéxí ومعناها: يدرس/يتعلم.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «يدرس/يتعلم»؟",
+       "choices": [
+        "中国",
+        "写",
+        "学习",
+        "从"
+       ],
+       "correctIndex": 2,
+       "explanation": "«يدرس/يتعلم» بالصينية 学习 وتُنطق xuéxí.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «学习»؟",
+       "choices": [
+        "Hànzì",
+        "xuéxí",
+        "xīngqītiān",
+        "xiě"
+       ],
+       "correctIndex": 1,
+       "explanation": "«学习» تُنطق xuéxí ومعناها: يدرس/يتعلم.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q004",
+       "question": "ما معنى الكلمة الصينية «写»؟",
+       "choices": [
+        "يكتب",
+        "إلى/حتى",
+        "من",
+        "يدرس/يتعلم"
+       ],
+       "correctIndex": 0,
+       "explanation": "«写» تُنطق xiě ومعناها: يكتب.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «يكتب»؟",
+       "choices": [
+        "写",
+        "汉字",
+        "从",
+        "到"
+       ],
+       "correctIndex": 0,
+       "explanation": "«يكتب» بالصينية 写 وتُنطق xiě.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «写»؟",
+       "choices": [
+        "xiūxi",
+        "xiě",
+        "Zhōngguó",
+        "Hànzì"
+       ],
+       "correctIndex": 1,
+       "explanation": "«写» تُنطق xiě ومعناها: يكتب.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q007",
+       "question": "ما معنى الكلمة الصينية «汉字»؟",
+       "choices": [
+        "حرف صيني",
+        "يوم (كما في 星期天: الأحد)",
+        "يكتب",
+        "يوم الأحد"
+       ],
+       "correctIndex": 0,
+       "explanation": "«汉字» تُنطق Hànzì ومعناها: حرف صيني.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «حرف صيني»؟",
+       "choices": [
+        "休息",
+        "从",
+        "学习",
+        "汉字"
+       ],
+       "correctIndex": 3,
+       "explanation": "«حرف صيني» بالصينية 汉字 وتُنطق Hànzì.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «汉字»؟",
+       "choices": [
+        "Hànzì",
+        "xiūxi",
+        "xīngqītiān",
+        "xuéxí"
+       ],
+       "correctIndex": 0,
+       "explanation": "«汉字» تُنطق Hànzì ومعناها: حرف صيني.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q010",
+       "question": "ما معنى الكلمة الصينية «中国»؟",
+       "choices": [
+        "يستريح/عطلة",
+        "من",
+        "يكتب",
+        "الصين"
+       ],
+       "correctIndex": 3,
+       "explanation": "«中国» تُنطق Zhōngguó ومعناها: الصين.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «الصين»؟",
+       "choices": [
+        "中国",
+        "天",
+        "学习",
+        "星期天"
+       ],
+       "correctIndex": 0,
+       "explanation": "«الصين» بالصينية 中国 وتُنطق Zhōngguó.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «中国»؟",
+       "choices": [
+        "cóng",
+        "Zhōngguó",
+        "xiūxi",
+        "dào"
+       ],
+       "correctIndex": 1,
+       "explanation": "«中国» تُنطق Zhōngguó ومعناها: الصين.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q013",
+       "question": "أكمل: 我在___中文呢。 (أنا أدرس الصينية الآن)",
+       "choices": [
+        "学习",
+        "汉字吗",
+        "中国",
+        "写是"
+       ],
+       "correctIndex": 0,
+       "explanation": "在...呢 صيغة الاستمرار: أدرس الآن.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q014",
+       "question": "ما معنى جملة 我在写汉字؟",
+       "choices": [
+        "أنا من الصين",
+        "أنا أتعلم الصينية",
+        "أحب الحروف الصينية",
+        "أنا أكتب الحروف الصينية الآن"
+       ],
+       "correctIndex": 3,
+       "explanation": "写汉字 يكتب الحروف الصينية.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q015",
+       "question": "كيف تقول: أنا لست أدرس الآن؟",
+       "choices": [
+        "学习我没在。",
+        "我没在学习。",
+        "我在不学习呢。",
+        "我不在学习吗。"
+       ],
+       "correctIndex": 1,
+       "explanation": "نفي الاستمرار بـ没在.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q016",
+       "question": "صح أم خطأ: كلمة «学习» تعني «يدرس/يتعلم» وتُنطق xuéxí.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «学习» (xuéxí) معناها يدرس/يتعلم.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u7-l2-q017",
+       "question": "صح أم خطأ: كلمة «中国» تعني «يوم (كما في 星期天: الأحد)».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «中国» (Zhōngguó) معناها الصين.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "الوحدة الثامنة: التسوق والاستفسار عن الأسعار 购物与询价",
+   "lessons": [
+    {
+     "title": "الدرس الخامس عشر: أكلت ثلاث قطع باوزي 我吃了三个包子",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u8-l1-q001",
+       "question": "ما معنى الكلمة الصينية «了»؟",
+       "choices": [
+        "أداة إتمام الفعل",
+        "نودلز",
+        "غداء",
+        "ذلك"
+       ],
+       "correctIndex": 0,
+       "explanation": "«了» تُنطق le ومعناها: أداة إتمام الفعل.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q002",
+       "question": "ما الكلمة الصينية التي تعني «أداة إتمام الفعل»؟",
+       "choices": [
+        "杯子",
+        "钱",
+        "饭店",
+        "了"
+       ],
+       "correctIndex": 3,
+       "explanation": "«أداة إتمام الفعل» بالصينية 了 وتُنطق le.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «了»؟",
+       "choices": [
+        "kuài",
+        "le",
+        "miàntiáor",
+        "nà"
+       ],
+       "correctIndex": 1,
+       "explanation": "«了» تُنطق le ومعناها: أداة إتمام الفعل.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q004",
+       "question": "ما معنى الكلمة الصينية «包子»؟",
+       "choices": [
+        "باوزي (فطيرة محشوة مطهوة بالبخار)",
+        "أداة إتمام الفعل",
+        "ذلك",
+        "غداء"
+       ],
+       "correctIndex": 0,
+       "explanation": "«包子» تُنطق bāozi ومعناها: باوزي (فطيرة محشوة مطهوة بالبخار).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q005",
+       "question": "ما الكلمة الصينية التي تعني «باوزي (فطيرة محشوة مطهوة بالبخار)»؟",
+       "choices": [
+        "块",
+        "饭店",
+        "杯子",
+        "包子"
+       ],
+       "correctIndex": 3,
+       "explanation": "«باوزي (فطيرة محشوة مطهوة بالبخار)» بالصينية 包子 وتُنطق bāozi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «包子»؟",
+       "choices": [
+        "bēizi",
+        "kuài",
+        "bāozi",
+        "qián"
+       ],
+       "correctIndex": 2,
+       "explanation": "«包子» تُنطق bāozi ومعناها: باوزي (فطيرة محشوة مطهوة بالبخار).",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q007",
+       "question": "ما معنى الكلمة الصينية «碗»؟",
+       "choices": [
+        "مطعم",
+        "نودلز",
+        "وعاء/طبق عميق",
+        "من فضلك، أسأل (للسؤال بأدب)"
+       ],
+       "correctIndex": 2,
+       "explanation": "«碗» تُنطق wǎn ومعناها: وعاء/طبق عميق.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q008",
+       "question": "ما الكلمة الصينية التي تعني «وعاء/طبق عميق»؟",
+       "choices": [
+        "杯子",
+        "那",
+        "碗",
+        "块"
+       ],
+       "correctIndex": 2,
+       "explanation": "«وعاء/طبق عميق» بالصينية 碗 وتُنطق wǎn.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «碗»؟",
+       "choices": [
+        "wǎn",
+        "bēizi",
+        "le",
+        "qián"
+       ],
+       "correctIndex": 0,
+       "explanation": "«碗» تُنطق wǎn ومعناها: وعاء/طبق عميق.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q010",
+       "question": "ما معنى الكلمة الصينية «面条儿»؟",
+       "choices": [
+        "وعاء/طبق عميق",
+        "يوان (وحدة نقد صينية)",
+        "نودلز",
+        "كوب"
+       ],
+       "correctIndex": 2,
+       "explanation": "«面条儿» تُنطق miàntiáor ومعناها: نودلز.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q011",
+       "question": "ما الكلمة الصينية التي تعني «نودلز»؟",
+       "choices": [
+        "面条儿",
+        "买",
+        "饭店",
+        "碗"
+       ],
+       "correctIndex": 0,
+       "explanation": "«نودلز» بالصينية 面条儿 وتُنطق miàntiáor.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «面条儿»؟",
+       "choices": [
+        "miàntiáor",
+        "le",
+        "wǔfàn",
+        "kuài"
+       ],
+       "correctIndex": 0,
+       "explanation": "«面条儿» تُنطق miàntiáor ومعناها: نودلز.",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q013",
+       "question": "ما معنى الكلمة الصينية «饭店»؟",
+       "choices": [
+        "مطعم",
+        "أداة إتمام الفعل",
+        "يشتري",
+        "مال/نقود"
+       ],
+       "correctIndex": 0,
+       "explanation": "«饭店» تُنطق fàndiàn ومعناها: مطعم.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q014",
+       "question": "ما الكلمة الصينية التي تعني «مطعم»؟",
+       "choices": [
+        "饭店",
+        "午饭",
+        "包子",
+        "买"
+       ],
+       "correctIndex": 0,
+       "explanation": "«مطعم» بالصينية 饭店 وتُنطق fàndiàn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «饭店»؟",
+       "choices": [
+        "nà",
+        "fàndiàn",
+        "mǎi",
+        "miàntiáor"
+       ],
+       "correctIndex": 1,
+       "explanation": "«饭店» تُنطق fàndiàn ومعناها: مطعم.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q016",
+       "question": "ما معنى الكلمة الصينية «午饭»؟",
+       "choices": [
+        "غداء",
+        "أداة إتمام الفعل",
+        "من فضلك، أسأل (للسؤال بأدب)",
+        "باوزي (فطيرة محشوة مطهوة بالبخار)"
+       ],
+       "correctIndex": 0,
+       "explanation": "«午饭» تُنطق wǔfàn ومعناها: غداء.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q017",
+       "question": "ما الكلمة الصينية التي تعني «غداء»؟",
+       "choices": [
+        "钱",
+        "了",
+        "午饭",
+        "面条儿"
+       ],
+       "correctIndex": 2,
+       "explanation": "«غداء» بالصينية 午饭 وتُنطق wǔfàn.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «午饭»؟",
+       "choices": [
+        "qǐngwèn",
+        "miàntiáor",
+        "wǔfàn",
+        "bēizi"
+       ],
+       "correctIndex": 2,
+       "explanation": "«午饭» تُنطق wǔfàn ومعناها: غداء.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q019",
+       "question": "أكمل: 我吃___三个包子。 (أكلت ثلاث قطع باوزي)",
+       "choices": [
+        "了",
+        "和",
+        "吗",
+        "的"
+       ],
+       "correctIndex": 0,
+       "explanation": "了 بعد الفعل تدل على إتمامه.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q020",
+       "question": "ما معنى جملة 我在饭店吃午饭؟",
+       "choices": [
+        "المطعم كبير",
+        "أحب الباوزي",
+        "أتناول الغداء في المطعم",
+        "أكلت النودلز"
+       ],
+       "correctIndex": 2,
+       "explanation": "饭店 مطعم، 午饭 غداء.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q021",
+       "question": "أكمل: 一___面条儿 (طبق نودلز واحد)",
+       "choices": [
+        "条吗",
+        "饭店",
+        "碗",
+        "个是"
+       ],
+       "correctIndex": 2,
+       "explanation": "碗 أداة عد أطباق النودلز.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q022",
+       "question": "صح أم خطأ: كلمة «了» تعني «أداة إتمام الفعل» وتُنطق le.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «了» (le) معناها أداة إتمام الفعل.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l1-q023",
+       "question": "صح أم خطأ: كلمة «午饭» تعني «أداة إتمام الفعل».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «午饭» (wǔfàn) معناها غداء.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    },
+    {
+     "title": "الدرس السادس عشر: كم سعر هذا الكوب؟ 这个杯子多少钱？",
+     "questions": [
+      {
+       "id": "m1-chi-s2-u8-l2-q001",
+       "question": "ما معنى الكلمة الصينية «请问»؟",
+       "choices": [
+        "مال/نقود",
+        "من فضلك، أسأل (للسؤال بأدب)",
+        "مطعم",
+        "باوزي (فطيرة محشوة مطهوة بالبخار)"
+       ],
+       "correctIndex": 1,
+       "explanation": "«请问» تُنطق qǐngwèn ومعناها: من فضلك، أسأل (للسؤال بأدب).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q002",
+       "question": "ما الكلمة الصينية التي تعني «من فضلك، أسأل (للسؤال بأدب)»؟",
+       "choices": [
+        "午饭",
+        "请问",
+        "买",
+        "块"
+       ],
+       "correctIndex": 1,
+       "explanation": "«من فضلك، أسأل (للسؤال بأدب)» بالصينية 请问 وتُنطق qǐngwèn.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q003",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «请问»؟",
+       "choices": [
+        "fàndiàn",
+        "le",
+        "mǎi",
+        "qǐngwèn"
+       ],
+       "correctIndex": 3,
+       "explanation": "«请问» تُنطق qǐngwèn ومعناها: من فضلك، أسأل (للسؤال بأدب).",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q004",
+       "question": "ما معنى الكلمة الصينية «杯子»؟",
+       "choices": [
+        "كوب",
+        "غداء",
+        "أداة إتمام الفعل",
+        "يشتري"
+       ],
+       "correctIndex": 0,
+       "explanation": "«杯子» تُنطق bēizi ومعناها: كوب.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q005",
+       "question": "ما الكلمة الصينية التي تعني «كوب»؟",
+       "choices": [
+        "杯子",
+        "钱",
+        "买",
+        "那"
+       ],
+       "correctIndex": 0,
+       "explanation": "«كوب» بالصينية 杯子 وتُنطق bēizi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q006",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «杯子»؟",
+       "choices": [
+        "qǐngwèn",
+        "bāozi",
+        "mǎi",
+        "bēizi"
+       ],
+       "correctIndex": 3,
+       "explanation": "«杯子» تُنطق bēizi ومعناها: كوب.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q007",
+       "question": "ما معنى الكلمة الصينية «钱»؟",
+       "choices": [
+        "يوان (وحدة نقد صينية)",
+        "وعاء/طبق عميق",
+        "مال/نقود",
+        "يشتري"
+       ],
+       "correctIndex": 2,
+       "explanation": "«钱» تُنطق qián ومعناها: مال/نقود.",
+       "difficulty": "hard",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q008",
+       "question": "ما الكلمة الصينية التي تعني «مال/نقود»؟",
+       "choices": [
+        "钱",
+        "杯子",
+        "了",
+        "包子"
+       ],
+       "correctIndex": 0,
+       "explanation": "«مال/نقود» بالصينية 钱 وتُنطق qián.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q009",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «钱»؟",
+       "choices": [
+        "kuài",
+        "fàndiàn",
+        "qián",
+        "bāozi"
+       ],
+       "correctIndex": 2,
+       "explanation": "«钱» تُنطق qián ومعناها: مال/نقود.",
+       "difficulty": "medium",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q010",
+       "question": "ما معنى الكلمة الصينية «块»؟",
+       "choices": [
+        "كوب",
+        "أداة إتمام الفعل",
+        "باوزي (فطيرة محشوة مطهوة بالبخار)",
+        "يوان (وحدة نقد صينية)"
+       ],
+       "correctIndex": 3,
+       "explanation": "«块» تُنطق kuài ومعناها: يوان (وحدة نقد صينية).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q011",
+       "question": "ما الكلمة الصينية التي تعني «يوان (وحدة نقد صينية)»؟",
+       "choices": [
+        "杯子",
+        "请问",
+        "了",
+        "块"
+       ],
+       "correctIndex": 3,
+       "explanation": "«يوان (وحدة نقد صينية)» بالصينية 块 وتُنطق kuài.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q012",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «块»؟",
+       "choices": [
+        "bēizi",
+        "qián",
+        "wǎn",
+        "kuài"
+       ],
+       "correctIndex": 3,
+       "explanation": "«块» تُنطق kuài ومعناها: يوان (وحدة نقد صينية).",
+       "difficulty": "hard",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q013",
+       "question": "ما معنى الكلمة الصينية «买»؟",
+       "choices": [
+        "أداة إتمام الفعل",
+        "يشتري",
+        "مال/نقود",
+        "من فضلك، أسأل (للسؤال بأدب)"
+       ],
+       "correctIndex": 1,
+       "explanation": "«买» تُنطق mǎi ومعناها: يشتري.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q014",
+       "question": "ما الكلمة الصينية التي تعني «يشتري»؟",
+       "choices": [
+        "面条儿",
+        "买",
+        "午饭",
+        "块"
+       ],
+       "correctIndex": 1,
+       "explanation": "«يشتري» بالصينية 买 وتُنطق mǎi.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q015",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «买»؟",
+       "choices": [
+        "nà",
+        "bāozi",
+        "mǎi",
+        "le"
+       ],
+       "correctIndex": 2,
+       "explanation": "«买» تُنطق mǎi ومعناها: يشتري.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q016",
+       "question": "ما معنى الكلمة الصينية «那»؟",
+       "choices": [
+        "يوان (وحدة نقد صينية)",
+        "يشتري",
+        "ذلك",
+        "مال/نقود"
+       ],
+       "correctIndex": 2,
+       "explanation": "«那» تُنطق nà ومعناها: ذلك.",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q017",
+       "question": "ما الكلمة الصينية التي تعني «ذلك»؟",
+       "choices": [
+        "请问",
+        "碗",
+        "买",
+        "那"
+       ],
+       "correctIndex": 3,
+       "explanation": "«ذلك» بالصينية 那 وتُنطق nà.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q018",
+       "question": "ما النطق الصحيح (البينيين) لكلمة «那»؟",
+       "choices": [
+        "qǐngwèn",
+        "fàndiàn",
+        "nà",
+        "kuài"
+       ],
+       "correctIndex": 2,
+       "explanation": "«那» تُنطق nà ومعناها: ذلك.",
+       "difficulty": "easy",
+       "skill": "نطق وبينيين"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q019",
+       "question": "كيف تسأل بأدب عن سعر الكوب؟",
+       "choices": [
+        "这个杯子什么钱是？",
+        "请问，这个杯子多少钱？",
+        "请问杯子几钱？",
+        "杯子钱多少吗？"
+       ],
+       "correctIndex": 1,
+       "explanation": "多少钱 كم السعر، 请问 للسؤال بأدب.",
+       "difficulty": "medium",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q020",
+       "question": "ما معنى جملة 这个杯子十块钱؟",
+       "choices": [
+        "ذلك الكوب غالٍ",
+        "سعر هذا الكوب عشرة يوانات",
+        "كم سعر الكوب؟",
+        "أريد شراء كوب"
+       ],
+       "correctIndex": 1,
+       "explanation": "块 وحدة اليوان في الكلام اليومي.",
+       "difficulty": "easy",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q021",
+       "question": "أكمل: 我想___那个杯子。 (أريد شراء ذلك الكوب)",
+       "choices": [
+        "钱",
+        "请问",
+        "买",
+        "块是"
+       ],
+       "correctIndex": 2,
+       "explanation": "买 يشتري، 那个 ذلك.",
+       "difficulty": "hard",
+       "skill": "قواعد وجمل"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q022",
+       "question": "صح أم خطأ: كلمة «请问» تعني «من فضلك، أسأل (للسؤال بأدب)» وتُنطق qǐngwèn.",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 0,
+       "explanation": "صحيح: «请问» (qǐngwèn) معناها من فضلك، أسأل (للسؤال بأدب).",
+       "difficulty": "easy",
+       "skill": "مفردات"
+      },
+      {
+       "id": "m1-chi-s2-u8-l2-q023",
+       "question": "صح أم خطأ: كلمة «那» تعني «أداة إتمام الفعل».",
+       "choices": [
+        "صح",
+        "خطأ"
+       ],
+       "correctIndex": 1,
+       "explanation": "خطأ: «那» (nà) معناها ذلك.",
+       "difficulty": "medium",
+       "skill": "مفردات"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
