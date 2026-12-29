@@ -1292,10 +1292,12 @@
       display: inline-flex;
     }
     .quick-pen-menu {
-      position: absolute;
-      top: calc(100% + 8px);
-      left: 0;
-      width: 264px;
+      position: fixed;
+      top: 64px;
+      left: 8px;
+      width: min(272px, calc(100vw - 16px));
+      max-height: calc(100vh - 20px);
+      overflow-y: auto;
       background: #fff;
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -1304,7 +1306,7 @@
       display: none;
       flex-direction: column;
       gap: 10px;
-      z-index: 160;
+      z-index: 220;
       color: var(--text);
     }
     .quick-pen-dd.open .quick-pen-menu { display: flex; }
@@ -9550,13 +9552,36 @@ function doPost(e) {
         syncQpUi();
       };
 
+      const positionQpMenu = () => {
+        const menu = $("quick-pen-menu");
+        if (!menu || !dd.classList.contains("open")) return;
+        const rect = trigger.getBoundingClientRect();
+        const vw = document.documentElement.clientWidth || window.innerWidth;
+        const vh = document.documentElement.clientHeight || window.innerHeight;
+        const menuW = Math.min(272, Math.max(200, vw - 16));
+        menu.style.width = `${menuW}px`;
+        let leftPos = rect.right - menuW;
+        if (leftPos < 8) leftPos = rect.left;
+        leftPos = Math.max(8, Math.min(leftPos, vw - menuW - 8));
+        menu.style.left = `${Math.round(leftPos)}px`;
+        const measuredH = menu.offsetHeight || 260;
+        let topPos = rect.bottom + 8;
+        if (topPos + measuredH > vh - 8) {
+          topPos = Math.max(8, vh - measuredH - 8);
+        }
+        menu.style.top = `${Math.round(topPos)}px`;
+      };
+
       trigger.addEventListener("click", (e) => {
         e.stopPropagation();
         dd.classList.toggle("open");
+        if (dd.classList.contains("open")) positionQpMenu();
       });
       document.addEventListener("click", (e) => {
         if (!e.target.closest("#quick-pen-dd")) dd.classList.remove("open");
       });
+      window.addEventListener("resize", positionQpMenu);
+      window.addEventListener("scroll", positionQpMenu, { passive: true });
 
       toggleActiveBtn.addEventListener("click", () => {
         if (!qp.visible || !qp.active) {
@@ -9987,13 +10012,16 @@ function doPost(e) {
 
       $("teacher-export-html-btn").addEventListener("click", exportPublishableHtml);
 
-      document.querySelectorAll(".teacher-tabs .tab-btn").forEach((btn) => {
+      document.querySelectorAll("#teacher-view .teacher-tabs .tab-btn[data-tab]").forEach((btn) => {
         btn.addEventListener("click", () => {
           if (btn.dataset.tab !== "codes") {
             app.assignTargetTeacherId = null;
             if (app.assignSelectedCodeIds) app.assignSelectedCodeIds.clear();
           }
           app.teacherActiveTab = btn.dataset.tab;
+          if (app.teacherActiveTab === "activity" && app.adminLoggedIn) {
+            markActivitySeen("admin");
+          }
           renderTeacherView();
         });
       });
@@ -10580,16 +10608,19 @@ function doPost(e) {
       if ($("nav-notifications-btn")) {
         $("nav-notifications-btn").addEventListener("click", () => {
           if (app.studentCodeObj && !app.adminLoggedIn && !app.teacherObj) {
+            markHwSeen(app.studentCodeObj);
             app.studentPanel = app.studentPanel === "notifications" ? "subjects" : "notifications";
             renderStudentView();
             setActiveView("student");
             fetchCloudHwTasks({ silent: true });
           } else if (app.teacherObj) {
+            markActivitySeen(`teacher_${app.teacherObj.id}`);
             app.tpActiveTab = "notifications";
             renderTeacherPortalView();
             setActiveView("teacher-portal");
             fetchCloudActivity({ silent: true });
           } else if (app.adminLoggedIn) {
+            markActivitySeen("admin");
             app.teacherActiveTab = "activity";
             renderTeacherView();
             setActiveView("teacher");
@@ -10630,6 +10661,9 @@ function doPost(e) {
         btn.addEventListener("click", () => {
           if (!app.teacherObj) return;
           app.tpActiveTab = btn.dataset.tpTab || "students";
+          if (app.tpActiveTab === "notifications") {
+            markActivitySeen(`teacher_${app.teacherObj.id}`);
+          }
           renderTeacherPortalView();
         });
       });
