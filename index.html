@@ -4597,6 +4597,7 @@ function doPost(e) {
 
       if (!app.hwComposerState[scopeKey]) {
         app.hwComposerState[scopeKey] = {
+          subtab: "compose",
           targetType: scopedStudents.length > 0 ? "student" : "all",
           targetValue: scopedStudents[0] ? scopedStudents[0].code : "",
           kind: "interactive",
@@ -4662,14 +4663,32 @@ function doPost(e) {
 
       mountEl.innerHTML = "";
 
+      const activeSubtab = st.subtab || "compose";
+      st.subtab = activeSubtab;
+      const allTasks = getAllHwTasks();
+      const visibleTasks = role === "admin"
+        ? allTasks
+        : allTasks.filter((t) => String(t.teacherId || "") === creatorId);
+      const taskStats = visibleTasks.map((task) => {
+        const recipients = app.data.codes.filter((c) => isTaskForStudent(task, c));
+        const completedList = [];
+        recipients.forEach((stu) => {
+          const comp = getTaskCompletionForStudent(task, stu);
+          if (comp) completedList.push({ stu, comp });
+        });
+        return { task, recipients, completedList };
+      });
+      const sentTasks = taskStats.filter((x) => x.recipients.length === 0 || x.completedList.length < x.recipients.length);
+      const solvedTasks = taskStats.filter((x) => x.completedList.length > 0);
+
       // Header row
       const headRow = el("div", "topbar-actions");
       headRow.style.justifyContent = "space-between";
       headRow.style.marginBottom = "10px";
       const titleBlock = el("div");
       titleBlock.append(
-        el("h3", "", "📌 إرسال واجبات للطلاب (تصلهم كإشعار داخل المنصة)"),
-        el("p", "muted small", "اختر طالباً محدداً أو صفاً كاملاً أو جميع طلابك، وأرسل واجباً تفاعلياً من المنهج أو واجباً نصياً مع متابعة فورية للإنجاز.")
+        el("h3", "", "📌 إدارة وإرسال الواجبات"),
+        el("p", "muted small", "اختر قائمة لإرسال واجب جديد، أو استعراض الواجبات المرسلة، أو متابعة وحذف الواجبات المحلولة.")
       );
       const refreshBtn = el("button", "btn btn-outline btn-sm", "🔄 تحديث الواجبات والإنجاز");
       refreshBtn.type = "button";
@@ -4679,6 +4698,26 @@ function doPost(e) {
       });
       headRow.append(titleBlock, refreshBtn);
       mountEl.appendChild(headRow);
+
+      // 3 Subtabs: إرسال الواجبات | الواجبات المرسلة | الواجبات المحلولة
+      const subTabsBar = el("div", "teacher-tabs");
+      subTabsBar.id = "hw-subtabs";
+      subTabsBar.style.marginBottom = "14px";
+      [
+        { key: "compose", label: "📤 إرسال الواجبات" },
+        { key: "sent", label: `📋 الواجبات المرسلة (${sentTasks.length})` },
+        { key: "solved", label: `✅ الواجبات المحلولة (${solvedTasks.length})` }
+      ].forEach((tabDef) => {
+        const tb = el("button", `tab-btn ${activeSubtab === tabDef.key ? "active" : ""}`, tabDef.label);
+        tb.type = "button";
+        tb.dataset.hwSubtab = tabDef.key;
+        tb.addEventListener("click", () => {
+          st.subtab = tabDef.key;
+          renderHomeworkManager(mountEl, opts);
+        });
+        subTabsBar.appendChild(tb);
+      });
+      mountEl.appendChild(subTabsBar);
 
       if (app.cloudHwNeedsUpgrade && resolveCloudUrl(false)) {
         const upNote = el("div", "banner");
@@ -4690,6 +4729,7 @@ function doPost(e) {
         mountEl.appendChild(upNote);
       }
 
+      if (activeSubtab === "compose") {
       // Composer card
       const composer = el("div", "hw-composer-box");
 
@@ -4990,65 +5030,58 @@ function doPost(e) {
       submitRow.appendChild(sendBtn);
       composer.appendChild(submitRow);
       mountEl.appendChild(composer);
+      if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
+      return;
+      }
 
-      // Sent homeworks list
-      const allTasks = getAllHwTasks();
-      const visibleTasks = role === "admin"
-        ? allTasks
-        : allTasks.filter((t) => String(t.teacherId || "") === creatorId);
+      const listSub = activeSubtab === "solved" ? solvedTasks : sentTasks;
+      const listHeadingText = activeSubtab === "solved"
+        ? `✅ الواجبات المحلولة من الطلاب (${solvedTasks.length})`
+        : `📋 الواجبات المرسلة — بانتظار الحل (${sentTasks.length})`;
+      const listDescText = activeSubtab === "solved"
+        ? "الواجبات التي أتمّ الطلاب حلها مع درجاتهم ويمكنك حذف أي واجب أو حذفها جميعاً"
+        : "الواجبات التي أرسلتها ولم يُنهها الطلاب بعد";
 
       const sentHead = el("div", "topbar-actions");
       sentHead.style.justifyContent = "space-between";
-      sentHead.style.margin = "14px 0 8px";
+      sentHead.style.margin = "8px 0 10px";
       sentHead.style.gap = "8px";
       const sentTitleSide = el("div");
       sentTitleSide.append(
-        el("h4", "", `📋 سجل الواجبات المرسلة (${visibleTasks.length})`),
-        el("span", "muted small", "يتحدّث حالة الإنجاز تلقائياً فور إنهاء الطالب للواجب")
+        el("h4", "", listHeadingText),
+        el("span", "muted small", listDescText)
       );
-      const taskStats = visibleTasks.map((task) => {
-        const recipients = app.data.codes.filter((c) => isTaskForStudent(task, c));
-        const completedList = [];
-        recipients.forEach((stu) => {
-          const comp = getTaskCompletionForStudent(task, stu);
-          if (comp) completedList.push({ stu, comp });
-        });
-        return { task, recipients, completedList };
-      });
-      const solvedTaskIds = taskStats.filter((x) => x.completedList.length > 0).map((x) => x.task.id);
       const sentBulkActions = el("div", "topbar-actions");
-      if (solvedTaskIds.length > 0) {
-        const clearSolvedBtn = el("button", "btn btn-outline btn-sm", `🧹 حذف الواجبات المحلولة (${solvedTaskIds.length})`);
-        clearSolvedBtn.type = "button";
-        clearSolvedBtn.addEventListener("click", () => {
-          removeHwTasksBatch(solvedTaskIds);
-          showToast(`تم حذف ${solvedTaskIds.length} واجب محلول ✅`);
+      if (listSub.length > 0) {
+        const bulkDelLabel = activeSubtab === "solved"
+          ? `🧹 حذف جميع الواجبات المحلولة (${listSub.length})`
+          : `🗑️ حذف جميع الواجبات المرسلة (${listSub.length})`;
+        const clearSubBtn = el("button", "btn btn-danger-soft btn-sm", bulkDelLabel);
+        clearSubBtn.type = "button";
+        clearSubBtn.addEventListener("click", () => {
+          const totalDel = listSub.length;
+          removeHwTasksBatch(listSub.map((x) => x.task.id));
+          showToast(activeSubtab === "solved"
+            ? `تم حذف جميع الواجبات المحلولة (${totalDel}) ✅`
+            : `تم حذف جميع الواجبات المرسلة (${totalDel}) ✅`);
           renderHomeworkManager(mountEl, opts);
         });
-        sentBulkActions.appendChild(clearSolvedBtn);
-      }
-      if (visibleTasks.length > 0) {
-        const clearAllHwBtn = el("button", "btn btn-danger-soft btn-sm", `🗑️ حذف جميع الواجبات (${visibleTasks.length})`);
-        clearAllHwBtn.type = "button";
-        clearAllHwBtn.addEventListener("click", () => {
-          const totalDel = visibleTasks.length;
-          removeHwTasksBatch(visibleTasks.map((t) => t.id));
-          showToast(`تم حذف جميع الواجبات (${totalDel}) ✅`);
-          renderHomeworkManager(mountEl, opts);
-        });
-        sentBulkActions.appendChild(clearAllHwBtn);
+        sentBulkActions.appendChild(clearSubBtn);
       }
       sentHead.append(sentTitleSide, sentBulkActions);
       mountEl.appendChild(sentHead);
 
-      if (visibleTasks.length === 0) {
-        mountEl.appendChild(el("div", "empty-folder", "لم ترسلي أي واجبات بعد — استخدمي النموذج بالأعلى لإرسال أول واجب لطلابك."));
+      if (listSub.length === 0) {
+        const emptyTxt = activeSubtab === "solved"
+          ? "لا توجد واجبات محلولة بعد — ستظهر هنا فور حل الطلاب للواجبات المرسلة إليهم."
+          : "لا توجد واجبات مرسلة بانتظار الحل حالياً — استخدمي قائمة «📤 إرسال الواجبات» لإرسال واجب جديد.";
+        mountEl.appendChild(el("div", "empty-folder", emptyTxt));
         if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
         return;
       }
 
       const sentList = el("div", "hw-sent-list");
-      taskStats.forEach(({ task, recipients, completedList }) => {
+      listSub.forEach(({ task, recipients, completedList }) => {
 
         const row = el("div", "hw-task-item");
         const topRow = el("div", "hw-task-top");
@@ -7763,7 +7796,7 @@ function doPost(e) {
     function renderTeacherView() {
       if (!app.adminLoggedIn) return;
       saveSession();
-      document.querySelectorAll("#teacher-view .teacher-tabs .tab-btn").forEach((btn) => {
+      document.querySelectorAll("#teacher-view .teacher-tabs .tab-btn[data-tab]").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === app.teacherActiveTab);
       });
       ["meet", "content", "codes", "teachers", "homework", "activity", "cloud", "settings"].forEach((tab) => {
