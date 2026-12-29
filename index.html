@@ -2060,6 +2060,21 @@
         </div>
       </div>
 
+      <div id="student-assigned-hw-card" class="card hidden" style="margin-bottom:16px;border:1.5px solid #2563eb;background:#f8faff;">
+        <div id="student-hw-notif-strip" class="hidden" style="margin-bottom:12px;padding:10px 14px;border-radius:var(--radius-sm);background:#dbeafe;border:1px solid #60a5fa;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <strong id="student-hw-notif-text" style="color:#1e40af;">🔔 لديك واجب جديد مكلّف به من المعلم/ة!</strong>
+          <button type="button" id="student-hw-mark-seen-btn" class="btn btn-primary btn-sm">✓ تم الاطلاع</button>
+        </div>
+        <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;">📌 واجباتي المكلّف بها</h2>
+            <span class="pill pill-accent" id="student-hw-pending-badge">0 واجب</span>
+          </div>
+          <button type="button" id="student-hw-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الواجبات</button>
+        </div>
+        <div id="student-hw-list" class="codes-list" style="margin-top:10px;"></div>
+      </div>
+
       <div id="student-subjects-section">
         <div class="term-tabs" id="student-term-tabs"></div>
         <div class="subjects-grid" id="student-subjects-grid"></div>
@@ -2110,6 +2125,8 @@
         <button type="button" class="tab-btn" data-tab="content">المراحل والمحتوى والمجلدات</button>
         <button type="button" class="tab-btn" data-tab="codes" id="t-codes-tab-btn">حسابات الطلاب (69)</button>
         <button type="button" class="tab-btn" data-tab="teachers" id="t-teachers-tab-btn">حسابات المعلمات (1)</button>
+        <button type="button" class="tab-btn" data-tab="homework" id="t-homework-tab-btn">📌 إرسال واجبات</button>
+        <button type="button" class="tab-btn" data-tab="activity" id="t-activity-tab-btn">🔔 متابعة الطلاب</button>
         <button type="button" class="tab-btn" data-tab="cloud" id="t-cloud-tab-btn">☁️ المزامنة السحابية</button>
         <button type="button" class="tab-btn" data-tab="settings">رمز الإدارة وإعادة الضبط</button>
       </div>
@@ -2371,12 +2388,24 @@
           </form>
         </div>
 
-        <div class="card">
+        <div id="t-codes-current-card" class="card" style="scroll-margin-top:100px;">
           <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
             <h2>حسابات ورموز الطلاب الحالية</h2>
-            <div class="topbar-actions" style="flex-wrap:wrap;">
-              <input type="search" id="t-codes-search" placeholder="بحث بالاسم أو الرمز أو البريد..." style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;min-width:210px;" />
-              <select id="t-codes-filter" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.9rem;background:#fff;"></select>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%;max-width:480px;">
+              <input type="search" id="t-codes-search" placeholder="بحث بالاسم أو الرمز أو البريد..." style="flex:1 1 180px;min-width:0;max-width:100%;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;" />
+              <select id="t-codes-filter" style="flex:1 1 150px;min-width:0;max-width:100%;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.9rem;background:#fff;"></select>
+            </div>
+          </div>
+          <div id="t-assign-mode-banner" class="hidden" style="scroll-margin-top:100px;margin-bottom:14px;padding:12px 16px;border-radius:var(--radius-sm);background:#eff6ff;border:1.5px solid #2563eb;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            <div style="display:flex;flex-direction:column;gap:3px;">
+              <strong id="t-assign-mode-title" style="color:#1e40af;">👩‍🏫 وضع اختيار وإضافة طلاب إلى المعلم/ة</strong>
+              <span id="t-assign-mode-desc" class="small muted">حدّدي الطلاب من القائمة بالأسفل أو اضغطي زر «➕ إضافة للمعلم» بجانب أي طالب لإسناده فوراً.</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="t-assign-select-visible-btn" class="btn btn-outline btn-sm">☑ تحديد الظاهرين</button>
+              <button type="button" id="t-assign-confirm-btn" class="btn btn-primary btn-sm">✓ إضافة المحددين (0)</button>
+              <button type="button" id="t-assign-done-btn" class="btn btn-outline btn-sm">✓ تم والعودة للمعلمات</button>
+              <button type="button" id="t-assign-cancel-btn" class="btn btn-danger-soft btn-sm">✕ إلغاء</button>
             </div>
           </div>
           <div id="t-codes-list" class="codes-list"></div>
@@ -2414,6 +2443,44 @@
         </div>
       </div>
 
+      <!-- Tab 3c: Student Activity & Notifications (متابعة نشاط الطلاب) -->
+      <div id="teacher-tab-activity" class="teacher-tab-panel hidden">
+        <div class="card">
+          <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <h2 style="margin:0;">🔔 إشعارات ومتابعة نشاط جميع الطلاب</h2>
+              <span class="pill pill-accent" id="t-act-unread-badge">0 جديدة</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="t-act-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الآن</button>
+              <button type="button" id="t-act-mark-read-btn" class="btn btn-primary btn-sm">✓ تحديد الكل كمقروء</button>
+            </div>
+          </div>
+          <p class="muted small" style="margin:6px 0 12px;">
+            يعرض هذا السجل آخر أنشطة الطلاب: حل الواجبات، الاختبارات، بنوك الأسئلة، الألعاب التفاعلية، مشاهدة الفيديوهات، وفتح الكتب.
+          </p>
+          <div id="t-act-cloud-note" class="alert hidden" style="margin-bottom:12px;background:#fffbeb;color:#92400e;border:1px solid #f59e0b;">
+            💡 لتصلكِ إشعارات أجهزة الطلاب عن بُعد عبر السحابة، انسخي كود Google Apps Script المحدث من تبويب «☁️ المزامنة السحابية» وحدّثي النشر (Manage deployments ← Edit ← New version ← Deploy).
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+            <input type="search" id="t-act-search" placeholder="بحث باسم الطالب أو المادة أو الدرس..." style="flex:1 1 200px;min-width:0;max-width:100%;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;" />
+            <select id="t-act-teacher-filter" style="flex:1 1 150px;min-width:0;max-width:220px;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;background:#fff;"></select>
+            <select id="t-act-type-filter" style="flex:1 1 150px;min-width:0;max-width:220px;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;background:#fff;">
+              <option value="all">جميع الأنشطة</option>
+              <option value="assessment">📝 الواجبات والاختبارات والمركزي</option>
+              <option value="games_bank">🎮 الألعاب وبنوك الأسئلة</option>
+              <option value="media_books">📖 فتح الكتب والفيديوهات</option>
+            </select>
+          </div>
+          <div id="t-act-list" class="codes-list"></div>
+        </div>
+      </div>
+
+      <!-- Tab 3d: Assign Homework (إرسال واجبات للطلاب) -->
+      <div id="teacher-tab-homework" class="teacher-tab-panel hidden">
+        <div id="admin-hw-mount"></div>
+      </div>
+
       <!-- Tab 4: Cloud Sync -->
       <div id="teacher-tab-cloud" class="teacher-tab-panel card hidden">
         <h2>☁️ المزامنة السحابية الفورية بين جميع الأجهزة</h2>
@@ -2445,6 +2512,7 @@
             <li>من أعلى اليسار اضغطي <strong>نشر (Deploy) ← نشر جديد (New deployment) ← اختر النوع: تطبيق ويب (Web app)</strong>.</li>
             <li>اجعلي «تنفيذ بصفتي (Execute as)»: <strong>أنا (Me)</strong>، و«من لديه حق الوصول (Who has access)»: <strong>أي شخص (Anyone)</strong> ← اضغطي <strong>نشر</strong> ثم انسخي رابط <strong>Web app URL</strong> والصقيه في الحقل أعلاه.</li>
             <li>أخيراً اضغطي <strong>«تنزيل نسخة جاهزة للنشر (index.html)»</strong> بالأعلى (حجمها ~0.3 MB فقط) وارفعيها لمرة واحدة في مستودع GitHub؛ وبعدها كل تعديل من أي جهاز سيصل لجميع الطلاب فوراً!</li>
+            <li><strong>لتحديث سكربت قديم موجود مسبقاً (لإضافة إشعارات ونشاط الطلاب دون تغيير الرابط):</strong> انسخي الكود أدناه ← الصقيه مكان الكود القديم في مشروعك بـ <code>script.google.com</code> ← احفظي ← ثم اضغطي <strong>نشر (Deploy) ← إدارة عمليات النشر (Manage deployments) ← تعديل ✏️ ← إصدار جديد (New version) ← نشر</strong>.</li>
           </ol>
           <button type="button" id="t-cloud-copy-script-btn" class="btn btn-outline btn-sm">📋 نسخ كود Google Apps Script الجاهز</button>
         </div>
@@ -2500,15 +2568,42 @@
         </div>
       </div>
 
+      <div id="tp-notifications-card" class="card" style="margin-bottom:16px;">
+        <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;">🔔 إشعارات ومتابعة نشاط طلابي</h2>
+            <span class="pill pill-accent" id="tp-act-unread-badge">0 جديدة</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="tp-act-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الإشعارات</button>
+            <button type="button" id="tp-act-mark-read-btn" class="btn btn-primary btn-sm">✓ تحديد الكل كمقروء</button>
+          </div>
+        </div>
+        <div id="tp-act-cloud-note" class="alert hidden" style="margin:8px 0 10px;background:#fffbeb;color:#92400e;border:1px solid #f59e0b;">
+          💡 لتصلكِ أنشطة الطلاب من أجهزتهم الأخرى، يرجى تحديث كود Google Apps Script من حساب الإدارة (تبويب المزامنة السحابية).
+        </div>
+        <div id="tp-act-type-pills" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0 12px;">
+          <button type="button" class="book-tab-btn active" data-tp-act-type="all">الكل</button>
+          <button type="button" class="book-tab-btn" data-tp-act-type="assessment">📝 الواجبات والاختبارات</button>
+          <button type="button" class="book-tab-btn" data-tp-act-type="games_bank">🎮 الألعاب وبنوك الأسئلة</button>
+          <button type="button" class="book-tab-btn" data-tp-act-type="media_books">📖 الكتب والفيديوهات</button>
+        </div>
+        <div id="tp-notifications-list" class="codes-list"></div>
+      </div>
+
+      <div id="tp-assign-hw-card" class="card" style="margin-bottom:16px;">
+        <div id="tp-hw-mount"></div>
+      </div>
+
       <div class="card">
         <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <h2 style="margin:0;">قائمة طلابي</h2>
             <span class="pill pill-soft" id="tp-students-count">0 طالب</span>
           </div>
-          <div class="topbar-actions" style="flex-wrap:wrap;">
-            <input type="search" id="tp-students-search" placeholder="بحث باسم الطالب..." style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;min-width:200px;" />
-            <select id="tp-students-filter" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.9rem;background:#fff;"></select>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%;max-width:460px;">
+            <input type="search" id="tp-students-search" placeholder="بحث باسم الطالب..." style="flex:1 1 180px;min-width:0;max-width:100%;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.88rem;" />
+            <select id="tp-students-filter" style="flex:1 1 140px;min-width:0;max-width:100%;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;font-size:0.9rem;background:#fff;"></select>
           </div>
         </div>
         <div id="tp-students-list" class="codes-list"></div>
@@ -2648,6 +2743,31 @@
           <button type="submit" class="btn btn-primary">💾 حفظ التعديلات</button>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- Student Activity & Progress Modal -->
+  <div id="student-activity-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="sa-modal-title">
+    <div class="modal-backdrop" id="sa-modal-backdrop"></div>
+    <div class="modal-card card modal-lg">
+      <div class="modal-head">
+        <div>
+          <span class="pill pill-soft" id="sa-modal-grade-pill">متابعة الطالب</span>
+          <h2 id="sa-modal-title" style="margin-top:6px;">📊 سجل نشاط الطالب</h2>
+        </div>
+        <button type="button" id="sa-modal-close" class="icon-close" aria-label="إغلاق">✕ إغلاق</button>
+      </div>
+      <div id="sa-modal-summary" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px;"></div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <div id="sa-modal-filter-pills" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="book-tab-btn active" data-sa-type="all">الكل</button>
+          <button type="button" class="book-tab-btn" data-sa-type="assessment">📝 الواجبات والاختبارات</button>
+          <button type="button" class="book-tab-btn" data-sa-type="games_bank">🎮 الألعاب وبنوك الأسئلة</button>
+          <button type="button" class="book-tab-btn" data-sa-type="media_books">📖 الكتب والفيديوهات</button>
+        </div>
+        <button type="button" id="sa-modal-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث</button>
+      </div>
+      <div id="sa-modal-list" class="codes-list"></div>
     </div>
   </div>
 
@@ -3186,15 +3306,50 @@
       }
     }
 
-    const GAS_CLOUD_SCRIPT = `function doGet(e) {
-  var props = PropertiesService.getScriptProperties();
-  var count = Number(props.getProperty("layan_chunks") || "0");
+    const GAS_CLOUD_SCRIPT = `function readChunkedProp(props, countKey, prefix, fallback) {
+  var count = Number(props.getProperty(countKey) || "0");
   if (count > 0) {
     var raw = "";
     for (var i = 0; i < count; i++) {
-      raw += (props.getProperty("layan_c_" + i) || "");
+      raw += (props.getProperty(prefix + i) || "");
     }
-    return ContentService.createTextOutput(raw || "{}").setMimeType(ContentService.MimeType.JSON);
+    return raw || fallback;
+  }
+  return fallback;
+}
+
+function writeChunkedProp(props, countKey, prefix, rawText) {
+  var oldCount = Number(props.getProperty(countKey) || "0");
+  var chunkSize = 8000;
+  var chunks = [];
+  for (var i = 0; i < rawText.length; i += chunkSize) {
+    chunks.push(rawText.slice(i, i + chunkSize));
+  }
+  var batch = {};
+  batch[countKey] = String(chunks.length);
+  for (var j = 0; j < chunks.length; j++) {
+    batch[prefix + j] = chunks[j];
+  }
+  props.setProperties(batch, false);
+  for (var k = chunks.length; k < oldCount; k++) {
+    props.deleteProperty(prefix + k);
+  }
+}
+
+function doGet(e) {
+  var props = PropertiesService.getScriptProperties();
+  var act = (e && e.parameter && e.parameter.action) ? String(e.parameter.action) : "";
+  if (act === "getActivity") {
+    var actRaw = readChunkedProp(props, "layan_act_chunks", "layan_act_c_", "[]");
+    return ContentService.createTextOutput(actRaw).setMimeType(ContentService.MimeType.JSON);
+  }
+  if (act === "getTasks") {
+    var hwRaw = readChunkedProp(props, "layan_hw_chunks", "layan_hw_c_", "[]");
+    return ContentService.createTextOutput(hwRaw).setMimeType(ContentService.MimeType.JSON);
+  }
+  var chunked = readChunkedProp(props, "layan_chunks", "layan_c_", "");
+  if (chunked) {
+    return ContentService.createTextOutput(chunked).setMimeType(ContentService.MimeType.JSON);
   }
   var single = props.getProperty("layan_state") || "{}";
   return ContentService.createTextOutput(single).setMimeType(ContentService.MimeType.JSON);
@@ -3206,24 +3361,54 @@ function doPost(e) {
   try {
     var raw = (e && e.postData && e.postData.contents) ? e.postData.contents : "{}";
     var parsed = JSON.parse(raw);
+    var props = PropertiesService.getScriptProperties();
+    if (parsed && parsed.action === "logActivity" && parsed.entry) {
+      var list = [];
+      try {
+        list = JSON.parse(readChunkedProp(props, "layan_act_chunks", "layan_act_c_", "[]"));
+        if (!Array.isArray(list)) list = [];
+      } catch (err) { list = []; }
+      var entry = parsed.entry;
+      var eid = String(entry.id || "");
+      list = list.filter(function(x) { return x && String(x.id || "") !== eid; });
+      list.unshift(entry);
+      if (list.length > 350) list = list.slice(0, 350);
+      writeChunkedProp(props, "layan_act_chunks", "layan_act_c_", JSON.stringify(list));
+      return ContentService.createTextOutput(JSON.stringify({ ok: true, actCount: list.length })).setMimeType(ContentService.MimeType.JSON);
+    }
+    if (parsed && parsed.action === "clearActivity") {
+      writeChunkedProp(props, "layan_act_chunks", "layan_act_c_", "[]");
+      return ContentService.createTextOutput(JSON.stringify({ ok: true, actCount: 0 })).setMimeType(ContentService.MimeType.JSON);
+    }
+    if (parsed && parsed.action === "addTask" && parsed.task) {
+      var hwList = [];
+      try {
+        hwList = JSON.parse(readChunkedProp(props, "layan_hw_chunks", "layan_hw_c_", "[]"));
+        if (!Array.isArray(hwList)) hwList = [];
+      } catch (err) { hwList = []; }
+      var task = parsed.task;
+      var tid = String(task.id || "");
+      hwList = hwList.filter(function(x) { return x && String(x.id || "") !== tid; });
+      hwList.unshift(task);
+      if (hwList.length > 150) hwList = hwList.slice(0, 150);
+      writeChunkedProp(props, "layan_hw_chunks", "layan_hw_c_", JSON.stringify(hwList));
+      return ContentService.createTextOutput(JSON.stringify({ ok: true, hwCount: hwList.length })).setMimeType(ContentService.MimeType.JSON);
+    }
+    if (parsed && parsed.action === "deleteTask" && parsed.taskId) {
+      var curHw = [];
+      try {
+        curHw = JSON.parse(readChunkedProp(props, "layan_hw_chunks", "layan_hw_c_", "[]"));
+        if (!Array.isArray(curHw)) curHw = [];
+      } catch (err) { curHw = []; }
+      var delId = String(parsed.taskId);
+      curHw = curHw.filter(function(x) { return x && String(x.id || "") !== delId; });
+      writeChunkedProp(props, "layan_hw_chunks", "layan_hw_c_", JSON.stringify(curHw));
+      return ContentService.createTextOutput(JSON.stringify({ ok: true, hwCount: curHw.length })).setMimeType(ContentService.MimeType.JSON);
+    }
     if (!parsed || !Array.isArray(parsed.codes)) {
       return ContentService.createTextOutput(JSON.stringify({ ok: false, error: "Invalid payload" })).setMimeType(ContentService.MimeType.JSON);
     }
-    var props = PropertiesService.getScriptProperties();
-    var oldCount = Number(props.getProperty("layan_chunks") || "0");
-    var chunkSize = 8000;
-    var chunks = [];
-    for (var i = 0; i < raw.length; i += chunkSize) {
-      chunks.push(raw.slice(i, i + chunkSize));
-    }
-    var batch = { layan_chunks: String(chunks.length) };
-    for (var j = 0; j < chunks.length; j++) {
-      batch["layan_c_" + j] = chunks[j];
-    }
-    props.setProperties(batch, false);
-    for (var k = chunks.length; k < oldCount; k++) {
-      props.deleteProperty("layan_c_" + k);
-    }
+    writeChunkedProp(props, "layan_chunks", "layan_c_", raw);
     return ContentService.createTextOutput(JSON.stringify({ ok: true, count: parsed.codes.length, updatedAt: parsed.updatedAt || Date.now() })).setMimeType(ContentService.MimeType.JSON);
   } catch (err) {
     return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) })).setMimeType(ContentService.MimeType.JSON);
@@ -3344,6 +3529,1186 @@ function doPost(e) {
         if (!silent) showToast("⚠️ حُفظ التعديل محلياً لكن تعذّر الرفع للسحابة الآن", true);
         return false;
       }
+    }
+
+    const ACTIVITY_LOCAL_KEY = "layan_activity_log_v1";
+    const ACTIVITY_SEEN_PREFIX = "layan_act_seen_v1_";
+    const ACTIVITY_THROTTLE_PREFIX = "layan_act_thr_v1_";
+    const ACTIVITY_THROTTLE_MS = 30 * 60 * 1000;
+    const HW_LOCAL_KEY = "layan_hw_tasks_v1";
+    const HW_SEEN_PREFIX = "layan_hw_seen_v1_";
+    const ACTIVITY_TYPE_META = {
+      assigned_hw: { label: "واجب مكلّف", icon: "📌", category: "assessment", bg: "#dbeafe", color: "#1d4ed8" },
+      homework: { label: "واجب درس", icon: "📝", category: "assessment", bg: "#dbeafe", color: "#1e40af" },
+      quiz: { label: "اختبار إلكتروني", icon: "🧪", category: "assessment", bg: "#e0e7ff", color: "#3730a3" },
+      central: { label: "اختبار مركزي", icon: "🏆", category: "assessment", bg: "#fef3c7", color: "#92400e" },
+      bank: { label: "بنك الأسئلة", icon: "💡", category: "games_bank", bg: "#ede9fe", color: "#5b21b6" },
+      game: { label: "لعبة تفاعلية", icon: "🎮", category: "games_bank", bg: "#fce7f3", color: "#9d174d" },
+      video: { label: "مشاهدة فيديو", icon: "🎬", category: "media_books", bg: "#dcfce7", color: "#166534" },
+      book: { label: "فتح الكتاب", icon: "📖", category: "media_books", bg: "#f1f5f9", color: "#334155" }
+    };
+
+    function loadLocalActivities() {
+      try {
+        const raw = localStorage.getItem(ACTIVITY_LOCAL_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveLocalActivities(list) {
+      try {
+        const trimmed = (Array.isArray(list) ? list : []).slice(0, 350);
+        localStorage.setItem(ACTIVITY_LOCAL_KEY, JSON.stringify(trimmed));
+      } catch {}
+    }
+
+    function mergeActivityLists(listA, listB) {
+      const map = new Map();
+      [...(Array.isArray(listA) ? listA : []), ...(Array.isArray(listB) ? listB : [])].forEach((item) => {
+        if (!item || !item.id) return;
+        if (!map.has(String(item.id))) map.set(String(item.id), item);
+      });
+      return Array.from(map.values())
+        .sort((a, b) => Number(b.ts || 0) - Number(a.ts || 0))
+        .slice(0, 350);
+    }
+
+    function getAllActivities() {
+      return mergeActivityLists(app.cloudActivities, loadLocalActivities());
+    }
+
+    function getActivityLastSeen(scopeKey) {
+      try {
+        return Number(localStorage.getItem(ACTIVITY_SEEN_PREFIX + scopeKey) || 0);
+      } catch {
+        return 0;
+      }
+    }
+
+    function markActivitySeen(scopeKey) {
+      try {
+        localStorage.setItem(ACTIVITY_SEEN_PREFIX + scopeKey, String(Date.now()));
+      } catch {}
+    }
+
+    function getCurrentStudentSubjectName() {
+      if (!app.studentCodeObj || !app.studentSubjectId) return "";
+      const list = getSubjectsFor(app.studentCodeObj.gradeId, app.studentTermId || "term1");
+      const found = list.find((s) => s.id === app.studentSubjectId || resolveSubjectIdForTerm(s.id, app.studentTermId) === resolveSubjectIdForTerm(app.studentSubjectId, app.studentTermId));
+      return found ? found.name : "";
+    }
+
+    function recordStudentActivity(spec = {}) {
+      if (!app.studentCodeObj || app.adminLoggedIn || app.teacherObj) return;
+      const codeObj = app.studentCodeObj;
+      if (spec.throttleKey) {
+        try {
+          const prev = Number(localStorage.getItem(ACTIVITY_THROTTLE_PREFIX + spec.throttleKey) || 0);
+          if (prev && (Date.now() - prev) < ACTIVITY_THROTTLE_MS) return;
+          localStorage.setItem(ACTIVITY_THROTTLE_PREFIX + spec.throttleKey, String(Date.now()));
+        } catch {}
+      }
+      const gradeObj = GRADES.find((g) => g.id === codeObj.gradeId);
+      const entry = {
+        id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+        ts: Date.now(),
+        studentId: Number(codeObj.id || 0),
+        studentCode: String(codeObj.code || ""),
+        studentName: String(codeObj.label || codeObj.code || "طالب"),
+        teacherId: String(codeObj.teacherId || ""),
+        gradeId: String(codeObj.gradeId || ""),
+        gradeName: gradeObj ? gradeObj.name : String(codeObj.gradeId || ""),
+        termId: String(app.studentTermId || "term1"),
+        subjectName: String(spec.subjectName || getCurrentStudentSubjectName() || ""),
+        type: String(spec.type || "quiz"),
+        taskId: spec.taskId ? String(spec.taskId) : "",
+        title: String(spec.title || "نشاط تعليمي").slice(0, 120),
+        score: spec.score !== undefined ? spec.score : null,
+        total: spec.total !== undefined ? spec.total : null,
+        pct: spec.pct !== undefined ? spec.pct : null
+      };
+      const nextLocal = mergeActivityLists([entry], loadLocalActivities());
+      saveLocalActivities(nextLocal);
+      if (Array.isArray(app.cloudActivities)) {
+        app.cloudActivities = mergeActivityLists([entry], app.cloudActivities);
+      }
+      if (app.activeView === "student" && app.studentCodeObj && entry.taskId) {
+        renderStudentAssignedHw();
+      }
+      const url = resolveCloudUrl(false);
+      if (url) {
+        try {
+          fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ action: "logActivity", entry }),
+            keepalive: true
+          }).catch(() => {});
+        } catch {}
+      }
+    }
+
+    async function fetchCloudActivity({ silent = true } = {}) {
+      const url = resolveCloudUrl(false);
+      if (!url) {
+        app.cloudActivityNeedsUpgrade = false;
+        return getAllActivities();
+      }
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5500);
+      try {
+        const sep = url.includes("?") ? "&" : "?";
+        const resp = await fetch(`${url}${sep}action=getActivity&t=${Date.now()}`, { cache: "no-store", signal: ctrl.signal });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const remote = await resp.json();
+        if (Array.isArray(remote)) {
+          app.cloudActivityNeedsUpgrade = false;
+          app.cloudActivities = mergeActivityLists(remote, loadLocalActivities());
+          saveLocalActivities(app.cloudActivities);
+          if (!silent) showToast(`تم تحديث سجل النشاط (${app.cloudActivities.length})`);
+        } else {
+          app.cloudActivityNeedsUpgrade = Boolean(remote && typeof remote === "object");
+          if (!silent) showToast("المتابعة المحلية محدثة — حدّثي كود Google Apps Script لوصول أنشطة الأجهزة الأخرى");
+        }
+      } catch {
+        if (!silent) showToast("تعذّر تحديث الإشعارات من السحابة حالياً", true);
+      } finally {
+        clearTimeout(timer);
+      }
+      if (app.activeView === "teacher-portal" && app.teacherObj) renderTeacherPortalView();
+      else if (app.activeView === "teacher" && app.adminLoggedIn) {
+        renderTeacherActivityTab();
+        if (app.teacherActiveTab === "homework" && $("admin-hw-mount")) {
+          renderHomeworkManager($("admin-hw-mount"), { role: "admin" });
+        }
+        renderTeacherCodesTab();
+      }
+      if (app.saModalStudent && !$("student-activity-modal").classList.contains("hidden")) {
+        renderStudentActivityModal();
+      }
+      return getAllActivities();
+    }
+
+    function filterActivitiesByCategory(list, cat) {
+      if (!cat || cat === "all") return list;
+      return list.filter((a) => {
+        const meta = ACTIVITY_TYPE_META[a.type] || ACTIVITY_TYPE_META.quiz;
+        return meta.category === cat;
+      });
+    }
+
+    function formatRelativeTimeAr(ts) {
+      const n = Number(ts || 0);
+      if (!n) return "";
+      const diffSec = Math.max(0, Math.floor((Date.now() - n) / 1000));
+      if (diffSec < 60) return "الآن";
+      const diffMin = Math.floor(diffSec / 60);
+      if (diffMin < 60) return `منذ ${diffMin} دقيقة`;
+      const diffHr = Math.floor(diffMin / 60);
+      if (diffHr < 24) return `منذ ${diffHr} ساعة`;
+      try {
+        return new Date(n).toLocaleDateString("ar-SA", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
+      } catch {
+        return "";
+      }
+    }
+
+    function renderActivityListInto(container, list, opts = {}) {
+      if (!container) return;
+      container.innerHTML = "";
+      if (!Array.isArray(list) || list.length === 0) {
+        container.appendChild(el("div", "empty-folder", opts.emptyText || "لا توجد أنشطة مسجلة مطابقة حالياً."));
+        return;
+      }
+      const lastSeen = Number(opts.lastSeen || 0);
+      const teacherMap = Object.fromEntries((app.data.teachers || []).map((t) => [String(t.id), t.name]));
+      const maxRows = opts.limit || 60;
+      list.slice(0, maxRows).forEach((act) => {
+        const meta = ACTIVITY_TYPE_META[act.type] || ACTIVITY_TYPE_META.quiz;
+        const isUnread = lastSeen > 0 && Number(act.ts || 0) > lastSeen;
+        const row = el("div", "code-row");
+        if (isUnread) {
+          row.style.borderColor = "#2563eb";
+          row.style.background = "#eff6ff";
+        }
+        const info = el("div", "code-meta");
+        const top = el("div", "topbar-actions");
+        const typeBadge = el("span", "pill pill-soft", `${meta.icon} ${meta.label}`);
+        typeBadge.style.background = meta.bg;
+        typeBadge.style.color = meta.color;
+        top.appendChild(typeBadge);
+        if (opts.showStudent !== false) {
+          top.appendChild(el("strong", "", act.studentName || act.studentCode || "طالب"));
+        }
+        if (act.gradeName && opts.showGrade !== false) {
+          top.appendChild(el("span", "pill pill-soft", act.gradeName));
+        }
+        if (opts.showTeacher && act.teacherId && teacherMap[String(act.teacherId)]) {
+          top.appendChild(el("span", "pill pill-soft", `👩‍🏫 ${teacherMap[String(act.teacherId)]}`));
+        }
+        if (act.pct !== null && act.pct !== undefined && !Number.isNaN(Number(act.pct))) {
+          const pctNum = Number(act.pct);
+          const scoreTxt = act.type === "game"
+            ? `${act.score} نقطة`
+            : `${act.score}/${act.total} (${pctNum}%)`;
+          const scorePill = el("span", "pill pill-soft", scoreTxt);
+          scorePill.style.background = pctNum >= 80 ? "#dcfce7" : (pctNum >= 50 ? "#fef3c7" : "#fee2e2");
+          scorePill.style.color = pctNum >= 80 ? "#166534" : (pctNum >= 50 ? "#92400e" : "#991b1b");
+          top.appendChild(scorePill);
+        }
+        if (isUnread) {
+          const newPill = el("span", "pill pill-accent", "جديد");
+          top.appendChild(newPill);
+        }
+        const subParts = [];
+        if (act.subjectName) subParts.push(act.subjectName);
+        if (act.title) subParts.push(act.title);
+        const timeStr = formatRelativeTimeAr(act.ts);
+        if (timeStr) subParts.push(`🕒 ${timeStr}`);
+        info.append(top, el("span", "muted small", subParts.join(" • ")));
+        row.appendChild(info);
+        container.appendChild(row);
+      });
+    }
+
+    function getActivitiesForTeacher(teacherId) {
+      const tid = String(teacherId || "");
+      const myCodes = new Set(
+        app.data.codes.filter((c) => String(c.teacherId || "") === tid).map((c) => String(c.code || "").toUpperCase())
+      );
+      return getAllActivities().filter((a) => {
+        if (String(a.teacherId || "") === tid) return true;
+        return a.studentCode && myCodes.has(String(a.studentCode).toUpperCase());
+      });
+    }
+
+    function getActivitiesForStudent(codeObj) {
+      if (!codeObj) return [];
+      const codeUp = String(codeObj.code || "").toUpperCase();
+      const sid = Number(codeObj.id || 0);
+      return getAllActivities().filter((a) => {
+        if (sid && Number(a.studentId || 0) === sid) return true;
+        return codeUp && String(a.studentCode || "").toUpperCase() === codeUp;
+      });
+    }
+
+    function renderStudentActivityModal() {
+      const st = app.saModalStudent;
+      if (!st) return;
+      const gradeMap = Object.fromEntries(GRADES.map((g) => [g.id, g.name]));
+      const teacherMap = Object.fromEntries((app.data.teachers || []).map((t) => [String(t.id), t.name]));
+      const tName = st.teacherId && teacherMap[String(st.teacherId)] ? teacherMap[String(st.teacherId)] : "غير مسنَد";
+      $("sa-modal-grade-pill").textContent = `${gradeMap[st.gradeId] || st.gradeId} • 👩‍🏫 ${tName}`;
+      $("sa-modal-title").textContent = app.saModalShowCode
+        ? `📊 سجل نشاط: ${st.label || st.code} (${st.code})`
+        : `📊 سجل نشاط: ${st.label || "طالب"}`;
+
+      const allMine = getActivitiesForStudent(st);
+      const assessments = allMine.filter((a) => (ACTIVITY_TYPE_META[a.type] || {}).category === "assessment");
+      const gamesBank = allMine.filter((a) => (ACTIVITY_TYPE_META[a.type] || {}).category === "games_bank");
+      const mediaBooks = allMine.filter((a) => (ACTIVITY_TYPE_META[a.type] || {}).category === "media_books");
+      const scored = allMine.filter((a) => a.type !== "game" && a.pct !== null && a.pct !== undefined);
+      const avgPct = scored.length > 0
+        ? Math.round(scored.reduce((s, a) => s + Number(a.pct || 0), 0) / scored.length)
+        : null;
+
+      const sumWrap = $("sa-modal-summary");
+      sumWrap.innerHTML = "";
+      [
+        { lbl: "إجمالي الأنشطة", val: String(allMine.length) },
+        { lbl: "الواجبات والاختبارات", val: String(assessments.length) },
+        { lbl: "الألعاب وبنوك الأسئلة", val: String(gamesBank.length) },
+        { lbl: "الكتب والفيديوهات", val: String(mediaBooks.length) },
+        { lbl: "متوسط الدرجات", val: avgPct !== null ? `${avgPct}%` : "—" }
+      ].forEach((box) => {
+        const card = el("div", "card");
+        card.style.padding = "10px 12px";
+        card.style.textAlign = "center";
+        card.append(
+          el("div", "muted small", box.lbl),
+          el("strong", "", box.val)
+        );
+        sumWrap.appendChild(card);
+      });
+
+      document.querySelectorAll("[data-sa-type]").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.saType === app.saModalType);
+      });
+      const filtered = filterActivitiesByCategory(allMine, app.saModalType);
+      renderActivityListInto($("sa-modal-list"), filtered, {
+        showStudent: false,
+        showGrade: false,
+        emptyText: "لا يوجد نشاط مسجّل لهذا الطالب ضمن هذا التصنيف بعد."
+      });
+    }
+
+    function openStudentActivityModal(codeObj, showCode = false) {
+      if (!codeObj) return;
+      app.saModalStudent = codeObj;
+      app.saModalShowCode = Boolean(showCode);
+      app.saModalType = "all";
+      renderStudentActivityModal();
+      $("student-activity-modal").classList.remove("hidden");
+      fetchCloudActivity({ silent: true });
+    }
+
+    const HW_DELETED_KEY = "layan_hw_deleted_v1";
+
+    function loadDeletedHwIds() {
+      try {
+        const raw = localStorage.getItem(HW_DELETED_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr.map(String) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function addDeletedHwId(id) {
+      try {
+        const prev = loadDeletedHwIds();
+        const next = [String(id), ...prev.filter((x) => x !== String(id))].slice(0, 120);
+        localStorage.setItem(HW_DELETED_KEY, JSON.stringify(next));
+      } catch {}
+    }
+
+    function loadLocalHwTasks() {
+      try {
+        const raw = localStorage.getItem(HW_LOCAL_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveLocalHwTasks(list) {
+      try {
+        const trimmed = (Array.isArray(list) ? list : []).slice(0, 150);
+        localStorage.setItem(HW_LOCAL_KEY, JSON.stringify(trimmed));
+      } catch {}
+    }
+
+    function mergeHwTaskLists(listA, listB) {
+      const deleted = new Set(loadDeletedHwIds());
+      const map = new Map();
+      [...(Array.isArray(listA) ? listA : []), ...(Array.isArray(listB) ? listB : [])].forEach((t) => {
+        if (!t || !t.id) return;
+        const tid = String(t.id);
+        if (deleted.has(tid)) return;
+        if (!map.has(tid)) map.set(tid, t);
+      });
+      return Array.from(map.values())
+        .sort((a, b) => Number(b.ts || 0) - Number(a.ts || 0))
+        .slice(0, 150);
+    }
+
+    function getAllHwTasks() {
+      return mergeHwTaskLists(app.cloudHwTasks, loadLocalHwTasks());
+    }
+
+    function getHwLastSeen(studentCode) {
+      try {
+        return Number(localStorage.getItem(HW_SEEN_PREFIX + String(studentCode || "").toUpperCase()) || 0);
+      } catch {
+        return 0;
+      }
+    }
+
+    function markHwSeen(codeObj) {
+      if (!codeObj) return;
+      try {
+        localStorage.setItem(HW_SEEN_PREFIX + String(codeObj.code || "").toUpperCase(), String(Date.now()));
+      } catch {}
+    }
+
+    function isTaskForStudent(task, codeObj) {
+      if (!task || !codeObj) return false;
+      const tTeacherId = String(task.teacherId || "");
+      const sTeacherId = String(codeObj.teacherId || "");
+      if (tTeacherId && tTeacherId !== "admin") {
+        if (task.targetType === "student") {
+          return String(task.targetValue || "").toUpperCase() === String(codeObj.code || "").toUpperCase();
+        }
+        if (sTeacherId !== tTeacherId) return false;
+      }
+      if (task.targetType === "all") return true;
+      if (task.targetType === "grade") return String(codeObj.gradeId || "") === String(task.targetValue || "");
+      if (task.targetType === "student") {
+        return String(codeObj.code || "").toUpperCase() === String(task.targetValue || "").toUpperCase();
+      }
+      return false;
+    }
+
+    function getHwTasksForStudent(codeObj) {
+      return getAllHwTasks().filter((t) => isTaskForStudent(t, codeObj));
+    }
+
+    function getTaskCompletionForStudent(task, codeObj) {
+      if (!task || !codeObj) return null;
+      const acts = getActivitiesForStudent(codeObj);
+      const tid = String(task.id || "");
+      const hit = acts.find((a) => String(a.taskId || "") === tid);
+      return hit || null;
+    }
+
+    function getUnreadHwCountForStudent(codeObj) {
+      if (!codeObj) return 0;
+      const seenTs = getHwLastSeen(codeObj.code);
+      return getHwTasksForStudent(codeObj).filter((t) => {
+        if (getTaskCompletionForStudent(t, codeObj)) return false;
+        return Number(t.ts || 0) > seenTs;
+      }).length;
+    }
+
+    function pushHwTask(task) {
+      const next = mergeHwTaskLists([task], loadLocalHwTasks());
+      saveLocalHwTasks(next);
+      app.cloudHwTasks = Array.isArray(app.cloudHwTasks) ? mergeHwTaskLists([task], app.cloudHwTasks) : next;
+      const url = resolveCloudUrl(false);
+      if (url) {
+        try {
+          fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ action: "addTask", task }),
+            keepalive: true
+          }).catch(() => {});
+        } catch {}
+      }
+    }
+
+    function removeHwTask(taskId) {
+      const tid = String(taskId || "");
+      addDeletedHwId(tid);
+      const filteredLocal = loadLocalHwTasks().filter((t) => String(t.id) !== tid);
+      saveLocalHwTasks(filteredLocal);
+      if (Array.isArray(app.cloudHwTasks)) {
+        app.cloudHwTasks = app.cloudHwTasks.filter((t) => String(t.id) !== tid);
+      }
+      const url = resolveCloudUrl(false);
+      if (url) {
+        try {
+          fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ action: "deleteTask", taskId: tid }),
+            keepalive: true
+          }).catch(() => {});
+        } catch {}
+      }
+    }
+
+    async function fetchCloudHwTasks({ silent = true, notifyStudent = false } = {}) {
+      const url = resolveCloudUrl(false);
+      if (!url) {
+        app.cloudHwNeedsUpgrade = false;
+        const localTasks = getAllHwTasks();
+        if (notifyStudent && app.studentCodeObj) {
+          const cnt = getUnreadHwCountForStudent(app.studentCodeObj);
+          if (cnt > 0) showToast(`🔔 لديك (${cnt}) واجب جديد مكلّف به!`);
+        }
+        return localTasks;
+      }
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5500);
+      try {
+        const sep = url.includes("?") ? "&" : "?";
+        const resp = await fetch(`${url}${sep}action=getTasks&t=${Date.now()}`, { cache: "no-store", signal: ctrl.signal });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const remote = await resp.json();
+        if (Array.isArray(remote)) {
+          app.cloudHwNeedsUpgrade = false;
+          app.cloudHwTasks = mergeHwTaskLists(remote, loadLocalHwTasks());
+          saveLocalHwTasks(app.cloudHwTasks);
+          if (!silent) showToast(`تم تحديث الواجبات المرسلة (${app.cloudHwTasks.length})`);
+        } else {
+          app.cloudHwNeedsUpgrade = Boolean(remote && typeof remote === "object");
+          if (!silent) showToast("الواجبات المحلية محدثة — حدّثي كود Google Apps Script لوصول واجبات الأجهزة الأخرى");
+        }
+      } catch {
+        if (!silent) showToast("تعذّر تحديث الواجبات من السحابة حالياً", true);
+      } finally {
+        clearTimeout(timer);
+      }
+      if (app.activeView === "student" && app.studentCodeObj) {
+        renderStudentAssignedHw();
+        if (notifyStudent) {
+          const cnt = getUnreadHwCountForStudent(app.studentCodeObj);
+          if (cnt > 0) showToast(`🔔 لديك (${cnt}) واجب جديد مكلّف به!`);
+        }
+      } else if (app.activeView === "teacher-portal" && app.teacherObj && $("tp-hw-mount")) {
+        renderHomeworkManager($("tp-hw-mount"), { role: "teacher", teacher: app.teacherObj });
+      } else if (app.activeView === "teacher" && app.adminLoggedIn && app.teacherActiveTab === "homework" && $("admin-hw-mount")) {
+        renderHomeworkManager($("admin-hw-mount"), { role: "admin" });
+      }
+      return getAllHwTasks();
+    }
+
+    async function launchAssignedHomework(task) {
+      if (!task) return;
+      const subjId = task.subjectId;
+      const termId = task.termId || "term1";
+      const folderKey = task.folderKey || "units";
+      if (!subjId) {
+        showToast("تعذّر تحديد مادة هذا الواجب", true);
+        return;
+      }
+      const resolvedId = resolveSubjectIdForTerm(subjId, termId);
+      if (QUESTION_BANK_SUBJECTS.has(resolvedId)) {
+        showToast("⏳ جاري تجهيز أسئلة الواجب...");
+        await ensureSubjectBankLoaded(resolvedId);
+      }
+      const items = getEffectiveFolderItems(subjId, folderKey, termId);
+      let targetItem = items.find((it) => String(it.id || "") === String(task.itemId || ""))
+        || items.find((it) => String(it.title || "") === String(task.itemTitle || ""));
+      if (!targetItem) {
+        showToast("لم يتم العثور على هذا الدرس في المنهج الحالي", true);
+        return;
+      }
+      openQuizRunner({
+        ...targetItem,
+        title: task.title || targetItem.title,
+        assignedTaskId: String(task.id),
+        assignedSubjectName: task.subjectName || ""
+      });
+    }
+
+    function renderStudentAssignedHw() {
+      const card = $("student-assigned-hw-card");
+      const list = $("student-hw-list");
+      const strip = $("student-hw-notif-strip");
+      const stripText = $("student-hw-notif-text");
+      const countPill = $("student-hw-pending-badge");
+      const markBtn = $("student-hw-mark-seen-btn");
+      const codeObj = app.studentCodeObj;
+      if (!card || !list) return;
+      if (!codeObj) {
+        card.classList.add("hidden");
+        return;
+      }
+      const tasks = getHwTasksForStudent(codeObj);
+      if (tasks.length === 0) {
+        card.classList.add("hidden");
+        return;
+      }
+      card.classList.remove("hidden");
+
+      const seenTs = getHwLastSeen(codeObj.code);
+      const pendingTasks = [];
+      const doneTasks = [];
+      let unreadCount = 0;
+
+      tasks.forEach((t) => {
+        const comp = getTaskCompletionForStudent(t, codeObj);
+        if (comp) {
+          doneTasks.push({ task: t, comp });
+        } else {
+          pendingTasks.push({ task: t, comp: null });
+          if (Number(t.ts || 0) > seenTs) unreadCount += 1;
+        }
+      });
+
+      if (countPill) {
+        countPill.textContent = pendingTasks.length > 0
+          ? `${pendingTasks.length} قيد الانتظار`
+          : `✅ أنجزت جميع الواجبات (${tasks.length})`;
+      }
+      if (markBtn) markBtn.classList.toggle("hidden", unreadCount === 0);
+      if (strip) {
+        if (unreadCount > 0) {
+          if (stripText) {
+            stripText.textContent = `🔔 تنبيه: لديك (${unreadCount}) واجب جديد مكلّف به من المعلم/ة — ابدأ الحل الآن أو اضغط «✓ تم الاطلاع» بعد المراجعة.`;
+          }
+          strip.classList.remove("hidden");
+        } else {
+          strip.classList.add("hidden");
+        }
+      }
+
+      list.innerHTML = "";
+      const ordered = [...pendingTasks, ...doneTasks];
+      ordered.forEach(({ task, comp }) => {
+        const isUnread = !comp && Number(task.ts || 0) > seenTs;
+        const row = el("div", "hw-task-item");
+        if (comp) row.classList.add("is-done");
+        else if (isUnread) row.classList.add("is-unread");
+
+        const topRow = el("div", "hw-task-top");
+        const titleWrap = el("div", "topbar-actions");
+        titleWrap.append(
+          el("span", "pill pill-soft", task.kind === "interactive" ? "📌 واجب تفاعلي" : "📄 واجب نصي"),
+          el("strong", "", task.title || "واجب مكلّف")
+        );
+        if (isUnread) {
+          const newBadge = el("span", "pill", "🔔 جديد");
+          newBadge.style.background = "#fed7aa";
+          newBadge.style.color = "#9a3412";
+          titleWrap.appendChild(newBadge);
+        }
+
+        const statusBadge = el("span", "pill");
+        if (comp) {
+          const scorePart = task.kind === "interactive" && comp.total
+            ? ` • ${comp.score}/${comp.total} (${comp.pct}%)`
+            : "";
+          statusBadge.textContent = `✅ تم الإنجاز${scorePart}`;
+          statusBadge.style.background = "#dcfce7";
+          statusBadge.style.color = "#166534";
+        } else {
+          statusBadge.textContent = "⏳ بانتظار الحل";
+          statusBadge.style.background = "#fef3c7";
+          statusBadge.style.color = "#92400e";
+        }
+        topRow.append(titleWrap, statusBadge);
+        row.appendChild(topRow);
+
+        const metaParts = [`👨‍🏫 من: ${task.creatorName || "المعلم/ة"}`];
+        if (task.subjectName) metaParts.push(`📚 ${task.subjectName}`);
+        if (task.dueDate) metaParts.push(`📅 التسليم: ${task.dueDate}`);
+        metaParts.push(`🕒 ${formatRelativeTimeAr(task.ts)}`);
+        row.appendChild(el("div", "muted small", metaParts.join(" • ")));
+
+        if (task.note) {
+          const noteEl = el("div", "small", task.note);
+          noteEl.style.color = "#1e293b";
+          noteEl.style.background = "#f8fafc";
+          noteEl.style.padding = "8px 10px";
+          noteEl.style.borderRadius = "8px";
+          row.appendChild(noteEl);
+        }
+
+        const actions = el("div", "hw-task-actions");
+        if (task.link && isValidHttpUrl(task.link)) {
+          const linkBtn = el("a", "btn btn-outline btn-sm", "🔗 فتح رابط الواجب");
+          linkBtn.href = task.link;
+          linkBtn.target = "_blank";
+          linkBtn.rel = "noopener noreferrer";
+          actions.appendChild(linkBtn);
+        }
+
+        if (task.kind === "interactive") {
+          const solveBtn = el("button", `btn btn-sm ${comp ? "btn-outline" : "btn-primary"}`, comp ? "🔄 إعادة حل الواجب" : "✏️ ابدأ حل الواجب الآن");
+          solveBtn.type = "button";
+          solveBtn.addEventListener("click", () => launchAssignedHomework(task));
+          actions.appendChild(solveBtn);
+        } else if (!comp) {
+          const confirmBtn = el("button", "btn btn-meet btn-sm", "✅ تم إنجاز الواجب");
+          confirmBtn.type = "button";
+          confirmBtn.addEventListener("click", () => {
+            recordStudentActivity({
+              type: "assigned_hw",
+              taskId: String(task.id),
+              title: task.title || "واجب نصي",
+              subjectName: task.subjectName || "واجب مكلّف",
+              score: 1,
+              total: 1,
+              pct: 100
+            });
+            showToast("أحسنت! تم تسجيل إنجاز الواجب وإشعار المعلمة ✅");
+            renderStudentAssignedHw();
+          });
+          actions.appendChild(confirmBtn);
+        } else {
+          actions.appendChild(el("span", "small muted", "تم إشعار المعلمة بإنجاز الواجب 🎉"));
+        }
+        row.appendChild(actions);
+        list.appendChild(row);
+      });
+    }
+
+    function renderHomeworkManager(mountEl, opts = {}) {
+      if (!mountEl) return;
+      const role = opts.role === "admin" ? "admin" : "teacher";
+      const teacher = opts.teacher || null;
+      const scopeKey = role === "admin" ? "admin" : `teacher_${teacher ? teacher.id : "t"}`;
+      const creatorId = role === "admin" ? "admin" : String(teacher ? teacher.id : "");
+      const creatorName = role === "admin" ? (app.data.adminName || "إدارة منصة ليان") : String(teacher ? teacher.name : "المعلمة");
+
+      const scopedStudents = role === "admin"
+        ? app.data.codes
+        : app.data.codes.filter((c) => String(c.teacherId || "") === creatorId);
+
+      if (!app.hwComposerState[scopeKey]) {
+        app.hwComposerState[scopeKey] = {
+          targetType: scopedStudents.length > 0 ? "student" : "all",
+          targetValue: scopedStudents[0] ? scopedStudents[0].code : "",
+          kind: "interactive",
+          stageId: scopedStudents[0] ? (GRADES.find((g) => g.id === scopedStudents[0].gradeId)?.stageId || "primary") : "primary",
+          gradeId: scopedStudents[0] ? scopedStudents[0].gradeId : "p1",
+          termId: "term1",
+          subjectId: "",
+          folderKey: "units",
+          itemId: "",
+          title: "",
+          note: "",
+          link: "",
+          dueDate: ""
+        };
+      }
+      const st = app.hwComposerState[scopeKey];
+
+      if (st.targetType === "student") {
+        if (!scopedStudents.some((c) => String(c.code) === String(st.targetValue))) {
+          st.targetValue = scopedStudents[0] ? scopedStudents[0].code : "";
+        }
+      } else if (st.targetType === "grade") {
+        if (!GRADES.some((g) => g.id === st.targetValue)) {
+          st.targetValue = GRADES[0].id;
+        }
+      }
+
+      const stageGrades = GRADES.filter((g) => g.stageId === st.stageId);
+      if (stageGrades.length === 0) st.stageId = STAGES[0].id;
+      const validStageGrades = GRADES.filter((g) => g.stageId === st.stageId);
+      if (!validStageGrades.some((g) => g.id === st.gradeId)) {
+        st.gradeId = validStageGrades[0].id;
+      }
+
+      const subjects = getSubjectsFor(st.gradeId, st.termId);
+      if (!subjects.some((s) => s.id === st.subjectId)) {
+        st.subjectId = subjects[0] ? subjects[0].id : "";
+      }
+
+      const resolvedSubjId = st.subjectId ? resolveSubjectIdForTerm(st.subjectId, st.termId) : "";
+      let bankLoading = false;
+      if (st.kind === "interactive" && resolvedSubjId && QUESTION_BANK_SUBJECTS.has(resolvedSubjId)) {
+        const entry = _qbankCache.get(resolvedSubjId);
+        if (!entry || entry.status === "idle") {
+          bankLoading = true;
+          ensureSubjectBankLoaded(resolvedSubjId).then(() => {
+            if (document.body.contains(mountEl)) renderHomeworkManager(mountEl, opts);
+          });
+        } else if (entry.status === "loading") {
+          bankLoading = true;
+        }
+      }
+
+      const rawItems = st.subjectId ? getEffectiveFolderItems(st.subjectId, st.folderKey, st.termId) : [];
+      const interactiveItems = rawItems.filter(
+        (it) => it && (it.bankSpec || (Array.isArray(it.questions) && it.questions.length > 0))
+      );
+      if (interactiveItems.length > 0 && !interactiveItems.some((it) => String(it.id || it.title) === String(st.itemId))) {
+        st.itemId = String(interactiveItems[0].id || interactiveItems[0].title);
+      } else if (interactiveItems.length === 0) {
+        st.itemId = "";
+      }
+
+      mountEl.innerHTML = "";
+
+      // Header row
+      const headRow = el("div", "topbar-actions");
+      headRow.style.justifyContent = "space-between";
+      headRow.style.marginBottom = "10px";
+      const titleBlock = el("div");
+      titleBlock.append(
+        el("h3", "", "📌 إرسال واجبات للطلاب (تصلهم كإشعار داخل المنصة)"),
+        el("p", "muted small", "اختر طالباً محدداً أو صفاً كاملاً أو جميع طلابك، وأرسل واجباً تفاعلياً من المنهج أو واجباً نصياً مع متابعة فورية للإنجاز.")
+      );
+      const refreshBtn = el("button", "btn btn-outline btn-sm", "🔄 تحديث الواجبات والإنجاز");
+      refreshBtn.type = "button";
+      refreshBtn.addEventListener("click", async () => {
+        await Promise.all([fetchCloudHwTasks({ silent: false }), fetchCloudActivity({ silent: true })]);
+        renderHomeworkManager(mountEl, opts);
+      });
+      headRow.append(titleBlock, refreshBtn);
+      mountEl.appendChild(headRow);
+
+      if (app.cloudHwNeedsUpgrade && resolveCloudUrl(false)) {
+        const upNote = el("div", "banner");
+        upNote.style.marginBottom = "10px";
+        upNote.style.background = "#fff7ed";
+        upNote.style.borderColor = "#fdba74";
+        upNote.style.color = "#9a3412";
+        upNote.textContent = "ملاحظة: لوصول الواجبات بين أجهزة المعلم والطالب عبر السحابة، تأكد من تحديث كود Google Apps Script في تبويب المزامنة السحابية.";
+        mountEl.appendChild(upNote);
+      }
+
+      // Composer card
+      const composer = el("div", "hw-composer-box");
+
+      // Step 1: Target
+      const targetGrid = el("div", "hw-grid");
+      const targetTypeWrap = el("div");
+      const targetTypeLbl = el("label", "field-label", "1) إرسال إلى");
+      const targetTypeSel = el("select");
+      targetTypeSel.className = "input-select";
+      targetTypeSel.style.width = "100%";
+      [
+        { v: "student", l: "طالب محدد" },
+        { v: "grade", l: "صف دراسي كامل" },
+        { v: "all", l: role === "admin" ? "جميع الطلاب في المنصة" : "جميع طلابي المسندين لي" }
+      ].forEach((o) => {
+        const opt = el("option", "", o.l);
+        opt.value = o.v;
+        targetTypeSel.appendChild(opt);
+      });
+      targetTypeSel.value = st.targetType;
+      targetTypeSel.addEventListener("change", () => {
+        st.targetType = targetTypeSel.value;
+        if (st.targetType === "student") {
+          st.targetValue = scopedStudents[0] ? scopedStudents[0].code : "";
+          if (scopedStudents[0]) {
+            const gObj = GRADES.find((g) => g.id === scopedStudents[0].gradeId);
+            if (gObj) {
+              st.stageId = gObj.stageId;
+              st.gradeId = gObj.id;
+              st.subjectId = "";
+            }
+          }
+        } else if (st.targetType === "grade") {
+          st.targetValue = st.gradeId || GRADES[0].id;
+        } else {
+          st.targetValue = "";
+        }
+        renderHomeworkManager(mountEl, opts);
+      });
+      targetTypeWrap.append(targetTypeLbl, targetTypeSel);
+      targetGrid.appendChild(targetTypeWrap);
+
+      if (st.targetType !== "all") {
+        const targetValWrap = el("div");
+        const targetValLbl = el("label", "field-label", st.targetType === "student" ? "اختر الطالب" : "اختر الصف الدراسي");
+        const targetValSel = el("select");
+        targetValSel.className = "input-select";
+        targetValSel.style.width = "100%";
+        if (st.targetType === "student") {
+          if (scopedStudents.length === 0) {
+            const opt = el("option", "", "لا يوجد طلاب مسندون حالياً");
+            opt.value = "";
+            targetValSel.appendChild(opt);
+          } else {
+            const gradeMap = Object.fromEntries(GRADES.map((g) => [g.id, g.name]));
+            scopedStudents.forEach((c) => {
+              const opt = el("option", "", `${c.label || "طالب"} — ${gradeMap[c.gradeId] || c.gradeId}`);
+              opt.value = c.code;
+              targetValSel.appendChild(opt);
+            });
+          }
+        } else {
+          GRADES.forEach((g) => {
+            const opt = el("option", "", g.name);
+            opt.value = g.id;
+            targetValSel.appendChild(opt);
+          });
+        }
+        targetValSel.value = st.targetValue;
+        targetValSel.addEventListener("change", () => {
+          st.targetValue = targetValSel.value;
+          const gId = st.targetType === "student"
+            ? (scopedStudents.find((c) => c.code === st.targetValue)?.gradeId || st.gradeId)
+            : st.targetValue;
+          const gObj = GRADES.find((g) => g.id === gId);
+          if (gObj) {
+            st.stageId = gObj.stageId;
+            st.gradeId = gObj.id;
+            st.subjectId = "";
+          }
+          renderHomeworkManager(mountEl, opts);
+        });
+        targetValWrap.append(targetValLbl, targetValSel);
+        targetGrid.appendChild(targetValWrap);
+      }
+      composer.appendChild(targetGrid);
+
+      // Step 2: Kind Toggle
+      const kindRow = el("div", "hw-kind-tabs");
+      [
+        { k: "interactive", l: "📝 واجب تفاعلي من المنهج (أسئلة وتصحيح تلقائي)" },
+        { k: "text", l: "📄 واجب نصي / صفحات كتاب / حفظ / رابط" }
+      ].forEach((kb) => {
+        const b = el("button", `act-filter-pill ${st.kind === kb.k ? "active" : ""}`, kb.l);
+        b.type = "button";
+        b.addEventListener("click", () => {
+          st.kind = kb.k;
+          renderHomeworkManager(mountEl, opts);
+        });
+        kindRow.appendChild(b);
+      });
+      composer.appendChild(kindRow);
+
+      // Step 3: Interactive pickers OR Text inputs
+      if (st.kind === "interactive") {
+        const pickGrid = el("div", "hw-grid");
+
+        const mkSelect = (lblText, optionsList, curVal, onChange) => {
+          const w = el("div");
+          w.appendChild(el("label", "field-label", lblText));
+          const sel = el("select");
+          sel.className = "input-select";
+          sel.style.width = "100%";
+          optionsList.forEach((o) => {
+            const opt = el("option", "", o.label);
+            opt.value = o.value;
+            sel.appendChild(opt);
+          });
+          sel.value = curVal;
+          sel.addEventListener("change", () => onChange(sel.value));
+          w.appendChild(sel);
+          return w;
+        };
+
+        pickGrid.appendChild(mkSelect("المرحلة", STAGES.map((s) => ({ value: s.id, label: s.name })), st.stageId, (val) => {
+          st.stageId = val;
+          st.gradeId = "";
+          st.subjectId = "";
+          renderHomeworkManager(mountEl, opts);
+        }));
+        pickGrid.appendChild(mkSelect("الصف الدراسي", validStageGrades.map((g) => ({ value: g.id, label: g.name })), st.gradeId, (val) => {
+          st.gradeId = val;
+          st.subjectId = "";
+          renderHomeworkManager(mountEl, opts);
+        }));
+        pickGrid.appendChild(mkSelect("الفصل الدراسي", TERMS.map((t) => ({ value: t.id, label: getTermDisplayName(st.gradeId, t.id) })), st.termId, (val) => {
+          st.termId = val;
+          st.subjectId = "";
+          renderHomeworkManager(mountEl, opts);
+        }));
+        pickGrid.appendChild(mkSelect("المادة", subjects.map((s) => ({ value: s.id, label: s.name })), st.subjectId, (val) => {
+          st.subjectId = val;
+          st.itemId = "";
+          renderHomeworkManager(mountEl, opts);
+        }));
+        pickGrid.appendChild(mkSelect("القسم", [
+          { value: "units", label: "الدروس والواجبات" },
+          { value: "quizzes", label: "الاختبارات الإلكترونية" },
+          { value: "reviews", label: "بنك الأسئلة والمراجعات" },
+          { value: "central", label: "الاختبارات المركزية" }
+        ], st.folderKey, (val) => {
+          st.folderKey = val;
+          st.itemId = "";
+          renderHomeworkManager(mountEl, opts);
+        }));
+
+        const itemOpts = bankLoading
+          ? [{ value: "", label: "⏳ جاري تحميل دروس وبنك المادة..." }]
+          : (interactiveItems.length > 0
+            ? interactiveItems.map((it) => ({
+                value: String(it.id || it.title),
+                label: it.unit ? `${it.title} — ${it.unit}` : it.title
+              }))
+            : [{ value: "", label: "لا توجد دروس تفاعلية في هذا القسم — جرّب قسماً آخر" }]);
+        pickGrid.appendChild(mkSelect("الدرس / الاختبار المطلوب", itemOpts, st.itemId, (val) => {
+          st.itemId = val;
+        }));
+
+        composer.appendChild(pickGrid);
+      }
+
+      const detailGrid = el("div", "hw-grid");
+      const titleWrap = el("div");
+      titleWrap.appendChild(el("label", "field-label", st.kind === "interactive" ? "عنوان مخصص للواجب (اختياري)" : "عنوان الواجب (مطلوب)"));
+      const titleInput = el("input");
+      titleInput.type = "text";
+      titleInput.placeholder = st.kind === "interactive" ? "اتركه فارغاً لاستخدام اسم الدرس تلقائياً" : "مثال: حل تمارين كتاب النشاط ص ١٨ — أو تسميع السورة";
+      titleInput.value = st.title || "";
+      titleInput.addEventListener("input", () => { st.title = titleInput.value; });
+      titleWrap.appendChild(titleInput);
+
+      const dueWrap = el("div");
+      dueWrap.appendChild(el("label", "field-label", "تاريخ التسليم المقترح (اختياري)"));
+      const dueInput = el("input");
+      dueInput.type = "date";
+      dueInput.value = st.dueDate || "";
+      dueInput.addEventListener("input", () => { st.dueDate = dueInput.value; });
+      dueWrap.appendChild(dueInput);
+
+      detailGrid.append(titleWrap, dueWrap);
+      if (st.kind === "text") {
+        const linkWrap = el("div");
+        linkWrap.appendChild(el("label", "field-label", "رابط إضافي (اختياري — ورقة عمل أو فيديو)"));
+        const linkInput = el("input");
+        linkInput.type = "url";
+        linkInput.dir = "ltr";
+        linkInput.placeholder = "https://...";
+        linkInput.value = st.link || "";
+        linkInput.addEventListener("input", () => { st.link = linkInput.value; });
+        linkWrap.appendChild(linkInput);
+        detailGrid.appendChild(linkWrap);
+      }
+      composer.appendChild(detailGrid);
+
+      const noteWrap = el("div");
+      noteWrap.appendChild(el("label", "field-label", "تعليمات / ملاحظات للطالب (اختياري)"));
+      const noteArea = el("textarea");
+      noteArea.rows = 2;
+      noteArea.placeholder = "اكتب رقم الصفحات أو التوجيهات المطلوبة من الطالب...";
+      noteArea.value = st.note || "";
+      noteArea.addEventListener("input", () => { st.note = noteArea.value; });
+      noteWrap.appendChild(noteArea);
+      composer.appendChild(noteWrap);
+
+      const submitRow = el("div", "topbar-actions");
+      const sendBtn = el("button", "btn btn-primary", "📤 إرسال الواجب للطلاب الآن");
+      sendBtn.type = "button";
+      sendBtn.addEventListener("click", () => {
+        if (st.targetType === "student" && !st.targetValue) {
+          showToast("يرجى اختيار الطالب أولاً", true);
+          return;
+        }
+        const gradeMap = Object.fromEntries(GRADES.map((g) => [g.id, g.name]));
+        let targetLabel = role === "admin" ? "جميع الطلاب في المنصة" : "جميع طلابي";
+        if (st.targetType === "student") {
+          const foundS = scopedStudents.find((c) => String(c.code) === String(st.targetValue));
+          targetLabel = foundS ? `${foundS.label || "طالب"} (${gradeMap[foundS.gradeId] || foundS.gradeId})` : st.targetValue;
+        } else if (st.targetType === "grade") {
+          targetLabel = gradeMap[st.targetValue] || st.targetValue;
+        }
+
+        const chosenSubj = subjects.find((s) => s.id === st.subjectId);
+        let newTask = null;
+        if (st.kind === "interactive") {
+          const chosenItem = interactiveItems.find((it) => String(it.id || it.title) === String(st.itemId));
+          if (!chosenItem) {
+            showToast("يرجى اختيار درس أو اختبار تفاعلي صالح", true);
+            return;
+          }
+          const finalTitle = (st.title || "").trim() || `${chosenItem.title}${chosenSubj ? " — " + chosenSubj.name : ""}`;
+          newTask = {
+            id: `hw_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+            ts: Date.now(),
+            teacherId: creatorId,
+            creatorName,
+            targetType: st.targetType,
+            targetValue: st.targetValue,
+            targetLabel,
+            kind: "interactive",
+            title: finalTitle.slice(0, 140),
+            note: (st.note || "").trim().slice(0, 400),
+            link: "",
+            dueDate: st.dueDate || "",
+            stageId: st.stageId,
+            gradeId: st.gradeId,
+            termId: st.termId,
+            subjectId: st.subjectId,
+            subjectName: chosenSubj ? chosenSubj.name : "",
+            folderKey: st.folderKey,
+            itemId: String(chosenItem.id || ""),
+            itemTitle: String(chosenItem.title || "")
+          };
+        } else {
+          const finalTitle = (st.title || "").trim();
+          if (!finalTitle) {
+            showToast("يرجى كتابة عنوان الواجب النصي", true);
+            return;
+          }
+          const trimmedLink = (st.link || "").trim();
+          if (trimmedLink && !isValidHttpUrl(trimmedLink)) {
+            showToast("الرابط المضاف يجب أن يبدأ بـ https:// أو http://", true);
+            return;
+          }
+          newTask = {
+            id: `hw_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+            ts: Date.now(),
+            teacherId: creatorId,
+            creatorName,
+            targetType: st.targetType,
+            targetValue: st.targetValue,
+            targetLabel,
+            kind: "text",
+            title: finalTitle.slice(0, 140),
+            note: (st.note || "").trim().slice(0, 400),
+            link: trimmedLink,
+            dueDate: st.dueDate || "",
+            subjectName: "واجب مكلّف"
+          };
+        }
+
+        pushHwTask(newTask);
+        st.title = "";
+        st.note = "";
+        st.link = "";
+        showToast("✅ تم إرسال الواجب بنجاح وسيصل كإشعار داخل حساب الطالب");
+        renderHomeworkManager(mountEl, opts);
+      });
+      submitRow.appendChild(sendBtn);
+      composer.appendChild(submitRow);
+      mountEl.appendChild(composer);
+
+      // Sent homeworks list
+      const allTasks = getAllHwTasks();
+      const visibleTasks = role === "admin"
+        ? allTasks
+        : allTasks.filter((t) => String(t.teacherId || "") === creatorId);
+
+      const sentHead = el("div", "topbar-actions");
+      sentHead.style.justifyContent = "space-between";
+      sentHead.style.margin = "14px 0 8px";
+      sentHead.append(
+        el("h4", "", `📋 سجل الواجبات المرسلة (${visibleTasks.length})`),
+        el("span", "muted small", "يتحدّث حالة الإنجاز تلقائياً فور إنهاء الطالب للواجب")
+      );
+      mountEl.appendChild(sentHead);
+
+      if (visibleTasks.length === 0) {
+        mountEl.appendChild(el("div", "empty-folder", "لم ترسلي أي واجبات بعد — استخدمي النموذج بالأعلى لإرسال أول واجب لطلابك."));
+        return;
+      }
+
+      const sentList = el("div", "hw-sent-list");
+      visibleTasks.forEach((task) => {
+        const recipients = app.data.codes.filter((c) => isTaskForStudent(task, c));
+        const completedList = [];
+        recipients.forEach((stu) => {
+          const comp = getTaskCompletionForStudent(task, stu);
+          if (comp) completedList.push({ stu, comp });
+        });
+
+        const row = el("div", "hw-task-item");
+        const topRow = el("div", "hw-task-top");
+        const leftTitle = el("div", "topbar-actions");
+        leftTitle.append(
+          el("span", "pill pill-soft", task.kind === "interactive" ? "📌 تفاعلي" : "📄 نصي"),
+          el("strong", "", task.title || "واجب")
+        );
+
+        const rightActions = el("div", "topbar-actions");
+        const progressBadge = el("span", "pill", `✅ أنجزه ${completedList.length} / ${recipients.length}`);
+        progressBadge.style.background = completedList.length > 0 ? "#dcfce7" : "#f1f5f9";
+        progressBadge.style.color = completedList.length > 0 ? "#166534" : "#334155";
+
+        const delBtn = el("button", "btn btn-danger btn-sm", "🗑️ حذف");
+        delBtn.type = "button";
+        delBtn.addEventListener("click", () => {
+          removeHwTask(task.id);
+          showToast("تم حذف الواجب المكلّف");
+          renderHomeworkManager(mountEl, opts);
+        });
+        rightActions.append(progressBadge, delBtn);
+        topRow.append(leftTitle, rightActions);
+        row.appendChild(topRow);
+
+        const metaParts = [`🎯 إلى: ${task.targetLabel || "الطلاب"}`];
+        if (role === "admin" && task.creatorName) metaParts.push(`👨‍🏫 المرسل: ${task.creatorName}`);
+        if (task.subjectName) metaParts.push(`📚 ${task.subjectName}`);
+        if (task.dueDate) metaParts.push(`📅 التسليم: ${task.dueDate}`);
+        metaParts.push(`🕒 ${formatRelativeTimeAr(task.ts)}`);
+        row.appendChild(el("div", "muted small", metaParts.join(" • ")));
+
+        if (task.note) {
+          row.appendChild(el("div", "small muted", `ملاحظة: ${task.note}`));
+        }
+        if (completedList.length > 0) {
+          const doneChips = el("div", "topbar-actions");
+          doneChips.style.gap = "6px";
+          completedList.slice(0, 8).forEach(({ stu, comp }) => {
+            const pctStr = task.kind === "interactive" && comp.total ? ` (${comp.pct}%)` : "";
+            const chip = el("span", "pill pill-soft", `✓ ${stu.label || "طالب"}${pctStr}`);
+            chip.style.background = "#ecfdf5";
+            chip.style.color = "#065f46";
+            doneChips.appendChild(chip);
+          });
+          if (completedList.length > 8) {
+            doneChips.appendChild(el("span", "muted small", `+${completedList.length - 8} طلاب آخرين`));
+          }
+          row.appendChild(doneChips);
+        }
+        sentList.appendChild(row);
+      });
+      mountEl.appendChild(sentList);
     }
 
     function refreshSyncBadges() {
@@ -4359,6 +5724,12 @@ function doPost(e) {
         } else {
           loadFrameSrc(info ? info.embedUrl : activeDoc.url, activeDoc.title);
         }
+        recordStudentActivity({
+          type: "book",
+          title: activeDoc.title || "كتاب المادة",
+          subjectName: getCurrentStudentSubjectName(),
+          throttleKey: `${app.studentCodeObj ? app.studentCodeObj.code : ""}:book:${activeDoc.title || ""}`
+        });
       };
 
       docItems.forEach((doc) => {
@@ -4429,6 +5800,20 @@ function doPost(e) {
       teacherFolderKey: "book",
       teacherCodesFilter: "all",
       teacherCodesSearch: "",
+      assignTargetTeacherId: null,
+      assignSelectedCodeIds: new Set(),
+      cloudActivities: [],
+      cloudActivityNeedsUpgrade: false,
+      cloudHwTasks: null,
+      cloudHwNeedsUpgrade: false,
+      hwComposerState: {},
+      tpActivityType: "all",
+      teacherActSearch: "",
+      teacherActTeacherFilter: "all",
+      teacherActType: "all",
+      saModalStudent: null,
+      saModalShowCode: false,
+      saModalType: "all",
       activeView: "landing",
       browseStageId: "primary",
       browseGradeId: "p1",
@@ -4832,13 +6217,29 @@ function doPost(e) {
             if (vidEmbed) {
               const vBtn = el("button", "btn btn-outline btn-sm", "🎬 فيديو الدرس");
               vBtn.type = "button";
-              vBtn.addEventListener("click", () => openMediaViewer(item.title, item.videoUrl));
+              vBtn.addEventListener("click", () => {
+                recordStudentActivity({
+                  type: "video",
+                  title: item.title,
+                  subjectName: activeSubject.name,
+                  throttleKey: `${app.studentCodeObj ? app.studentCodeObj.code : ""}:vid:${activeSubject.id}:${item.title}`
+                });
+                openMediaViewer(item.title, item.videoUrl);
+              });
               actions.appendChild(vBtn);
             } else {
               const vLink = el("a", "btn btn-outline btn-sm", "🎬 فيديو الدرس");
               vLink.href = item.videoUrl;
               vLink.target = "_blank";
               vLink.rel = "noopener noreferrer";
+              vLink.addEventListener("click", () => {
+                recordStudentActivity({
+                  type: "video",
+                  title: item.title,
+                  subjectName: activeSubject.name,
+                  throttleKey: `${app.studentCodeObj ? app.studentCodeObj.code : ""}:vid:${activeSubject.id}:${item.title}`
+                });
+              });
               actions.appendChild(vLink);
             }
           }
@@ -4909,13 +6310,33 @@ function doPost(e) {
           if (embedInfo) {
             const playBtn = el("button", "btn btn-primary btn-sm", embedInfo.kind === "video" ? "▶ تشغيل الفيديو هنا" : "📄 عرض الملف هنا");
             playBtn.type = "button";
-            playBtn.addEventListener("click", () => openMediaViewer(item.title, item.url, item.driveUrl || ""));
+            playBtn.addEventListener("click", () => {
+              if (activeFolder.key === "videos" || embedInfo.kind === "video") {
+                recordStudentActivity({
+                  type: "video",
+                  title: item.title,
+                  subjectName: activeSubject.name,
+                  throttleKey: `${app.studentCodeObj ? app.studentCodeObj.code : ""}:vid:${activeSubject.id}:${item.title}`
+                });
+              }
+              openMediaViewer(item.title, item.url, item.driveUrl || "");
+            });
             actions.appendChild(playBtn);
           }
           const link = el("a", "btn btn-outline btn-sm", embedInfo ? "فتح خارجي ↗" : "فتح الرابط");
           link.href = item.url;
           link.target = "_blank";
           link.rel = "noopener noreferrer";
+          if (activeFolder.key === "videos" || (embedInfo && embedInfo.kind === "video")) {
+            link.addEventListener("click", () => {
+              recordStudentActivity({
+                type: "video",
+                title: item.title,
+                subjectName: activeSubject.name,
+                throttleKey: `${app.studentCodeObj ? app.studentCodeObj.code : ""}:vid:${activeSubject.id}:${item.title}`
+              });
+            });
+          }
           actions.appendChild(link);
         }
         row.append(info, actions);
@@ -5076,6 +6497,25 @@ function doPost(e) {
           if (s.answers[idx] === q.answer) correctCount += 1;
         });
         const pct = Math.round((correctCount / total) * 100);
+        if (!s._activityLogged) {
+          s._activityLogged = true;
+          const fk = app.studentFolderKey || "";
+          const src = s.sourceItem || {};
+          const actType = src.assignedTaskId
+            ? "assigned_hw"
+            : (src.isCentral || fk === "central"
+              ? "central"
+              : (fk === "units" ? "homework" : (fk === "reviews" || s.mode === "bank" ? "bank" : "quiz")));
+          recordStudentActivity({
+            type: actType,
+            taskId: src.assignedTaskId ? String(src.assignedTaskId) : "",
+            title: s.title,
+            subjectName: src.assignedSubjectName || getCurrentStudentSubjectName(),
+            score: correctCount,
+            total,
+            pct
+          });
+        }
         const rf = getScoreReinforcement(pct);
 
         const scoreHero = el("div", "quiz-score-hero");
@@ -5262,6 +6702,7 @@ function doPost(e) {
       $("student-grade-title").textContent = grade.name;
       $("student-code-label").textContent = `الرمز المشترك: ${codeObj.label} (${codeObj.code})`;
       applyMeetBox("student", stage.id);
+      renderStudentAssignedHw();
 
       const allowedTerms = codeObj.allowedTerm === "all"
         ? TERMS
@@ -5375,6 +6816,17 @@ function doPost(e) {
     function renderGameSummary(body, s, detailText) {
       const stars = s.score >= 40 ? "⭐⭐⭐" : s.score >= 20 ? "⭐⭐" : "⭐";
       const pctEst = s.score >= 50 ? 95 : s.score >= 30 ? 80 : s.score >= 15 ? 60 : 40;
+      if (s && !s._activityLogged) {
+        s._activityLogged = true;
+        recordStudentActivity({
+          type: "game",
+          title: (s.item && s.item.title) || "لعبة تفاعلية",
+          subjectName: getCurrentStudentSubjectName(),
+          score: s.score,
+          total: 50,
+          pct: pctEst
+        });
+      }
       const rf = getScoreReinforcement(pctEst);
       const hero = el("div", "quiz-score-hero");
       const badgeEl = el("span", "pill pill-soft", rf.badge);
@@ -5906,7 +7358,7 @@ function doPost(e) {
       document.querySelectorAll(".teacher-tabs .tab-btn").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === app.teacherActiveTab);
       });
-      ["meet", "content", "codes", "teachers", "cloud", "settings"].forEach((tab) => {
+      ["meet", "content", "codes", "teachers", "homework", "activity", "cloud", "settings"].forEach((tab) => {
         const panel = $(`teacher-tab-${tab}`);
         if (panel) panel.classList.toggle("hidden", app.teacherActiveTab !== tab);
       });
@@ -5925,7 +7377,64 @@ function doPost(e) {
 
       renderTeacherContentTab();
       renderTeacherTeachersTab();
+      if ($("admin-hw-mount")) renderHomeworkManager($("admin-hw-mount"), { role: "admin" });
+      renderTeacherActivityTab();
       renderTeacherCodesTab();
+    }
+
+    function renderTeacherActivityTab() {
+      if (!app.adminLoggedIn) return;
+      const allActs = getAllActivities();
+      const lastSeen = getActivityLastSeen("admin");
+      const unreadCount = allActs.filter((a) => Number(a.ts || 0) > lastSeen).length;
+      if ($("t-activity-tab-btn")) {
+        $("t-activity-tab-btn").textContent = unreadCount > 0 ? `🔔 متابعة الطلاب (${unreadCount})` : "🔔 متابعة الطلاب";
+      }
+      if ($("t-act-unread-badge")) {
+        $("t-act-unread-badge").textContent = unreadCount > 0 ? `${unreadCount} جديدة` : "الكل مقروء";
+      }
+      if ($("t-act-cloud-note")) {
+        $("t-act-cloud-note").classList.toggle("hidden", !(app.cloudActivityNeedsUpgrade && resolveCloudUrl(false)));
+      }
+      const tSel = $("t-act-teacher-filter");
+      if (tSel) {
+        const curVal = app.teacherActTeacherFilter || "all";
+        tSel.innerHTML = "";
+        const allOpt = el("option", "", "جميع المعلمات");
+        allOpt.value = "all";
+        tSel.appendChild(allOpt);
+        (app.data.teachers || []).forEach((t) => {
+          const opt = el("option", "", t.name);
+          opt.value = String(t.id);
+          tSel.appendChild(opt);
+        });
+        tSel.value = (app.data.teachers || []).some((t) => String(t.id) === curVal) ? curVal : "all";
+      }
+      if ($("t-act-type-filter")) $("t-act-type-filter").value = app.teacherActType || "all";
+
+      let filtered = filterActivitiesByCategory(allActs, app.teacherActType);
+      if (app.teacherActTeacherFilter && app.teacherActTeacherFilter !== "all") {
+        const tid = String(app.teacherActTeacherFilter);
+        const teacherCodes = new Set(app.data.codes.filter((c) => String(c.teacherId || "") === tid).map((c) => String(c.code || "").toUpperCase()));
+        filtered = filtered.filter((a) => String(a.teacherId || "") === tid || (a.studentCode && teacherCodes.has(String(a.studentCode).toUpperCase())));
+      }
+      const q = (app.teacherActSearch || "").trim().toLowerCase();
+      if (q) {
+        filtered = filtered.filter((a) =>
+          String(a.studentName || "").toLowerCase().includes(q) ||
+          String(a.studentCode || "").toLowerCase().includes(q) ||
+          String(a.subjectName || "").toLowerCase().includes(q) ||
+          String(a.title || "").toLowerCase().includes(q)
+        );
+      }
+      renderActivityListInto($("t-act-list"), filtered, {
+        lastSeen,
+        showStudent: true,
+        showGrade: true,
+        showTeacher: true,
+        limit: 80,
+        emptyText: "لا توجد أنشطة مسجلة بعد — ستظهر هنا تلقائياً فور دخول الطلاب وحل الواجبات أو الاختبارات أو فتح الكتب."
+      });
     }
 
     function renderTeacherContentTab() {
@@ -6167,6 +7676,23 @@ function doPost(e) {
         meta.append(topLine, subLine);
 
         const actions = el("div", "code-actions");
+        const pickStudentsBtn = el("button", "btn btn-primary btn-sm", "➕ إضافة طالب");
+        pickStudentsBtn.type = "button";
+        pickStudentsBtn.addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
+          app.assignTargetTeacherId = String(t.id);
+          app.assignSelectedCodeIds = new Set();
+          app.teacherCodesFilter = "all";
+          app.teacherCodesSearch = "";
+          if ($("t-codes-search")) $("t-codes-search").value = "";
+          app.teacherActiveTab = "codes";
+          renderTeacherView();
+          requestAnimationFrame(() => {
+            const targetCard = $("t-codes-current-card");
+            if (targetCard) targetCard.scrollIntoView({ behavior: "auto", block: "start" });
+          });
+        });
+
         const assignAllBtn = el("button", "btn btn-outline btn-sm", "إسناد جميع الطلاب لها");
         assignAllBtn.type = "button";
         assignAllBtn.addEventListener("click", () => {
@@ -6226,7 +7752,7 @@ function doPost(e) {
           showToast("تم حذف حساب المعلمة");
         });
 
-        actions.append(assignAllBtn, copyBtn, editBtn, toggleBtn, delBtn);
+        actions.append(pickStudentsBtn, assignAllBtn, copyBtn, editBtn, toggleBtn, delBtn);
         row.append(meta, actions);
         list.appendChild(row);
       });
@@ -6267,6 +7793,33 @@ function doPost(e) {
           ? `${assignedStudents.length} طالب وطالبة`
           : `${visible.length} من ${assignedStudents.length}`;
 
+      // Render Teacher Notifications & Activity Feed
+      const myActs = getActivitiesForTeacher(teacher.id);
+      const seenKey = `teacher_${teacher.id}`;
+      const lastSeen = getActivityLastSeen(seenKey);
+      const unreadCount = myActs.filter((a) => Number(a.ts || 0) > lastSeen).length;
+      if ($("tp-act-unread-badge")) {
+        $("tp-act-unread-badge").textContent = unreadCount > 0 ? `${unreadCount} جديدة` : "الكل مقروء";
+      }
+      if ($("tp-act-cloud-note")) {
+        $("tp-act-cloud-note").classList.toggle("hidden", !(app.cloudActivityNeedsUpgrade && resolveCloudUrl(false)));
+      }
+      document.querySelectorAll("[data-tp-act-type]").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.tpActType === (app.tpActivityType || "all"));
+      });
+      const tpActsFiltered = filterActivitiesByCategory(myActs, app.tpActivityType || "all");
+      renderActivityListInto($("tp-notifications-list"), tpActsFiltered, {
+        lastSeen,
+        showStudent: true,
+        showGrade: true,
+        showTeacher: false,
+        limit: 40,
+        emptyText: "لا توجد إشعارات أو أنشطة مسجلة لطلابكِ حتى الآن — ستظهر هنا فور حل الواجبات أو الاختبارات أو فتح الكتب."
+      });
+      if ($("tp-hw-mount")) {
+        renderHomeworkManager($("tp-hw-mount"), { role: "teacher", teacher });
+      }
+
       const list = $("tp-students-list");
       list.innerHTML = "";
       if (visible.length === 0) {
@@ -6279,10 +7832,18 @@ function doPost(e) {
         const row = el("div", "code-row");
         const meta = el("div", "code-meta");
         const topLine = el("div", "topbar-actions");
+        const studentActs = getActivitiesForStudent(item);
+        const latestAct = studentActs[0] || null;
         topLine.append(
           el("strong", "", item.label || "طالب"),
           el("span", `pill ${item.active ? "pill-soft" : "pill-accent"}`, item.active ? "مفعّل" : "موقوف")
         );
+        if (studentActs.length > 0) {
+          const sumTxt = latestAct && latestAct.pct !== null && latestAct.pct !== undefined
+            ? `📊 ${studentActs.length} نشاط • آخرها: ${latestAct.pct}%`
+            : `📊 ${studentActs.length} نشاط`;
+          topLine.appendChild(el("span", "pill pill-soft", sumTxt));
+        }
         const subParts = [
           gradeMap[item.gradeId] || item.gradeId,
           TERM_LABELS[item.allowedTerm] || "الفصلين الأول والثاني"
@@ -6291,11 +7852,14 @@ function doPost(e) {
         meta.append(topLine, el("span", "muted small", subParts.join(" • ")));
 
         const actions = el("div", "code-actions");
+        const actBtn = el("button", "btn btn-outline btn-sm", studentActs.length > 0 ? `📊 سجل النشاط (${studentActs.length})` : "📊 سجل النشاط");
+        actBtn.type = "button";
+        actBtn.addEventListener("click", () => openStudentActivityModal(item, false));
         const joinBtn = el("a", "btn btn-meet btn-sm", "🎥 دخول الحصة");
         joinBtn.href = normalizeMeetUrl(item.meetUrl) || getMeetUrlForStage(GRADES.find((g) => g.id === item.gradeId)?.stageId || null);
         joinBtn.target = "_blank";
         joinBtn.rel = "noopener noreferrer";
-        actions.appendChild(joinBtn);
+        actions.append(actBtn, joinBtn);
         row.append(meta, actions);
         list.appendChild(row);
       });
@@ -6348,6 +7912,27 @@ function doPost(e) {
         });
       }
 
+      const targetTeacher = app.assignTargetTeacherId
+        ? (app.data.teachers || []).find((t) => String(t.id) === String(app.assignTargetTeacherId))
+        : null;
+      if (!targetTeacher) {
+        app.assignTargetTeacherId = null;
+        if (app.assignSelectedCodeIds) app.assignSelectedCodeIds.clear();
+      }
+      const assignBanner = $("t-assign-mode-banner");
+      if (assignBanner) {
+        assignBanner.classList.toggle("hidden", !targetTeacher);
+        if (targetTeacher) {
+          $("t-assign-mode-title").textContent = `👩‍🏫 وضع اختيار وإضافة طلاب إلى: ${targetTeacher.name} (${targetTeacher.code})`;
+          const confirmBtn = $("t-assign-confirm-btn");
+          if (confirmBtn) {
+            const selCount = app.assignSelectedCodeIds.size;
+            confirmBtn.textContent = `✓ إضافة المحددين (${selCount})`;
+            confirmBtn.disabled = selCount === 0;
+          }
+        }
+      }
+
       const list = $("t-codes-list");
       list.innerHTML = "";
       const qSearch = (app.teacherCodesSearch || "").trim().toLowerCase();
@@ -6374,6 +7959,30 @@ function doPost(e) {
         const topLine = el("div", "topbar-actions");
         const hasPrivMeet = Boolean(normalizeMeetUrl(item.meetUrl));
         const assignedTeacherName = item.teacherId ? (teacherMap[String(item.teacherId)] || "معلمة غير محددة") : "غير مسنَد";
+        const codeKey = String(item.id || item.code);
+        const isAlreadyForTarget = targetTeacher && String(item.teacherId || "") === String(targetTeacher.id);
+        const isChecked = targetTeacher && !isAlreadyForTarget && app.assignSelectedCodeIds.has(codeKey);
+        if (targetTeacher) {
+          const chk = document.createElement("input");
+          chk.type = "checkbox";
+          chk.checked = Boolean(isAlreadyForTarget || isChecked);
+          chk.disabled = Boolean(isAlreadyForTarget);
+          chk.style.cssText = "width:20px;height:20px;accent-color:#2563eb;cursor:pointer;flex-shrink:0;";
+          chk.title = isAlreadyForTarget ? `مسنَد حالياً إلى ${targetTeacher.name}` : `تحديد لإضافته إلى ${targetTeacher.name}`;
+          chk.addEventListener("change", () => {
+            if (chk.checked) app.assignSelectedCodeIds.add(codeKey);
+            else app.assignSelectedCodeIds.delete(codeKey);
+            renderTeacherCodesTab();
+          });
+          topLine.appendChild(chk);
+          if (isAlreadyForTarget) {
+            row.style.borderColor = "#10b981";
+            row.style.background = "#f0fdf4";
+          } else if (isChecked) {
+            row.style.borderColor = "#2563eb";
+            row.style.background = "#eff6ff";
+          }
+        }
         topLine.append(
           el("span", "code-badge", item.code),
           el("strong", "", item.label),
@@ -6391,6 +8000,27 @@ function doPost(e) {
         meta.append(topLine, subLine);
 
         const actions = el("div", "code-actions");
+        if (targetTeacher) {
+          if (isAlreadyForTarget) {
+            const donePill = el("span", "pill pill-soft", `✓ مسنَد لـ ${targetTeacher.name}`);
+            donePill.style.background = "#d1fae5";
+            donePill.style.color = "#065f46";
+            actions.appendChild(donePill);
+          } else {
+            const quickAddBtn = el("button", "btn btn-primary btn-sm", `➕ إضافة إلى ${targetTeacher.name}`);
+            quickAddBtn.type = "button";
+            quickAddBtn.addEventListener("click", () => {
+              if (!app.adminLoggedIn) return;
+              item.teacherId = String(targetTeacher.id);
+              app.assignSelectedCodeIds.delete(codeKey);
+              saveStore();
+              renderTeacherTeachersTab();
+              renderTeacherCodesTab();
+              showToast(`تم إضافة «${item.label || item.code}» إلى ${targetTeacher.name}`);
+            });
+            actions.appendChild(quickAddBtn);
+          }
+        }
         const joinBtn = el("a", "btn btn-meet btn-sm", hasPrivMeet ? "🎥 دخول الحصة الخاصة" : "🎥 دخول الحصة (العام)");
         joinBtn.href = normalizeMeetUrl(item.meetUrl) || getMeetUrlForStage(GRADES.find((g) => g.id === item.gradeId)?.stageId || null);
         joinBtn.target = "_blank";
@@ -6447,7 +8077,11 @@ function doPost(e) {
           showToast("تم حذف حساب الطالب");
         });
 
-        actions.append(joinBtn, copyBtn, editBtn, toggleBtn, delBtn);
+        const actBtn = el("button", "btn btn-outline btn-sm", "📊 النشاط");
+        actBtn.type = "button";
+        actBtn.addEventListener("click", () => openStudentActivityModal(item, true));
+
+        actions.append(joinBtn, actBtn, copyBtn, editBtn, toggleBtn, delBtn);
         row.append(meta, actions);
         list.appendChild(row);
       });
@@ -7313,6 +8947,8 @@ function doPost(e) {
       if (ecModal) ecModal.classList.add("hidden");
       const etModal = clone.querySelector("#edit-teacher-modal");
       if (etModal) etModal.classList.add("hidden");
+      const saModal = clone.querySelector("#student-activity-modal");
+      if (saModal) saModal.classList.add("hidden");
 
       const dirtyOnly = {};
       dirtyFolderKeys.forEach((k) => {
@@ -7662,6 +9298,9 @@ function doPost(e) {
           if (!$("install-app-modal").classList.contains("hidden")) {
             $("install-app-modal").classList.add("hidden");
           }
+          if ($("student-activity-modal") && !$("student-activity-modal").classList.contains("hidden")) {
+            $("student-activity-modal").classList.add("hidden");
+          }
           wbCloseDropdowns();
         }
       });
@@ -7693,6 +9332,8 @@ function doPost(e) {
           if (closeModal) $("teacher-login-modal").classList.add("hidden");
           renderTeacherView();
           setActiveView("teacher");
+          fetchCloudActivity({ silent: true });
+          fetchCloudHwTasks({ silent: true });
           showToast(`تم دخول ${app.data.adminName || "إدارة منصة ليان"}`);
           return;
         }
@@ -7713,6 +9354,8 @@ function doPost(e) {
           if (closeModal) $("teacher-login-modal").classList.add("hidden");
           renderTeacherPortalView();
           setActiveView("teacher-portal");
+          fetchCloudActivity({ silent: true });
+          fetchCloudHwTasks({ silent: true });
           showToast(`أهلاً بكِ ${foundTeacher.name} في منصة ليان`);
           return;
         }
@@ -7741,6 +9384,7 @@ function doPost(e) {
         setActiveView("student");
         const grade = GRADES.find((g) => g.id === found.gradeId);
         showToast(`مرحباً بك في ${grade ? grade.name : "منصة ليان"}`);
+        fetchCloudHwTasks({ silent: true, notifyStudent: true });
       };
 
       $("student-login-form").addEventListener("submit", (e) => {
@@ -7869,10 +9513,72 @@ function doPost(e) {
 
       document.querySelectorAll(".teacher-tabs .tab-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
+          if (btn.dataset.tab !== "codes") {
+            app.assignTargetTeacherId = null;
+            if (app.assignSelectedCodeIds) app.assignSelectedCodeIds.clear();
+          }
           app.teacherActiveTab = btn.dataset.tab;
           renderTeacherView();
         });
       });
+
+      if ($("t-assign-select-visible-btn")) {
+        $("t-assign-select-visible-btn").addEventListener("click", () => {
+          if (!app.adminLoggedIn || !app.assignTargetTeacherId) return;
+          const qSearch = (app.teacherCodesSearch || "").trim().toLowerCase();
+          app.data.codes.forEach((c) => {
+            if (app.teacherCodesFilter !== "all" && c.gradeId !== app.teacherCodesFilter) return;
+            if (qSearch && !(
+              String(c.code || "").toLowerCase().includes(qSearch) ||
+              String(c.label || "").toLowerCase().includes(qSearch) ||
+              String(c.email || "").toLowerCase().includes(qSearch)
+            )) return;
+            if (String(c.teacherId || "") === String(app.assignTargetTeacherId)) return;
+            app.assignSelectedCodeIds.add(String(c.id || c.code));
+          });
+          renderTeacherCodesTab();
+        });
+      }
+
+      if ($("t-assign-confirm-btn")) {
+        $("t-assign-confirm-btn").addEventListener("click", () => {
+          if (!app.adminLoggedIn || !app.assignTargetTeacherId) return;
+          const targetTeacher = (app.data.teachers || []).find((t) => String(t.id) === String(app.assignTargetTeacherId));
+          if (!targetTeacher) return;
+          let addedCount = 0;
+          app.data.codes.forEach((c) => {
+            const key = String(c.id || c.code);
+            if (app.assignSelectedCodeIds.has(key)) {
+              c.teacherId = String(targetTeacher.id);
+              addedCount++;
+            }
+          });
+          app.assignSelectedCodeIds.clear();
+          if (addedCount > 0) {
+            saveStore();
+            renderTeacherTeachersTab();
+            renderTeacherCodesTab();
+            showToast(`تم إضافة ${addedCount} طالب/ة إلى ${targetTeacher.name}`);
+          }
+        });
+      }
+
+      if ($("t-assign-done-btn")) {
+        $("t-assign-done-btn").addEventListener("click", () => {
+          app.assignTargetTeacherId = null;
+          app.assignSelectedCodeIds.clear();
+          app.teacherActiveTab = "teachers";
+          renderTeacherView();
+        });
+      }
+
+      if ($("t-assign-cancel-btn")) {
+        $("t-assign-cancel-btn").addEventListener("click", () => {
+          app.assignTargetTeacherId = null;
+          app.assignSelectedCodeIds.clear();
+          renderTeacherCodesTab();
+        });
+      }
 
       $("teacher-meet-form").addEventListener("submit", (e) => {
         e.preventDefault();
@@ -8394,6 +10100,79 @@ function doPost(e) {
         renderLanding();
         showToast("تمت استعادة البيانات المضمنة في الملف");
       });
+
+      if ($("student-hw-mark-seen-btn")) {
+        $("student-hw-mark-seen-btn").addEventListener("click", () => {
+          if (!app.studentCodeObj) return;
+          markHwSeen(app.studentCodeObj);
+          renderStudentAssignedHw();
+          showToast("تم تحديد إشعارات الواجبات كمقروءة");
+        });
+      }
+      if ($("student-hw-refresh-btn")) {
+        $("student-hw-refresh-btn").addEventListener("click", () => fetchCloudHwTasks({ silent: false }));
+      }
+
+      if ($("tp-act-refresh-btn")) {
+        $("tp-act-refresh-btn").addEventListener("click", () => fetchCloudActivity({ silent: false }));
+      }
+      if ($("tp-act-mark-read-btn")) {
+        $("tp-act-mark-read-btn").addEventListener("click", () => {
+          if (!app.teacherObj) return;
+          markActivitySeen(`teacher_${app.teacherObj.id}`);
+          renderTeacherPortalView();
+          showToast("تم تحديد جميع إشعاراتك كمقروءة");
+        });
+      }
+      document.querySelectorAll("[data-tp-act-type]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          app.tpActivityType = btn.dataset.tpActType || "all";
+          renderTeacherPortalView();
+        });
+      });
+
+      if ($("t-act-refresh-btn")) {
+        $("t-act-refresh-btn").addEventListener("click", () => fetchCloudActivity({ silent: false }));
+      }
+      if ($("t-act-mark-read-btn")) {
+        $("t-act-mark-read-btn").addEventListener("click", () => {
+          if (!app.adminLoggedIn) return;
+          markActivitySeen("admin");
+          renderTeacherActivityTab();
+          showToast("تم تحديد جميع الإشعارات كمقروءة");
+        });
+      }
+      if ($("t-act-search")) {
+        $("t-act-search").addEventListener("input", (e) => {
+          app.teacherActSearch = e.target.value;
+          renderTeacherActivityTab();
+        });
+      }
+      if ($("t-act-teacher-filter")) {
+        $("t-act-teacher-filter").addEventListener("change", (e) => {
+          app.teacherActTeacherFilter = e.target.value;
+          renderTeacherActivityTab();
+        });
+      }
+      if ($("t-act-type-filter")) {
+        $("t-act-type-filter").addEventListener("change", (e) => {
+          app.teacherActType = e.target.value;
+          renderTeacherActivityTab();
+        });
+      }
+
+      const closeSaModal = () => $("student-activity-modal") && $("student-activity-modal").classList.add("hidden");
+      if ($("sa-modal-close")) $("sa-modal-close").addEventListener("click", closeSaModal);
+      if ($("sa-modal-backdrop")) $("sa-modal-backdrop").addEventListener("click", closeSaModal);
+      if ($("sa-modal-refresh-btn")) {
+        $("sa-modal-refresh-btn").addEventListener("click", () => fetchCloudActivity({ silent: false }));
+      }
+      document.querySelectorAll("[data-sa-type]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          app.saModalType = btn.dataset.saType || "all";
+          renderStudentActivityModal();
+        });
+      });
     }
 
     let deferredInstallPrompt = null;
@@ -8426,6 +10205,11 @@ function doPost(e) {
     if (!restoreSession()) {
       renderLanding();
       setActiveView("landing");
+    } else if (app.adminLoggedIn || app.teacherObj) {
+      fetchCloudActivity({ silent: true });
+      fetchCloudHwTasks({ silent: true });
+    } else if (app.studentCodeObj) {
+      fetchCloudHwTasks({ silent: true, notifyStudent: false });
     }
   </script>
 </body>
