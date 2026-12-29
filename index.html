@@ -148,6 +148,24 @@
       }
     }
 
+    .nav-tab-primary { font-weight: 800; position: relative; }
+    .nav-count-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background: #dc2626;
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .nav-count-badge.hidden { display: none; }
+    .btn.active .nav-count-badge { background: #ffffff; color: var(--primary); }
+
     /* Common */
     .main-content {
       padding-top: 26px;
@@ -1904,6 +1922,14 @@
       </button>
 
       <div class="topbar-actions">
+        <button type="button" id="nav-notifications-btn" class="btn btn-outline btn-sm nav-tab-primary hidden">
+          <span>🔔 الإشعارات</span>
+          <span id="nav-notif-badge" class="nav-count-badge hidden">0</span>
+        </button>
+        <button type="button" id="nav-homework-btn" class="btn btn-outline btn-sm nav-tab-primary hidden">
+          <span>📌 الواجبات</span>
+          <span id="nav-hw-badge" class="nav-count-badge hidden">0</span>
+        </button>
         <a id="nav-meet-btn" href="https://meet.google.com/pmo-vywu-pbp" target="_blank" rel="noopener noreferrer" class="btn btn-meet btn-sm">
           <span>Google Meet المباشر</span>
         </a>
@@ -2060,6 +2086,22 @@
         </div>
       </div>
 
+      <div id="student-notif-panel" class="card hidden" style="margin-bottom:16px;border:1.5px solid #2563eb;background:#f8faff;">
+        <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;">🔔 إشعاراتي</h2>
+            <span class="pill pill-accent" id="student-notif-count-badge">0 جديدة</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="student-notif-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث</button>
+            <button type="button" id="student-notif-mark-btn" class="btn btn-primary btn-sm hidden">✓ تم الاطلاع على الكل</button>
+            <button type="button" id="student-notif-back-btn" class="btn btn-outline btn-sm">→ العودة للمواد</button>
+          </div>
+        </div>
+        <p class="muted small" style="margin:4px 0 10px;">تظهر هنا إشعارات الواجبات غير المحلولة فقط — وبمجرد حل الواجب يختفي تلقائياً من قائمتك.</p>
+        <div id="student-notif-list" class="codes-list" style="margin-top:10px;"></div>
+      </div>
+
       <div id="student-assigned-hw-card" class="card hidden" style="margin-bottom:16px;border:1.5px solid #2563eb;background:#f8faff;">
         <div id="student-hw-notif-strip" class="hidden" style="margin-bottom:12px;padding:10px 14px;border-radius:var(--radius-sm);background:#dbeafe;border:1px solid #60a5fa;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
           <strong id="student-hw-notif-text" style="color:#1e40af;">🔔 لديك واجب جديد مكلّف به من المعلم/ة!</strong>
@@ -2070,7 +2112,10 @@
             <h2 style="margin:0;">📌 واجباتي المكلّف بها</h2>
             <span class="pill pill-accent" id="student-hw-pending-badge">0 واجب</span>
           </div>
-          <button type="button" id="student-hw-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الواجبات</button>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="student-hw-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الواجبات</button>
+            <button type="button" id="student-hw-back-btn" class="btn btn-outline btn-sm">→ العودة للمواد</button>
+          </div>
         </div>
         <div id="student-hw-list" class="codes-list" style="margin-top:10px;"></div>
       </div>
@@ -2454,6 +2499,7 @@
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
               <button type="button" id="t-act-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الآن</button>
               <button type="button" id="t-act-mark-read-btn" class="btn btn-primary btn-sm">✓ تحديد الكل كمقروء</button>
+              <button type="button" id="t-act-clear-btn" class="btn btn-danger-soft btn-sm">🗑️ حذف جميع الإشعارات</button>
             </div>
           </div>
           <p class="muted small" style="margin:6px 0 12px;">
@@ -2568,7 +2614,13 @@
         </div>
       </div>
 
-      <div id="tp-notifications-card" class="card" style="margin-bottom:16px;">
+      <div class="teacher-tabs" id="tp-main-tabs" style="margin-bottom:14px;">
+        <button type="button" class="tab-btn active" data-tp-tab="students">👥 قائمة طلابي</button>
+        <button type="button" class="tab-btn" id="tp-tab-notifications-btn" data-tp-tab="notifications">🔔 الإشعارات (<span id="tp-tab-unread-count">0</span>)</button>
+        <button type="button" class="tab-btn" id="tp-tab-homework-btn" data-tp-tab="homework">📌 الواجبات</button>
+      </div>
+
+      <div id="tp-notifications-card" class="card hidden" style="margin-bottom:16px;">
         <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <h2 style="margin:0;">🔔 إشعارات ومتابعة نشاط طلابي</h2>
@@ -2577,6 +2629,7 @@
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <button type="button" id="tp-act-refresh-btn" class="btn btn-outline btn-sm">🔄 تحديث الإشعارات</button>
             <button type="button" id="tp-act-mark-read-btn" class="btn btn-primary btn-sm">✓ تحديد الكل كمقروء</button>
+            <button type="button" id="tp-act-clear-btn" class="btn btn-danger-soft btn-sm">🗑️ حذف جميع الإشعارات</button>
           </div>
         </div>
         <div id="tp-act-cloud-note" class="alert hidden" style="margin:8px 0 10px;background:#fffbeb;color:#92400e;border:1px solid #f59e0b;">
@@ -2591,11 +2644,11 @@
         <div id="tp-notifications-list" class="codes-list"></div>
       </div>
 
-      <div id="tp-assign-hw-card" class="card" style="margin-bottom:16px;">
+      <div id="tp-assign-hw-card" class="card hidden" style="margin-bottom:16px;">
         <div id="tp-hw-mount"></div>
       </div>
 
-      <div class="card">
+      <div id="tp-students-card" class="card">
         <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <h2 style="margin:0;">قائمة طلابي</h2>
@@ -3537,6 +3590,8 @@ function doPost(e) {
     const ACTIVITY_THROTTLE_MS = 30 * 60 * 1000;
     const HW_LOCAL_KEY = "layan_hw_tasks_v1";
     const HW_SEEN_PREFIX = "layan_hw_seen_v1_";
+    const ACT_DISMISSED_KEY = "layan_act_dismissed_v1";
+    const HW_COMPLETIONS_KEY = "layan_hw_completions_v1";
     const ACTIVITY_TYPE_META = {
       assigned_hw: { label: "واجب مكلّف", icon: "📌", category: "assessment", bg: "#dbeafe", color: "#1d4ed8" },
       homework: { label: "واجب درس", icon: "📝", category: "assessment", bg: "#dbeafe", color: "#1e40af" },
@@ -3565,19 +3620,163 @@ function doPost(e) {
       } catch {}
     }
 
+    function loadDismissedMeta() {
+      try {
+        const raw = localStorage.getItem(ACT_DISMISSED_KEY);
+        const obj = raw ? JSON.parse(raw) : null;
+        return obj && Array.isArray(obj.ids) ? { ts: Number(obj.ts || 0), ids: obj.ids.map(String) } : { ts: 0, ids: [] };
+      } catch {
+        return { ts: 0, ids: [] };
+      }
+    }
+
+    function saveDismissedMeta(ts, ids) {
+      try {
+        const cleanIds = Array.from(new Set((Array.isArray(ids) ? ids : []).map(String))).slice(-600);
+        localStorage.setItem(ACT_DISMISSED_KEY, JSON.stringify({ ts: Number(ts || Date.now()), ids: cleanIds }));
+      } catch {}
+    }
+
+    function loadHwCompletionsMeta() {
+      try {
+        const raw = localStorage.getItem(HW_COMPLETIONS_KEY);
+        const obj = raw ? JSON.parse(raw) : null;
+        return obj && obj.map && typeof obj.map === "object" ? { ts: Number(obj.ts || 0), map: obj.map } : { ts: 0, map: {} };
+      } catch {
+        return { ts: 0, map: {} };
+      }
+    }
+
+    function saveHwCompletionsMeta(ts, mapObj) {
+      try {
+        localStorage.setItem(HW_COMPLETIONS_KEY, JSON.stringify({ ts: Number(ts || Date.now()), map: mapObj || {} }));
+      } catch {}
+    }
+
+    function syncMetaFromActivities(merged) {
+      const dim = merged.find((x) => x && x.id === "_meta_dismissed_v1");
+      if (dim && Array.isArray(dim.ids)) {
+        const curDim = loadDismissedMeta();
+        if (Number(dim.ts || 0) > curDim.ts) {
+          saveDismissedMeta(Number(dim.ts || 0), dim.ids);
+        }
+      }
+      const compMeta = merged.find((x) => x && x.id === "_meta_hw_completions_v1");
+      if (compMeta && compMeta.map && typeof compMeta.map === "object") {
+        const curComp = loadHwCompletionsMeta();
+        if (Number(compMeta.ts || 0) > curComp.ts) {
+          saveHwCompletionsMeta(Number(compMeta.ts || 0), { ...curComp.map, ...compMeta.map });
+        }
+      }
+    }
+
     function mergeActivityLists(listA, listB) {
       const map = new Map();
       [...(Array.isArray(listA) ? listA : []), ...(Array.isArray(listB) ? listB : [])].forEach((item) => {
         if (!item || !item.id) return;
-        if (!map.has(String(item.id))) map.set(String(item.id), item);
+        const k = String(item.id);
+        if (!map.has(k)) {
+          map.set(k, item);
+        } else if (k.startsWith("_meta_") && Number(item.ts || 0) > Number(map.get(k).ts || 0)) {
+          map.set(k, item);
+        }
       });
       return Array.from(map.values())
         .sort((a, b) => Number(b.ts || 0) - Number(a.ts || 0))
         .slice(0, 350);
     }
 
+    function getRawActivities() {
+      const merged = mergeActivityLists(app.cloudActivities, loadLocalActivities());
+      syncMetaFromActivities(merged);
+      return merged.filter((a) => a && !String(a.id || "").startsWith("_meta_") && a.type !== "_meta_dismissed" && a.type !== "_meta_hw_completions");
+    }
+
     function getAllActivities() {
-      return mergeActivityLists(app.cloudActivities, loadLocalActivities());
+      const dismissedSet = new Set(loadDismissedMeta().ids);
+      return getRawActivities().filter((a) => !dismissedSet.has(String(a.id || "")));
+    }
+
+    function preserveTaskCompletionsFromActs(acts) {
+      const cur = loadHwCompletionsMeta();
+      const nextMap = { ...cur.map };
+      let changed = false;
+      (acts || []).forEach((a) => {
+        if (!a || !a.taskId || !a.studentCode) return;
+        const key = `${String(a.studentCode).toUpperCase()}::${String(a.taskId)}`;
+        if (!nextMap[key]) {
+          nextMap[key] = { score: a.score ?? 1, total: a.total ?? 1, pct: a.pct ?? 100, ts: a.ts || Date.now() };
+          changed = true;
+        }
+      });
+      if (changed) saveHwCompletionsMeta(Date.now(), nextMap);
+      return nextMap;
+    }
+
+    function dismissActivityIds(ids) {
+      const idSet = new Set((ids || []).map(String).filter(Boolean));
+      if (idSet.size === 0) return;
+      const raw = getRawActivities();
+      preserveTaskCompletionsFromActs(raw.filter((a) => idSet.has(String(a.id || ""))));
+      const curDim = loadDismissedMeta();
+      const mergedIds = Array.from(new Set([...curDim.ids, ...idSet])).slice(-600);
+      const now = Date.now();
+      saveDismissedMeta(now, mergedIds);
+      const metaEntry = { id: "_meta_dismissed_v1", type: "_meta_dismissed", ids: mergedIds, ts: now };
+      saveLocalActivities(mergeActivityLists([metaEntry], loadLocalActivities()));
+      if (Array.isArray(app.cloudActivities)) {
+        app.cloudActivities = mergeActivityLists([metaEntry], app.cloudActivities);
+      }
+      const url = resolveCloudUrl(false);
+      if (url) {
+        try {
+          fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ action: "logActivity", entry: metaEntry }),
+            keepalive: true
+          }).catch(() => {});
+        } catch {}
+      }
+    }
+
+    async function clearAllActivitiesForScope(role, teacherObj) {
+      const allVisible = getAllActivities();
+      const scopeActs = role === "admin" ? allVisible : getActivitiesForTeacher(teacherObj ? teacherObj.id : "");
+      if (scopeActs.length === 0) return 0;
+      const scopeSet = new Set(scopeActs.map((a) => String(a.id || "")));
+      const compMap = preserveTaskCompletionsFromActs(getRawActivities());
+      const hasOtherActs = role === "admin" ? false : allVisible.some((a) => !scopeSet.has(String(a.id || "")));
+      if (hasOtherActs) {
+        dismissActivityIds(Array.from(scopeSet));
+      } else {
+        saveLocalActivities([]);
+        app.cloudActivities = [];
+        saveDismissedMeta(Date.now(), []);
+        const url = resolveCloudUrl(false);
+        if (url) {
+          try {
+            await fetch(url, {
+              method: "POST",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify({ action: "clearActivity" }),
+              keepalive: true
+            });
+            if (Object.keys(compMap).length > 0) {
+              const compEntry = { id: "_meta_hw_completions_v1", type: "_meta_hw_completions", map: compMap, ts: Date.now() };
+              saveLocalActivities([compEntry]);
+              app.cloudActivities = [compEntry];
+              fetch(url, {
+                method: "POST",
+                headers: { "Content-Type": "text/plain;charset=utf-8" },
+                body: JSON.stringify({ action: "logActivity", entry: compEntry }),
+                keepalive: true
+              }).catch(() => {});
+            }
+          } catch {}
+        }
+      }
+      return scopeActs.length;
     }
 
     function getActivityLastSeen(scopeKey) {
@@ -3637,7 +3836,9 @@ function doPost(e) {
       }
       if (app.activeView === "student" && app.studentCodeObj && entry.taskId) {
         renderStudentAssignedHw();
+        renderStudentNotifPanel();
       }
+      syncTopbarTabStates();
       const url = resolveCloudUrl(false);
       if (url) {
         try {
@@ -3770,6 +3971,14 @@ function doPost(e) {
         if (timeStr) subParts.push(`🕒 ${timeStr}`);
         info.append(top, el("span", "muted small", subParts.join(" • ")));
         row.appendChild(info);
+        if (typeof opts.onDelete === "function") {
+          const actsWrap = el("div", "code-actions");
+          const delActBtn = el("button", "btn btn-danger-soft btn-sm", "🗑️ حذف");
+          delActBtn.type = "button";
+          delActBtn.addEventListener("click", () => opts.onDelete(act));
+          actsWrap.appendChild(delActBtn);
+          row.appendChild(actsWrap);
+        }
         container.appendChild(row);
       });
     }
@@ -3949,10 +4158,17 @@ function doPost(e) {
 
     function getTaskCompletionForStudent(task, codeObj) {
       if (!task || !codeObj) return null;
-      const acts = getActivitiesForStudent(codeObj);
+      const codeUp = String(codeObj.code || "").toUpperCase();
+      const sid = Number(codeObj.id || 0);
       const tid = String(task.id || "");
-      const hit = acts.find((a) => String(a.taskId || "") === tid);
-      return hit || null;
+      const rawHit = getRawActivities().find((a) => {
+        if (String(a.taskId || "") !== tid) return false;
+        if (sid && Number(a.studentId || 0) === sid) return true;
+        return codeUp && String(a.studentCode || "").toUpperCase() === codeUp;
+      });
+      if (rawHit) return rawHit;
+      const compMap = loadHwCompletionsMeta().map;
+      return compMap[`${codeUp}::${tid}`] || null;
     }
 
     function getUnreadHwCountForStudent(codeObj) {
@@ -4002,6 +4218,30 @@ function doPost(e) {
       }
     }
 
+    async function removeHwTasksBatch(taskIds) {
+      const uniqueIds = Array.from(new Set((taskIds || []).map(String).filter(Boolean)));
+      if (uniqueIds.length === 0) return;
+      const delSet = new Set(uniqueIds);
+      uniqueIds.forEach((tid) => addDeletedHwId(tid));
+      saveLocalHwTasks(loadLocalHwTasks().filter((t) => !delSet.has(String(t.id))));
+      if (Array.isArray(app.cloudHwTasks)) {
+        app.cloudHwTasks = app.cloudHwTasks.filter((t) => !delSet.has(String(t.id)));
+      }
+      const url = resolveCloudUrl(false);
+      if (url) {
+        for (const tid of uniqueIds) {
+          try {
+            await fetch(url, {
+              method: "POST",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify({ action: "deleteTask", taskId: tid }),
+              keepalive: true
+            });
+          } catch {}
+        }
+      }
+    }
+
     async function fetchCloudHwTasks({ silent = true, notifyStudent = false } = {}) {
       const url = resolveCloudUrl(false);
       if (!url) {
@@ -4036,15 +4276,17 @@ function doPost(e) {
       }
       if (app.activeView === "student" && app.studentCodeObj) {
         renderStudentAssignedHw();
+        renderStudentNotifPanel();
         if (notifyStudent) {
           const cnt = getUnreadHwCountForStudent(app.studentCodeObj);
           if (cnt > 0) showToast(`🔔 لديك (${cnt}) واجب جديد مكلّف به!`);
         }
       } else if (app.activeView === "teacher-portal" && app.teacherObj && $("tp-hw-mount")) {
-        renderHomeworkManager($("tp-hw-mount"), { role: "teacher", teacher: app.teacherObj });
+        renderTeacherPortalView();
       } else if (app.activeView === "teacher" && app.adminLoggedIn && app.teacherActiveTab === "homework" && $("admin-hw-mount")) {
         renderHomeworkManager($("admin-hw-mount"), { role: "admin" });
       }
+      syncTopbarTabStates();
       return getAllHwTasks();
     }
 
@@ -4077,6 +4319,134 @@ function doPost(e) {
       });
     }
 
+    function buildStudentTaskRow(task, isUnread, { showSolveDirect = true } = {}) {
+      const row = el("div", "hw-task-item");
+      if (isUnread) row.classList.add("is-unread");
+
+      const topRow = el("div", "hw-task-top");
+      const titleWrap = el("div", "topbar-actions");
+      titleWrap.append(
+        el("span", "pill pill-soft", task.kind === "interactive" ? "📌 واجب تفاعلي" : "📄 واجب نصي"),
+        el("strong", "", task.title || "واجب مكلّف")
+      );
+      if (isUnread) {
+        const newBadge = el("span", "pill", "🔔 جديد");
+        newBadge.style.background = "#fed7aa";
+        newBadge.style.color = "#9a3412";
+        titleWrap.appendChild(newBadge);
+      }
+
+      const statusBadge = el("span", "pill", "⏳ بانتظار الحل");
+      statusBadge.style.background = "#fef3c7";
+      statusBadge.style.color = "#92400e";
+      topRow.append(titleWrap, statusBadge);
+      row.appendChild(topRow);
+
+      const metaParts = [`👨‍🏫 من: ${task.creatorName || "المعلم/ة"}`];
+      if (task.subjectName) metaParts.push(`📚 ${task.subjectName}`);
+      if (task.dueDate) metaParts.push(`📅 التسليم: ${task.dueDate}`);
+      metaParts.push(`🕒 ${formatRelativeTimeAr(task.ts)}`);
+      row.appendChild(el("div", "muted small", metaParts.join(" • ")));
+
+      if (task.note) {
+        const noteEl = el("div", "small", task.note);
+        noteEl.style.color = "#1e293b";
+        noteEl.style.background = "#f8fafc";
+        noteEl.style.padding = "8px 10px";
+        noteEl.style.borderRadius = "8px";
+        row.appendChild(noteEl);
+      }
+
+      const actions = el("div", "hw-task-actions");
+      if (task.link && isValidHttpUrl(task.link)) {
+        const linkBtn = el("a", "btn btn-outline btn-sm", "🔗 فتح رابط الواجب");
+        linkBtn.href = task.link;
+        linkBtn.target = "_blank";
+        linkBtn.rel = "noopener noreferrer";
+        actions.appendChild(linkBtn);
+      }
+
+      if (task.kind === "interactive") {
+        const solveBtn = el("button", "btn btn-sm btn-primary", showSolveDirect ? "✏️ ابدأ حل الواجب الآن" : "✏️ حل الواجب الآن");
+        solveBtn.type = "button";
+        solveBtn.addEventListener("click", () => launchAssignedHomework(task));
+        actions.appendChild(solveBtn);
+      } else {
+        const confirmBtn = el("button", "btn btn-meet btn-sm", "✅ تم إنجاز الواجب");
+        confirmBtn.type = "button";
+        confirmBtn.addEventListener("click", () => {
+          recordStudentActivity({
+            type: "assigned_hw",
+            taskId: String(task.id),
+            title: task.title || "واجب نصي",
+            subjectName: task.subjectName || "واجب مكلّف",
+            score: 1,
+            total: 1,
+            pct: 100
+          });
+          showToast("أحسنت! تم تسجيل إنجاز الواجب وإشعار المعلمة ✅");
+          renderStudentAssignedHw();
+          renderStudentNotifPanel();
+          syncTopbarTabStates();
+        });
+        actions.appendChild(confirmBtn);
+      }
+      row.appendChild(actions);
+      return row;
+    }
+
+    function renderStudentNotifPanel() {
+      const panel = $("student-notif-panel");
+      const list = $("student-notif-list");
+      const badge = $("student-notif-count-badge");
+      const markBtn = $("student-notif-mark-btn");
+      const codeObj = app.studentCodeObj;
+      if (!panel || !list) return;
+      if (!codeObj || app.studentPanel !== "notifications") {
+        panel.classList.add("hidden");
+        return;
+      }
+      panel.classList.remove("hidden");
+
+      const seenTs = getHwLastSeen(codeObj.code);
+      const pendingTasks = getHwTasksForStudent(codeObj).filter(
+        (t) => !getTaskCompletionForStudent(t, codeObj)
+      );
+      const unreadCount = pendingTasks.filter((t) => Number(t.ts || 0) > seenTs).length;
+
+      if (badge) {
+        badge.textContent = unreadCount > 0
+          ? `${unreadCount} جديدة`
+          : (pendingTasks.length > 0 ? `${pendingTasks.length} واجب بانتظار الحل` : "لا توجد إشعارات");
+      }
+      if (markBtn) markBtn.classList.toggle("hidden", unreadCount === 0);
+
+      list.innerHTML = "";
+      if (pendingTasks.length === 0) {
+        const emptyBox = el("div", "empty-folder");
+        emptyBox.append(
+          el("div", "", "🎉 لا توجد إشعارات أو واجبات غير محلولة حالياً — تم إنجاز جميع واجباتك بنجاح."),
+          (() => {
+            const backB = el("button", "btn btn-primary btn-sm", "📚 العودة إلى المواد الدراسية");
+            backB.type = "button";
+            backB.style.marginTop = "10px";
+            backB.addEventListener("click", () => {
+              app.studentPanel = "subjects";
+              renderStudentView();
+            });
+            return backB;
+          })()
+        );
+        list.appendChild(emptyBox);
+        return;
+      }
+
+      pendingTasks.forEach((task) => {
+        const isUnread = Number(task.ts || 0) > seenTs;
+        list.appendChild(buildStudentTaskRow(task, isUnread, { showSolveDirect: false }));
+      });
+    }
+
     function renderStudentAssignedHw() {
       const card = $("student-assigned-hw-card");
       const list = $("student-hw-list");
@@ -4086,36 +4456,23 @@ function doPost(e) {
       const markBtn = $("student-hw-mark-seen-btn");
       const codeObj = app.studentCodeObj;
       if (!card || !list) return;
-      if (!codeObj) {
-        card.classList.add("hidden");
-        return;
-      }
-      const tasks = getHwTasksForStudent(codeObj);
-      if (tasks.length === 0) {
+      if (!codeObj || app.studentPanel !== "homework") {
         card.classList.add("hidden");
         return;
       }
       card.classList.remove("hidden");
 
       const seenTs = getHwLastSeen(codeObj.code);
-      const pendingTasks = [];
-      const doneTasks = [];
-      let unreadCount = 0;
-
-      tasks.forEach((t) => {
-        const comp = getTaskCompletionForStudent(t, codeObj);
-        if (comp) {
-          doneTasks.push({ task: t, comp });
-        } else {
-          pendingTasks.push({ task: t, comp: null });
-          if (Number(t.ts || 0) > seenTs) unreadCount += 1;
-        }
-      });
+      // عرض الواجبات غير المحلولة فقط — الواجب المحلول يختفي تلقائياً
+      const pendingTasks = getHwTasksForStudent(codeObj).filter(
+        (t) => !getTaskCompletionForStudent(t, codeObj)
+      );
+      const unreadCount = pendingTasks.filter((t) => Number(t.ts || 0) > seenTs).length;
 
       if (countPill) {
         countPill.textContent = pendingTasks.length > 0
-          ? `${pendingTasks.length} قيد الانتظار`
-          : `✅ أنجزت جميع الواجبات (${tasks.length})`;
+          ? `${pendingTasks.length} بانتظار الحل`
+          : "✅ لا توجد واجبات متبقية";
       }
       if (markBtn) markBtn.classList.toggle("hidden", unreadCount === 0);
       if (strip) {
@@ -4130,94 +4487,100 @@ function doPost(e) {
       }
 
       list.innerHTML = "";
-      const ordered = [...pendingTasks, ...doneTasks];
-      ordered.forEach(({ task, comp }) => {
-        const isUnread = !comp && Number(task.ts || 0) > seenTs;
-        const row = el("div", "hw-task-item");
-        if (comp) row.classList.add("is-done");
-        else if (isUnread) row.classList.add("is-unread");
-
-        const topRow = el("div", "hw-task-top");
-        const titleWrap = el("div", "topbar-actions");
-        titleWrap.append(
-          el("span", "pill pill-soft", task.kind === "interactive" ? "📌 واجب تفاعلي" : "📄 واجب نصي"),
-          el("strong", "", task.title || "واجب مكلّف")
-        );
-        if (isUnread) {
-          const newBadge = el("span", "pill", "🔔 جديد");
-          newBadge.style.background = "#fed7aa";
-          newBadge.style.color = "#9a3412";
-          titleWrap.appendChild(newBadge);
-        }
-
-        const statusBadge = el("span", "pill");
-        if (comp) {
-          const scorePart = task.kind === "interactive" && comp.total
-            ? ` • ${comp.score}/${comp.total} (${comp.pct}%)`
-            : "";
-          statusBadge.textContent = `✅ تم الإنجاز${scorePart}`;
-          statusBadge.style.background = "#dcfce7";
-          statusBadge.style.color = "#166534";
-        } else {
-          statusBadge.textContent = "⏳ بانتظار الحل";
-          statusBadge.style.background = "#fef3c7";
-          statusBadge.style.color = "#92400e";
-        }
-        topRow.append(titleWrap, statusBadge);
-        row.appendChild(topRow);
-
-        const metaParts = [`👨‍🏫 من: ${task.creatorName || "المعلم/ة"}`];
-        if (task.subjectName) metaParts.push(`📚 ${task.subjectName}`);
-        if (task.dueDate) metaParts.push(`📅 التسليم: ${task.dueDate}`);
-        metaParts.push(`🕒 ${formatRelativeTimeAr(task.ts)}`);
-        row.appendChild(el("div", "muted small", metaParts.join(" • ")));
-
-        if (task.note) {
-          const noteEl = el("div", "small", task.note);
-          noteEl.style.color = "#1e293b";
-          noteEl.style.background = "#f8fafc";
-          noteEl.style.padding = "8px 10px";
-          noteEl.style.borderRadius = "8px";
-          row.appendChild(noteEl);
-        }
-
-        const actions = el("div", "hw-task-actions");
-        if (task.link && isValidHttpUrl(task.link)) {
-          const linkBtn = el("a", "btn btn-outline btn-sm", "🔗 فتح رابط الواجب");
-          linkBtn.href = task.link;
-          linkBtn.target = "_blank";
-          linkBtn.rel = "noopener noreferrer";
-          actions.appendChild(linkBtn);
-        }
-
-        if (task.kind === "interactive") {
-          const solveBtn = el("button", `btn btn-sm ${comp ? "btn-outline" : "btn-primary"}`, comp ? "🔄 إعادة حل الواجب" : "✏️ ابدأ حل الواجب الآن");
-          solveBtn.type = "button";
-          solveBtn.addEventListener("click", () => launchAssignedHomework(task));
-          actions.appendChild(solveBtn);
-        } else if (!comp) {
-          const confirmBtn = el("button", "btn btn-meet btn-sm", "✅ تم إنجاز الواجب");
-          confirmBtn.type = "button";
-          confirmBtn.addEventListener("click", () => {
-            recordStudentActivity({
-              type: "assigned_hw",
-              taskId: String(task.id),
-              title: task.title || "واجب نصي",
-              subjectName: task.subjectName || "واجب مكلّف",
-              score: 1,
-              total: 1,
-              pct: 100
+      if (pendingTasks.length === 0) {
+        const emptyBox = el("div", "empty-folder");
+        emptyBox.append(
+          el("div", "", "🎉 أحسنت! لا توجد واجبات غير محلولة حالياً — أي واجب تنهيه يختفي من قائمتك تلقائياً ويصل إشعار للمعلم/ة."),
+          (() => {
+            const backB = el("button", "btn btn-primary btn-sm", "📚 العودة إلى المواد الدراسية");
+            backB.type = "button";
+            backB.style.marginTop = "10px";
+            backB.addEventListener("click", () => {
+              app.studentPanel = "subjects";
+              renderStudentView();
             });
-            showToast("أحسنت! تم تسجيل إنجاز الواجب وإشعار المعلمة ✅");
-            renderStudentAssignedHw();
-          });
-          actions.appendChild(confirmBtn);
-        } else {
-          actions.appendChild(el("span", "small muted", "تم إشعار المعلمة بإنجاز الواجب 🎉"));
-        }
-        row.appendChild(actions);
-        list.appendChild(row);
+            return backB;
+          })()
+        );
+        list.appendChild(emptyBox);
+        return;
+      }
+
+      pendingTasks.forEach((task) => {
+        const isUnread = Number(task.ts || 0) > seenTs;
+        list.appendChild(buildStudentTaskRow(task, isUnread, { showSolveDirect: true }));
       });
+    }
+
+    function syncTopbarTabStates() {
+      const notifBtn = $("nav-notifications-btn");
+      const hwBtn = $("nav-homework-btn");
+      const notifBadge = $("nav-notif-badge");
+      const hwBadge = $("nav-hw-badge");
+      if (!notifBtn || !hwBtn) return;
+
+      const hasStudent = Boolean(app.studentCodeObj);
+      const hasStaff = Boolean(app.adminLoggedIn || app.teacherObj);
+      const isAuthed = hasStudent || hasStaff;
+      notifBtn.classList.toggle("hidden", !isAuthed);
+      hwBtn.classList.toggle("hidden", !isAuthed);
+      if (!isAuthed) return;
+
+      let nCount = 0;
+      let hCount = 0;
+      if (hasStudent && !hasStaff) {
+        const pending = getHwTasksForStudent(app.studentCodeObj).filter(
+          (t) => !getTaskCompletionForStudent(t, app.studentCodeObj)
+        );
+        const seenTs = getHwLastSeen(app.studentCodeObj.code);
+        nCount = pending.filter((t) => Number(t.ts || 0) > seenTs).length;
+        hCount = pending.length;
+      } else if (app.teacherObj) {
+        const myActs = getActivitiesForTeacher(app.teacherObj.id);
+        const seenKey = `teacher_${app.teacherObj.id}`;
+        const lastSeen = getActivityLastSeen(seenKey);
+        nCount = myActs.filter((a) => Number(a.ts || 0) > lastSeen).length;
+        const myTasks = getAllHwTasks().filter((t) => String(t.teacherId || "") === String(app.teacherObj.id));
+        hCount = myTasks.filter((t) => {
+          const rec = app.data.codes.filter((c) => isTaskForStudent(t, c));
+          return rec.length === 0 || rec.some((s) => !getTaskCompletionForStudent(t, s));
+        }).length;
+      } else if (app.adminLoggedIn) {
+        const allActs = getAllActivities();
+        const lastSeen = getActivityLastSeen("admin");
+        nCount = allActs.filter((a) => Number(a.ts || 0) > lastSeen).length;
+        const allTasks = getAllHwTasks();
+        hCount = allTasks.filter((t) => {
+          const rec = app.data.codes.filter((c) => isTaskForStudent(t, c));
+          return rec.length === 0 || rec.some((s) => !getTaskCompletionForStudent(t, s));
+        }).length;
+      }
+
+      if (notifBadge) {
+        notifBadge.textContent = String(nCount);
+        notifBadge.classList.toggle("hidden", nCount <= 0);
+      }
+      if (hwBadge) {
+        hwBadge.textContent = String(hCount);
+        hwBadge.classList.toggle("hidden", hCount <= 0);
+      }
+
+      const notifActive = (hasStudent && app.activeView === "student" && app.studentPanel === "notifications")
+        || (Boolean(app.teacherObj) && app.activeView === "teacher-portal" && app.tpActiveTab === "notifications")
+        || (app.adminLoggedIn && app.activeView === "teacher" && app.teacherActiveTab === "activity");
+      const hwActive = (hasStudent && app.activeView === "student" && app.studentPanel === "homework")
+        || (Boolean(app.teacherObj) && app.activeView === "teacher-portal" && app.tpActiveTab === "homework")
+        || (app.adminLoggedIn && app.activeView === "teacher" && app.teacherActiveTab === "homework");
+
+      notifBtn.classList.toggle("active", notifActive);
+      hwBtn.classList.toggle("active", hwActive);
+      const navTeacherBtn = $("nav-teacher-btn");
+      if (navTeacherBtn && hasStaff) {
+        navTeacherBtn.classList.toggle(
+          "active",
+          !notifActive && !hwActive && ((app.adminLoggedIn && app.activeView === "teacher") || (Boolean(app.teacherObj) && app.activeView === "teacher-portal"))
+        );
+      }
     }
 
     function renderHomeworkManager(mountEl, opts = {}) {
@@ -4637,25 +5000,55 @@ function doPost(e) {
       const sentHead = el("div", "topbar-actions");
       sentHead.style.justifyContent = "space-between";
       sentHead.style.margin = "14px 0 8px";
-      sentHead.append(
+      sentHead.style.gap = "8px";
+      const sentTitleSide = el("div");
+      sentTitleSide.append(
         el("h4", "", `📋 سجل الواجبات المرسلة (${visibleTasks.length})`),
         el("span", "muted small", "يتحدّث حالة الإنجاز تلقائياً فور إنهاء الطالب للواجب")
       );
-      mountEl.appendChild(sentHead);
-
-      if (visibleTasks.length === 0) {
-        mountEl.appendChild(el("div", "empty-folder", "لم ترسلي أي واجبات بعد — استخدمي النموذج بالأعلى لإرسال أول واجب لطلابك."));
-        return;
-      }
-
-      const sentList = el("div", "hw-sent-list");
-      visibleTasks.forEach((task) => {
+      const taskStats = visibleTasks.map((task) => {
         const recipients = app.data.codes.filter((c) => isTaskForStudent(task, c));
         const completedList = [];
         recipients.forEach((stu) => {
           const comp = getTaskCompletionForStudent(task, stu);
           if (comp) completedList.push({ stu, comp });
         });
+        return { task, recipients, completedList };
+      });
+      const solvedTaskIds = taskStats.filter((x) => x.completedList.length > 0).map((x) => x.task.id);
+      const sentBulkActions = el("div", "topbar-actions");
+      if (solvedTaskIds.length > 0) {
+        const clearSolvedBtn = el("button", "btn btn-outline btn-sm", `🧹 حذف الواجبات المحلولة (${solvedTaskIds.length})`);
+        clearSolvedBtn.type = "button";
+        clearSolvedBtn.addEventListener("click", () => {
+          removeHwTasksBatch(solvedTaskIds);
+          showToast(`تم حذف ${solvedTaskIds.length} واجب محلول ✅`);
+          renderHomeworkManager(mountEl, opts);
+        });
+        sentBulkActions.appendChild(clearSolvedBtn);
+      }
+      if (visibleTasks.length > 0) {
+        const clearAllHwBtn = el("button", "btn btn-danger-soft btn-sm", `🗑️ حذف جميع الواجبات (${visibleTasks.length})`);
+        clearAllHwBtn.type = "button";
+        clearAllHwBtn.addEventListener("click", () => {
+          const totalDel = visibleTasks.length;
+          removeHwTasksBatch(visibleTasks.map((t) => t.id));
+          showToast(`تم حذف جميع الواجبات (${totalDel}) ✅`);
+          renderHomeworkManager(mountEl, opts);
+        });
+        sentBulkActions.appendChild(clearAllHwBtn);
+      }
+      sentHead.append(sentTitleSide, sentBulkActions);
+      mountEl.appendChild(sentHead);
+
+      if (visibleTasks.length === 0) {
+        mountEl.appendChild(el("div", "empty-folder", "لم ترسلي أي واجبات بعد — استخدمي النموذج بالأعلى لإرسال أول واجب لطلابك."));
+        if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
+        return;
+      }
+
+      const sentList = el("div", "hw-sent-list");
+      taskStats.forEach(({ task, recipients, completedList }) => {
 
         const row = el("div", "hw-task-item");
         const topRow = el("div", "hw-task-top");
@@ -4709,6 +5102,7 @@ function doPost(e) {
         sentList.appendChild(row);
       });
       mountEl.appendChild(sentList);
+      if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
     }
 
     function refreshSyncBadges() {
@@ -5821,6 +6215,8 @@ function doPost(e) {
       browseSubjectId: null,
       browseFolderKey: "book",
       selectedPublicStageId: null,
+      studentPanel: "subjects",
+      tpActiveTab: "students",
       draftQuestions: [],
       quizSession: null
     };
@@ -5833,6 +6229,7 @@ function doPost(e) {
           activeView: app.activeView || "landing",
           adminLoggedIn: Boolean(app.adminLoggedIn),
           teacherId: app.teacherObj ? String(app.teacherObj.id) : null,
+          tpActiveTab: app.tpActiveTab || "students",
           teacherActiveTab: app.teacherActiveTab || "meet",
           teacherStageId: app.teacherStageId || "primary",
           teacherGradeId: app.teacherGradeId || "p1",
@@ -5847,6 +6244,7 @@ function doPost(e) {
           browseSubjectId: app.browseSubjectId || null,
           browseFolderKey: app.browseFolderKey || "book",
           studentCode: app.studentCodeObj ? app.studentCodeObj.code : null,
+          studentPanel: app.studentPanel || "subjects",
           studentTermId: app.studentTermId || "term1",
           studentSubjectId: app.studentSubjectId || null,
           studentFolderKey: app.studentFolderKey || "book"
@@ -5895,6 +6293,7 @@ function doPost(e) {
             app.teacherObj = foundT;
             app.adminLoggedIn = false;
             app.studentCodeObj = null;
+            app.tpActiveTab = s.tpActiveTab || "students";
             app.tpStudentsFilter = s.tpStudentsFilter || "all";
             app.browseStageId = s.browseStageId || "primary";
             app.browseGradeId = s.browseGradeId || "p1";
@@ -5920,6 +6319,7 @@ function doPost(e) {
             app.studentCodeObj = found;
             app.adminLoggedIn = false;
             app.teacherObj = null;
+            app.studentPanel = s.studentPanel || "subjects";
             app.studentTermId = found.allowedTerm === "all" ? (s.studentTermId || "term1") : found.allowedTerm;
             app.studentSubjectId = s.studentSubjectId || null;
             app.studentFolderKey = s.studentFolderKey || "book";
@@ -6053,6 +6453,7 @@ function doPost(e) {
       navTeacherBtn.classList.toggle("btn-login", !hasStaff);
       navTeacherBtn.classList.toggle("btn-outline", hasStaff);
       navTeacherBtn.classList.toggle("active", (app.adminLoggedIn && name === "teacher") || (Boolean(app.teacherObj) && name === "teacher-portal"));
+      syncTopbarTabStates();
       syncTopbarActionStates();
       saveSession();
     }
@@ -6702,7 +7103,6 @@ function doPost(e) {
       $("student-grade-title").textContent = grade.name;
       $("student-code-label").textContent = `الرمز المشترك: ${codeObj.label} (${codeObj.code})`;
       applyMeetBox("student", stage.id);
-      renderStudentAssignedHw();
 
       const allowedTerms = codeObj.allowedTerm === "all"
         ? TERMS
@@ -6748,6 +7148,14 @@ function doPost(e) {
           renderStudentView();
         }
       });
+
+      renderStudentNotifPanel();
+      renderStudentAssignedHw();
+      if (app.studentPanel !== "subjects") {
+        $("student-subjects-section").classList.add("hidden");
+        $("student-subject-detail").classList.add("hidden");
+      }
+      syncTopbarTabStates();
     }
 
 
@@ -7355,7 +7763,7 @@ function doPost(e) {
     function renderTeacherView() {
       if (!app.adminLoggedIn) return;
       saveSession();
-      document.querySelectorAll(".teacher-tabs .tab-btn").forEach((btn) => {
+      document.querySelectorAll("#teacher-view .teacher-tabs .tab-btn").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === app.teacherActiveTab);
       });
       ["meet", "content", "codes", "teachers", "homework", "activity", "cloud", "settings"].forEach((tab) => {
@@ -7380,6 +7788,7 @@ function doPost(e) {
       if ($("admin-hw-mount")) renderHomeworkManager($("admin-hw-mount"), { role: "admin" });
       renderTeacherActivityTab();
       renderTeacherCodesTab();
+      if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
     }
 
     function renderTeacherActivityTab() {
@@ -7433,8 +7842,16 @@ function doPost(e) {
         showGrade: true,
         showTeacher: true,
         limit: 80,
-        emptyText: "لا توجد أنشطة مسجلة بعد — ستظهر هنا تلقائياً فور دخول الطلاب وحل الواجبات أو الاختبارات أو فتح الكتب."
+        emptyText: "لا توجد أنشطة مسجلة بعد — ستظهر هنا تلقائياً فور دخول الطلاب وحل الواجبات أو الاختبارات أو فتح الكتب.",
+        onDelete: (act) => {
+          dismissActivityIds([act.id]);
+          renderTeacherActivityTab();
+          renderTeacherCodesTab();
+          syncTopbarTabStates();
+          showToast("تم حذف الإشعار");
+        }
       });
+      if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
     }
 
     function renderTeacherContentTab() {
@@ -7761,9 +8178,18 @@ function doPost(e) {
     function renderTeacherPortalView() {
       const teacher = app.teacherObj;
       if (!teacher) return;
+      const activeTpTab = app.tpActiveTab || "students";
+      app.tpActiveTab = activeTpTab;
       saveSession();
       $("tp-welcome-title").textContent = `أهلاً بكِ، ${teacher.name} — بوابة المعلمة`;
       $("tp-welcome-subtitle").textContent = `استعراض المحتوى الدراسي لجميع الصفوف، ومتابعة طلابكِ ودخول حصصهم المباشرة.`;
+
+      document.querySelectorAll("[data-tp-tab]").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.tpTab === activeTpTab);
+      });
+      if ($("tp-students-card")) $("tp-students-card").classList.toggle("hidden", activeTpTab !== "students");
+      if ($("tp-notifications-card")) $("tp-notifications-card").classList.toggle("hidden", activeTpTab !== "notifications");
+      if ($("tp-assign-hw-card")) $("tp-assign-hw-card").classList.toggle("hidden", activeTpTab !== "homework");
 
       const filterSelect = $("tp-students-filter");
       if (filterSelect && filterSelect.options.length === 0) {
@@ -7798,6 +8224,9 @@ function doPost(e) {
       const seenKey = `teacher_${teacher.id}`;
       const lastSeen = getActivityLastSeen(seenKey);
       const unreadCount = myActs.filter((a) => Number(a.ts || 0) > lastSeen).length;
+      if ($("tp-tab-unread-count")) {
+        $("tp-tab-unread-count").textContent = String(unreadCount);
+      }
       if ($("tp-act-unread-badge")) {
         $("tp-act-unread-badge").textContent = unreadCount > 0 ? `${unreadCount} جديدة` : "الكل مقروء";
       }
@@ -7814,11 +8243,17 @@ function doPost(e) {
         showGrade: true,
         showTeacher: false,
         limit: 40,
-        emptyText: "لا توجد إشعارات أو أنشطة مسجلة لطلابكِ حتى الآن — ستظهر هنا فور حل الواجبات أو الاختبارات أو فتح الكتب."
+        emptyText: "لا توجد إشعارات أو أنشطة مسجلة لطلابكِ حتى الآن — ستظهر هنا فور حل الواجبات أو الاختبارات أو فتح الكتب.",
+        onDelete: (act) => {
+          dismissActivityIds([act.id]);
+          renderTeacherPortalView();
+          showToast("تم حذف الإشعار");
+        }
       });
       if ($("tp-hw-mount")) {
         renderHomeworkManager($("tp-hw-mount"), { role: "teacher", teacher });
       }
+      if (typeof syncTopbarTabStates === "function") syncTopbarTabStates();
 
       const list = $("tp-students-list");
       list.innerHTML = "";
@@ -9350,6 +9785,7 @@ function doPost(e) {
           app.teacherObj = foundTeacher;
           app.adminLoggedIn = false;
           app.studentCodeObj = null;
+          app.tpActiveTab = "students";
           if (inputEl) inputEl.value = "";
           if (closeModal) $("teacher-login-modal").classList.add("hidden");
           renderTeacherPortalView();
@@ -9376,6 +9812,9 @@ function doPost(e) {
           return;
         }
         app.studentCodeObj = found;
+        app.adminLoggedIn = false;
+        app.teacherObj = null;
+        app.studentPanel = "subjects";
         app.studentSubjectId = null;
         app.studentTermId = found.allowedTerm === "term2" ? "term2" : "term1";
         if (inputEl) inputEl.value = "";
@@ -9394,6 +9833,9 @@ function doPost(e) {
 
       $("nav-student-exit-btn").addEventListener("click", () => {
         app.studentCodeObj = null;
+        app.adminLoggedIn = false;
+        app.teacherObj = null;
+        app.studentPanel = "subjects";
         app.studentSubjectId = null;
         renderLanding();
         setActiveView("landing");
@@ -9401,6 +9843,7 @@ function doPost(e) {
       });
 
       $("student-back-subjects").addEventListener("click", () => {
+        app.studentPanel = "subjects";
         app.studentSubjectId = null;
         renderStudentView();
       });
@@ -10101,11 +10544,96 @@ function doPost(e) {
         showToast("تمت استعادة البيانات المضمنة في الملف");
       });
 
+      if ($("nav-notifications-btn")) {
+        $("nav-notifications-btn").addEventListener("click", () => {
+          if (app.studentCodeObj && !app.adminLoggedIn && !app.teacherObj) {
+            app.studentPanel = app.studentPanel === "notifications" ? "subjects" : "notifications";
+            renderStudentView();
+            setActiveView("student");
+            fetchCloudHwTasks({ silent: true });
+          } else if (app.teacherObj) {
+            app.tpActiveTab = "notifications";
+            renderTeacherPortalView();
+            setActiveView("teacher-portal");
+            fetchCloudActivity({ silent: true });
+          } else if (app.adminLoggedIn) {
+            app.teacherActiveTab = "activity";
+            renderTeacherView();
+            setActiveView("teacher");
+            fetchCloudActivity({ silent: true });
+          }
+        });
+      }
+      if ($("nav-homework-btn")) {
+        $("nav-homework-btn").addEventListener("click", () => {
+          if (app.studentCodeObj && !app.adminLoggedIn && !app.teacherObj) {
+            app.studentPanel = app.studentPanel === "homework" ? "subjects" : "homework";
+            renderStudentView();
+            setActiveView("student");
+            fetchCloudHwTasks({ silent: true });
+          } else if (app.teacherObj) {
+            app.tpActiveTab = "homework";
+            renderTeacherPortalView();
+            setActiveView("teacher-portal");
+            fetchCloudHwTasks({ silent: true });
+          } else if (app.adminLoggedIn) {
+            app.teacherActiveTab = "homework";
+            renderTeacherView();
+            setActiveView("teacher");
+            fetchCloudHwTasks({ silent: true });
+          }
+        });
+      }
+      if ($("nav-student-badge")) {
+        $("nav-student-badge").addEventListener("click", () => {
+          if (!app.studentCodeObj) return;
+          app.studentPanel = "subjects";
+          app.studentSubjectId = null;
+          renderStudentView();
+          setActiveView("student");
+        });
+      }
+      document.querySelectorAll("[data-tp-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (!app.teacherObj) return;
+          app.tpActiveTab = btn.dataset.tpTab || "students";
+          renderTeacherPortalView();
+        });
+      });
+
+      if ($("student-notif-back-btn")) {
+        $("student-notif-back-btn").addEventListener("click", () => {
+          app.studentPanel = "subjects";
+          renderStudentView();
+        });
+      }
+      if ($("student-hw-back-btn")) {
+        $("student-hw-back-btn").addEventListener("click", () => {
+          app.studentPanel = "subjects";
+          renderStudentView();
+        });
+      }
+      if ($("student-notif-refresh-btn")) {
+        $("student-notif-refresh-btn").addEventListener("click", () => fetchCloudHwTasks({ silent: false }));
+      }
+      if ($("student-notif-mark-btn")) {
+        $("student-notif-mark-btn").addEventListener("click", () => {
+          if (!app.studentCodeObj) return;
+          markHwSeen(app.studentCodeObj);
+          renderStudentNotifPanel();
+          renderStudentAssignedHw();
+          syncTopbarTabStates();
+          showToast("تم تحديد جميع الإشعارات كمقروءة");
+        });
+      }
+
       if ($("student-hw-mark-seen-btn")) {
         $("student-hw-mark-seen-btn").addEventListener("click", () => {
           if (!app.studentCodeObj) return;
           markHwSeen(app.studentCodeObj);
           renderStudentAssignedHw();
+          renderStudentNotifPanel();
+          syncTopbarTabStates();
           showToast("تم تحديد إشعارات الواجبات كمقروءة");
         });
       }
@@ -10124,6 +10652,14 @@ function doPost(e) {
           showToast("تم تحديد جميع إشعاراتك كمقروءة");
         });
       }
+      if ($("tp-act-clear-btn")) {
+        $("tp-act-clear-btn").addEventListener("click", async () => {
+          if (!app.teacherObj) return;
+          const cnt = await clearAllActivitiesForScope("teacher", app.teacherObj);
+          renderTeacherPortalView();
+          showToast(cnt > 0 ? `تم حذف جميع الإشعارات (${cnt}) ✅` : "لا توجد إشعارات لحذفها");
+        });
+      }
       document.querySelectorAll("[data-tp-act-type]").forEach((btn) => {
         btn.addEventListener("click", () => {
           app.tpActivityType = btn.dataset.tpActType || "all";
@@ -10140,6 +10676,15 @@ function doPost(e) {
           markActivitySeen("admin");
           renderTeacherActivityTab();
           showToast("تم تحديد جميع الإشعارات كمقروءة");
+        });
+      }
+      if ($("t-act-clear-btn")) {
+        $("t-act-clear-btn").addEventListener("click", async () => {
+          if (!app.adminLoggedIn) return;
+          const cnt = await clearAllActivitiesForScope("admin", null);
+          renderTeacherActivityTab();
+          renderTeacherCodesTab();
+          showToast(cnt > 0 ? `تم حذف جميع الإشعارات (${cnt}) ✅` : "لا توجد إشعارات لحذفها");
         });
       }
       if ($("t-act-search")) {
