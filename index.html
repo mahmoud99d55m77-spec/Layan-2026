@@ -2035,14 +2035,14 @@
           </div>
           <h2>تسجيل الدخول</h2>
           <p class="muted small">
-            أدخل رمز الدخول الخاص بك (طالب أو معلمة أو إدارة) للوصول مباشرة إلى مسارك.
+            أدخل رمز الدخول الخاص بك (طالب أو معلم/ة أو إدارة) للوصول مباشرة إلى مسارك.
           </p>
 
           <form id="student-login-form" class="stack-form">
             <label class="field">
               <span>رمز الدخول</span>
               <div class="input-with-btn">
-                <input type="text" id="student-code-input" placeholder="أدخل الرمز أو البريد الإلكتروني (طالب / معلمة / إدارة)" autocomplete="off" dir="ltr" required />
+                <input type="text" id="student-code-input" placeholder="أدخل الرمز أو البريد الإلكتروني (طالب / معلم/ة / إدارة)" autocomplete="off" dir="ltr" required />
                 <button type="button" id="landing-toggle-vis" class="btn btn-outline btn-sm" title="إظهار / إخفاء الرمز">👁️</button>
               </div>
             </label>
@@ -2148,7 +2148,7 @@
         <div>
           <span class="pill pill-accent" id="admin-role-badge">لوحة الإدارة الحصرية</span>
           <h1 id="admin-panel-title">إدارة منصة ليان — لوحة التحكم</h1>
-          <p class="muted small">إدارة الطلاب والمعلمات وإسناد الطلاب وتعديل الروابط والمحتوى (متاح لحساب الإدارة فقط).</p>
+          <p class="muted small">إدارة الطلاب والمعلمين/ات وإسناد الطلاب وتعديل الروابط والمحتوى (متاح لحساب الإدارة فقط).</p>
         </div>
         <div class="teacher-header-actions">
           <button type="button" id="teacher-open-browse-btn" class="btn btn-primary">تصفح جميع المراحل والمحتوى</button>
@@ -2171,7 +2171,7 @@
         <button type="button" class="tab-btn active" data-tab="meet">Google Meet والتواصل</button>
         <button type="button" class="tab-btn" data-tab="content">المراحل والمحتوى والمجلدات</button>
         <button type="button" class="tab-btn" data-tab="codes" id="t-codes-tab-btn">حسابات الطلاب (69)</button>
-        <button type="button" class="tab-btn" data-tab="teachers" id="t-teachers-tab-btn">حسابات المعلمات (1)</button>
+        <button type="button" class="tab-btn" data-tab="teachers" id="t-teachers-tab-btn">حسابات المعلمين/ات (1)</button>
         <button type="button" class="tab-btn" data-tab="homework" id="t-homework-tab-btn">📌 إرسال واجبات</button>
         <button type="button" class="tab-btn" data-tab="activity" id="t-activity-tab-btn">🔔 متابعة الطلاب</button>
         <button type="button" class="tab-btn" data-tab="cloud" id="t-cloud-tab-btn">☁️ المزامنة السحابية</button>
@@ -2422,7 +2422,7 @@
               <input type="text" id="t-code-schedule" placeholder="مثال: يومياً 4 عصراً — أو مفتوح" />
             </label>
             <label class="field">
-              <span>إسناد إلى المعلمة</span>
+              <span>إسناد إلى المعلم/ة</span>
               <select id="t-code-teacher"></select>
             </label>
             <label class="field">
@@ -2446,12 +2446,12 @@
           <div id="t-assign-mode-banner" class="hidden" style="scroll-margin-top:100px;margin-bottom:14px;padding:12px 16px;border-radius:var(--radius-sm);background:#eff6ff;border:1.5px solid #2563eb;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
             <div style="display:flex;flex-direction:column;gap:3px;">
               <strong id="t-assign-mode-title" style="color:#1e40af;">👩‍🏫 وضع اختيار وإضافة طلاب إلى المعلم/ة</strong>
-              <span id="t-assign-mode-desc" class="small muted">حدّدي الطلاب من القائمة بالأسفل أو اضغطي زر «➕ إضافة للمعلم» بجانب أي طالب لإسناده فوراً.</span>
+              <span id="t-assign-mode-desc" class="small muted">حدّد الطلاب من القائمة بالأسفل أو اضغط زر «➕ إضافة للمعلم» بجانب أي طالب لإسناده فوراً.</span>
             </div>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
               <button type="button" id="t-assign-select-visible-btn" class="btn btn-outline btn-sm">☑ تحديد الظاهرين</button>
               <button type="button" id="t-assign-confirm-btn" class="btn btn-primary btn-sm">✓ إضافة المحددين (0)</button>
-              <button type="button" id="t-assign-done-btn" class="btn btn-outline btn-sm">✓ تم والعودة للمعلمات</button>
+              <button type="button" id="t-assign-done-btn" class="btn btn-outline btn-sm">✓ تم والعودة للمعلمين/ات</button>
               <button type="button" id="t-assign-cancel-btn" class="btn btn-danger-soft btn-sm">✕ إلغاء</button>
             </div>
           </div>
@@ -2459,32 +2459,32 @@
         </div>
       </div>
 
-      <!-- Tab 3b: Teachers (إدارة المعلمات) -->
+      <!-- Tab 3b: Teachers (إدارة المعلمين/ات) -->
       <div id="teacher-tab-teachers" class="teacher-tab-panel hidden">
         <div class="card">
-          <h2>إضافة حساب معلمة جديدة</h2>
+          <h2>إضافة حساب معلم/ة جديد</h2>
           <form id="t-create-teacher-form" class="form-grid">
             <label class="field">
-              <span>الاسم الظاهر للمعلمة</span>
+              <span>الاسم الظاهر للمعلم/ة</span>
               <input type="text" id="t-teacher-name" placeholder="مثال: مس دعاء" required />
             </label>
             <label class="field">
-              <span>رمز الدخول الخاص بالمعلمة</span>
+              <span>رمز الدخول الخاص بالمعلم/ة</span>
               <div class="input-with-btn">
                 <input type="text" id="t-teacher-code" placeholder="مثال: Layan2026" dir="ltr" required />
                 <button type="button" id="t-generate-teacher-code-btn" class="btn btn-outline btn-sm">توليد</button>
               </div>
             </label>
             <div class="form-actions span-2">
-              <button type="submit" class="btn btn-primary">+ إضافة حساب معلمة</button>
+              <button type="submit" class="btn btn-primary">+ إضافة حساب معلم/ة</button>
             </div>
           </form>
         </div>
 
         <div class="card">
           <div class="subjects-bar-header" style="margin-top:0;gap:10px;flex-wrap:wrap;">
-            <h2>حسابات المعلمات الحاليات</h2>
-            <span class="muted small">إدارة المعلمات وتعديل رموزهن وإسناد الطلاب إليهن</span>
+            <h2>حسابات المعلمين/ات الحاليات</h2>
+            <span class="muted small">إدارة المعلمين/ات وتعديل رموزهم وإسناد الطلاب إليهم</span>
           </div>
           <div id="t-teachers-list" class="codes-list"></div>
         </div>
@@ -2601,18 +2601,18 @@
       </div>
     </section>
 
-    <!-- ==================== 3B. TEACHER PORTAL VIEW (حساب المعلمة — للقراءة والتدريس فقط) ==================== -->
+    <!-- ==================== 3B. TEACHER PORTAL VIEW (حساب المعلم/ة — للقراءة والتدريس فقط) ==================== -->
     <section id="teacher-portal-view" class="view hidden">
       <div class="card teacher-header-card">
         <div>
-          <span class="pill pill-accent">حساب المعلمة</span>
-          <h1 id="tp-welcome-title">بوابة المعلمة — منصة ليان</h1>
-          <p class="muted small" id="tp-welcome-subtitle">تصفح المحتوى الدراسي لجميع الصفوف ومتابعة طلابكِ ودخول حصصهم المباشرة.</p>
+          <span class="pill pill-accent">حساب المعلم/ة</span>
+          <h1 id="tp-welcome-title">بوابة المعلم/ة — منصة ليان</h1>
+          <p class="muted small" id="tp-welcome-subtitle">تصفح المحتوى الدراسي لجميع الصفوف ومتابعة طلابك ودخول حصصهم المباشرة.</p>
         </div>
         <div class="teacher-header-actions">
           <button type="button" id="tp-open-browse-btn" class="btn btn-primary">📚 تصفح المحتوى الدراسي لجميع الصفوف</button>
           <button type="button" id="tp-preview-home" class="btn btn-outline">عرض واجهة الزائر</button>
-          <button type="button" id="tp-logout-btn" class="btn btn-logout">تسجيل خروج المعلمة</button>
+          <button type="button" id="tp-logout-btn" class="btn btn-logout">تسجيل خروج المعلم/ة</button>
         </div>
       </div>
 
@@ -2778,7 +2778,7 @@
           </select>
         </label>
         <label class="field">
-          <span>المعلمة المسنَد إليها الطالب</span>
+          <span>المعلم/ة المسنَد إليها الطالب</span>
           <select id="edit-code-teacher"></select>
         </label>
         <label class="field">
@@ -2831,22 +2831,22 @@
     <div class="modal-backdrop" id="edit-teacher-backdrop"></div>
     <div class="modal-card card" style="max-width: 460px;">
       <div class="modal-head">
-        <h2 id="edit-teacher-title">✏️ تعديل حساب المعلمة</h2>
+        <h2 id="edit-teacher-title">✏️ تعديل حساب المعلم/ة</h2>
         <button type="button" id="edit-teacher-close" class="icon-close" aria-label="إغلاق">✕ إغلاق</button>
       </div>
       <form id="t-edit-teacher-form" class="stack-form">
         <input type="hidden" id="edit-teacher-id" />
         <label class="field">
-          <span>الاسم الظاهر للمعلمة</span>
+          <span>الاسم الظاهر للمعلم/ة</span>
           <input type="text" id="edit-teacher-name" required />
         </label>
         <label class="field">
-          <span>رمز دخول المعلمة</span>
+          <span>رمز دخول المعلم/ة</span>
           <input type="text" id="edit-teacher-code" dir="ltr" required />
         </label>
         <label class="field" style="flex-direction:row;align-items:center;gap:8px;">
           <input type="checkbox" id="edit-teacher-active" style="width:auto;" />
-          <span>حساب المعلمة مفعّل ويمكنها الدخول للمنصة</span>
+          <span>حساب المعلم/ة مفعّل ويمكنه الدخول للمنصة</span>
         </label>
         <div class="topbar-actions" style="justify-content:flex-end;">
           <button type="button" id="edit-teacher-cancel" class="btn btn-outline">إلغاء</button>
@@ -2864,7 +2864,7 @@
         <h2 id="teacher-modal-title">تسجيل الدخول</h2>
         <button type="button" id="teacher-modal-close" class="icon-close" aria-label="إغلاق">✕ إغلاق</button>
       </div>
-      <p class="muted small">أدخل رمز الدخول الخاص بك (طالب أو معلمة أو إدارة) للانتقال مباشرة إلى مسارك.</p>
+      <p class="muted small">أدخل رمز الدخول الخاص بك (طالب أو معلم/ة أو إدارة) للانتقال مباشرة إلى مسارك.</p>
       <form id="teacher-login-form" class="stack-form">
         <label class="field">
           <span>رمز الدخول</span>
@@ -4386,7 +4386,7 @@ function doPost(e) {
             total: 1,
             pct: 100
           });
-          showToast("أحسنت! تم تسجيل إنجاز الواجب وإشعار المعلمة ✅");
+          showToast("أحسنت! تم تسجيل إنجاز الواجب وإشعار المعلم/ة ✅");
           renderStudentAssignedHw();
           renderStudentNotifPanel();
           syncTopbarTabStates();
@@ -4591,7 +4591,7 @@ function doPost(e) {
       const teacher = opts.teacher || null;
       const scopeKey = role === "admin" ? "admin" : `teacher_${teacher ? teacher.id : "t"}`;
       const creatorId = role === "admin" ? "admin" : String(teacher ? teacher.id : "");
-      const creatorName = role === "admin" ? (app.data.adminName || "إدارة منصة ليان") : String(teacher ? teacher.name : "المعلمة");
+      const creatorName = role === "admin" ? (app.data.adminName || "إدارة منصة ليان") : String(teacher ? teacher.name : "المعلم/ة");
 
       const scopedStudents = role === "admin"
         ? app.data.codes
@@ -6450,7 +6450,7 @@ function doPost(e) {
       if ($("browse-role-badge")) {
         $("browse-role-badge").textContent = app.adminLoggedIn
           ? "وضع الإدارة — تصفح وتعديل لجميع المراحل"
-          : `حساب المعلمة (${app.teacherObj ? app.teacherObj.name : ""}) — استعراض المحتوى الدراسي`;
+          : `حساب المعلم/ة (${app.teacherObj ? app.teacherObj.name : ""}) — استعراض المحتوى الدراسي`;
       }
 
       const hasStudent = Boolean(app.studentCodeObj);
@@ -6633,7 +6633,7 @@ function doPost(e) {
 
       if (items.length === 0) {
         contentCard.appendChild(
-          el("div", "empty-folder", `مجلد "${activeFolder.name}" فارغ حالياً — سيتم إضافة المحتوى قريباً من قِبل المعلمة.`)
+          el("div", "empty-folder", `مجلد "${activeFolder.name}" فارغ حالياً — سيتم إضافة المحتوى قريباً من قِبل المعلم/ة.`)
         );
         return;
       }
@@ -7844,7 +7844,7 @@ function doPost(e) {
       if (tSel) {
         const curVal = app.teacherActTeacherFilter || "all";
         tSel.innerHTML = "";
-        const allOpt = el("option", "", "جميع المعلمات");
+        const allOpt = el("option", "", "جميع المعلمين/ات");
         allOpt.value = "all";
         tSel.appendChild(allOpt);
         (app.data.teachers || []).forEach((t) => {
@@ -8082,7 +8082,7 @@ function doPost(e) {
       const teachers = Array.isArray(app.data.teachers) ? app.data.teachers : [];
       const curVal = selectedVal !== null ? selectedVal : selectEl.value;
       selectEl.innerHTML = "";
-      const noneOpt = el("option", "", "بدون إسناد لمعلمة");
+      const noneOpt = el("option", "", "بدون إسناد لمعلم/ة");
       noneOpt.value = "";
       selectEl.appendChild(noneOpt);
       teachers.forEach((t) => {
@@ -8104,13 +8104,13 @@ function doPost(e) {
       if (!app.adminLoggedIn) return;
       const teachers = Array.isArray(app.data.teachers) ? app.data.teachers : [];
       if ($("t-teachers-tab-btn")) {
-        $("t-teachers-tab-btn").textContent = `حسابات المعلمات (${teachers.length})`;
+        $("t-teachers-tab-btn").textContent = `حسابات المعلمين/ات (${teachers.length})`;
       }
       const list = $("t-teachers-list");
       if (!list) return;
       list.innerHTML = "";
       if (teachers.length === 0) {
-        list.appendChild(el("div", "empty-folder", "لا توجد حسابات معلمات مضافة حالياً."));
+        list.appendChild(el("div", "empty-folder", "لا توجد حسابات معلمين/ات مضافة حالياً."));
         return;
       }
       teachers.forEach((t) => {
@@ -8121,10 +8121,10 @@ function doPost(e) {
         topLine.append(
           el("span", "code-badge", t.code),
           el("strong", "", t.name),
-          el("span", `pill ${t.active !== false ? "pill-soft" : "pill-accent"}`, t.active !== false ? "مفعّلة" : "موقوفة"),
+          el("span", `pill ${t.active !== false ? "pill-soft" : "pill-accent"}`, t.active !== false ? "مفعّل" : "موقوف"),
           el("span", "pill pill-soft", `👩‍🏫 ${assignedCount} طالب/ة`)
         );
-        const subLine = el("span", "muted small", `الدور: معلمة • المعرّف: ${t.id}`);
+        const subLine = el("span", "muted small", `الدور: معلم/ة • المعرّف: ${t.id}`);
         meta.append(topLine, subLine);
 
         const actions = el("div", "code-actions");
@@ -8145,7 +8145,7 @@ function doPost(e) {
           });
         });
 
-        const assignAllBtn = el("button", "btn btn-outline btn-sm", "إسناد جميع الطلاب لها");
+        const assignAllBtn = el("button", "btn btn-outline btn-sm", "إسناد جميع الطلاب له/ها");
         assignAllBtn.type = "button";
         assignAllBtn.addEventListener("click", () => {
           if (!app.adminLoggedIn) return;
@@ -8161,9 +8161,9 @@ function doPost(e) {
         copyBtn.addEventListener("click", async () => {
           try {
             await navigator.clipboard.writeText(t.code);
-            showToast(`تم نسخ رمز المعلمة: ${t.code}`);
+            showToast(`تم نسخ رمز المعلم/ة: ${t.code}`);
           } catch {
-            showToast(`رمز المعلمة: ${t.code}`);
+            showToast(`رمز المعلم/ة: ${t.code}`);
           }
         });
 
@@ -8186,7 +8186,7 @@ function doPost(e) {
           saveStore();
           renderTeacherTeachersTab();
           renderTeacherCodesTab();
-          showToast(t.active ? "تم تفعيل حساب المعلمة" : "تم إيقاف حساب المعلمة");
+          showToast(t.active ? "تم تفعيل حساب المعلم/ة" : "تم إيقاف حساب المعلم/ة");
         });
 
         const delBtn = el("button", "btn btn-danger-soft btn-sm", "حذف");
@@ -8201,7 +8201,7 @@ function doPost(e) {
           saveStore();
           renderTeacherTeachersTab();
           renderTeacherCodesTab();
-          showToast("تم حذف حساب المعلمة");
+          showToast("تم حذف حساب المعلم/ة");
         });
 
         actions.append(pickStudentsBtn, assignAllBtn, copyBtn, editBtn, toggleBtn, delBtn);
@@ -8216,8 +8216,8 @@ function doPost(e) {
       const activeTpTab = app.tpActiveTab || "students";
       app.tpActiveTab = activeTpTab;
       saveSession();
-      $("tp-welcome-title").textContent = `أهلاً بكِ، ${teacher.name} — بوابة المعلمة`;
-      $("tp-welcome-subtitle").textContent = `استعراض المحتوى الدراسي لجميع الصفوف، ومتابعة طلابكِ ودخول حصصهم المباشرة.`;
+      $("tp-welcome-title").textContent = `أهلاً بك، ${teacher.name} — بوابة المعلم/ة`;
+      $("tp-welcome-subtitle").textContent = `استعراض المحتوى الدراسي لجميع الصفوف، ومتابعة طلابك ودخول حصصهم المباشرة.`;
 
       document.querySelectorAll("[data-tp-tab]").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tpTab === activeTpTab);
@@ -8278,7 +8278,7 @@ function doPost(e) {
         showGrade: true,
         showTeacher: false,
         limit: 40,
-        emptyText: "لا توجد إشعارات أو أنشطة مسجلة لطلابكِ حتى الآن — ستظهر هنا فور حل الواجبات أو الاختبارات أو فتح الكتب.",
+        emptyText: "لا توجد إشعارات أو أنشطة مسجلة لطلابك حتى الآن — ستظهر هنا فور حل الواجبات أو الاختبارات أو فتح الكتب.",
         onDelete: (act) => {
           dismissActivityIds([act.id]);
           renderTeacherPortalView();
@@ -8428,7 +8428,7 @@ function doPost(e) {
         const meta = el("div", "code-meta");
         const topLine = el("div", "topbar-actions");
         const hasPrivMeet = Boolean(normalizeMeetUrl(item.meetUrl));
-        const assignedTeacherName = item.teacherId ? (teacherMap[String(item.teacherId)] || "معلمة غير محددة") : "غير مسنَد";
+        const assignedTeacherName = item.teacherId ? (teacherMap[String(item.teacherId)] || "معلم/ة غير محدد/ة") : "غير مسنَد";
         const codeKey = String(item.id || item.code);
         const isAlreadyForTarget = targetTeacher && String(item.teacherId || "") === String(targetTeacher.id);
         const isChecked = targetTeacher && !isAlreadyForTarget && app.assignSelectedCodeIds.has(codeKey);
@@ -9836,7 +9836,7 @@ function doPost(e) {
         );
         if (foundTeacher) {
           if (foundTeacher.active === false) {
-            errBox.textContent = "حساب المعلمة موقوف حالياً، يرجى التواصل مع إدارة منصة ليان";
+            errBox.textContent = "حساب المعلم/ة موقوف حالياً، يرجى التواصل مع إدارة منصة ليان";
             errBox.classList.remove("hidden");
             return;
           }
@@ -9850,7 +9850,7 @@ function doPost(e) {
           setActiveView("teacher-portal");
           fetchCloudActivity({ silent: true });
           fetchCloudHwTasks({ silent: true });
-          showToast(`أهلاً بكِ ${foundTeacher.name} في منصة ليان`);
+          showToast(`أهلاً بك ${foundTeacher.name} في منصة ليان`);
           return;
         }
 
@@ -9993,7 +9993,7 @@ function doPost(e) {
           app.teacherObj = null;
           renderLanding();
           setActiveView(app.studentCodeObj ? "student" : "landing");
-          showToast("تم تسجيل خروج المعلمة");
+          showToast("تم تسجيل خروج المعلم/ة");
         });
       }
       if ($("tp-students-search")) {
@@ -10424,11 +10424,11 @@ function doPost(e) {
           const name = $("t-teacher-name").value.trim();
           const code = $("t-teacher-code").value.trim();
           if (!name || !code) {
-            showToast("يرجى إدخال اسم المعلمة ورمز الدخول", true);
+            showToast("يرجى إدخال اسم المعلم/ة ورمز الدخول", true);
             return;
           }
           if (code === app.data.adminPasscode) {
-            showToast("لا يمكن استخدام رمز الإدارة كرمز معلمة", true);
+            showToast("لا يمكن استخدام رمز الإدارة كرمز معلم/ة", true);
             return;
           }
           if ((app.data.teachers || []).some((t) => String(t.code || "").trim().toUpperCase() === code.toUpperCase())
@@ -10448,7 +10448,7 @@ function doPost(e) {
           $("t-teacher-code").value = "";
           renderTeacherTeachersTab();
           renderTeacherCodesTab();
-          showToast(`تمت إضافة حساب المعلمة (${name}) بنجاح`);
+          showToast(`تمت إضافة حساب المعلم/ة (${name}) بنجاح`);
         });
       }
 
@@ -10473,11 +10473,11 @@ function doPost(e) {
             return;
           }
           if (nextCode === app.data.adminPasscode) {
-            showToast("لا يمكن استخدام رمز الإدارة كرمز معلمة", true);
+            showToast("لا يمكن استخدام رمز الإدارة كرمز معلم/ة", true);
             return;
           }
           if ((app.data.teachers || []).some((x) => String(x.id) !== String(tid) && String(x.code || "").trim().toUpperCase() === nextCode.toUpperCase())) {
-            showToast("هذا الرمز مستخدم لمعلمة أخرى بالفعل", true);
+            showToast("هذا الرمز مستخدم لمعلم/ة آخر بالفعل", true);
             return;
           }
           t.name = nextName;
@@ -10487,7 +10487,7 @@ function doPost(e) {
           closeEditTeacherModal();
           renderTeacherTeachersTab();
           renderTeacherCodesTab();
-          showToast("تم تعديل بيانات المعلمة بنجاح");
+          showToast("تم تعديل بيانات المعلم/ة بنجاح");
         });
       }
 
