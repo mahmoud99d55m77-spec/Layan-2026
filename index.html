@@ -2948,19 +2948,20 @@
         <button type="button" id="install-trigger-btn" class="btn btn-primary btn-block">📲 تثبيت التطبيق الآن</button>
       </div>
 
-      <div class="install-device-card">
+      <div id="install-ios-card" class="install-device-card">
         <strong>🍏 أجهزة آيفون وآيباد (Apple iOS — متصفح Safari):</strong>
+        <p class="muted small" style="margin:4px 0 8px;">تمنع شركة Apple أي موقع من التثبيت التلقائي بضغطة زر على آيفون/آيباد؛ التثبيت يتم بخطوة سريعة من Safari:</p>
         <ol class="install-steps-list">
-          <li>افتح رابط المنصة المنشور عبر متصفح <strong>Safari</strong>.</li>
+          <li>تأكد من فتح رابط المنصة عبر متصفح <strong>Safari</strong> (وليس متصفح واتساب الداخلي).</li>
           <li>اضغط على زر <strong>المشاركة (Share)</strong> أسفل الشاشة <span dir="ltr">(⬆️)</span>.</li>
           <li>اختر <strong>«إضافة إلى الشاشة الرئيسية» (Add to Home Screen)</strong> ثم اضغط <strong>إضافة</strong>.</li>
         </ol>
       </div>
 
-      <div class="install-device-card">
+      <div id="install-android-card" class="install-device-card">
         <strong>🤖 أجهزة أندرويد (Chrome / Samsung Internet):</strong>
         <ol class="install-steps-list">
-          <li>افتح رابط المنصة المنشور عبر متصفح <strong>Chrome</strong>.</li>
+          <li>افتح رابط المنصة المنشور عبر متصفح <strong>Chrome</strong> الرسمي (وليس متصفح واتساب الداخلي).</li>
           <li>اضغط على قائمة النقاط الثلاث <strong>(⋮)</strong> أعلى المتصفح.</li>
           <li>اختر <strong>«تثبيت التطبيق» (Install app)</strong> أو <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</li>
         </ol>
@@ -9764,8 +9765,12 @@ function doPost(e) {
         syncTopbarActionStates();
       });
       $("nav-install-btn").addEventListener("click", () => {
-        $("install-app-modal").classList.remove("hidden");
-        syncTopbarActionStates();
+        if (typeof triggerDirectAppInstall === "function") {
+          triggerDirectAppInstall();
+        } else {
+          $("install-app-modal").classList.remove("hidden");
+          syncTopbarActionStates();
+        }
       });
       $("install-app-backdrop").addEventListener("click", () => { $("install-app-modal").classList.add("hidden"); syncTopbarActionStates(); });
       $("install-app-close").addEventListener("click", () => { $("install-app-modal").classList.add("hidden"); syncTopbarActionStates(); });
@@ -10788,22 +10793,65 @@ function doPost(e) {
     }
 
     let deferredInstallPrompt = null;
+    function isAppRunningStandalone() {
+      return Boolean(
+        (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+        window.navigator.standalone === true
+      );
+    }
+    function openInstallFallbackModal() {
+      const ua = navigator.userAgent || "";
+      const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      const isAndroid = /Android/i.test(ua);
+      const iosCard = $("install-ios-card");
+      const androidCard = $("install-android-card");
+      if (iosCard) iosCard.classList.toggle("hidden", isAndroid && !isIOS);
+      if (androidCard) androidCard.classList.toggle("hidden", isIOS);
+      if ($("install-android-direct")) {
+        $("install-android-direct").classList.toggle("hidden", !deferredInstallPrompt);
+      }
+      $("install-app-modal").classList.remove("hidden");
+      syncTopbarActionStates();
+    }
+    async function triggerDirectAppInstall() {
+      if (isAppRunningStandalone()) {
+        showToast("✅ تطبيق منصة ليان مثبت ويعمل بالفعل على جهازك");
+        return;
+      }
+      if (deferredInstallPrompt) {
+        try {
+          const promptEvt = deferredInstallPrompt;
+          deferredInstallPrompt = null;
+          await promptEvt.prompt();
+          const res = await promptEvt.userChoice;
+          if ($("install-android-direct")) $("install-android-direct").classList.add("hidden");
+          $("install-app-modal").classList.add("hidden");
+          syncTopbarActionStates();
+          if (res && res.outcome === "accepted") {
+            showToast("🎉 جاري تثبيت تطبيق منصة ليان على جهازك...");
+          } else {
+            showToast("يمكنك الضغط على «تثبيت التطبيق» في أي وقت لاحقاً");
+          }
+          return;
+        } catch {}
+      }
+      openInstallFallbackModal();
+    }
     window.addEventListener("beforeinstallprompt", (e) => {
       e.preventDefault();
       deferredInstallPrompt = e;
       const box = $("install-android-direct");
       if (box) box.classList.remove("hidden");
     });
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      if ($("install-android-direct")) $("install-android-direct").classList.add("hidden");
+      $("install-app-modal").classList.add("hidden");
+      syncTopbarActionStates();
+      showToast("🎉 تم تثبيت تطبيق منصة ليان على الشاشة الرئيسية بنجاح!");
+    });
     if ($("install-trigger-btn")) {
-      $("install-trigger-btn").addEventListener("click", async () => {
-        if (!deferredInstallPrompt) return;
-        deferredInstallPrompt.prompt();
-        await deferredInstallPrompt.userChoice;
-        deferredInstallPrompt = null;
-        $("install-android-direct").classList.add("hidden");
-        $("install-app-modal").classList.add("hidden");
-        showToast("تم إرسال طلب تثبيت تطبيق منصة ليان");
-      });
+      $("install-trigger-btn").addEventListener("click", () => triggerDirectAppInstall());
     }
     if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});
